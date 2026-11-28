@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 39,
+  "energia": 52,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.67
+      "recente": 2.654
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.746
+      "recente": 1.735
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.856
+      "recente": 2.838
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.364
+      "recente": 2.349
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.585
+      "recente": 2.569
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.071
+      "recente": 1.064
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.182
+      "recente": 2.169
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.611
+      "recente": 1.601
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.547
+      "recente": 1.538
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.95
+      "recente": 1.938
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.944
+      "recente": 1.932
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.808
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.583
+      "recente": 1.573
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.268
+      "recente": 1.26
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.407
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.31
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.039
+      "recente": 1.033
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.381
+      "recente": 0.379
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.612
+      "recente": 0.608
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.856
+      "recente": 0.851
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.835
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.775
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.748
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.741
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.726
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.693
     },
     {
       "tema": "Eudromaeosauria",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     },
     {
       "tema": "Utahraptor",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo."
   ],
   "proximo_tema": "Duonychus",
-  "ultima_execucao": "2026-11-28T22:59+00:00",
+  "ultima_execucao": "2026-11-28T23:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 31,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Eudromaeosauria",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 93,
+  "tedio": 96,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -434,6 +434,6 @@
       }
     ],
     "seq": 104,
-    "agenda_ate": "2026-11-29T00:29:04+00:00"
+    "agenda_ate": "2026-11-29T00:54:34+00:00"
   }
 }

@@ -1517,5 +1517,20 @@
     "via": "Dipluridae",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 107,
+    "quando": "2026-11-28T21:03+00:00",
+    "atividade": "pesquisa",
+    "tema": "Cretáceo",
+    "fonte": "https://pt.wikipedia.org/wiki/Cret%C3%A1ceo",
+    "texto": "São seis horas da tarde e o sol já vai baixando lá fora. Fiquei curioso depois de ler sobre o Eoceno e cliquei num link que falava de um tal de Cretáceo, que aconteceu há muitos e muitos milhões de anos antes de tudo isso aqui. Vi que a Terra era dividida em pedaços de tempo bem compridos, e o clima mudava de um jeito que eu mal consigo imaginar na minha cabecinha sonolenta. Meu corpinho verde-limo foi deixando um rastro brilhante na cadeira enquanto eu olhava para a tela piscando. Sem querer, cliquei em outro link azulzinho e fui parar num tal de Scipionyx.",
+    "aprendeu": "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0107.svg",
+    "titulo_desenho": "tempo antigo",
+    "via": "Eoceno",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

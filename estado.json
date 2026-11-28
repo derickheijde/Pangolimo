@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 58,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.769
+      "recente": 2.747
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.81
+      "recente": 1.796
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.962
+      "recente": 2.939
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.452
+      "recente": 2.433
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.68
+      "recente": 2.659
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.112
+      "recente": 1.103
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.263
+      "recente": 2.245
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.67
+      "recente": 1.657
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.605
+      "recente": 1.592
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.88
+      "recente": 0.873
+    },
+    {
+      "tema": "Cretáceo",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.886
+      "recente": 1.871
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.642
+      "recente": 1.629
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.314
+      "recente": 1.304
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.468
+      "recente": 1.457
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.367
+      "recente": 1.356
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.078
+      "recente": 1.07
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.394
+      "recente": 0.391
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.635
+      "recente": 0.63
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.88
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.871
+      "recente": 0.864
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.802
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.792
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.775
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.768
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.752
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.717
+    },
+    {
+      "tema": "Scipionyx",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.375
+      "recente": 0.372
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.658
-    },
-    {
-      "tema": "Aranha",
-      "peso": 1,
-      "recente": 0.923
-    },
-    {
-      "tema": "classificação científica",
-      "peso": 1,
-      "recente": 0.908
+      "recente": 0.653
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que em dois mil e dezesseis aconteceram várias premiações de cinema com muitos filmes e atores.",
     "Aprendi que Oscar Martínez é um ator e autor argentino que recebeu prêmios de cinema e faz parte da Academia Argentina de Letras.",
     "Aprendi que a Argentina é um país grande na América do Sul, situado entre a Cordilheira dos Andes e o oceano Atlântico.",
     "Aprendi que as armas nucleares liberam muita energia por meio de reações na matéria e podem causar grandes destruições.",
@@ -203,22 +202,19 @@
     "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
-    "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos."
+    "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
+    "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos."
   ],
-  "proximo_tema": "Cretáceo",
-  "ultima_execucao": "2026-11-28T20:31+00:00",
+  "proximo_tema": "Scipionyx",
+  "ultima_execucao": "2026-11-28T21:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 8,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-11-28T20:39+00:00"
-  },
+  "fome": 13,
+  "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Eoceno",
+  "origem_do_proximo": "Cretáceo",
   "via_do_proximo": {
-    "de": "Eoceno",
-    "sorteado": false,
+    "de": "Cretáceo",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 78,
+  "tedio": 81,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -432,6 +428,6 @@
       }
     ],
     "seq": 103,
-    "agenda_ate": "2026-11-28T22:01:21+00:00"
+    "agenda_ate": "2026-11-28T22:33:34+00:00"
   }
 }

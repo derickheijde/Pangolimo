@@ -946,5 +946,23 @@
     "origem": "Scipionyx",
     "vezes": 0,
     "desde": "2026-11-28T21:28+00:00"
+  },
+  {
+    "tema": "Eudromaeosauria",
+    "origem": "Scipionyx",
+    "vezes": 1,
+    "desde": "2026-11-28T22:26+00:00"
+  },
+  {
+    "tema": "Utahraptor",
+    "origem": "Eudromaeosauria",
+    "vezes": 0,
+    "desde": "2026-11-28T22:26+00:00"
+  },
+  {
+    "tema": "Pena",
+    "origem": "Eudromaeosauria",
+    "vezes": 0,
+    "desde": "2026-11-28T22:26+00:00"
   }
 ]

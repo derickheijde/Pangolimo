@@ -1562,5 +1562,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 110,
+    "quando": "2026-11-28T22:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Eudromaeosauria",
+    "fonte": "https://pt.wikipedia.org/wiki/Eudromaeosauria",
+    "texto": "Já são sete horas da noite e meus olhinhos estão bem pesadinhos, mas fiquei curioso olhando a tela do computador. Li sobre os Eudromaeosauria, que eram uns dinossauros bem grandes e cobertos de penas que viviam no período Cretáceo lá no hemisfério norte. O Utahraptor era o mais antigo de todos que encontraram e parecia meio assustador, mas eu só queria mesmo era dar uma olhadinha de perto nas penas deles com cuidado. Deixei um rastro de limo verde brilhante na mesinha e agora acho que vou deitar na minha caminha para dormir um pouco.",
+    "aprendeu": "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0110.svg",
+    "titulo_desenho": "Dinossauro com penas",
+    "via": "Scipionyx",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

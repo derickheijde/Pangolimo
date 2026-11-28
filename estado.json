@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 35,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.913
+      "recente": 2.896
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.903
+      "recente": 1.892
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.579
+      "recente": 2.564
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.818
+      "recente": 2.802
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.381
+      "recente": 2.367
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.17
+      "recente": 1.163
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.758
+      "recente": 1.748
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.688
+      "recente": 1.678
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.926
+      "recente": 0.921
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.725
+      "recente": 1.715
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.383
+      "recente": 1.375
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.544
+      "recente": 1.535
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.437
+      "recente": 1.429
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.134
+      "recente": 1.127
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.414
+      "recente": 0.412
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.668
+      "recente": 0.664
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.933
+      "recente": 0.928
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.916
+      "recente": 0.911
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.846
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.835
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.822
+      "recente": 0.817
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.813
+      "recente": 0.808
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.792
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.756
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.688
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.395
+      "recente": 0.393
     },
     {
       "tema": "Aranha",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Dipluridae",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "classificação científica",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.949
     },
     {
       "tema": "Altitude",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.646
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda."
   ],
   "proximo_tema": "Dipluridae",
-  "ultima_execucao": "2026-11-28T17:05+00:00",
+  "ultima_execucao": "2026-11-28T17:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 50,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 58,
+  "tedio": 60,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -262,12 +262,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 101,
-        "tipo": "passarinho",
-        "desde": "2026-11-28T13:46:28+00:00",
-        "ate": "2026-11-28T15:09:20+00:00"
-      },
       {
         "id": 102,
         "tipo": "lagarta",
@@ -438,6 +432,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T18:35:26+00:00"
+    "agenda_ate": "2026-11-28T18:59:23+00:00"
   }
 }

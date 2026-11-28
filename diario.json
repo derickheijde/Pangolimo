@@ -1472,5 +1472,20 @@
     "via": "Moluscos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 104,
+    "quando": "2026-11-28T15:03+00:00",
+    "atividade": "programa",
+    "tema": "Aranha",
+    "fonte": "https://pt.wikipedia.org/wiki/Aranha",
+    "texto": "Estava deitado aqui no sofá, olhando meio de soninho pra televisão. O canal passou direto pra um programa sobre aranha, e fiquei prestando atenção quietinho. Aprendi que elas são artrópodes que têm oito perninhas e espalham seda pelas fieiras. Fiquei pensando na aranha que às vezes desce pela minha parede e se ela também faz parte disso tudo.",
+    "aprendeu": "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0104.svg",
+    "titulo_desenho": "Aranha na parede",
+    "via": "Filo",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -904,5 +904,17 @@
     "origem": "Filo",
     "vezes": 0,
     "desde": "2026-11-28T13:51+00:00"
+  },
+  {
+    "tema": "Aranha",
+    "origem": "Filo",
+    "vezes": 1,
+    "desde": "2026-11-28T15:03+00:00"
+  },
+  {
+    "tema": "Dipluridae",
+    "origem": "Aranha",
+    "vezes": 0,
+    "desde": "2026-11-28T15:03+00:00"
   }
 ]

@@ -474,5 +474,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-28T13:51+00:00"
+  },
+  {
+    "id": 35,
+    "pergunta": "Será que essa aranha que anda na minha parede também tem oito perninhas e usa seda para passear por aí?",
+    "termo": "Dipluridae",
+    "origem": "assistindo a um programa sobre Aranha",
+    "entrada": 104,
+    "criada": "2026-11-28T15:03+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-28T15:03+00:00"
   }
 ]

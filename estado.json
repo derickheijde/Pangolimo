@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 48,
   "dormindo": false,
   "acao": "assistindo_programa",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 3.055
+      "recente": 3.002
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.994
+      "recente": 1.96
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.705
+      "recente": 2.658
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.954
+      "recente": 2.903
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.495
+      "recente": 2.452
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.227
+      "recente": 1.206
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.842
+      "recente": 1.81
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.769
+      "recente": 1.739
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.971
+      "recente": 0.954
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.808
+      "recente": 1.777
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.45
+      "recente": 1.425
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.619
+      "recente": 1.591
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.506
+      "recente": 1.48
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.188
+      "recente": 1.168
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.436
+      "recente": 0.428
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.7
+      "recente": 0.688
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.961
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.944
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.877
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.879
+      "recente": 0.864
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.861
+      "recente": 0.846
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.837
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.835
+      "recente": 0.821
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.783
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.712
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.414
+      "recente": 0.407
     },
     {
-      "tema": "classificação científica",
+      "tema": "Aranha",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Dipluridae",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "classificação científica",
+      "peso": 1,
+      "recente": 0.983
+    },
+    {
       "tema": "Altitude",
       "peso": 2,
-      "recente": 0.682
-    },
-    {
-      "tema": "Altocumulus stratiformis",
-      "peso": 2,
-      "recente": 0.666
-    },
-    {
-      "tema": "Moluscos",
-      "peso": 1,
-      "recente": 0.954
+      "recente": 0.67
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a altitude é a distância vertical até o mar e que quanto mais alto a gente sobe, mais frio fica.",
     "Aprendi que a cartografia é a ciência e a arte de fazer mapas para representar lugares e fenômenos.",
     "Aprendi que existem histórias de cinema chamadas Animais Noturnos que falam sobre a vida de pessoas em lugares distantes.",
     "Aprendi que em dois mil e dezesseis aconteceram várias premiações de cinema com muitos filmes e atores.",
@@ -203,27 +202,28 @@
     "Aprendi que Richard Bowdler Sharpe foi um zoólogo inglês que cuidou da coleção de pássaros do Museu Britânico e fundou um clube de ornitólogos.",
     "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
     "Aprendi que os moluscos são animais de corpo mole e não-segmentado que podem viver na água ou na terra, como os caracóis.",
-    "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns."
+    "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
+    "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda."
   ],
-  "proximo_tema": "Aranha",
-  "ultima_execucao": "2026-11-28T13:51+00:00",
+  "proximo_tema": "Dipluridae",
+  "ultima_execucao": "2026-11-28T15:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 26,
   "evento": null,
   "ultima_atividade": "programa",
-  "origem_do_proximo": "Filo",
+  "origem_do_proximo": "Aranha",
   "via_do_proximo": {
-    "de": "Filo",
+    "de": "Aranha",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Filo",
-    "tema": "Filo",
-    "desde": "2026-11-28T13:51+00:00"
+    "descricao": "um programa sobre Aranha",
+    "tema": "Aranha",
+    "desde": "2026-11-28T15:03+00:00"
   },
-  "tedio": 38,
+  "tedio": 45,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -452,6 +452,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T15:21:28+00:00"
+    "agenda_ate": "2026-11-28T16:33:12+00:00"
   }
 }

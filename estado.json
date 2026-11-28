@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 58,
+  "energia": 40,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.747
+      "recente": 2.73
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.796
+      "recente": 1.785
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.939
+      "recente": 2.921
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.433
+      "recente": 2.418
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.659
+      "recente": 2.643
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.103
+      "recente": 1.096
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.245
+      "recente": 2.231
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.657
+      "recente": 1.647
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.592
+      "recente": 1.582
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.873
+      "recente": 0.868
+    },
+    {
+      "tema": "Scipionyx",
+      "peso": 2,
+      "recente": 1.994
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.988
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.86
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.629
+      "recente": 1.619
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.304
+      "recente": 1.296
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.457
+      "recente": 1.448
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.356
+      "recente": 1.348
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.07
+      "recente": 1.063
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.391
+      "recente": 0.389
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.63
+      "recente": 0.626
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.875
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.864
+      "recente": 0.859
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.797
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.787
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.775
+      "recente": 0.77
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.763
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.752
+      "recente": 0.747
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.713
     },
     {
-      "tema": "Scipionyx",
+      "tema": "dinossauros",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Micélio",
-      "peso": 3,
-      "recente": 0.372
-    },
-    {
-      "tema": "Cartografia",
-      "peso": 2,
-      "recente": 0.653
+      "tema": "China",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Oscar Martínez é um ator e autor argentino que recebeu prêmios de cinema e faz parte da Academia Argentina de Letras.",
     "Aprendi que a Argentina é um país grande na América do Sul, situado entre a Cordilheira dos Andes e o oceano Atlântico.",
     "Aprendi que as armas nucleares liberam muita energia por meio de reações na matéria e podem causar grandes destruições.",
     "Aprendi que uma base aérea é um aeródromo feito para estacionar e operar aviões militares, sem ter o movimento de passageiros dos aeroportos comuns.",
@@ -203,18 +202,19 @@
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
     "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
-    "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos."
+    "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
+    "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos."
   ],
-  "proximo_tema": "Scipionyx",
-  "ultima_execucao": "2026-11-28T21:03+00:00",
+  "proximo_tema": "Eudromaeosauria",
+  "ultima_execucao": "2026-11-28T21:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 17,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Cretáceo",
+  "origem_do_proximo": "Scipionyx",
   "via_do_proximo": {
-    "de": "Cretáceo",
-    "sorteado": true,
+    "de": "Scipionyx",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 81,
+  "tedio": 84,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -428,6 +428,6 @@
       }
     ],
     "seq": 103,
-    "agenda_ate": "2026-11-28T22:33:34+00:00"
+    "agenda_ate": "2026-11-28T22:58:28+00:00"
   }
 }

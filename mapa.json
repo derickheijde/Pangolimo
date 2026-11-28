@@ -932,7 +932,19 @@
   {
     "tema": "Scipionyx",
     "origem": "Cretáceo",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-28T21:03+00:00"
+  },
+  {
+    "tema": "dinossauros",
+    "origem": "Scipionyx",
+    "vezes": 0,
+    "desde": "2026-11-28T21:28+00:00"
+  },
+  {
+    "tema": "China",
+    "origem": "Scipionyx",
+    "vezes": 0,
+    "desde": "2026-11-28T21:28+00:00"
   }
 ]

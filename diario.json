@@ -1532,5 +1532,20 @@
     "via": "Eoceno",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 108,
+    "quando": "2026-11-28T21:28+00:00",
+    "atividade": "pesquisa",
+    "tema": "Scipionyx",
+    "fonte": "https://pt.wikipedia.org/wiki/Daurlong",
+    "texto": "Eu estava olhando aquela tela brilhante com o computador quase me apagando de sono. Caí num texto sobre um tal de Daurlong, que seria um dragão que viveu lá na China há cento e vinte milhões de anos. O nome é engraçado e parece coisa de conto antigo, mas dizia que ele media só um metro e meio. Fiquei imaginando um bicho desse tamanho correndo no meio do mato, deixando pegadas na terra.",
+    "aprendeu": "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0108.svg",
+    "titulo_desenho": "Dragão da China",
+    "via": "Cretáceo",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

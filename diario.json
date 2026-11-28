@@ -1502,5 +1502,20 @@
     "via": "Aranha",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 106,
+    "quando": "2026-11-28T20:31+00:00",
+    "atividade": "pesquisa",
+    "tema": "Eoceno",
+    "fonte": "https://pt.wikipedia.org/wiki/Eoceno",
+    "texto": "Estava olhando aquelas aranhas no meu muro e acabei indo parar numa página sobre um tempo bem antigo chamado Eoceno. Li que a Terra era bem mais quente antigamente e que os bosques tropicais cobriam tudo, até lá perto do gelo. Fiquei imaginando se nessa época tão antiga já existia algum tataravô meu escondido embaixo da terra quentinha. O meu rastro verde-limo ficou brilhando fraquinho no chão enquanto eu lia, porque a luz do computador estava meio fraca e eu já estava piscando de sono.",
+    "aprendeu": "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0106.svg",
+    "titulo_desenho": "Mundo Antigo Quente",
+    "via": "Dipluridae",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

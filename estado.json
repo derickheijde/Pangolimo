@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 35,
-  "dormindo": false,
-  "acao": "observando_clima",
+  "energia": 19,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.896
+      "recente": 2.875
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.892
+      "recente": 1.878
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.564
+      "recente": 2.546
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.802
-    },
-    {
-      "tema": "Charles Hose",
-      "peso": 3,
-      "recente": 2.367
+      "recente": 2.782
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.163
+      "recente": 1.155
+    },
+    {
+      "tema": "Charles Hose",
+      "peso": 3,
+      "recente": 2.35
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.748
+      "recente": 1.735
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.678
+      "recente": 1.666
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.921
+      "recente": 0.914
+    },
+    {
+      "tema": "Dipluridae",
+      "peso": 2,
+      "recente": 1.958
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.715
+      "recente": 1.703
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.375
+      "recente": 1.365
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.535
+      "recente": 1.524
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.429
+      "recente": 1.419
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.119
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.412
+      "recente": 0.409
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.664
+      "recente": 0.659
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.928
+      "recente": 0.921
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.904
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.846
+      "recente": 0.84
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.835
+      "recente": 0.829
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.811
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.802
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.786
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.756
+      "recente": 0.751
     },
     {
-      "tema": "Cartografia",
-      "peso": 2,
-      "recente": 0.688
+      "tema": "Eoceno",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.393
+      "recente": 0.39
+    },
+    {
+      "tema": "Cartografia",
+      "peso": 2,
+      "recente": 0.683
     },
     {
       "tema": "Aranha",
       "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Dipluridae",
-      "peso": 1,
-      "recente": 0.965
+      "recente": 0.958
     },
     {
       "tema": "classificação científica",
       "peso": 1,
-      "recente": 0.949
-    },
-    {
-      "tema": "Altitude",
-      "peso": 2,
-      "recente": 0.646
+      "recente": 0.942
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a cartografia é a ciência e a arte de fazer mapas para representar lugares e fenômenos.",
     "Aprendi que existem histórias de cinema chamadas Animais Noturnos que falam sobre a vida de pessoas em lugares distantes.",
     "Aprendi que em dois mil e dezesseis aconteceram várias premiações de cinema com muitos filmes e atores.",
     "Aprendi que Oscar Martínez é um ator e autor argentino que recebeu prêmios de cinema e faz parte da Academia Argentina de Letras.",
@@ -203,21 +202,22 @@
     "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
     "Aprendi que os moluscos são animais de corpo mole e não-segmentado que podem viver na água ou na terra, como os caracóis.",
     "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
-    "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda."
+    "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
+    "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo."
   ],
-  "proximo_tema": "Dipluridae",
-  "ultima_execucao": "2026-11-28T17:29+00:00",
+  "proximo_tema": "Eoceno",
+  "ultima_execucao": "2026-11-28T17:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 55,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-11-28T20:39+00:00"
   },
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Aranha",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Dipluridae",
   "via_do_proximo": {
-    "de": "Aranha",
+    "de": "Dipluridae",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 60,
+  "tedio": 63,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -432,6 +432,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T18:59:23+00:00"
+    "agenda_ate": "2026-11-28T19:28:53+00:00"
   }
 }

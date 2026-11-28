@@ -914,7 +914,13 @@
   {
     "tema": "Dipluridae",
     "origem": "Aranha",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-28T15:03+00:00"
+  },
+  {
+    "tema": "Eoceno",
+    "origem": "Dipluridae",
+    "vezes": 0,
+    "desde": "2026-11-28T17:58+00:00"
   }
 ]

@@ -1487,5 +1487,20 @@
     "via": "Filo",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 105,
+    "quando": "2026-11-28T17:58+00:00",
+    "atividade": "pesquisa",
+    "tema": "Dipluridae",
+    "fonte": "https://pt.wikipedia.org/wiki/Dipluridae",
+    "texto": "Estava olhando a tela do computador e vi que as aranhas têm um monte de famílias e nomes diferentes espalhados pelo mundo. Descobri que há uma tal de Dipluridae que tem até fósseis bem antigos guardados no âmbar. Fiquei pensando na aranha que mora na parede da minha toca e se ela tem parentes lá na América do Sul ou na Austrália. Como estou com muito sono e o barulho da chuva está me dando mais preguicinha, acho que vou fechar os meus olhinhos na minha caminha e deixar o meu rastro verde brilhante quietinho no canto.",
+    "aprendeu": "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0105.svg",
+    "titulo_desenho": "Aranha na chuva",
+    "via": "Aranha",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

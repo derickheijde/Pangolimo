@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
+  "energia": 33,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.875
+      "recente": 2.856
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.878
+      "recente": 1.866
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.546
+      "recente": 2.529
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.782
+      "recente": 2.764
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.155
+      "recente": 1.147
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.35
+      "recente": 2.334
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.735
+      "recente": 1.723
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.666
+      "recente": 1.655
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.914
+      "recente": 0.908
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.958
+      "recente": 1.945
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.703
+      "recente": 1.692
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.365
+      "recente": 1.356
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.524
+      "recente": 1.514
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.419
+      "recente": 1.41
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.119
+      "recente": 1.112
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.409
+      "recente": 0.406
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.659
+      "recente": 0.655
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.915
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.898
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.834
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.824
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.806
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.797
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.751
+      "recente": 0.746
     },
     {
       "tema": "Eoceno",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.39
+      "recente": 0.387
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.678
     },
     {
       "tema": "Aranha",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.952
     },
     {
       "tema": "classificação científica",
       "peso": 1,
-      "recente": 0.942
+      "recente": 0.936
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo."
   ],
   "proximo_tema": "Eoceno",
-  "ultima_execucao": "2026-11-28T17:58+00:00",
+  "ultima_execucao": "2026-11-28T18:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 57,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 63,
+  "tedio": 66,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -432,6 +432,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T19:28:53+00:00"
+    "agenda_ate": "2026-11-28T19:55:38+00:00"
   }
 }

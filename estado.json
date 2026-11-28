@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 39,
+  "energia": 35,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.939
+      "recente": 2.913
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.92
+      "recente": 1.903
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.602
+      "recente": 2.579
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.843
+      "recente": 2.818
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.402
+      "recente": 2.381
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.18
+      "recente": 1.17
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.773
+      "recente": 1.758
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.703
+      "recente": 1.688
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.934
+      "recente": 0.926
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.74
+      "recente": 1.725
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.395
+      "recente": 1.383
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.558
+      "recente": 1.544
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.45
+      "recente": 1.437
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.134
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.418
+      "recente": 0.414
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.674
+      "recente": 0.668
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.933
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.924
+      "recente": 0.916
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.851
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.84
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.822
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.813
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.797
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.767
+      "recente": 0.76
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.698
+      "recente": 0.692
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.398
+      "recente": 0.395
     },
     {
       "tema": "Aranha",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.971
     },
     {
       "tema": "Dipluridae",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.971
     },
     {
       "tema": "classificação científica",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.955
     },
     {
       "tema": "Altitude",
       "peso": 2,
-      "recente": 0.656
+      "recente": 0.65
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda."
   ],
   "proximo_tema": "Dipluridae",
-  "ultima_execucao": "2026-11-28T16:29+00:00",
+  "ultima_execucao": "2026-11-28T17:05+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
-  "evento": null,
+  "fome": 46,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-11-28T20:39+00:00"
+  },
   "ultima_atividade": "tv",
   "origem_do_proximo": "Aranha",
   "via_do_proximo": {
@@ -218,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma novela",
+    "genero": "terror",
+    "descricao": "uma série de terror",
     "tema": null,
-    "desde": "2026-11-28T16:29+00:00"
+    "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 54,
+  "tedio": 58,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -258,12 +262,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 99,
-        "tipo": "lagarta",
-        "desde": "2026-11-28T12:08:39+00:00",
-        "ate": "2026-11-28T15:04:10+00:00"
-      },
       {
         "id": 101,
         "tipo": "passarinho",
@@ -440,6 +438,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T17:59:40+00:00"
+    "agenda_ate": "2026-11-28T18:35:26+00:00"
   }
 }

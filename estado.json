@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 45,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 3.002
+      "recente": 2.983
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.96
+      "recente": 1.948
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.658
+      "recente": 2.641
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.903
+      "recente": 2.885
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.452
+      "recente": 2.437
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.206
+      "recente": 1.198
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.81
+      "recente": 1.799
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.739
+      "recente": 1.728
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.954
+      "recente": 0.948
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.777
+      "recente": 1.766
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.425
+      "recente": 1.416
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.591
+      "recente": 1.581
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.48
+      "recente": 1.471
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.168
+      "recente": 1.161
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.428
+      "recente": 0.425
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.688
+      "recente": 0.684
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.955
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.944
+      "recente": 0.938
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.871
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.864
+      "recente": 0.859
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.846
+      "recente": 0.841
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.832
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.821
+      "recente": 0.816
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.783
+      "recente": 0.778
     },
     {
       "tema": "Cartografia",
       "peso": 2,
-      "recente": 0.712
+      "recente": 0.708
     },
     {
       "tema": "Micélio",
       "peso": 3,
-      "recente": 0.407
+      "recente": 0.404
     },
     {
       "tema": "Aranha",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Dipluridae",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "classificação científica",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.977
     },
     {
       "tema": "Altitude",
       "peso": 2,
-      "recente": 0.67
+      "recente": 0.666
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda."
   ],
   "proximo_tema": "Dipluridae",
-  "ultima_execucao": "2026-11-28T15:03+00:00",
+  "ultima_execucao": "2026-11-28T15:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Aranha",
   "via_do_proximo": {
     "de": "Aranha",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Aranha",
-    "tema": "Aranha",
-    "desde": "2026-11-28T15:03+00:00"
+    "genero": "esporte",
+    "descricao": "uma corrida de Fórmula 1",
+    "tema": null,
+    "desde": "2026-11-28T15:29+00:00"
   },
-  "tedio": 45,
+  "tedio": 48,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -258,12 +258,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 98,
-        "tipo": "passarinho",
-        "desde": "2026-11-28T11:31:48+00:00",
-        "ate": "2026-11-28T13:17:31+00:00"
-      },
       {
         "id": 99,
         "tipo": "lagarta",
@@ -452,6 +446,6 @@
       }
     ],
     "seq": 102,
-    "agenda_ate": "2026-11-28T16:33:12+00:00"
+    "agenda_ate": "2026-11-28T16:59:10+00:00"
   }
 }

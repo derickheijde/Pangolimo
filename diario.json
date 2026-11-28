@@ -1547,5 +1547,20 @@
     "via": "Cretáceo",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 109,
+    "quando": "2026-11-28T22:01+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "A noite já chegou e a lua está redonda lá no céu, enquanto meu limo verde deixa um brilho fraquinho no parapeito da janela. Sinto tanto sono que meus olhinhos quase fecham sozinhos, mas fico aqui quietinho pensando se aquele esquilo voador consegue me ver de cima. Vou deitar na minha caminha agora mesmo porque o dia foi comprido.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

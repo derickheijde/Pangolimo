@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 37,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.73
+      "recente": 2.708
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.785
+      "recente": 1.771
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.921
+      "recente": 2.897
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.418
+      "recente": 2.398
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.643
+      "recente": 2.622
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.096
+      "recente": 1.087
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.231
+      "recente": 2.213
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.647
+      "recente": 1.634
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.582
+      "recente": 1.569
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.868
+      "recente": 0.861
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.994
+      "recente": 1.978
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.988
+      "recente": 1.972
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.845
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.619
+      "recente": 1.606
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.296
+      "recente": 1.286
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.448
+      "recente": 1.436
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.348
+      "recente": 1.337
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.054
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.389
+      "recente": 0.386
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.626
+      "recente": 0.621
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.868
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.852
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.791
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.781
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.764
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.757
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.747
+      "recente": 0.741
     },
     {
       "tema": "2016 no cinema",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.707
     },
     {
       "tema": "dinossauros",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "China",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos."
   ],
   "proximo_tema": "Eudromaeosauria",
-  "ultima_execucao": "2026-11-28T21:28+00:00",
+  "ultima_execucao": "2026-11-28T22:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Scipionyx",
   "via_do_proximo": {
     "de": "Scipionyx",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-28T17:05+00:00"
   },
-  "tedio": 84,
+  "tedio": 87,
   "cena": {
     "id": 97,
     "quando": "2026-11-28T07:38:46+00:00",
@@ -263,13 +263,15 @@
         "tipo": "passarinho",
         "desde": "2026-11-28T21:17:04+00:00",
         "ate": "2026-11-28T22:54:13+00:00"
+      },
+      {
+        "id": 104,
+        "tipo": "coruja",
+        "desde": "2026-11-28T23:28:01+00:00",
+        "ate": "2026-11-29T00:39:32+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T11:50:41+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-11-27T12:09:12+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -425,9 +427,13 @@
       {
         "quando": "2026-11-28T21:17:04+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-11-28T23:28:01+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 103,
-    "agenda_ate": "2026-11-28T22:58:28+00:00"
+    "seq": 104,
+    "agenda_ate": "2026-11-28T23:31:41+00:00"
   }
 }

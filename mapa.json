@@ -1040,7 +1040,19 @@
   {
     "tema": "Tchernoviaceae",
     "origem": "Polypodiidae",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T15:01+00:00"
+  },
+  {
+    "tema": "Devoniano",
+    "origem": "Tchernoviaceae",
+    "vezes": 0,
+    "desde": "2026-11-29T15:27+00:00"
+  },
+  {
+    "tema": "esporos",
+    "origem": "Tchernoviaceae",
+    "vezes": 0,
+    "desde": "2026-11-29T15:27+00:00"
   }
 ]

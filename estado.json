@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
+  "energia": 52,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.381
+      "recente": 1.372
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.111
+      "recente": 2.098
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.258
+      "recente": 2.244
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.868
+      "recente": 1.856
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.846
+      "recente": 0.841
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.045
+      "recente": 2.032
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.728
+      "recente": 1.717
+    },
+    {
+      "tema": "Tchernoviaceae",
+      "peso": 2,
+      "recente": 1.994
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.274
+      "recente": 1.266
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.67
+      "recente": 0.666
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.85
+      "recente": 1.838
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.223
+      "recente": 1.215
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.768
+      "recente": 1.757
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.675
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.667
+      "recente": 1.656
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.544
+      "recente": 1.534
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.538
+      "recente": 1.528
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.439
+      "recente": 1.43
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.005
+      "recente": 0.999
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.253
+      "recente": 1.245
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.111
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.043
+      "recente": 1.036
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.303
+      "recente": 0.301
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.822
+      "recente": 0.817
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.484
+      "recente": 0.481
+    },
+    {
+      "tema": "Devoniano",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "esporos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Polypodiidae",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Tchernoviaceae",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.677
+      "recente": 0.673
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.665
-    },
-    {
-      "tema": "Samambaia",
-      "peso": 1,
-      "recente": 0.931
-    },
-    {
-      "tema": "Esporo",
-      "peso": 1,
-      "recente": 0.931
+      "recente": 0.661
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os rotíferos são animais aquáticos microscópicos que têm cílios em volta da boca que parecem rodas a girar.",
     "Aprendi que os moluscos são bichos de corpo mole, sem divisão nos segmentos, e que muitos deles têm conchas e vivem na água ou na terra.",
     "Aprendi que berbigão é o nome dado a vários tipos de moluscos bivalves marinhos que vivem na costa, tanto em Portugal quanto no Brasil.",
     "Aprendi que Eliezer de Carvalho Rios fundou um museu oceanográfico e guardou milhares de espécies de conchas ao longo de sua vida.",
@@ -203,18 +202,19 @@
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
-    "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo."
+    "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo.",
+    "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano."
   ],
-  "proximo_tema": "Tchernoviaceae",
-  "ultima_execucao": "2026-11-29T15:01+00:00",
+  "proximo_tema": "Osmundales",
+  "ultima_execucao": "2026-11-29T15:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 57,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Polypodiidae",
+  "origem_do_proximo": "Tchernoviaceae",
   "via_do_proximo": {
-    "de": "Polypodiidae",
-    "sorteado": true,
+    "de": "Tchernoviaceae",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -440,6 +440,6 @@
       }
     ],
     "seq": 117,
-    "agenda_ate": "2026-11-29T16:31:40+00:00"
+    "agenda_ate": "2026-11-29T16:57:23+00:00"
   }
 }

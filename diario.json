@@ -1697,5 +1697,20 @@
     "via": "Pteridophyta",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 119,
+    "quando": "2026-11-29T15:27+00:00",
+    "atividade": "pesquisa",
+    "tema": "Tchernoviaceae",
+    "fonte": "https://pt.wikipedia.org/wiki/Samambaia",
+    "texto": "Hoje, enquanto o sol ainda estava alto e eu meio com sono, cliquei sem querer num lugar sobre samambaias e fiquei sabendo que elas já andavam por este mundo há mais de quatrocentos milhões de anos. É muito tempo para plantinhas que não dão flor nem semente, só soltam uns pozinhos chamados esporos pelo vento. Fiquei imaginando como devia ser o chão da Terra antigamente, todo coberto por elas antes de qualquer outra coisa aparecer. Deixei um rastro verdinho brilhante na beirada da mesa enquanto lia, meio devagar por causa do sono. Acho que as plantas antigas deviam gostar desse verde-limo meio molhado.",
+    "aprendeu": "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0119.svg",
+    "titulo_desenho": "Samambaia antiga no vaso",
+    "via": "Polypodiidae",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

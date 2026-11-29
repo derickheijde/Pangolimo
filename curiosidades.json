@@ -656,5 +656,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T15:27+00:00"
+  },
+  {
+    "id": 48,
+    "pergunta": "Será que essa lagarta na árvore consegue ver o meu rastro verde brilhante quando eu ando devagarzinho por aqui?",
+    "termo": "visão de lagartas",
+    "origem": "observando uma lagarta",
+    "entrada": 120,
+    "criada": "2026-11-29T16:28+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T16:28+00:00"
   }
 ]

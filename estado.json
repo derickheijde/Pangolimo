@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
+  "energia": 55,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "observando_visita",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.36
+      "recente": 1.351
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.08
+      "recente": 2.067
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.225
+      "recente": 2.211
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.84
+      "recente": 1.828
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.834
+      "recente": 0.829
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.015
+      "recente": 2.002
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.703
+      "recente": 1.692
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.977
-    },
-    {
-      "tema": "Cumulonimbus",
-      "peso": 4,
-      "recente": 1.255
+      "recente": 1.964
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.66
+      "recente": 0.656
+    },
+    {
+      "tema": "Cumulonimbus",
+      "peso": 4,
+      "recente": 1.247
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.823
+      "recente": 1.811
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.205
+      "recente": 1.197
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.742
+      "recente": 1.731
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.661
+      "recente": 1.65
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.642
+      "recente": 1.631
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.521
+      "recente": 1.511
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.515
+      "recente": 1.505
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.409
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.991
+      "recente": 0.985
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.235
+      "recente": 1.227
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.095
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.027
+      "recente": 1.02
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.298
+      "recente": 0.296
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.805
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.477
+      "recente": 0.474
     },
     {
       "tema": "Devoniano",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     },
     {
       "tema": "esporos",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     },
     {
       "tema": "Polypodiidae",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.98
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.663
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.655
+      "recente": 0.651
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano."
   ],
   "proximo_tema": "Osmundales",
-  "ultima_execucao": "2026-11-29T16:02+00:00",
+  "ultima_execucao": "2026-11-29T16:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 9,
-  "evento": null,
-  "ultima_atividade": "comida",
+  "fome": 13,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-11-29T18:12+00:00"
+  },
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Tchernoviaceae",
   "via_do_proximo": {
     "de": "Tchernoviaceae",
@@ -223,35 +227,19 @@
     "tema": null,
     "desde": "2026-11-29T12:39+00:00"
   },
-  "tedio": 100,
+  "tedio": 90,
   "cena": {
-    "id": 97,
-    "quando": "2026-11-28T07:38:46+00:00",
-    "tipo": "briga",
-    "visitante": "coruja",
+    "id": 119,
+    "quando": "2026-11-29T16:28:41+00:00",
+    "tipo": "observa",
+    "visitante": "lagarta",
     "conversa": [
       {
-        "q": "v",
-        "e": "😠"
-      },
-      {
         "q": "p",
-        "e": "😨"
-      },
-      {
-        "q": "v",
-        "e": "💢"
-      },
-      {
-        "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "p",
-        "e": "😎"
+        "e": "🤔"
       }
     ],
-    "resultado": "venceu",
+    "resultado": "observou",
     "assunto": null,
     "iniciou": null
   },
@@ -259,29 +247,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 115,
-        "tipo": "borboleta",
-        "desde": "2026-11-29T12:32:23+00:00",
-        "ate": "2026-11-29T14:19:25+00:00"
-      },
-      {
-        "id": 116,
-        "tipo": "esquilo",
-        "desde": "2026-11-29T13:17:43+00:00",
-        "ate": "2026-11-29T14:11:59+00:00"
-      },
-      {
         "id": 117,
         "tipo": "lagarta",
         "desde": "2026-11-29T16:24:01+00:00",
         "ate": "2026-11-29T19:02:06+00:00"
+      },
+      {
+        "id": 118,
+        "tipo": "esquilo",
+        "desde": "2026-11-29T17:36:13+00:00",
+        "ate": "2026-11-29T18:18:27+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T01:00:01+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-11-28T02:24:15+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -437,9 +415,17 @@
       {
         "quando": "2026-11-29T16:24:01+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-11-29T17:36:13+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-29T16:28:41+00:00",
+        "texto": "Pangolimo ficou observando uma lagarta"
       }
     ],
-    "seq": 117,
-    "agenda_ate": "2026-11-29T17:32:07+00:00"
+    "seq": 119,
+    "agenda_ate": "2026-11-29T17:58:41+00:00"
   }
 }

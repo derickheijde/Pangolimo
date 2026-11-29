@@ -1712,5 +1712,20 @@
     "via": "Polypodiidae",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 120,
+    "quando": "2026-11-29T16:28+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei ali no quintal olhando para uma lagarta que andava bem devagarzinho na casca da árvore. Minhas patinhas estavam meio pesadas de sono e eu só queria ficar enroladinho na lama, mas fiquei curioso com os passinhos dela. Ela parecia nem ligar para o meu rastro verde brilhante que passava por perto.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "observando uma lagarta"
   }
 ]

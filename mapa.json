@@ -1006,5 +1006,17 @@
     "origem": "Carbónico",
     "vezes": 1,
     "desde": "2026-11-29T06:37+00:00"
+  },
+  {
+    "tema": "Equisetum hyemale",
+    "origem": "Cavalinha (planta)",
+    "vezes": 1,
+    "desde": "2026-11-29T09:07+00:00"
+  },
+  {
+    "tema": "Pteridophyta",
+    "origem": "Equisetum hyemale",
+    "vezes": 0,
+    "desde": "2026-11-29T09:07+00:00"
   }
 ]

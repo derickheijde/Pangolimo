@@ -1652,5 +1652,20 @@
     "via": "Carbónico",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 116,
+    "quando": "2026-11-29T09:07+00:00",
+    "atividade": "programa",
+    "tema": "Equisetum hyemale",
+    "fonte": "https://pt.wikipedia.org/wiki/Equisetum",
+    "texto": "Estava aqui no sofá de casa assistindo à televisão bem devagar, porque o sono já está pesando nos meus olhos. Vi um programa sobre a tal de Cavalinha, que também chamam de Equisetum, e descobri que ela tem nomes engraçados como rabo-de-cavalo e lixa-vegetal. Fiquei pensando se os cavalos de verdade se importam com plantas que têm o nome deles. Meu limo verde brilha fraquinho na sala escura, e acho que vou deitar na cama logo.",
+    "aprendeu": "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0116.svg",
+    "titulo_desenho": "Cavalinha na TV",
+    "via": "Cavalinha (planta)",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

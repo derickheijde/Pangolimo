@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 35,
+  "energia": 32,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.532
+      "recente": 1.506
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.342
+      "recente": 2.302
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.504
+      "recente": 2.462
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.073
+      "recente": 2.038
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.267
+      "recente": 2.229
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.939
+      "recente": 0.923
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.915
+      "recente": 1.883
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.414
-    },
-    {
-      "tema": "Cavalinha (planta)",
-      "peso": 2,
-      "recente": 1.961
+      "recente": 1.39
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.356
+      "recente": 1.333
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.743
+      "recente": 0.73
+    },
+    {
+      "tema": "Cavalinha (planta)",
+      "peso": 2,
+      "recente": 1.928
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.839
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.848
+      "recente": 1.817
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.711
+      "recente": 1.682
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.705
+      "recente": 1.676
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.568
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.114
+      "recente": 1.095
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.388
+      "recente": 1.365
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.24
+      "recente": 1.219
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.157
+      "recente": 1.137
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.335
+      "recente": 0.329
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.897
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.537
+      "recente": 0.528
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.75
+      "recente": 0.737
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.724
+    },
+    {
+      "tema": "Equisetum hyemale",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Pteridophyta",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.684
+      "recente": 0.672
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.665
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.661
-    },
-    {
-      "tema": "Armas nucleares",
-      "peso": 2,
-      "recente": 0.654
-    },
-    {
-      "tema": "Carvão mineral",
-      "peso": 1,
-      "recente": 0.939
+      "recente": 0.65
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que dá para conversar com os bichinhos do quintal só fazendo gestos e barulhinhos leves.",
     "Aprendi que vários países já enviaram animais para o espaço para testar a sobrevivência e estudar o corpo deles lá em cima.",
     "Aprendi que os tardígrados conseguem se encolher e desligar tudo por dentro para aguentar o frio ou o calor bem forte.",
     "Aprendi que os rotíferos são animais aquáticos microscópicos que têm cílios em volta da boca que parecem rodas a girar.",
@@ -203,25 +202,26 @@
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
-    "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas."
+    "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
+    "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo."
   ],
-  "proximo_tema": "Equisetum hyemale",
-  "ultima_execucao": "2026-11-29T07:57+00:00",
+  "proximo_tema": "Pteridophyta",
+  "ultima_execucao": "2026-11-29T09:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 58,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Cavalinha (planta)",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Equisetum hyemale",
   "via_do_proximo": {
-    "de": "Cavalinha (planta)",
+    "de": "Equisetum hyemale",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um documentário de natureza",
-    "tema": null,
-    "desde": "2026-11-29T07:57+00:00"
+    "descricao": "um programa sobre Equisetum hyemale",
+    "tema": "Equisetum hyemale",
+    "desde": "2026-11-29T09:07+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -259,22 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 106,
-        "tipo": "coruja",
-        "desde": "2026-11-29T04:14:16+00:00",
-        "ate": "2026-11-29T06:14:58+00:00"
-      },
-      {
-        "id": 110,
-        "tipo": "ratinho",
-        "desde": "2026-11-29T06:40:50+00:00",
-        "ate": "2026-11-29T07:00:09+00:00",
-        "fim": {
-          "quando": "2026-11-29T07:00:03+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 111,
         "tipo": "coruja",
         "desde": "2026-11-29T06:51:49+00:00",
@@ -285,13 +269,15 @@
         "tipo": "aranha",
         "desde": "2026-11-29T09:03:56+00:00",
         "ate": "2026-11-29T09:58:07+00:00"
+      },
+      {
+        "id": 113,
+        "tipo": "esquilo",
+        "desde": "2026-11-29T09:31:51+00:00",
+        "ate": "2026-11-29T10:34:44+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T22:10:55+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-11-27T22:20:40+00:00",
         "texto": "uma coruja pousou num galho"
@@ -447,9 +433,13 @@
       {
         "quando": "2026-11-29T09:03:56+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-11-29T09:31:51+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 112,
-    "agenda_ate": "2026-11-29T09:27:59+00:00"
+    "seq": 113,
+    "agenda_ate": "2026-11-29T10:37:46+00:00"
   }
 }

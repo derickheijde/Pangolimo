@@ -1622,5 +1622,20 @@
     "via": "Avialae",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 114,
+    "quando": "2026-11-29T04:48+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "A lua tá redondinha e brilhante lá em cima, iluminando de leve a grama do meu quintal. Deixei um rastro de limo verde no parapeito enquanto olhava o céu tão quieto da uma da manhã. Fiquei pensando se os esquilos também gostam de olhar a noite assim, enroladinhos na caminha deles.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0114.svg",
+    "titulo_desenho": "Lua e o rastro de limo",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

@@ -572,5 +572,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T03:41+00:00"
+  },
+  {
+    "id": 42,
+    "pergunta": "Será que os esquilos acordam no meio da noite só para ver a lua brilhar nas folhas da árvore?",
+    "termo": "Esquilo",
+    "origem": "olhando a lua",
+    "entrada": 114,
+    "criada": "2026-11-29T04:48+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T04:48+00:00"
   }
 ]

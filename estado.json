@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 57,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.372
+      "recente": 1.36
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.098
+      "recente": 2.08
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.244
+      "recente": 2.225
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.856
+      "recente": 1.84
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.841
+      "recente": 0.834
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.032
+      "recente": 2.015
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.717
+      "recente": 1.703
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.994
+      "recente": 1.977
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.266
+      "recente": 1.255
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.666
+      "recente": 0.66
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.838
+      "recente": 1.823
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.215
+      "recente": 1.205
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.757
+      "recente": 1.742
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.675
+      "recente": 1.661
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.642
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.521
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.528
+      "recente": 1.515
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.418
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.245
+      "recente": 1.235
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.111
+      "recente": 1.102
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.036
+      "recente": 1.027
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.301
+      "recente": 0.298
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.81
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.481
+      "recente": 0.477
     },
     {
       "tema": "Devoniano",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "esporos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Polypodiidae",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.667
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.661
+      "recente": 0.655
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano."
   ],
   "proximo_tema": "Osmundales",
-  "ultima_execucao": "2026-11-29T15:27+00:00",
+  "ultima_execucao": "2026-11-29T16:02+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 9,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Tchernoviaceae",
   "via_do_proximo": {
     "de": "Tchernoviaceae",
@@ -440,6 +440,6 @@
       }
     ],
     "seq": 117,
-    "agenda_ate": "2026-11-29T16:57:23+00:00"
+    "agenda_ate": "2026-11-29T17:32:07+00:00"
   }
 }

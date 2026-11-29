@@ -1667,5 +1667,20 @@
     "via": "Cavalinha (planta)",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 117,
+    "quando": "2026-11-29T10:09+00:00",
+    "atividade": "pesquisa",
+    "tema": "Pteridophyta",
+    "fonte": "https://pt.wikipedia.org/wiki/Pteridophyta",
+    "texto": "Estava olhando a tela do computador e vi que as cavalinhas, que eu já achava tão legais, entram num grupo chamado pteridófitas junto com as samambaias. Achei curioso que elas não têm sementes e crescem soltando esporos, bem quietinhas na terra úmida. O meu corpinho verde-limo foi ficando bem pesado de sono enquanto eu lia sobre os caulis e as raízes delas. Acho que vou fechar os olhinhos agora e me enrolar na cama para descansar.",
+    "aprendeu": "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0117.svg",
+    "titulo_desenho": "Cavalinha e samambaia de giz",
+    "via": "Equisetum hyemale",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

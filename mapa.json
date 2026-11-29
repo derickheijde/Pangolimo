@@ -1016,7 +1016,19 @@
   {
     "tema": "Pteridophyta",
     "origem": "Equisetum hyemale",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T09:07+00:00"
+  },
+  {
+    "tema": "Samambaia",
+    "origem": "Pteridophyta",
+    "vezes": 0,
+    "desde": "2026-11-29T10:09+00:00"
+  },
+  {
+    "tema": "Esporo",
+    "origem": "Pteridophyta",
+    "vezes": 0,
+    "desde": "2026-11-29T10:09+00:00"
   }
 ]

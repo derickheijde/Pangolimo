@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 37,
-  "dormindo": false,
-  "acao": "comendo",
+  "energia": 21,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.494
+      "recente": 1.483
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.284
+      "recente": 2.267
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.443
+      "recente": 2.425
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.022
+      "recente": 2.007
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.212
+      "recente": 2.196
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.916
+      "recente": 0.909
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.869
+      "recente": 1.855
+    },
+    {
+      "tema": "Pteridophyta",
+      "peso": 2,
+      "recente": 1.985
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.379
-    },
-    {
-      "tema": "Inverno",
-      "peso": 4,
-      "recente": 1.323
+      "recente": 1.369
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.724
+      "recente": 0.719
+    },
+    {
+      "tema": "Inverno",
+      "peso": 4,
+      "recente": 1.313
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.913
+      "recente": 1.899
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.825
+      "recente": 1.811
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.79
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.669
+      "recente": 1.657
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.663
+      "recente": 1.651
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.556
+      "recente": 1.544
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.087
+      "recente": 1.079
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.355
+      "recente": 1.345
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.21
+      "recente": 1.201
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.128
+      "recente": 1.12
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.326
+      "recente": 0.324
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.89
+      "recente": 0.883
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.524
+      "recente": 0.52
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.726
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.718
+      "recente": 0.713
+    },
+    {
+      "tema": "Samambaia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Esporo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "Pteridophyta",
-      "peso": 1,
-      "recente": 0.992
+      "recente": 0.985
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.667
-    },
-    {
-      "tema": "Aviação comercial",
-      "peso": 2,
-      "recente": 0.66
-    },
-    {
-      "tema": "Base aérea",
-      "peso": 2,
-      "recente": 0.645
+      "recente": 0.662
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que vários países já enviaram animais para o espaço para testar a sobrevivência e estudar o corpo deles lá em cima.",
     "Aprendi que os tardígrados conseguem se encolher e desligar tudo por dentro para aguentar o frio ou o calor bem forte.",
     "Aprendi que os rotíferos são animais aquáticos microscópicos que têm cílios em volta da boca que parecem rodas a girar.",
     "Aprendi que os moluscos são bichos de corpo mole, sem divisão nos segmentos, e que muitos deles têm conchas e vivem na água ou na terra.",
@@ -203,17 +202,18 @@
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
-    "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo."
+    "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
+    "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
   ],
-  "proximo_tema": "Pteridophyta",
-  "ultima_execucao": "2026-11-29T09:38+00:00",
+  "proximo_tema": "Polypodiidae",
+  "ultima_execucao": "2026-11-29T10:09+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Equisetum hyemale",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Pteridophyta",
   "via_do_proximo": {
-    "de": "Equisetum hyemale",
+    "de": "Pteridophyta",
     "sorteado": false,
     "lang": "pt"
   },
@@ -446,6 +446,6 @@
       }
     ],
     "seq": 114,
-    "agenda_ate": "2026-11-29T11:08:53+00:00"
+    "agenda_ate": "2026-11-29T11:39:03+00:00"
   }
 }

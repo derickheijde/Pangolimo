@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 35,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.54
+      "recente": 1.532
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.355
+      "recente": 2.342
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.518
+      "recente": 2.504
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.085
+      "recente": 2.073
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.28
+      "recente": 2.267
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.944
+      "recente": 0.939
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.926
+      "recente": 1.915
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.422
+      "recente": 1.414
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.972
+      "recente": 1.961
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.364
+      "recente": 1.356
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.747
+      "recente": 0.743
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.871
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.858
+      "recente": 1.848
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.711
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.714
+      "recente": 1.705
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.595
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.12
+      "recente": 1.114
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.396
+      "recente": 1.388
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.247
+      "recente": 1.24
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.157
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.337
+      "recente": 0.335
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.912
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.54
+      "recente": 0.537
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.75
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.736
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.684
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.68
+      "recente": 0.676
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.661
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.658
+      "recente": 0.654
     },
     {
       "tema": "Carvão mineral",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.939
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas."
   ],
   "proximo_tema": "Equisetum hyemale",
-  "ultima_execucao": "2026-11-29T07:35+00:00",
+  "ultima_execucao": "2026-11-29T07:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 46,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Cavalinha (planta)",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "um programa de humor",
+    "genero": "documentario",
+    "descricao": "um documentário de natureza",
     "tema": null,
-    "desde": "2026-11-29T07:35+00:00"
+    "desde": "2026-11-29T07:57+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -263,16 +263,6 @@
         "tipo": "coruja",
         "desde": "2026-11-29T04:14:16+00:00",
         "ate": "2026-11-29T06:14:58+00:00"
-      },
-      {
-        "id": 109,
-        "tipo": "ratinho",
-        "desde": "2026-11-29T05:49:55+00:00",
-        "ate": "2026-11-29T05:55:43+00:00",
-        "fim": {
-          "quando": "2026-11-29T05:55:37+00:00",
-          "resultado": "fugiu"
-        }
       },
       {
         "id": 110,
@@ -460,6 +450,6 @@
       }
     ],
     "seq": 112,
-    "agenda_ate": "2026-11-29T09:05:33+00:00"
+    "agenda_ate": "2026-11-29T09:27:59+00:00"
   }
 }

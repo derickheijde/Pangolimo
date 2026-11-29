@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 32,
+  "energia": 37,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.506
+      "recente": 1.494
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.302
+      "recente": 2.284
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.462
+      "recente": 2.443
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.038
+      "recente": 2.022
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.229
+      "recente": 2.212
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.923
+      "recente": 0.916
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.883
+      "recente": 1.869
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.39
+      "recente": 1.379
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.333
+      "recente": 1.323
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.73
+      "recente": 0.724
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.928
+      "recente": 1.913
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.839
+      "recente": 1.825
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.817
+      "recente": 1.803
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.682
+      "recente": 1.669
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.676
+      "recente": 1.663
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.568
+      "recente": 1.556
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.095
+      "recente": 1.087
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.355
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.219
+      "recente": 1.21
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.128
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.329
+      "recente": 0.326
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.89
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.528
+      "recente": 0.524
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.737
+      "recente": 0.731
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.718
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Pteridophyta",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.672
+      "recente": 0.667
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.66
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.645
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo."
   ],
   "proximo_tema": "Pteridophyta",
-  "ultima_execucao": "2026-11-29T09:07+00:00",
+  "ultima_execucao": "2026-11-29T09:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 14,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Equisetum hyemale",
   "via_do_proximo": {
     "de": "Equisetum hyemale",
@@ -275,13 +275,15 @@
         "tipo": "esquilo",
         "desde": "2026-11-29T09:31:51+00:00",
         "ate": "2026-11-29T10:34:44+00:00"
+      },
+      {
+        "id": 114,
+        "tipo": "esquilo",
+        "desde": "2026-11-29T11:04:22+00:00",
+        "ate": "2026-11-29T12:24:34+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T22:20:40+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-11-27T22:24:13+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -437,9 +439,13 @@
       {
         "quando": "2026-11-29T09:31:51+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-29T11:04:22+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 113,
-    "agenda_ate": "2026-11-29T10:37:46+00:00"
+    "seq": 114,
+    "agenda_ate": "2026-11-29T11:08:53+00:00"
   }
 }

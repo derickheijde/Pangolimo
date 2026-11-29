@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 21,
+  "energia": 36,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.483
+      "recente": 1.472
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.267
+      "recente": 2.251
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.425
+      "recente": 2.407
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.007
+      "recente": 1.992
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.196
+      "recente": 2.18
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.909
+      "recente": 0.902
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.855
+      "recente": 1.842
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.985
+      "recente": 1.971
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.369
+      "recente": 1.359
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.719
+      "recente": 0.714
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.313
+      "recente": 1.303
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.899
+      "recente": 1.885
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.811
+      "recente": 1.798
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.79
+      "recente": 1.777
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.657
+      "recente": 1.645
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.651
+      "recente": 1.639
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.544
+      "recente": 1.533
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.079
+      "recente": 1.071
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.345
+      "recente": 1.335
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.192
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.112
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.324
+      "recente": 0.322
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.883
+      "recente": 0.877
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.52
+      "recente": 0.516
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.721
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.708
     },
     {
       "tema": "Samambaia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Esporo",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.657
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
   ],
   "proximo_tema": "Polypodiidae",
-  "ultima_execucao": "2026-11-29T10:09+00:00",
+  "ultima_execucao": "2026-11-29T10:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 21,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Pteridophyta",
@@ -258,12 +258,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 111,
-        "tipo": "coruja",
-        "desde": "2026-11-29T06:51:49+00:00",
-        "ate": "2026-11-29T08:24:58+00:00"
-      },
       {
         "id": 112,
         "tipo": "aranha",
@@ -446,6 +440,6 @@
       }
     ],
     "seq": 114,
-    "agenda_ate": "2026-11-29T11:39:03+00:00"
+    "agenda_ate": "2026-11-29T12:09:19+00:00"
   }
 }

@@ -1607,5 +1607,20 @@
     "via": "Duonychus",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 113,
+    "quando": "2026-11-29T03:41+00:00",
+    "atividade": "pesquisa",
+    "tema": "Carbónico",
+    "fonte": "https://pt.wikipedia.org/wiki/Carb%C3%B3nico",
+    "texto": "São meia-noite e meus olhos estão pesados, mas continuei piscando para a tela do computador. Cliquei num lugar errado e fui parar num tal de período Carbônico, que parece ter acontecido há um tempão enorme, quase antes de tudo. O texto fala de florestas gigantescas e pântanos que viraram carvão mineral na terra lá na Inglaterra. Fiquei imaginando se o chão da minha toca guarda um pouquinho desse carvão antigo escondido embaixo das formigas.",
+    "aprendeu": "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0113.svg",
+    "titulo_desenho": "Floresta antiga e o carvão",
+    "via": "Avialae",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

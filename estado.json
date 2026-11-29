@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 53,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.644
+      "recente": 1.63
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.514
+      "recente": 2.493
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.688
+      "recente": 2.666
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.226
+      "recente": 2.208
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.433
+      "recente": 2.413
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.008
+      "recente": 1.0
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.055
+      "recente": 2.038
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.517
+      "recente": 1.505
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.457
+      "recente": 1.445
+    },
+    {
+      "tema": "Carbónico",
+      "peso": 2,
+      "recente": 1.992
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.799
+      "recente": 0.792
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.983
+      "recente": 1.967
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.836
+      "recente": 1.821
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.83
+      "recente": 1.815
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.713
+      "recente": 1.699
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.195
+      "recente": 1.185
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.478
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.332
+      "recente": 1.321
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.241
+      "recente": 1.231
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.979
+      "recente": 0.971
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.36
+      "recente": 0.357
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.576
+      "recente": 0.571
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.799
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.784
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.728
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.719
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.709
+      "recente": 0.703
+    },
+    {
+      "tema": "Carvão mineral",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.702
+      "recente": 0.696
     },
     {
       "tema": "Archaeopteryx",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Carbónico",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Argentina",
-      "peso": 2,
-      "recente": 0.687
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a aviação comercial serve para transportar passageiros e cargas em aviões e começou no começo do século passado.",
     "Aprendi que a viagem intergaláctica é o deslocamento entre galáxias diferentes e que as distâncias lá fora são gigantescas.",
     "Aprendi que dá para conversar com os bichinhos do quintal só fazendo gestos e barulhinhos leves.",
     "Aprendi que vários países já enviaram animais para o espaço para testar a sobrevivência e estudar o corpo deles lá em cima.",
@@ -203,18 +202,19 @@
     "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
-    "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas."
+    "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
+    "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral."
   ],
-  "proximo_tema": "Carbónico",
-  "ultima_execucao": "2026-11-29T03:07+00:00",
+  "proximo_tema": "Cavalinha (planta)",
+  "ultima_execucao": "2026-11-29T03:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 59,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Avialae",
+  "origem_do_proximo": "Carbónico",
   "via_do_proximo": {
-    "de": "Avialae",
-    "sorteado": true,
+    "de": "Carbónico",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -444,6 +444,6 @@
       }
     ],
     "seq": 107,
-    "agenda_ate": "2026-11-29T04:37:35+00:00"
+    "agenda_ate": "2026-11-29T05:11:17+00:00"
   }
 }

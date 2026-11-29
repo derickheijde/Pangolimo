@@ -992,7 +992,13 @@
   {
     "tema": "Carbónico",
     "origem": "Avialae",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T03:07+00:00"
+  },
+  {
+    "tema": "Carvão mineral",
+    "origem": "Carbónico",
+    "vezes": 0,
+    "desde": "2026-11-29T03:41+00:00"
   }
 ]

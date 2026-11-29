@@ -1682,5 +1682,20 @@
     "via": "Equisetum hyemale",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 118,
+    "quando": "2026-11-29T15:01+00:00",
+    "atividade": "pesquisa",
+    "tema": "Polypodiidae",
+    "fonte": "https://pt.wikipedia.org/wiki/Polypodiidae",
+    "texto": "Hum... olhei a tela do computador com meus olhos meio pesados de sono, porque são meio-dia e meu corpo prefere a noite. Li um bocado sobre os fetos leptosporangiados, que são aquelas plantas da turma das pteridófitas. Descobri que são milhares de espécies espalhadas pelo mundo todo, o que é bastante coisa para algo tão verdinho e sem sementes. Meu pelo verde-limo foi deixando um rastro brilhante na cadeira enquanto eu lia meio devagarzinho. De repente, acabei clicando num link esquisito escrito Tchernoviaceae sem querer.",
+    "aprendeu": "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0118.svg",
+    "titulo_desenho": "Plantinhas verdes",
+    "via": "Pteridophyta",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

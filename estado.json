@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 72,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.404
+      "recente": 1.381
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.147
+      "recente": 2.111
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.296
+      "recente": 2.258
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.9
-    },
-    {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 2.08
+      "recente": 1.868
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.86
+      "recente": 0.846
+    },
+    {
+      "tema": "filo",
+      "peso": 3,
+      "recente": 2.045
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.757
-    },
-    {
-      "tema": "Pteridophyta",
-      "peso": 2,
-      "recente": 1.881
+      "recente": 1.728
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.296
+      "recente": 1.274
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.681
+      "recente": 0.67
+    },
+    {
+      "tema": "Pteridophyta",
+      "peso": 2,
+      "recente": 1.85
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.244
+      "recente": 1.223
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.798
+      "recente": 1.768
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.715
+      "recente": 1.686
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.695
+      "recente": 1.667
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.544
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.538
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.439
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.022
+      "recente": 1.005
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.274
+      "recente": 1.253
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.118
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.061
+      "recente": 1.043
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.308
+      "recente": 0.303
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.822
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.492
+      "recente": 0.484
+    },
+    {
+      "tema": "Polypodiidae",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Tchernoviaceae",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.677
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.665
     },
     {
       "tema": "Samambaia",
       "peso": 1,
-      "recente": 0.947
+      "recente": 0.931
     },
     {
       "tema": "Esporo",
       "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Equisetum hyemale",
-      "peso": 1,
-      "recente": 0.933
-    },
-    {
-      "tema": "Viagem só de ida",
-      "peso": 2,
-      "recente": 0.626
+      "recente": 0.931
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os tardígrados conseguem se encolher e desligar tudo por dentro para aguentar o frio ou o calor bem forte.",
     "Aprendi que os rotíferos são animais aquáticos microscópicos que têm cílios em volta da boca que parecem rodas a girar.",
     "Aprendi que os moluscos são bichos de corpo mole, sem divisão nos segmentos, e que muitos deles têm conchas e vivem na água ou na terra.",
     "Aprendi que berbigão é o nome dado a vários tipos de moluscos bivalves marinhos que vivem na costa, tanto em Portugal quanto no Brasil.",
@@ -203,18 +202,19 @@
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
-    "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
+    "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
+    "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo."
   ],
-  "proximo_tema": "Polypodiidae",
-  "ultima_execucao": "2026-11-29T13:52+00:00",
+  "proximo_tema": "Tchernoviaceae",
+  "ultima_execucao": "2026-11-29T15:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 41,
+  "fome": 53,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Pteridophyta",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Polypodiidae",
   "via_do_proximo": {
-    "de": "Pteridophyta",
-    "sorteado": false,
+    "de": "Polypodiidae",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -259,12 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 114,
-        "tipo": "esquilo",
-        "desde": "2026-11-29T11:04:22+00:00",
-        "ate": "2026-11-29T12:24:34+00:00"
-      },
-      {
         "id": 115,
         "tipo": "borboleta",
         "desde": "2026-11-29T12:32:23+00:00",
@@ -275,13 +269,15 @@
         "tipo": "esquilo",
         "desde": "2026-11-29T13:17:43+00:00",
         "ate": "2026-11-29T14:11:59+00:00"
+      },
+      {
+        "id": 117,
+        "tipo": "lagarta",
+        "desde": "2026-11-29T16:24:01+00:00",
+        "ate": "2026-11-29T19:02:06+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T23:27:15+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-11-28T01:00:01+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -437,9 +433,13 @@
       {
         "quando": "2026-11-29T13:17:43+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-29T16:24:01+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 116,
-    "agenda_ate": "2026-11-29T15:22:18+00:00"
+    "seq": 117,
+    "agenda_ate": "2026-11-29T16:31:40+00:00"
   }
 }

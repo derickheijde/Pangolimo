@@ -1100,7 +1100,7 @@
   {
     "tema": "Cladograma",
     "origem": "Filogenia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T20:32+00:00"
   },
   {
@@ -1108,5 +1108,11 @@
     "origem": "Filogenia",
     "vezes": 0,
     "desde": "2026-11-29T20:32+00:00"
+  },
+  {
+    "tema": "Digital object identifier",
+    "origem": "Cladograma",
+    "vezes": 0,
+    "desde": "2026-11-29T21:05+00:00"
   }
 ]

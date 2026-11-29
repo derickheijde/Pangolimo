@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 52,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.862
+      "recente": 2.839
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.272
+      "recente": 1.262
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.946
+      "recente": 1.93
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.083
+      "recente": 2.066
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.722
+      "recente": 1.708
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.78
+      "recente": 0.774
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.887
+      "recente": 1.872
+    },
+    {
+      "tema": "Cladograma",
+      "peso": 2,
+      "recente": 1.992
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.947
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.594
+      "recente": 1.581
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.85
+      "recente": 1.835
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.618
+      "recente": 0.613
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.175
+      "recente": 1.166
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.127
+      "recente": 1.118
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.707
+      "recente": 1.693
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.63
+      "recente": 1.617
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.555
+      "recente": 1.542
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.524
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.423
+      "recente": 1.412
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.407
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.326
+      "recente": 1.315
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.927
+      "recente": 0.92
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.155
+      "recente": 1.146
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.032
+      "recente": 1.024
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.96
+      "recente": 0.952
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.279
+      "recente": 0.277
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.753
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.446
+      "recente": 0.442
     },
     {
-      "tema": "Cladograma",
+      "tema": "Digital object identifier",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Evidências da evolução",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Sistemática",
-      "peso": 1,
-      "recente": 0.963
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Rio Grande do Sul é um estado brasileiro grande com clima subtropical, muitas cidades e rios importantes.",
     "Aprendi que a fronteira entre Brasil e Guiana passa por montes altos chamados tepuis e termina no monte Roraima.",
     "Aprendi que o rio Rupunúni fica no sul da Guiana, nasce nos montes Canucu e deságua no rio Essequibo.",
     "Aprendi que a savana é um bioma plano com grama e árvores espalhadas que cobre milhões de quilômetros quadrados pelo mundo.",
@@ -203,18 +202,19 @@
     "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
     "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
-    "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos."
+    "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
+    "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos."
   ],
-  "proximo_tema": "Cladograma",
-  "ultima_execucao": "2026-11-29T20:32+00:00",
+  "proximo_tema": "Digital object identifier",
+  "ultima_execucao": "2026-11-29T21:05+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 44,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Filogenia",
+  "origem_do_proximo": "Cladograma",
   "via_do_proximo": {
-    "de": "Filogenia",
-    "sorteado": false,
+    "de": "Cladograma",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -242,12 +242,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 117,
-        "tipo": "lagarta",
-        "desde": "2026-11-29T16:24:01+00:00",
-        "ate": "2026-11-29T19:02:06+00:00"
-      },
       {
         "id": 120,
         "tipo": "passarinho",
@@ -442,6 +436,6 @@
       }
     ],
     "seq": 124,
-    "agenda_ate": "2026-11-29T22:02:36+00:00"
+    "agenda_ate": "2026-11-29T22:35:34+00:00"
   }
 }

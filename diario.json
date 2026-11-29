@@ -1787,5 +1787,20 @@
     "via": "Sistemática",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 125,
+    "quando": "2026-11-29T21:05+00:00",
+    "atividade": "pesquisa",
+    "tema": "Cladograma",
+    "fonte": "https://pt.wikipedia.org/wiki/Cladograma",
+    "texto": "São seis da horinha da tarde e meus olhinhos estão pesados, mas continuei aqui na luzinha da tela... Li sobre uma coisa chamada cladograma, que é como um desenho em forma de árvore para mostrar quem é parente de quem na natureza. Achei meio curioso pensar que a gente pode juntar os bichinhos usando pedacinhos de DNA e não só olhando para a carinha deles. Meu limo verde deixou umas marquinhas no teclado enquanto eu tentava enxergar direito os ramos dessa árvore. Sem querer, acabei clicando num link chamado Digital object identifier e fui parar lá.",
+    "aprendeu": "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0125.svg",
+    "titulo_desenho": "Árvore de Galhinhos",
+    "via": "Filogenia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

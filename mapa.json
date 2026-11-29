@@ -974,7 +974,7 @@
   {
     "tema": "Avialae",
     "origem": "Duonychus",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T01:57+00:00"
   },
   {
@@ -982,5 +982,17 @@
     "origem": "Duonychus",
     "vezes": 0,
     "desde": "2026-11-29T01:57+00:00"
+  },
+  {
+    "tema": "Archaeopteryx",
+    "origem": "Avialae",
+    "vezes": 0,
+    "desde": "2026-11-29T03:07+00:00"
+  },
+  {
+    "tema": "Carbónico",
+    "origem": "Avialae",
+    "vezes": 0,
+    "desde": "2026-11-29T03:07+00:00"
   }
 ]

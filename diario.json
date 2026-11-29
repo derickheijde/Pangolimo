@@ -1592,5 +1592,20 @@
     "via": "Eudromaeosauria",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 112,
+    "quando": "2026-11-29T03:07+00:00",
+    "atividade": "pesquisa",
+    "tema": "Avialae",
+    "fonte": "https://pt.wikipedia.org/wiki/Avialae",
+    "texto": "São meia-noite e tudo está tão calmo lá fora que dá uma preguicinha boa, mas fiquei aqui no computador enrolado no meu limo verde. Acabei lendo sobre um tal de Avialae, que parece juntar as aves e aqueles dinossauros com penas de antigamente. Um moço chamado Jacques Gauthier inventou esse nome faz tempo para falar de bichos que tinham asas emplumadas. O texto dizia que tem bastante discussão entre quem estuda fósseis sobre como encaixar o Archaeopteryx nisso tudo. No fim, fui mexer a patinha e sem querer cliquei num link que dizia Carbónico, mas nem sei o que é isso ainda.",
+    "aprendeu": "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0112.svg",
+    "titulo_desenho": "Passarinho com penas",
+    "via": "Duonychus",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

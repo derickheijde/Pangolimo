@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 93,
+  "energia": 89,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.429
+      "recente": 1.414
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.186
+      "recente": 2.163
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.337
+      "recente": 2.313
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.934
+      "recente": 1.914
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.117
+      "recente": 2.095
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.875
+      "recente": 0.866
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.789
+      "recente": 1.77
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.915
+      "recente": 1.895
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.319
+      "recente": 1.305
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.693
+      "recente": 0.686
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.266
+      "recente": 1.253
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.83
+      "recente": 1.811
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.746
+      "recente": 1.728
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.725
+      "recente": 1.707
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.598
+      "recente": 1.581
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.575
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.489
+      "recente": 1.474
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.04
+      "recente": 1.029
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.296
+      "recente": 1.283
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.157
+      "recente": 1.145
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.08
+      "recente": 1.069
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.313
+      "recente": 0.31
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.842
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.501
+      "recente": 0.496
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.7
+      "recente": 0.693
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.681
     },
     {
       "tema": "Samambaia",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.954
     },
     {
       "tema": "Esporo",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.954
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.94
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.638
+      "recente": 0.631
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
   ],
   "proximo_tema": "Polypodiidae",
-  "ultima_execucao": "2026-11-29T12:39+00:00",
+  "ultima_execucao": "2026-11-29T13:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 36,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Pteridophyta",
@@ -440,6 +440,6 @@
       }
     ],
     "seq": 116,
-    "agenda_ate": "2026-11-29T14:09:25+00:00"
+    "agenda_ate": "2026-11-29T14:52:20+00:00"
   }
 }

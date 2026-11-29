@@ -684,5 +684,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T17:05+00:00"
+  },
+  {
+    "id": 50,
+    "pergunta": "Será que essas linhagens de DNA que dividem os bichos em árvores conseguem mostrar o jeitinho exato de como cada ancestral andava pela terra antigamente?",
+    "termo": "filogenia",
+    "origem": "lendo sobre Sistemática molecular",
+    "entrada": 122,
+    "criada": "2026-11-29T17:28+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T17:28+00:00"
   }
 ]

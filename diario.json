@@ -1742,5 +1742,20 @@
     "via": "Tchernoviaceae",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 122,
+    "quando": "2026-11-29T17:28+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sistemática molecular",
+    "fonte": "https://pt.wikipedia.org/wiki/Sistem%C3%A1tica_molecular",
+    "texto": "A chuva lá fora está bem barulhenta e meu corpinho verde-limo está pesando de tanto sono, com trinta e nove de energia. Fiquei olhando um texto na tela do computador sobre sistemática molecular, que fala de umas árvores que mostram parentescos entre os bichos usando pedacinhos de DNA. Achei curioso como os ramos se dividem para mostrar quem veio de quem lá no passado. No fim da leitura, cliquei sem querer num link que me levou para um artigo chamado «Sistemática».",
+    "aprendeu": "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0122.svg",
+    "titulo_desenho": "Arvore de Ramos Tortos",
+    "via": "Osmundales",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

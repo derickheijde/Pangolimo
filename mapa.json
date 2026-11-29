@@ -1064,7 +1064,7 @@
   {
     "tema": "Sistemática molecular",
     "origem": "Osmundales",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T17:05+00:00"
   },
   {
@@ -1072,5 +1072,11 @@
     "origem": "Osmundales",
     "vezes": 0,
     "desde": "2026-11-29T17:05+00:00"
+  },
+  {
+    "tema": "DNA",
+    "origem": "Sistemática molecular",
+    "vezes": 0,
+    "desde": "2026-11-29T17:28+00:00"
   }
 ]

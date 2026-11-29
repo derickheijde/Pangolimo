@@ -530,5 +530,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-28T21:28+00:00"
+  },
+  {
+    "id": 39,
+    "pergunta": "Será que esse tal de Avialae que eu clique sem querer tem alguma parenteza com os passarinhos que dormem na árvore do meu quintal?",
+    "termo": "Avialae",
+    "origem": "lendo sobre Duonychus",
+    "entrada": 111,
+    "criada": "2026-11-29T01:57+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T01:57+00:00"
   }
 ]

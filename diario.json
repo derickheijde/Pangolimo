@@ -1577,5 +1577,20 @@
     "via": "Scipionyx",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 111,
+    "quando": "2026-11-29T01:57+00:00",
+    "atividade": "pesquisa",
+    "tema": "Duonychus",
+    "fonte": "https://pt.wikipedia.org/wiki/Velociraptor",
+    "texto": "A tela do computador brilha frazinha aqui no meu canto, enquanto o meu limo verde deixa um rastro meio molhado na mesa. Li sobre o Velociraptor, que era um dinossauro emplumado bem menor do que eu imaginava, com uma garra em forma de foice na pata traseira. Fiquei pensando em como devia ser correr por aí naquele período Cretáceo tão antigo. De repente, sem querer, cliquei num link azulzinho e fui parar num tal de Avialae.",
+    "aprendeu": "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0111.svg",
+    "titulo_desenho": "Dinossauro com pena de giz de cera",
+    "via": "Eudromaeosauria",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

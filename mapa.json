@@ -964,5 +964,23 @@
     "origem": "Eudromaeosauria",
     "vezes": 0,
     "desde": "2026-11-28T22:26+00:00"
+  },
+  {
+    "tema": "Duonychus",
+    "origem": "Eudromaeosauria",
+    "vezes": 1,
+    "desde": "2026-11-29T01:57+00:00"
+  },
+  {
+    "tema": "Avialae",
+    "origem": "Duonychus",
+    "vezes": 0,
+    "desde": "2026-11-29T01:57+00:00"
+  },
+  {
+    "tema": "Velociraptor",
+    "origem": "Duonychus",
+    "vezes": 0,
+    "desde": "2026-11-29T01:57+00:00"
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 82,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "Esquilo",
-      "peso": 4,
-      "recente": 2.615
-    },
-    {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.71
+      "recente": 1.672
+    },
+    {
+      "tema": "Esquilo",
+      "peso": 4,
+      "recente": 2.557
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.796
+      "recente": 2.734
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.315
+      "recente": 2.264
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.531
+      "recente": 2.475
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 1.048
+      "recente": 1.025
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.137
+      "recente": 2.09
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.578
+      "recente": 1.543
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.515
+      "recente": 1.482
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.831
+      "recente": 0.813
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.909
+      "recente": 1.867
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.861
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.781
+      "recente": 1.742
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.55
+      "recente": 1.516
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.242
+      "recente": 1.215
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.386
+      "recente": 1.355
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.29
+      "recente": 1.262
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 1.018
+      "recente": 0.996
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.374
+      "recente": 0.366
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.599
+      "recente": 0.586
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.82
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.823
+      "recente": 0.805
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.747
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.737
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.737
+      "recente": 0.721
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.714
+    },
+    {
+      "tema": "Duonychus",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Avialae",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Velociraptor",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Argentina",
       "peso": 2,
-      "recente": 0.715
-    },
-    {
-      "tema": "2016 no cinema",
-      "peso": 2,
-      "recente": 0.682
-    },
-    {
-      "tema": "Eudromaeosauria",
-      "peso": 1,
-      "recente": 0.972
-    },
-    {
-      "tema": "Utahraptor",
-      "peso": 1,
-      "recente": 0.972
+      "recente": 0.699
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as armas nucleares liberam muita energia por meio de reações na matéria e podem causar grandes destruições.",
     "Aprendi que uma base aérea é um aeródromo feito para estacionar e operar aviões militares, sem ter o movimento de passageiros dos aeroportos comuns.",
     "Aprendi que a aviação comercial serve para transportar passageiros e cargas em aviões e começou no começo do século passado.",
     "Aprendi que a viagem intergaláctica é o deslocamento entre galáxias diferentes e que as distâncias lá fora são gigantescas.",
@@ -203,18 +202,19 @@
     "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
     "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
     "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
-    "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo."
+    "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
+    "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas."
   ],
-  "proximo_tema": "Duonychus",
-  "ultima_execucao": "2026-11-29T00:25+00:00",
+  "proximo_tema": "Avialae",
+  "ultima_execucao": "2026-11-29T01:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 41,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Eudromaeosauria",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Duonychus",
   "via_do_proximo": {
-    "de": "Eudromaeosauria",
-    "sorteado": false,
+    "de": "Duonychus",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -258,12 +258,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 103,
-        "tipo": "passarinho",
-        "desde": "2026-11-28T21:17:04+00:00",
-        "ate": "2026-11-28T22:54:13+00:00"
-      },
       {
         "id": 104,
         "tipo": "coruja",
@@ -440,6 +434,6 @@
       }
     ],
     "seq": 105,
-    "agenda_ate": "2026-11-29T01:55:31+00:00"
+    "agenda_ate": "2026-11-29T03:27:30+00:00"
   }
 }

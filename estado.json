@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 44,
+  "energia": 40,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.562
+      "recente": 1.54
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.388
+      "recente": 2.355
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.554
+      "recente": 2.518
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.115
+      "recente": 2.085
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.312
+      "recente": 2.28
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.957
+      "recente": 0.944
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.953
+      "recente": 1.926
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.442
+      "recente": 1.422
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.972
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.383
+      "recente": 1.364
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.758
+      "recente": 0.747
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.881
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.884
+      "recente": 1.858
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.72
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.738
+      "recente": 1.714
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.604
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.136
+      "recente": 1.12
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.396
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.265
+      "recente": 1.247
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.18
+      "recente": 1.163
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.342
+      "recente": 0.337
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.93
+      "recente": 0.917
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.548
+      "recente": 0.54
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.754
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.75
+      "recente": 0.74
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.698
+      "recente": 0.688
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.69
+      "recente": 0.68
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.674
+      "recente": 0.665
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.658
     },
     {
       "tema": "Carvão mineral",
       "peso": 1,
-      "recente": 0.957
+      "recente": 0.944
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas."
   ],
   "proximo_tema": "Equisetum hyemale",
-  "ultima_execucao": "2026-11-29T06:37+00:00",
+  "ultima_execucao": "2026-11-29T07:35+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 42,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Cavalinha (planta)",
   "via_do_proximo": {
     "de": "Cavalinha (planta)",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Cavalinha (planta)",
-    "tema": "Cavalinha (planta)",
-    "desde": "2026-11-29T06:37+00:00"
+    "genero": "comedia",
+    "descricao": "um programa de humor",
+    "tema": null,
+    "desde": "2026-11-29T07:35+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -265,26 +265,6 @@
         "ate": "2026-11-29T06:14:58+00:00"
       },
       {
-        "id": 107,
-        "tipo": "ratinho",
-        "desde": "2026-11-29T04:36:53+00:00",
-        "ate": "2026-11-29T04:46:14+00:00",
-        "fim": {
-          "quando": "2026-11-29T04:46:08+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
-        "id": 108,
-        "tipo": "ratinho",
-        "desde": "2026-11-29T05:28:05+00:00",
-        "ate": "2026-11-29T05:31:44+00:00",
-        "fim": {
-          "quando": "2026-11-29T05:31:38+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
         "id": 109,
         "tipo": "ratinho",
         "desde": "2026-11-29T05:49:55+00:00",
@@ -309,13 +289,15 @@
         "tipo": "coruja",
         "desde": "2026-11-29T06:51:49+00:00",
         "ate": "2026-11-29T08:24:58+00:00"
+      },
+      {
+        "id": 112,
+        "tipo": "aranha",
+        "desde": "2026-11-29T09:03:56+00:00",
+        "ate": "2026-11-29T09:58:07+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T20:20:24+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-11-27T22:10:55+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -471,9 +453,13 @@
       {
         "quando": "2026-11-29T07:00:03+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-29T09:03:56+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 111,
-    "agenda_ate": "2026-11-29T08:07:43+00:00"
+    "seq": 112,
+    "agenda_ate": "2026-11-29T09:05:33+00:00"
   }
 }

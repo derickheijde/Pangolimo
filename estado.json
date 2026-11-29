@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 44,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.572
+      "recente": 1.562
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.403
+      "recente": 2.388
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.57
+      "recente": 2.554
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.128
+      "recente": 2.115
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.326
+      "recente": 2.312
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.963
+      "recente": 0.957
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.965
+      "recente": 1.953
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.451
+      "recente": 1.442
+    },
+    {
+      "tema": "Cavalinha (planta)",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.392
+      "recente": 1.383
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.763
+      "recente": 0.758
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.92
+      "recente": 1.908
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.896
+      "recente": 1.884
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.755
+      "recente": 1.744
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.749
+      "recente": 1.738
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.637
+      "recente": 1.627
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.143
+      "recente": 1.136
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.416
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.273
+      "recente": 1.265
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.187
-    },
-    {
-      "tema": "Savana",
-      "peso": 2,
-      "recente": 0.936
+      "recente": 1.18
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.344
+      "recente": 0.342
+    },
+    {
+      "tema": "Savana",
+      "peso": 2,
+      "recente": 0.93
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.551
+      "recente": 0.548
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.75
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.702
+      "recente": 0.698
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.694
+      "recente": 0.69
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.674
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.671
+      "recente": 0.667
     },
     {
       "tema": "Carvão mineral",
       "peso": 1,
-      "recente": 0.963
-    },
-    {
-      "tema": "Archaeopteryx",
-      "peso": 1,
-      "recente": 0.955
+      "recente": 0.957
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a viagem intergaláctica é o deslocamento entre galáxias diferentes e que as distâncias lá fora são gigantescas.",
     "Aprendi que dá para conversar com os bichinhos do quintal só fazendo gestos e barulhinhos leves.",
     "Aprendi que vários países já enviaram animais para o espaço para testar a sobrevivência e estudar o corpo deles lá em cima.",
     "Aprendi que os tardígrados conseguem se encolher e desligar tudo por dentro para aguentar o frio ou o calor bem forte.",
@@ -203,25 +202,26 @@
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
-    "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral."
+    "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
+    "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas."
   ],
-  "proximo_tema": "Cavalinha (planta)",
-  "ultima_execucao": "2026-11-29T06:12+00:00",
+  "proximo_tema": "Equisetum hyemale",
+  "ultima_execucao": "2026-11-29T06:37+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 32,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Carbónico",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Cavalinha (planta)",
   "via_do_proximo": {
-    "de": "Carbónico",
+    "de": "Cavalinha (planta)",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "reality",
-    "descricao": "um programa de culinária",
-    "tema": null,
-    "desde": "2026-11-29T06:12+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Cavalinha (planta)",
+    "tema": "Cavalinha (planta)",
+    "desde": "2026-11-29T06:37+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -474,6 +474,6 @@
       }
     ],
     "seq": 111,
-    "agenda_ate": "2026-11-29T07:42:30+00:00"
+    "agenda_ate": "2026-11-29T08:07:43+00:00"
   }
 }

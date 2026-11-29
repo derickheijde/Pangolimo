@@ -1772,5 +1772,20 @@
     "via": "Sistemática molecular",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 124,
+    "quando": "2026-11-29T20:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Filogenia",
+    "fonte": "https://pt.wikipedia.org/wiki/Filogenia",
+    "texto": "Ainda são 17h e o sol tá baixando devagar enquanto eu continuo aqui na luz do computador. Fiquei sabendo que essa tal de filogenia mexe com dados e historinhas de parentesco desde o nascimento das raças. Sinto um pouco de sono, mas achei curioso como tudo na natureza parece ramificar igual aos galhos daquela árvore velha lá fora. Meu limo verde brilha fraquinho na mesa enquanto eu penso em como os bichos todos se ligam.",
+    "aprendeu": "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0124.svg",
+    "titulo_desenho": "Galhos da evolucao",
+    "via": "Sistemática",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

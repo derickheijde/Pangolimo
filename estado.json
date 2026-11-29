@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 68,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.876
+      "recente": 2.862
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.278
+      "recente": 1.272
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.956
+      "recente": 1.946
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.093
+      "recente": 2.083
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.731
+      "recente": 1.722
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.784
+      "recente": 0.78
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.896
+      "recente": 1.887
+    },
+    {
+      "tema": "Filogenia",
+      "peso": 2,
+      "recente": 1.963
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.602
+      "recente": 1.594
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.85
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.621
+      "recente": 0.618
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.181
-    },
-    {
-      "tema": "Pteridophyta",
-      "peso": 2,
-      "recente": 1.715
+      "recente": 1.175
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.133
+      "recente": 1.127
+    },
+    {
+      "tema": "Pteridophyta",
+      "peso": 2,
+      "recente": 1.707
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.638
+      "recente": 1.63
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.563
+      "recente": 1.555
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.544
+      "recente": 1.536
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.423
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.418
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.333
+      "recente": 1.326
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.932
+      "recente": 0.927
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.161
+      "recente": 1.155
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.037
+      "recente": 1.032
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.965
+      "recente": 0.96
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.28
+      "recente": 0.279
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.759
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.448
+      "recente": 0.446
+    },
+    {
+      "tema": "Cladograma",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Evidências da evolução",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Sistemática",
       "peso": 1,
-      "recente": 0.968
-    },
-    {
-      "tema": "Filogenia",
-      "peso": 1,
-      "recente": 0.968
-    },
-    {
-      "tema": "Biodiversidade",
-      "peso": 1,
-      "recente": 0.968
-    },
-    {
-      "tema": "DNA",
-      "peso": 1,
-      "recente": 0.96
+      "recente": 0.963
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que um engenheiro chamado Nicolas Vilhar ajudou a fundar a sociedade que deu origem ao museu oceanográfico em Rio Grande.",
     "Aprendi que o Rio Grande do Sul é um estado brasileiro grande com clima subtropical, muitas cidades e rios importantes.",
     "Aprendi que a fronteira entre Brasil e Guiana passa por montes altos chamados tepuis e termina no monte Roraima.",
     "Aprendi que o rio Rupunúni fica no sul da Guiana, nasce nos montes Canucu e deságua no rio Essequibo.",
@@ -203,17 +202,18 @@
     "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano.",
     "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
     "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
-    "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos."
+    "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
+    "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos."
   ],
-  "proximo_tema": "Filogenia",
-  "ultima_execucao": "2026-11-29T20:12+00:00",
+  "proximo_tema": "Cladograma",
+  "ultima_execucao": "2026-11-29T20:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 38,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Sistemática",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Filogenia",
   "via_do_proximo": {
-    "de": "Sistemática",
+    "de": "Filogenia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -249,12 +249,6 @@
         "ate": "2026-11-29T19:02:06+00:00"
       },
       {
-        "id": 118,
-        "tipo": "esquilo",
-        "desde": "2026-11-29T17:36:13+00:00",
-        "ate": "2026-11-29T18:18:27+00:00"
-      },
-      {
         "id": 120,
         "tipo": "passarinho",
         "desde": "2026-11-29T18:01:19+00:00",
@@ -277,13 +271,15 @@
         "tipo": "passarinho",
         "desde": "2026-11-29T19:44:23+00:00",
         "ate": "2026-11-29T20:45:24+00:00"
+      },
+      {
+        "id": 124,
+        "tipo": "lagarta",
+        "desde": "2026-11-29T21:50:00+00:00",
+        "ate": "2026-11-30T00:03:56+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T04:44:08+00:00",
-        "texto": "Pangolimo brigou com uma coruja e ganhou: o visitante foi embora"
-      },
       {
         "quando": "2026-11-28T05:33:15+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -439,9 +435,13 @@
       {
         "quando": "2026-11-29T19:44:23+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-11-29T21:50:00+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 123,
-    "agenda_ate": "2026-11-29T21:42:15+00:00"
+    "seq": 124,
+    "agenda_ate": "2026-11-29T22:02:36+00:00"
   }
 }

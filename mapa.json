@@ -1088,7 +1088,7 @@
   {
     "tema": "Filogenia",
     "origem": "Sistemática",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T17:59+00:00"
   },
   {
@@ -1096,5 +1096,17 @@
     "origem": "Sistemática",
     "vezes": 0,
     "desde": "2026-11-29T17:59+00:00"
+  },
+  {
+    "tema": "Cladograma",
+    "origem": "Filogenia",
+    "vezes": 0,
+    "desde": "2026-11-29T20:32+00:00"
+  },
+  {
+    "tema": "Evidências da evolução",
+    "origem": "Filogenia",
+    "vezes": 0,
+    "desde": "2026-11-29T20:32+00:00"
   }
 ]

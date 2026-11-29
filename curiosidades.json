@@ -712,5 +712,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T17:59+00:00"
+  },
+  {
+    "id": 52,
+    "pergunta": "Será que essas árvores de parentesco conseguem mostrar o jeitinho exato de como cada ancestral andava pela terra antigamente?",
+    "termo": "Evidências da evolução",
+    "origem": "lendo sobre Filogenia",
+    "entrada": 124,
+    "criada": "2026-11-29T20:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T20:32+00:00"
   }
 ]

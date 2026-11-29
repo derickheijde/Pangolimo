@@ -1727,5 +1727,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "observando uma lagarta"
+  },
+  {
+    "id": 121,
+    "quando": "2026-11-29T17:05+00:00",
+    "atividade": "pesquisa",
+    "tema": "Osmundales",
+    "fonte": "https://pt.wikipedia.org/wiki/Osmundales",
+    "texto": "Estava na minha mesinha com o computador ligado, meio sonolento por causa da chuva lá fora e com aquele barulho gostoso na janela. Fiquei sabendo de umas plantas chamadas Osmundales, que são uns fetos bem antigos, conhecidos desde o tempo do Permiano Superior. O texto diz que elas são chamadas de fetos floridos por causa do jeito que os esporângios ficam nas folhas. Enquanto eu lia, meu dedo escorregou no ratinho do computador e acabei abrindo uma página chamada Sistemática molecular.",
+    "aprendeu": "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0121.svg",
+    "titulo_desenho": "Feto antigo na chuva",
+    "via": "Tchernoviaceae",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

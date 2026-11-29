@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 78,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.451
+      "recente": 1.442
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.22
+      "recente": 2.206
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.373
+      "recente": 2.358
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.964
+      "recente": 1.951
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.15
+      "recente": 2.136
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.889
+      "recente": 0.883
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.817
+      "recente": 1.805
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.944
+      "recente": 1.932
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.34
+      "recente": 1.331
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.704
+      "recente": 0.699
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.285
+      "recente": 1.277
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.847
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.773
+      "recente": 1.762
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.752
+      "recente": 1.741
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.622
+      "recente": 1.612
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.616
+      "recente": 1.606
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.512
+      "recente": 1.502
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.056
+      "recente": 1.049
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.316
+      "recente": 1.308
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.175
+      "recente": 1.167
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.097
+      "recente": 1.09
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.318
+      "recente": 0.316
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.865
+      "recente": 0.859
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.509
+      "recente": 0.506
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.706
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.698
+      "recente": 0.694
     },
     {
       "tema": "Samambaia",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Esporo",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.648
+      "recente": 0.644
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
   ],
   "proximo_tema": "Polypodiidae",
-  "ultima_execucao": "2026-11-29T11:36+00:00",
+  "ultima_execucao": "2026-11-29T12:02+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 27,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Pteridophyta",
@@ -259,12 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 112,
-        "tipo": "aranha",
-        "desde": "2026-11-29T09:03:56+00:00",
-        "ate": "2026-11-29T09:58:07+00:00"
-      },
-      {
         "id": 113,
         "tipo": "esquilo",
         "desde": "2026-11-29T09:31:51+00:00",
@@ -281,13 +275,15 @@
         "tipo": "borboleta",
         "desde": "2026-11-29T12:32:23+00:00",
         "ate": "2026-11-29T14:19:25+00:00"
+      },
+      {
+        "id": 116,
+        "tipo": "esquilo",
+        "desde": "2026-11-29T13:17:43+00:00",
+        "ate": "2026-11-29T14:11:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T23:21:22+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-11-27T23:27:15+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -443,9 +439,13 @@
       {
         "quando": "2026-11-29T12:32:23+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-11-29T13:17:43+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 115,
-    "agenda_ate": "2026-11-29T13:06:34+00:00"
+    "seq": 116,
+    "agenda_ate": "2026-11-29T13:32:39+00:00"
   }
 }

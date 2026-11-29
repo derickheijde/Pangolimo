@@ -1757,5 +1757,20 @@
     "via": "Osmundales",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 123,
+    "quando": "2026-11-29T17:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sistemática",
+    "fonte": "https://pt.wikipedia.org/wiki/Sistem%C3%A1tica",
+    "texto": "A chuva está caindo lá fora e eu acabei clicando num artigo sobre sistemática sem querer, mas achei meio bonitinho como os cientistas tentam organizar os bichinhos e as plantas. É como se eles estivessem arrumando a caminha e o formigueiro, mas usando as relações de parentesco em vez de folhas e musgo. Meu rabinho verde deixa um rastro brilhante no chão da toca enquanto eu continuo com bastante sono por causa da tarde chuvosa. Vou fechar os olhinhos e dormir um pouco na minha caminha aconchegante.",
+    "aprendeu": "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0123.svg",
+    "titulo_desenho": "Arvore de familias",
+    "via": "Sistemática molecular",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

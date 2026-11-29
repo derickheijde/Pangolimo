@@ -698,5 +698,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T17:28+00:00"
+  },
+  {
+    "id": 51,
+    "pergunta": "Será que esses cientistas sistematas também guardam coleções de pedrinhas brilhantes como eu faço no canto da minha toca?",
+    "termo": "Biodiversidade",
+    "origem": "lendo sobre Sistemática",
+    "entrada": 123,
+    "criada": "2026-11-29T17:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-29T17:59+00:00"
   }
 ]

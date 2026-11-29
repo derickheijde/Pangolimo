@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 93,
+  "dormindo": false,
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.442
+      "recente": 1.429
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.206
+      "recente": 2.186
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.358
+      "recente": 2.337
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.951
+      "recente": 1.934
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.136
+      "recente": 2.117
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.883
+      "recente": 0.875
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.805
+      "recente": 1.789
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.932
+      "recente": 1.915
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.331
+      "recente": 1.319
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.699
+      "recente": 0.693
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.277
+      "recente": 1.266
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.847
+      "recente": 1.83
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.762
+      "recente": 1.746
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.741
+      "recente": 1.725
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.598
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.606
+      "recente": 1.592
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.489
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.049
+      "recente": 1.04
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.296
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.157
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.09
+      "recente": 1.08
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.316
+      "recente": 0.313
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.851
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.506
+      "recente": 0.501
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.7
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.694
+      "recente": 0.688
     },
     {
       "tema": "Samambaia",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.964
     },
     {
       "tema": "Esporo",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.964
     },
     {
       "tema": "Equisetum hyemale",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.95
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.644
+      "recente": 0.638
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias."
   ],
   "proximo_tema": "Polypodiidae",
-  "ultima_execucao": "2026-11-29T12:02+00:00",
+  "ultima_execucao": "2026-11-29T12:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 29,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Pteridophyta",
   "via_do_proximo": {
     "de": "Pteridophyta",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Equisetum hyemale",
-    "tema": "Equisetum hyemale",
-    "desde": "2026-11-29T09:07+00:00"
+    "genero": "reality",
+    "descricao": "um reality show de casais",
+    "tema": null,
+    "desde": "2026-11-29T12:39+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -258,12 +258,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 113,
-        "tipo": "esquilo",
-        "desde": "2026-11-29T09:31:51+00:00",
-        "ate": "2026-11-29T10:34:44+00:00"
-      },
       {
         "id": 114,
         "tipo": "esquilo",
@@ -446,6 +440,6 @@
       }
     ],
     "seq": 116,
-    "agenda_ate": "2026-11-29T13:32:39+00:00"
+    "agenda_ate": "2026-11-29T14:09:25+00:00"
   }
 }

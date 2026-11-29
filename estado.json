@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 11,
+  "energia": 25,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.971
+      "recente": 2.951
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.321
+      "recente": 1.312
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.021
+      "recente": 2.007
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.162
+      "recente": 2.147
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.787
+      "recente": 1.775
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.81
+      "recente": 0.804
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.958
+      "recente": 1.945
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.655
+      "recente": 1.644
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.92
+      "recente": 1.907
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.641
+      "recente": 0.637
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.22
+      "recente": 1.212
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.771
+      "recente": 1.759
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.17
+      "recente": 1.162
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.692
+      "recente": 1.681
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.614
+      "recente": 1.603
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.584
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.478
+      "recente": 1.468
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.462
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.377
+      "recente": 1.368
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.964
+      "recente": 0.957
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.2
+      "recente": 1.192
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.064
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.997
+      "recente": 0.99
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.289
+      "recente": 0.287
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.783
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.463
+      "recente": 0.46
     },
     {
       "tema": "Sistemática",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Filogenia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Biodiversidade",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.985
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos."
   ],
   "proximo_tema": "Filogenia",
-  "ultima_execucao": "2026-11-29T17:59+00:00",
+  "ultima_execucao": "2026-11-29T18:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-11-29T18:12+00:00"
-  },
+  "fome": 30,
+  "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Sistemática",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T12:39+00:00"
   },
-  "tedio": 99,
+  "tedio": 100,
   "cena": {
     "id": 119,
     "quando": "2026-11-29T16:28:41+00:00",
@@ -275,13 +271,15 @@
         "tipo": "esquilo",
         "desde": "2026-11-29T19:26:46+00:00",
         "ate": "2026-11-29T20:41:49+00:00"
+      },
+      {
+        "id": 123,
+        "tipo": "passarinho",
+        "desde": "2026-11-29T19:44:23+00:00",
+        "ate": "2026-11-29T20:45:24+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T04:32:02+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-11-28T04:44:08+00:00",
         "texto": "Pangolimo brigou com uma coruja e ganhou: o visitante foi embora"
@@ -437,9 +435,13 @@
       {
         "quando": "2026-11-29T19:26:46+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-29T19:44:23+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 122,
-    "agenda_ate": "2026-11-29T19:29:50+00:00"
+    "seq": 123,
+    "agenda_ate": "2026-11-29T19:57:18+00:00"
   }
 }

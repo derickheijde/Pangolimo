@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 61,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.917
+      "recente": 2.9
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.297
+      "recente": 1.289
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.984
+      "recente": 1.972
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.122
+      "recente": 2.11
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.755
+      "recente": 1.745
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.795
+      "recente": 0.79
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.923
+      "recente": 1.912
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.625
+      "recente": 1.615
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.885
+      "recente": 1.874
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.63
+      "recente": 0.626
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.198
+      "recente": 1.191
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.739
+      "recente": 1.729
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.149
+      "recente": 1.142
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.662
+      "recente": 1.652
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.585
+      "recente": 1.576
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.566
+      "recente": 1.557
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.451
+      "recente": 1.442
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.437
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.352
+      "recente": 1.344
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.946
+      "recente": 0.94
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.178
+      "recente": 1.171
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.052
+      "recente": 1.046
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.284
+      "recente": 0.282
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.769
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.455
+      "recente": 0.452
     },
     {
       "tema": "Sistemática",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "Filogenia",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "Biodiversidade",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos."
   ],
   "proximo_tema": "Filogenia",
-  "ultima_execucao": "2026-11-29T19:14+00:00",
+  "ultima_execucao": "2026-11-29T19:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 35,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Sistemática",
@@ -442,6 +442,6 @@
       }
     ],
     "seq": 123,
-    "agenda_ate": "2026-11-29T20:44:50+00:00"
+    "agenda_ate": "2026-11-29T21:08:27+00:00"
   }
 }

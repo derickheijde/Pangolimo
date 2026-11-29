@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 43,
+  "energia": 48,
   "dormindo": false,
-  "acao": "observando_visita",
+  "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.781
+      "recente": 2.758
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.236
+      "recente": 1.226
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.891
+      "recente": 1.875
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.024
+      "recente": 2.007
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.673
+      "recente": 1.659
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.758
+      "recente": 0.752
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.834
+      "recente": 1.819
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.951
+      "recente": 1.935
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.907
+      "recente": 1.891
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.549
+      "recente": 1.536
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.797
+      "recente": 1.782
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.6
+      "recente": 0.595
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.143
+      "recente": 1.134
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.095
+      "recente": 1.086
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.644
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.584
+      "recente": 1.571
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.511
+      "recente": 1.499
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.481
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.384
+      "recente": 1.373
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.368
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.277
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.901
+      "recente": 0.894
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.114
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.995
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.932
+      "recente": 0.924
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.271
+      "recente": 0.269
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.737
+      "recente": 0.731
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.432
+      "recente": 0.428
     },
     {
       "tema": "Digital object identifier",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.972
     },
     {
       "tema": "Evidências da evolução",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.964
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos."
   ],
   "proximo_tema": "Digital object identifier",
-  "ultima_execucao": "2026-11-29T22:29+00:00",
+  "ultima_execucao": "2026-11-29T23:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Cladograma",
   "via_do_proximo": {
     "de": "Cladograma",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 73,
+  "tedio": 76,
   "cena": {
     "id": 128,
     "quando": "2026-11-29T22:29:23+00:00",
@@ -242,24 +242,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 121,
-        "tipo": "borboleta",
-        "desde": "2026-11-29T18:51:42+00:00",
-        "ate": "2026-11-29T20:41:04+00:00"
-      },
-      {
-        "id": 122,
-        "tipo": "esquilo",
-        "desde": "2026-11-29T19:26:46+00:00",
-        "ate": "2026-11-29T20:41:49+00:00"
-      },
-      {
-        "id": 123,
-        "tipo": "passarinho",
-        "desde": "2026-11-29T19:44:23+00:00",
-        "ate": "2026-11-29T20:45:24+00:00"
-      },
       {
         "id": 124,
         "tipo": "lagarta",
@@ -284,10 +266,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T06:43:20+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-11-28T07:18:50+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -433,6 +411,10 @@
         "texto": "Pangolimo conversou com uma lagarta"
       },
       {
+        "quando": "2026-11-29T22:29:23+00:00",
+        "texto": "Pangolimo ficou observando uma lagarta"
+      },
+      {
         "quando": "2026-11-29T22:41:58+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -445,11 +427,11 @@
         "texto": "o ratinho escapou da coruja"
       },
       {
-        "quando": "2026-11-29T22:29:23+00:00",
-        "texto": "Pangolimo ficou observando uma lagarta"
+        "quando": "2026-11-29T23:03:25+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
     "seq": 128,
-    "agenda_ate": "2026-11-29T23:59:23+00:00"
+    "agenda_ate": "2026-11-30T00:33:25+00:00"
   }
 }

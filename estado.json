@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 48,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.604
+      "recente": 1.572
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 2.452
+      "recente": 2.403
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 2.623
+      "recente": 2.57
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 2.172
+      "recente": 2.128
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 2.374
+      "recente": 2.326
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.983
+      "recente": 0.963
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 2.005
+      "recente": 1.965
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.481
+      "recente": 1.451
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.421
+      "recente": 1.392
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.779
+      "recente": 0.763
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.959
+      "recente": 1.92
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.935
+      "recente": 1.896
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.791
+      "recente": 1.755
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.785
+      "recente": 1.749
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.637
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 1.166
+      "recente": 1.143
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.454
+      "recente": 1.425
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.273
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.187
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.955
+      "recente": 0.936
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.351
+      "recente": 0.344
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.562
+      "recente": 0.551
     },
     {
       "tema": "Rotifera",
       "peso": 2,
-      "recente": 0.786
+      "recente": 0.77
     },
     {
       "tema": "Animais no espaço",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.755
     },
     {
       "tema": "Viagem só de ida",
       "peso": 2,
-      "recente": 0.716
+      "recente": 0.702
     },
     {
       "tema": "Aviação comercial",
       "peso": 2,
-      "recente": 0.708
+      "recente": 0.694
     },
     {
       "tema": "Base aérea",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.678
     },
     {
       "tema": "Armas nucleares",
       "peso": 2,
-      "recente": 0.685
+      "recente": 0.671
     },
     {
       "tema": "Carvão mineral",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.963
     },
     {
       "tema": "Archaeopteryx",
       "peso": 1,
-      "recente": 0.975
+      "recente": 0.955
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral."
   ],
   "proximo_tema": "Cavalinha (planta)",
-  "ultima_execucao": "2026-11-29T04:48+00:00",
+  "ultima_execucao": "2026-11-29T06:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 28,
   "evento": null,
-  "ultima_atividade": "lua",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Carbónico",
   "via_do_proximo": {
     "de": "Carbónico",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "terror",
-    "descricao": "uma série de terror",
+    "genero": "reality",
+    "descricao": "um programa de culinária",
     "tema": null,
-    "desde": "2026-11-28T17:05+00:00"
+    "desde": "2026-11-29T06:12+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -293,21 +293,25 @@
           "quando": "2026-11-29T05:55:37+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 110,
+        "tipo": "ratinho",
+        "desde": "2026-11-29T06:40:50+00:00",
+        "ate": "2026-11-29T07:00:09+00:00",
+        "fim": {
+          "quando": "2026-11-29T07:00:03+00:00",
+          "resultado": "fugiu"
+        }
+      },
+      {
+        "id": 111,
+        "tipo": "coruja",
+        "desde": "2026-11-29T06:51:49+00:00",
+        "ate": "2026-11-29T08:24:58+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-27T16:50:04+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-11-27T19:38:40+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-11-27T20:10:40+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-11-27T20:20:24+00:00",
         "texto": "uma borboleta chegou voando"
@@ -455,9 +459,21 @@
       {
         "quando": "2026-11-29T05:55:37+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-29T06:40:50+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-11-29T06:51:49+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-11-29T07:00:03+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 109,
-    "agenda_ate": "2026-11-29T06:18:59+00:00"
+    "seq": 111,
+    "agenda_ate": "2026-11-29T07:42:30+00:00"
   }
 }

@@ -1922,5 +1922,20 @@
     "via": "Superfície terrestre",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 134,
+    "quando": "2026-11-30T09:59+00:00",
+    "atividade": "programa",
+    "tema": "Guerra da Crimeia",
+    "fonte": "https://pt.wikipedia.org/wiki/Guerra_da_Crimeia",
+    "texto": "Ainda sinto um soninho gostoso aqui no sofá, com o meu limo verdinho brilhando fraquinho na penumbra das seis da manhã. Fiquei olhando para a televisão enquanto passava um programa sobre uma tal Guerra da Crimeia, que aconteceu num lugar chamado mar Negro lá por mil oitocentos e cinquenta e três. Parecia uma confusão muito antiga entre russos e um império chamado otomano, por causa de terras e proteção de lugares sagrados. Fico pensando como os bichinhos conseguem viver em paz com tanta briga grande acontecendo por aí. No fim, esbarrei no botão do controle e mudei sem querer para um programa sobre Batalha de Sinop.",
+    "aprendeu": "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0134.svg",
+    "titulo_desenho": "Guerra na Crimeia",
+    "via": "Mapa meteorológico",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

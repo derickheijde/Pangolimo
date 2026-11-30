@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 47,
+  "energia": 42,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.359
+      "recente": 2.35
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.048
+      "recente": 1.044
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.604
+      "recente": 1.598
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.641
+      "recente": 0.639
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.419
+      "recente": 1.414
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.718
+      "recente": 1.712
+    },
+    {
+      "tema": "Guerra da Crimeia",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.955
+      "recente": 1.948
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.554
+      "recente": 1.548
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.785
+      "recente": 1.778
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.508
+      "recente": 0.506
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.705
+      "recente": 1.699
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.654
+      "recente": 1.648
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.618
+      "recente": 1.612
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.316
+      "recente": 1.311
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.97
+      "recente": 0.966
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.928
+      "recente": 0.925
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.525
+      "recente": 1.519
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.405
+      "recente": 1.4
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.344
+      "recente": 1.339
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.283
+      "recente": 1.278
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.262
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.177
+      "recente": 1.173
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.172
+      "recente": 1.168
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.092
+      "recente": 1.088
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.766
+      "recente": 0.763
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.953
+      "recente": 0.949
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.848
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.229
+      "recente": 0.228
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.789
-    },
-    {
-      "tema": "Mapa meteorológico",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.786
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que aranha da parede pode ser uma visita bem mansa quando a gente não se assusta.",
     "Aprendi que alguns esquilos escondem nozes em buracos na árvore para guardar.",
     "Aprendi que os esquilos enterram sementes que acabam germinando e virando árvores.",
     "Aprendi que os mamíferos são animais vertebrados que têm pelos, três ossículos no ouvido e produzem leite para os filhotes.",
@@ -203,27 +202,28 @@
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
     "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
     "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
-    "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares."
+    "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
+    "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856."
   ],
-  "proximo_tema": "Guerra da Crimeia",
-  "ultima_execucao": "2026-11-30T09:44+00:00",
+  "proximo_tema": "Batalha de Sinop",
+  "ultima_execucao": "2026-11-30T09:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 55,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Mapa meteorológico",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Guerra da Crimeia",
   "via_do_proximo": {
-    "de": "Mapa meteorológico",
-    "sorteado": false,
+    "de": "Guerra da Crimeia",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Superfície terrestre",
-    "tema": "Superfície terrestre",
-    "desde": "2026-11-30T08:24+00:00"
+    "descricao": "um programa sobre Guerra da Crimeia",
+    "tema": "Guerra da Crimeia",
+    "desde": "2026-11-30T09:59+00:00"
   },
-  "tedio": 81,
+  "tedio": 83,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -417,6 +417,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T11:14:56+00:00"
+    "agenda_ate": "2026-11-30T11:29:30+00:00"
   }
 }

@@ -838,5 +838,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T09:44+00:00"
+  },
+  {
+    "id": 61,
+    "pergunta": "Será que o fundo do mar Negro também é escuro e cheio de túneis secretos igualzinho ao meu formigueiro?",
+    "termo": "mar Negro",
+    "origem": "assistindo a um programa sobre Guerra da Crimeia",
+    "entrada": 134,
+    "criada": "2026-11-30T09:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T09:59+00:00"
   }
 ]

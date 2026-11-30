@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 14,
+  "energia": 43,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.257
+      "recente": 2.226
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.002
+      "recente": 0.988
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.535
+      "recente": 1.514
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.614
+      "recente": 0.606
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.359
+      "recente": 1.34
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.645
+      "recente": 1.622
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.922
+      "recente": 1.896
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.845
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.487
+      "recente": 1.467
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.708
+      "recente": 1.685
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.487
+      "recente": 0.48
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.632
+      "recente": 1.61
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.584
+      "recente": 1.562
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.259
+      "recente": 1.242
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.549
+      "recente": 1.528
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.928
+      "recente": 0.915
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.889
+      "recente": 0.877
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.459
+      "recente": 1.439
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.345
+      "recente": 1.327
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.268
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.211
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.212
+      "recente": 1.195
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.112
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.107
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.031
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.733
+      "recente": 0.723
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.899
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.219
+      "recente": 0.216
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.814
+      "recente": 0.803
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.745
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos."
   ],
   "proximo_tema": "Blindagem",
-  "ultima_execucao": "2026-11-30T12:45+00:00",
+  "ultima_execucao": "2026-11-30T13:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 32,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -257,12 +257,15 @@
   },
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-11-29T04:36:53+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
+        "id": 136,
+        "tipo": "esquilo",
+        "desde": "2026-11-30T14:56:04+00:00",
+        "ate": "2026-11-30T16:03:22+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-11-29T04:46:08+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -418,9 +421,13 @@
       {
         "quando": "2026-11-30T06:54:43+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-30T14:56:04+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 135,
-    "agenda_ate": "2026-11-30T14:15:04+00:00"
+    "seq": 136,
+    "agenda_ate": "2026-11-30T15:12:21+00:00"
   }
 }

@@ -2042,5 +2042,20 @@
     "via": "Fuzil",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 142,
+    "quando": "2026-11-30T22:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bomba",
+    "fonte": "https://pt.wikipedia.org/wiki/Bomba",
+    "texto": "Fiquei um pouco quietinho no meu canto mexendo no computador. Li sobre uma coisa chamada bomba, que parece ser um invólucro com material explosivo dentro para causar destruição. O texto diz que a palavra vem de um som parecido com bum. Fiquei meio assustado com essas ideias de guerra e fui deitar na minha caminha, deixando meu limo bem quietinho.",
+    "aprendeu": "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0142.svg",
+    "titulo_desenho": "Caixa com barulho de bum",
+    "via": "Engenharia militar",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

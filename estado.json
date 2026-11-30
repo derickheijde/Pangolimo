@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 77,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.879
+      "recente": 0.87
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.982
+      "recente": 1.962
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.54
-    },
-    {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 1.948
+      "recente": 0.534
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.349
+      "recente": 1.335
+    },
+    {
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 1.928
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.194
+      "recente": 1.182
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.444
+      "recente": 1.429
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.672
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.642
-    },
-    {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 1.306
+      "recente": 1.625
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.426
+      "recente": 0.422
+    },
+    {
+      "tema": "filo",
+      "peso": 3,
+      "recente": 1.293
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.499
+      "recente": 1.484
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.42
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.814
+      "recente": 0.806
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.106
+      "recente": 1.095
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.39
+      "recente": 1.376
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.78
+      "recente": 0.772
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.346
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.28
+      "recente": 1.267
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.171
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.115
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.077
+      "recente": 1.066
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.062
+      "recente": 1.051
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.991
+      "recente": 0.981
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.986
+      "recente": 0.976
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.644
+      "recente": 0.637
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.908
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.792
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.192
+      "recente": 0.19
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.714
+      "recente": 0.707
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Petaurillus hosei é uma espécie de roedor da família dos esquilos que vive lá na Malásia.",
     "Aprendi que a ave bocarra-de-hose tem esse nome em homenagem ao zoólogo Charles Hose e vive na Indonésia e Malásia.",
     "Aprendi que Richard Bowdler Sharpe foi um zoólogo inglês que cuidou da coleção de pássaros do Museu Britânico e fundou um clube de ornitólogos.",
     "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
@@ -203,17 +202,18 @@
     "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
     "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
     "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
-    "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas."
+    "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
+    "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição."
   ],
-  "proximo_tema": "Bomba",
-  "ultima_execucao": "2026-11-30T21:39+00:00",
+  "proximo_tema": "Onomatopeia",
+  "ultima_execucao": "2026-11-30T22:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 36,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Engenharia militar",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Bomba",
   "via_do_proximo": {
-    "de": "Engenharia militar",
+    "de": "Bomba",
     "sorteado": false,
     "lang": "pt"
   },
@@ -243,18 +243,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 140,
-        "tipo": "borboleta",
-        "desde": "2026-11-30T18:32:04+00:00",
-        "ate": "2026-11-30T20:03:28+00:00"
-      },
-      {
-        "id": 141,
-        "tipo": "esquilo",
-        "desde": "2026-11-30T18:47:55+00:00",
-        "ate": "2026-11-30T19:54:39+00:00"
-      },
-      {
         "id": 142,
         "tipo": "esquilo",
         "desde": "2026-11-30T21:26:21+00:00",
@@ -271,13 +259,15 @@
         "tipo": "cobra",
         "desde": "2026-11-30T23:08:28+00:00",
         "ate": "2026-11-30T23:54:40+00:00"
+      },
+      {
+        "id": 145,
+        "tipo": "coruja",
+        "desde": "2026-11-30T23:23:27+00:00",
+        "ate": "2026-12-01T02:11:12+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T09:03:56+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-11-29T09:31:51+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -433,9 +423,13 @@
       {
         "quando": "2026-11-30T23:08:28+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-11-30T23:23:27+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 144,
-    "agenda_ate": "2026-11-30T23:09:00+00:00"
+    "seq": 145,
+    "agenda_ate": "2026-11-30T23:51:54+00:00"
   }
 }

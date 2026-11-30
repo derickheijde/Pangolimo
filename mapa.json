@@ -1264,5 +1264,23 @@
     "origem": "Fuzil",
     "vezes": 0,
     "desde": "2026-11-30T19:25+00:00"
+  },
+  {
+    "tema": "Bomba",
+    "origem": "Engenharia militar",
+    "vezes": 1,
+    "desde": "2026-11-30T22:21+00:00"
+  },
+  {
+    "tema": "Onomatopeia",
+    "origem": "Bomba",
+    "vezes": 0,
+    "desde": "2026-11-30T22:21+00:00"
+  },
+  {
+    "tema": "Guerra",
+    "origem": "Bomba",
+    "vezes": 0,
+    "desde": "2026-11-30T22:21+00:00"
   }
 ]

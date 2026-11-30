@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 70,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.87
+      "recente": 0.864
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.962
+      "recente": 1.948
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.534
+      "recente": 0.53
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.335
+      "recente": 1.325
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.928
+      "recente": 1.914
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.182
+      "recente": 1.173
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.429
+      "recente": 1.418
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.672
+      "recente": 1.66
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.625
+      "recente": 1.613
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.422
+      "recente": 0.419
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.293
+      "recente": 1.283
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.484
+      "recente": 1.473
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.41
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.806
+      "recente": 0.8
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.095
+      "recente": 1.087
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.376
+      "recente": 1.366
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.772
+      "recente": 0.766
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.346
+      "recente": 1.336
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.258
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.162
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.115
+      "recente": 1.107
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.066
+      "recente": 1.058
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.051
+      "recente": 1.043
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.976
+      "recente": 0.969
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.637
+      "recente": 0.632
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.901
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.786
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.19
+      "recente": 0.189
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.702
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição."
   ],
   "proximo_tema": "Onomatopeia",
-  "ultima_execucao": "2026-11-30T22:21+00:00",
+  "ultima_execucao": "2026-11-30T22:51+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 41,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Bomba",
   "via_do_proximo": {
     "de": "Bomba",
@@ -223,22 +223,8 @@
     "tema": "Fuzil antitanque",
     "desde": "2026-11-30T17:21+00:00"
   },
-  "tedio": 100,
-  "cena": {
-    "id": 138,
-    "quando": "2026-11-30T15:45:46+00:00",
-    "tipo": "observa",
-    "visitante": "esquilo",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "👀"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 60,
+  "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
@@ -427,9 +413,13 @@
       {
         "quando": "2026-11-30T23:23:27+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-11-30T22:51:43+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 145,
-    "agenda_ate": "2026-11-30T23:51:54+00:00"
+    "agenda_ate": "2026-12-01T00:21:43+00:00"
   }
 }

@@ -866,5 +866,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T11:44+00:00"
+  },
+  {
+    "id": 63,
+    "pergunta": "Será que o peso desses navios gigantes de ferro não faz a água do mar afundar mais rápido do que a terra firme?",
+    "termo": "Blindagem",
+    "origem": "lendo sobre Fragata",
+    "entrada": 136,
+    "criada": "2026-11-30T12:45+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T12:45+00:00"
   }
 ]

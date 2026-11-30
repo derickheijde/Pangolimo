@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 28,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 14,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.29
+      "recente": 2.257
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.017
+      "recente": 1.002
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.558
+      "recente": 1.535
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.623
+      "recente": 0.614
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.379
+      "recente": 1.359
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.669
+      "recente": 1.645
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.95
+      "recente": 1.922
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.899
+      "recente": 1.871
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.509
+      "recente": 1.487
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.733
+      "recente": 1.708
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.494
+      "recente": 0.487
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.632
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.607
+      "recente": 1.584
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.278
+      "recente": 1.259
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.572
+      "recente": 1.549
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.942
+      "recente": 0.928
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.902
+      "recente": 0.889
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.481
+      "recente": 1.459
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.345
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.305
+      "recente": 1.286
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.246
+      "recente": 1.228
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.23
+      "recente": 1.212
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.127
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.139
+      "recente": 1.122
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.06
+      "recente": 1.045
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.744
+      "recente": 0.733
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.925
-    },
-    {
-      "tema": "Petaurillus hosei",
-      "peso": 2,
-      "recente": 0.826
+      "recente": 0.912
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.222
+      "recente": 0.219
+    },
+    {
+      "tema": "Petaurillus hosei",
+      "peso": 2,
+      "recente": 0.814
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.766
+      "recente": 0.755
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os esquilos enterram sementes que acabam germinando e virando árvores.",
     "Aprendi que os mamíferos são animais vertebrados que têm pelos, três ossículos no ouvido e produzem leite para os filhotes.",
     "Aprendi que os esquilos também são conhecidos como caxinguelê e ajudam a plantar novas árvores ao enterrar sementes.",
     "Aprendi que o gênero Petaurista agrupa várias espécies de roedores da mesma família dos esquilos.",
@@ -203,17 +202,22 @@
     "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
     "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
     "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
-    "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana."
+    "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
+    "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos."
   ],
-  "proximo_tema": "Fragata",
-  "ultima_execucao": "2026-11-30T11:44+00:00",
+  "proximo_tema": "Blindagem",
+  "ultima_execucao": "2026-11-30T12:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Batalha de Sinop",
+  "fome": 28,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-11-30T16:19+00:00"
+  },
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Fragata",
   "via_do_proximo": {
-    "de": "Batalha de Sinop",
+    "de": "Fragata",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +227,7 @@
     "tema": "Guerra da Crimeia",
     "desde": "2026-11-30T09:59+00:00"
   },
-  "tedio": 94,
+  "tedio": 100,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -417,6 +421,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T13:14:12+00:00"
+    "agenda_ate": "2026-11-30T14:15:04+00:00"
   }
 }

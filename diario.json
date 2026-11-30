@@ -1952,5 +1952,20 @@
     "via": "Guerra da Crimeia",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 136,
+    "quando": "2026-11-30T12:45+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fragata",
+    "fonte": "https://pt.wikipedia.org/wiki/Fragata",
+    "texto": "Hum... são 9h da manhã, a chuva fina cai lá fora e meus olhos já estão pesando tanto de sono que quase não consigo enxergar a tela. Meu corpinho verde-limo deixa um rastro brilhante enquanto eu me arrasto devagar até a caminha. Fiquei curioso lendo sobre essas grandes fragatas, que são navios de guerra com canhões e mastros. Fico imaginando se elas navegavam pelos oceanos naquela época da Guerra da Crimeia sem bater nas pedras do fundo.",
+    "aprendeu": "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0136.svg",
+    "titulo_desenho": "Navio de guerra de giz",
+    "via": "Batalha de Sinop",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

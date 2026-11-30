@@ -740,5 +740,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-29T21:05+00:00"
+  },
+  {
+    "id": 54,
+    "pergunta": "Será que dentro daquele casulo escuro a lagarta consegue sonhar com as folhas verdinhas que ela comeu?",
+    "termo": "sonhos de lagarta",
+    "origem": "conversando com uma lagarta",
+    "entrada": 126,
+    "criada": "2026-11-30T00:01+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T00:01+00:00"
   }
 ]

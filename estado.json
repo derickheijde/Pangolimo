@@ -1,158 +1,158 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 40,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.741
+      "recente": 2.719
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.219
+      "recente": 1.209
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.864
+      "recente": 1.849
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.995
-    },
-    {
-      "tema": "Molusco",
-      "peso": 4,
-      "recente": 1.649
+      "recente": 1.979
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.747
+      "recente": 0.741
+    },
+    {
+      "tema": "Molusco",
+      "peso": 4,
+      "recente": 1.636
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.808
+      "recente": 1.793
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.923
+      "recente": 1.907
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.879
+      "recente": 1.864
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.527
-    },
-    {
-      "tema": "Tchernoviaceae",
-      "peso": 2,
-      "recente": 1.771
+      "recente": 1.515
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.591
+      "recente": 0.586
+    },
+    {
+      "tema": "Tchernoviaceae",
+      "peso": 2,
+      "recente": 1.757
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.127
+      "recente": 1.118
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.079
+      "recente": 1.07
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.634
+      "recente": 1.621
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.561
+      "recente": 1.548
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.478
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.46
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.354
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.349
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.269
+      "recente": 1.259
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.889
+      "recente": 0.882
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.107
+      "recente": 1.098
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.981
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.911
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.267
-    },
-    {
-      "tema": "Savana",
-      "peso": 2,
-      "recente": 0.727
+      "recente": 0.265
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.425
+      "recente": 0.422
+    },
+    {
+      "tema": "Savana",
+      "peso": 2,
+      "recente": 0.721
+    },
+    {
+      "tema": "casulo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Digital object identifier",
-      "peso": 1,
-      "recente": 0.966
-    },
-    {
-      "tema": "Evidências da evolução",
       "peso": 1,
       "recente": 0.958
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a fronteira entre Brasil e Guiana passa por montes altos chamados tepuis e termina no monte Roraima.",
     "Aprendi que o rio Rupunúni fica no sul da Guiana, nasce nos montes Canucu e deságua no rio Essequibo.",
     "Aprendi que a savana é um bioma plano com grama e árvores espalhadas que cobre milhões de quilômetros quadrados pelo mundo.",
     "Aprendi que o guepardo é um felino que vive na savana e consegue correr a cento e quinze quilômetros por hora para caçar suas presas.",
@@ -203,12 +202,13 @@
     "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
     "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
-    "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos."
+    "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
+    "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos."
   ],
   "proximo_tema": "Digital object identifier",
-  "ultima_execucao": "2026-11-29T23:28+00:00",
+  "ultima_execucao": "2026-11-30T00:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
+  "fome": 16,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Cladograma",
@@ -223,8 +223,34 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 39,
-  "cena": null,
+  "tedio": 22,
+  "cena": {
+    "id": 130,
+    "quando": "2026-11-30T00:01:57+00:00",
+    "tipo": "conversa",
+    "visitante": "lagarta",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🐛"
+      },
+      {
+        "q": "p",
+        "e": "🤔"
+      },
+      {
+        "q": "v",
+        "e": "💤"
+      },
+      {
+        "q": "p",
+        "e": "😮"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a lagarta falou do casulo",
+    "iniciou": "pangolimo"
+  },
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
@@ -249,17 +275,15 @@
         "tipo": "coruja",
         "desde": "2026-11-29T23:04:48+00:00",
         "ate": "2026-11-30T00:16:17+00:00"
+      },
+      {
+        "id": 129,
+        "tipo": "coruja",
+        "desde": "2026-11-30T01:10:22+00:00",
+        "ate": "2026-11-30T02:53:13+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T07:25:09+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-11-28T07:29:34+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-11-28T07:38:46+00:00",
         "texto": "Pangolimo brigou com uma coruja e ganhou: o visitante foi embora"
@@ -415,9 +439,17 @@
       {
         "quando": "2026-11-29T23:28:28+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-11-30T01:10:22+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-11-30T00:01:57+00:00",
+        "texto": "Pangolimo conversou com uma lagarta"
       }
     ],
-    "seq": 128,
-    "agenda_ate": "2026-11-30T00:58:28+00:00"
+    "seq": 130,
+    "agenda_ate": "2026-11-30T01:31:57+00:00"
   }
 }

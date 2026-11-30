@@ -1967,5 +1967,20 @@
     "via": "Batalha de Sinop",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 137,
+    "quando": "2026-11-30T15:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Blindagem",
+    "fonte": "https://pt.wikipedia.org/wiki/Blindagem",
+    "texto": "Hum... hoje olhei umas coisas sobre blindagem, que é um jeito de proteger com capas duras, tipo as couraças que a gente usa no corpo ou que colocavam nos navios de antigamente. Fiquei pensando se a minha carapaça conta como uma blindagem natural, porque ela é bem durinha e me deixa enrolar direitinho quando me assusto com um barulho. Fiquei meio sonolento enquanto lia, bocejando ali na frente da tela enquanto a chuva batia lá fora. De repente, sem querer, cliquei num link que falava sobre tanque de combate e fui parar lá.",
+    "aprendeu": "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0137.svg",
+    "titulo_desenho": "Carapaça dura",
+    "via": "Fragata",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 75,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.211
+      "recente": 2.171
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.981
-    },
-    {
-      "tema": "Esquilo",
-      "peso": 4,
-      "recente": 1.504
+      "recente": 0.963
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.602
+      "recente": 0.591
+    },
+    {
+      "tema": "Esquilo",
+      "peso": 4,
+      "recente": 1.477
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.331
+      "recente": 1.307
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.611
+      "recente": 1.582
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.883
+      "recente": 1.849
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.832
+      "recente": 1.799
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.457
-    },
-    {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 1.673
+      "recente": 1.43
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.477
+      "recente": 0.468
+    },
+    {
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 1.643
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.599
+      "recente": 1.57
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.551
+      "recente": 1.523
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.233
-    },
-    {
-      "tema": "Filogenia",
-      "peso": 2,
-      "recente": 1.517
+      "recente": 1.211
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.909
+      "recente": 0.892
+    },
+    {
+      "tema": "Filogenia",
+      "peso": 2,
+      "recente": 1.489
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.871
+      "recente": 0.855
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.429
+      "recente": 1.403
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.294
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.236
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.181
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.165
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.104
+      "recente": 1.084
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.079
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.024
+      "recente": 1.005
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.718
+      "recente": 0.705
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.877
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.215
+      "recente": 0.211
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.782
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.727
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os mamíferos são animais vertebrados que têm pelos, três ossículos no ouvido e produzem leite para os filhotes.",
     "Aprendi que os esquilos também são conhecidos como caxinguelê e ajudam a plantar novas árvores ao enterrar sementes.",
     "Aprendi que o gênero Petaurista agrupa várias espécies de roedores da mesma família dos esquilos.",
     "Aprendi que os esquilos-voadores têm uma membrana de pele que os ajuda a planar de uma árvore para outra e evitam descer ao solo.",
@@ -203,22 +202,23 @@
     "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
     "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
     "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
-    "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos."
+    "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
+    "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos."
   ],
-  "proximo_tema": "Blindagem",
-  "ultima_execucao": "2026-11-30T14:10+00:00",
+  "proximo_tema": "Tanque de combate",
+  "ultima_execucao": "2026-11-30T15:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 39,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-11-30T16:19+00:00"
   },
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Fragata",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Blindagem",
   "via_do_proximo": {
-    "de": "Fragata",
-    "sorteado": false,
+    "de": "Blindagem",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -263,13 +263,15 @@
         "tipo": "esquilo",
         "desde": "2026-11-30T14:56:04+00:00",
         "ate": "2026-11-30T16:03:22+00:00"
+      },
+      {
+        "id": 137,
+        "tipo": "esquilo",
+        "desde": "2026-11-30T16:47:35+00:00",
+        "ate": "2026-11-30T17:46:03+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T04:46:08+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-11-29T05:28:05+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -425,9 +427,13 @@
       {
         "quando": "2026-11-30T14:56:04+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-30T16:47:35+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 136,
-    "agenda_ate": "2026-11-30T15:40:43+00:00"
+    "seq": 137,
+    "agenda_ate": "2026-11-30T16:56:24+00:00"
   }
 }

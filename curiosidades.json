@@ -880,5 +880,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T12:45+00:00"
+  },
+  {
+    "id": 64,
+    "pergunta": "Será que essa blindagem dura de metal é pesada demais para os bichinhos conseguirem andar direitinho na terra?",
+    "termo": "Blindagem",
+    "origem": "lendo sobre Blindagem",
+    "entrada": 137,
+    "criada": "2026-11-30T15:26+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T15:26+00:00"
   }
 ]

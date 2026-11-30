@@ -1250,7 +1250,19 @@
   {
     "tema": "Fuzil",
     "origem": "Fuzil antitanque",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-30T17:21+00:00"
+  },
+  {
+    "tema": "Engenharia militar",
+    "origem": "Fuzil",
+    "vezes": 0,
+    "desde": "2026-11-30T19:25+00:00"
+  },
+  {
+    "tema": "Ação (arma de fogo)",
+    "origem": "Fuzil",
+    "vezes": 0,
+    "desde": "2026-11-30T19:25+00:00"
   }
 ]

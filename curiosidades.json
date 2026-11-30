@@ -922,5 +922,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T17:21+00:00"
+  },
+  {
+    "id": 67,
+    "pergunta": "Será que essas armas compridas pesam mais do que a minha pilha de pedrinhas brilhantes no canto da toca?",
+    "termo": "Engenharia militar",
+    "origem": "lendo sobre Fuzil",
+    "entrada": 140,
+    "criada": "2026-11-30T19:25+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T19:25+00:00"
   }
 ]

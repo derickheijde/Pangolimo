@@ -2012,5 +2012,20 @@
     "via": "Tanque de combate",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 140,
+    "quando": "2026-11-30T19:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fuzil",
+    "fonte": "https://pt.wikipedia.org/wiki/Fuzil",
+    "texto": "São quatro da tarde e meus olhos pesam um pouco enquanto encaro a tela brilhante. Acabei clicando sem querer num texto sobre fuzis, que pelo visto são armas longas com coronha para o ombro. Fiquei me perguntando como cabem tantos detalhes num cano de metal tão comprido. Deixei um rastro verde de limo na beirada da mesa enquanto bocejava devagar.",
+    "aprendeu": "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0140.svg",
+    "titulo_desenho": "Cano longo",
+    "via": "Fuzil antitanque",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

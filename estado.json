@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 55,
+  "energia": 39,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.929
+      "recente": 0.907
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.097
+      "recente": 2.048
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.571
+      "recente": 0.558
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.426
+      "recente": 1.393
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.262
+      "recente": 1.233
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.528
+      "recente": 1.492
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.786
+      "recente": 1.744
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.736
+      "recente": 1.696
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.381
+      "recente": 1.349
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.452
+      "recente": 0.441
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.586
+      "recente": 1.549
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.517
-    },
-    {
-      "tema": "Cladograma",
-      "peso": 2,
-      "recente": 1.471
+      "recente": 1.482
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.169
+      "recente": 1.142
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.861
+      "recente": 0.841
     },
     {
-      "tema": "Filogenia",
+      "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.438
+      "recente": 1.437
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.825
+      "recente": 0.806
+    },
+    {
+      "tema": "Filogenia",
+      "peso": 2,
+      "recente": 1.405
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.355
+      "recente": 1.323
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.251
+      "recente": 1.222
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.165
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.14
+      "recente": 1.113
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.124
+      "recente": 1.098
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.047
+      "recente": 1.023
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.042
+      "recente": 1.018
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.681
+      "recente": 0.665
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.948
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.827
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.204
+      "recente": 0.199
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.737
     },
     {
-      "tema": "Mamífero",
-      "peso": 2,
-      "recente": 0.703
+      "tema": "Fuzil",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os esquilos-voadores têm uma membrana de pele que os ajuda a planar de uma árvore para outra e evitam descer ao solo.",
     "Aprendi que o Petaurillus é um gênero de esquilos-voadores bem pequenos.",
     "Aprendi que o Petaurillus hosei é uma espécie de roedor da família dos esquilos que vive lá na Malásia.",
     "Aprendi que a ave bocarra-de-hose tem esse nome em homenagem ao zoólogo Charles Hose e vive na Indonésia e Malásia.",
@@ -203,18 +202,19 @@
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
     "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
     "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
-    "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial."
+    "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
+    "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro."
   ],
-  "proximo_tema": "Fuzil",
-  "ultima_execucao": "2026-11-30T17:48+00:00",
+  "proximo_tema": "Engenharia militar",
+  "ultima_execucao": "2026-11-30T19:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 22,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Fuzil antitanque",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Fuzil",
   "via_do_proximo": {
-    "de": "Fuzil antitanque",
-    "sorteado": true,
+    "de": "Fuzil",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -242,12 +242,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 136,
-        "tipo": "esquilo",
-        "desde": "2026-11-30T14:56:04+00:00",
-        "ate": "2026-11-30T16:03:22+00:00"
-      },
       {
         "id": 137,
         "tipo": "esquilo",
@@ -436,6 +430,6 @@
       }
     ],
     "seq": 141,
-    "agenda_ate": "2026-11-30T19:18:44+00:00"
+    "agenda_ate": "2026-11-30T20:55:56+00:00"
   }
 }

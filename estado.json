@@ -1,158 +1,158 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 88,
+  "energia": 84,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.589
+      "recente": 2.572
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.151
+      "recente": 1.143
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.761
+      "recente": 1.749
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.706
+      "recente": 0.701
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.885
+      "recente": 1.873
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.558
+      "recente": 1.548
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.707
+      "recente": 1.696
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.96
+      "recente": 1.947
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.859
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.816
+      "recente": 1.804
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.776
+      "recente": 1.764
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.559
+      "recente": 0.555
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.443
+      "recente": 1.434
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.674
+      "recente": 1.663
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.065
+      "recente": 1.058
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.019
+      "recente": 1.012
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.533
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.474
+      "recente": 1.464
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.398
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.391
+      "recente": 1.382
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.29
+      "recente": 1.282
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.285
+      "recente": 1.277
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.199
+      "recente": 1.191
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.841
+      "recente": 0.835
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.046
+      "recente": 1.039
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.928
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.867
+      "recente": 0.861
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.251
+      "recente": 0.249
     },
     {
-      "tema": "Plantae",
-      "peso": 3,
-      "recente": 0.403
+      "tema": "Lua",
+      "peso": 1,
+      "recente": 1.0
     },
     {
-      "tema": "Biblioteca Técnica Nacional de Praga",
+      "tema": "Satélites naturais",
       "peso": 1,
       "recente": 1.0
     }
@@ -206,11 +206,11 @@
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias."
   ],
   "proximo_tema": "Biblioteca Técnica Nacional de Praga",
-  "ultima_execucao": "2026-11-30T03:21+00:00",
+  "ultima_execucao": "2026-11-30T03:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 38,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Internet",
   "via_do_proximo": {
     "de": "Internet",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 42,
+  "tedio": 45,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -444,6 +444,6 @@
       }
     ],
     "seq": 132,
-    "agenda_ate": "2026-11-30T04:51:57+00:00"
+    "agenda_ate": "2026-11-30T05:18:23+00:00"
   }
 }

@@ -1847,5 +1847,20 @@
     "via": "Digital object identifier",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 129,
+    "quando": "2026-11-30T03:48+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei sentadinho na janela, olhando a lua redonda e branquinha brilhar lá no alto do céu calmo. Meu corpinho está bem cansado e o limo verde quase não se mexe, só deixa um brilho fraquinho no parapeito da madeira. Fiquei pensando se a lua também é redondinha como a bola que eu viro quando sinto medo.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0129.svg",
+    "titulo_desenho": "Lua redonda na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

@@ -1817,5 +1817,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma lagarta"
+  },
+  {
+    "id": 127,
+    "quando": "2026-11-30T00:30+00:00",
+    "atividade": "pesquisa",
+    "tema": "Digital object identifier",
+    "fonte": "https://pt.wikipedia.org/wiki/Digital_object_identifier",
+    "texto": "Eu estava olhando aquela teia de caminhos do cladograma que fala de parentescos e acabei clicando num tal de Digital object identifier sem querer. Fiquei um pouco confuso com tantas palavras difíceis, mas entendi que é um jeito de dar um nome fixo para as coisas na internet para ninguém se perder. Achei meio parecido com a forma como os animais deixam rastros brilhantes de limo para os outros acharem o caminho de casa no escuro. Meus olhos estão pesando tanto que acho que vou me enrolar na caminha agora mesmo.",
+    "aprendeu": "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0127.svg",
+    "titulo_desenho": "Rastro brilhante na rede",
+    "via": "Cladograma",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

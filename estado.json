@@ -1,158 +1,158 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 47,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.405
+      "recente": 2.359
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.069
+      "recente": 1.048
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.636
+      "recente": 1.604
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.654
-    },
-    {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 1.752
+      "recente": 0.641
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.447
+      "recente": 1.419
+    },
+    {
+      "tema": "Eoceno",
+      "peso": 3,
+      "recente": 1.718
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.993
+      "recente": 1.955
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.585
+      "recente": 1.554
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.82
-    },
-    {
-      "tema": "Digital object identifier",
-      "peso": 2,
-      "recente": 1.739
+      "recente": 1.785
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.518
+      "recente": 0.508
+    },
+    {
+      "tema": "Digital object identifier",
+      "peso": 2,
+      "recente": 1.705
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.687
+      "recente": 1.654
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.618
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.342
+      "recente": 1.316
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.989
-    },
-    {
-      "tema": "Tchernoviaceae",
-      "peso": 2,
-      "recente": 1.555
+      "recente": 0.97
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.946
+      "recente": 0.928
+    },
+    {
+      "tema": "Tchernoviaceae",
+      "peso": 2,
+      "recente": 1.525
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.433
+      "recente": 1.405
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.37
+      "recente": 1.344
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.283
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.292
+      "recente": 1.267
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.2
+      "recente": 1.177
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.195
+      "recente": 1.172
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.113
+      "recente": 1.092
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.781
+      "recente": 0.766
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.972
+      "recente": 0.953
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.868
+      "recente": 0.851
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.233
+      "recente": 0.229
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.789
     },
     {
-      "tema": "Geografia",
+      "tema": "Mapa meteorológico",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que existem milhões de espécies de animais diferentes na Terra, e a maioria delas são insetos.",
     "Aprendi que aranha da parede pode ser uma visita bem mansa quando a gente não se assusta.",
     "Aprendi que alguns esquilos escondem nozes em buracos na árvore para guardar.",
     "Aprendi que os esquilos enterram sementes que acabam germinando e virando árvores.",
@@ -203,22 +202,19 @@
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
     "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
-    "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas."
+    "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
+    "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares."
   ],
-  "proximo_tema": "Mapa meteorológico",
-  "ultima_execucao": "2026-11-30T08:24+00:00",
+  "proximo_tema": "Guerra da Crimeia",
+  "ultima_execucao": "2026-11-30T09:44+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-11-30T08:29+00:00"
-  },
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Superfície terrestre",
+  "fome": 52,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Mapa meteorológico",
   "via_do_proximo": {
-    "de": "Superfície terrestre",
-    "sorteado": true,
+    "de": "Mapa meteorológico",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +223,7 @@
     "tema": "Superfície terrestre",
     "desde": "2026-11-30T08:24+00:00"
   },
-  "tedio": 73,
+  "tedio": 81,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -257,34 +253,7 @@
   },
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 133,
-        "tipo": "coruja",
-        "desde": "2026-11-30T05:53:57+00:00",
-        "ate": "2026-11-30T07:00:03+00:00"
-      },
-      {
-        "id": 134,
-        "tipo": "ratinho",
-        "desde": "2026-11-30T06:35:25+00:00",
-        "ate": "2026-11-30T06:42:57+00:00",
-        "fim": {
-          "quando": "2026-11-30T06:42:51+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
-        "id": 135,
-        "tipo": "ratinho",
-        "desde": "2026-11-30T06:45:25+00:00",
-        "ate": "2026-11-30T06:54:49+00:00",
-        "fim": {
-          "quando": "2026-11-30T06:54:43+00:00",
-          "resultado": "fugiu"
-        }
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-11-29T04:36:53+00:00",
@@ -448,6 +417,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T09:54:29+00:00"
+    "agenda_ate": "2026-11-30T11:14:56+00:00"
   }
 }

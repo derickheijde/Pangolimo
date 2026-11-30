@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 72,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "observando_visita",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.171
+      "recente": 2.161
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.963
+      "recente": 0.958
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.591
+      "recente": 0.588
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.477
+      "recente": 1.47
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.307
+      "recente": 1.301
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.582
+      "recente": 1.574
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.849
+      "recente": 1.84
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.799
+      "recente": 1.79
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.43
+      "recente": 1.423
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.468
+      "recente": 0.466
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.643
+      "recente": 1.635
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.563
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.523
+      "recente": 1.516
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.211
+      "recente": 1.205
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.892
+      "recente": 0.888
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.489
+      "recente": 1.482
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.855
+      "recente": 0.851
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.396
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.288
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.236
+      "recente": 1.23
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.175
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.165
+      "recente": 1.159
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.079
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.074
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.005
+      "recente": 1.0
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.705
+      "recente": 0.702
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.873
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.211
+      "recente": 0.21
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.778
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.724
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos."
   ],
   "proximo_tema": "Tanque de combate",
-  "ultima_execucao": "2026-11-30T15:26+00:00",
+  "ultima_execucao": "2026-11-30T15:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
+  "fome": 42,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-11-30T16:19+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Blindagem",
   "via_do_proximo": {
     "de": "Blindagem",
@@ -227,33 +227,21 @@
     "tema": "Guerra da Crimeia",
     "desde": "2026-11-30T09:59+00:00"
   },
-  "tedio": 100,
+  "tedio": 90,
   "cena": {
-    "id": 130,
-    "quando": "2026-11-30T00:01:57+00:00",
-    "tipo": "conversa",
-    "visitante": "lagarta",
+    "id": 138,
+    "quando": "2026-11-30T15:45:46+00:00",
+    "tipo": "observa",
+    "visitante": "esquilo",
     "conversa": [
       {
-        "q": "v",
-        "e": "🐛"
-      },
-      {
         "q": "p",
-        "e": "🤔"
-      },
-      {
-        "q": "v",
-        "e": "💤"
-      },
-      {
-        "q": "p",
-        "e": "😮"
+        "e": "👀"
       }
     ],
-    "resultado": "amizade",
-    "assunto": "a lagarta falou do casulo",
-    "iniciou": "pangolimo"
+    "resultado": "observou",
+    "assunto": null,
+    "iniciou": null
   },
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -431,9 +419,13 @@
       {
         "quando": "2026-11-30T16:47:35+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-11-30T15:45:46+00:00",
+        "texto": "Pangolimo ficou observando um esquilo"
       }
     ],
-    "seq": 137,
-    "agenda_ate": "2026-11-30T16:56:24+00:00"
+    "seq": 138,
+    "agenda_ate": "2026-11-30T17:15:46+00:00"
   }
 }

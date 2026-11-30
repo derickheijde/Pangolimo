@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 74,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.652
+      "recente": 2.636
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.179
+      "recente": 1.172
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.804
+      "recente": 1.793
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.931
+      "recente": 1.919
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.723
+      "recente": 0.719
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.596
+      "recente": 1.586
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.749
+      "recente": 1.738
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.917
+      "recente": 1.905
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.849
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.808
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.478
+      "recente": 1.469
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.572
+      "recente": 0.569
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.714
+      "recente": 1.704
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.091
+      "recente": 1.084
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.044
+      "recente": 1.038
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.581
+      "recente": 1.571
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.51
+      "recente": 1.501
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.442
+      "recente": 1.433
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.416
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.313
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.316
+      "recente": 1.308
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.221
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.861
+      "recente": 0.856
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.065
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.957
+      "recente": 0.951
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.883
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.258
+      "recente": 0.256
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.412
+      "recente": 0.41
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.7
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.977
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet."
   ],
   "proximo_tema": "Internet",
-  "ultima_execucao": "2026-11-30T01:42+00:00",
+  "ultima_execucao": "2026-11-30T02:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 28,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Digital object identifier",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 32,
+  "tedio": 35,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 124,
-        "tipo": "lagarta",
-        "desde": "2026-11-29T21:50:00+00:00",
-        "ate": "2026-11-30T00:03:56+00:00"
-      },
       {
         "id": 126,
         "tipo": "coruja",
@@ -456,6 +450,6 @@
       }
     ],
     "seq": 132,
-    "agenda_ate": "2026-11-30T03:12:29+00:00"
+    "agenda_ate": "2026-11-30T03:37:15+00:00"
   }
 }

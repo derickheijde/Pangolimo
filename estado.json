@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 61,
   "dormindo": false,
   "acao": "assistindo_programa",
   "humor": "sonolento",
@@ -9,150 +9,150 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.422
+      "recente": 2.405
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.076
+      "recente": 1.069
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.647
+      "recente": 1.636
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.659
+      "recente": 0.654
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.764
+      "recente": 1.752
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.457
+      "recente": 1.447
+    },
+    {
+      "tema": "Superfície terrestre",
+      "peso": 2,
+      "recente": 1.993
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.596
+      "recente": 1.585
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.833
+      "recente": 1.82
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.751
+      "recente": 1.739
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.522
+      "recente": 0.518
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.699
+      "recente": 1.687
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.661
+      "recente": 1.65
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.351
+      "recente": 1.342
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.996
+      "recente": 0.989
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.566
+      "recente": 1.555
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.953
+      "recente": 0.946
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.433
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.37
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.317
+      "recente": 1.308
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.292
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.208
+      "recente": 1.2
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.195
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.121
+      "recente": 1.113
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.979
+      "recente": 0.972
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.868
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.235
+      "recente": 0.233
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.805
     },
     {
-      "tema": "Coordenadas geográficas",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Superfície terrestre",
+      "tema": "Geografia",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o caracal é um género de felinos encontrados na África e na Ásia, e que o gato-dourado-africano faz parte do mesmo grupo.",
     "Aprendi que existem milhões de espécies de animais diferentes na Terra, e a maioria delas são insetos.",
     "Aprendi que aranha da parede pode ser uma visita bem mansa quando a gente não se assusta.",
     "Aprendi que alguns esquilos escondem nozes em buracos na árvore para guardar.",
@@ -203,31 +202,32 @@
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
-    "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra."
+    "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
+    "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas."
   ],
-  "proximo_tema": "Superfície terrestre",
-  "ultima_execucao": "2026-11-30T07:56+00:00",
+  "proximo_tema": "Mapa meteorológico",
+  "ultima_execucao": "2026-11-30T08:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 39,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-11-30T08:29+00:00"
   },
   "ultima_atividade": "programa",
-  "origem_do_proximo": "Coordenadas geográficas",
+  "origem_do_proximo": "Superfície terrestre",
   "via_do_proximo": {
-    "de": "Coordenadas geográficas",
+    "de": "Superfície terrestre",
     "sorteado": true,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Coordenadas geográficas",
-    "tema": "Coordenadas geográficas",
-    "desde": "2026-11-30T07:56+00:00"
+    "descricao": "um programa sobre Superfície terrestre",
+    "tema": "Superfície terrestre",
+    "desde": "2026-11-30T08:24+00:00"
   },
-  "tedio": 70,
+  "tedio": 73,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -448,6 +448,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T09:26:34+00:00"
+    "agenda_ate": "2026-11-30T09:54:29+00:00"
   }
 }

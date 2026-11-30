@@ -810,5 +810,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T07:56+00:00"
+  },
+  {
+    "id": 59,
+    "pergunta": "Será que esses ventos e chuvas que aparecem no mapa meteorológico mudam muito o caminho lá no fundo do meu formigueiro?",
+    "termo": "Mapa meteorológico",
+    "origem": "assistindo a um programa sobre Superfície terrestre",
+    "entrada": 132,
+    "criada": "2026-11-30T08:24+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T08:24+00:00"
   }
 ]

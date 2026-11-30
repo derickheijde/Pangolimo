@@ -1892,5 +1892,20 @@
     "via": "Biblioteca Técnica Nacional de Praga",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 132,
+    "quando": "2026-11-30T08:24+00:00",
+    "atividade": "programa",
+    "tema": "Superfície terrestre",
+    "fonte": "https://pt.wikipedia.org/wiki/Superf%C3%ADcie_terrestre",
+    "texto": "Estava sentadinho aqui no sofá, meio sonolento com a chuva caindo lá fora, olhando a televisão na parte da superfície terrestre. Vi que essa parte de fora da terra muda por causa dos movimentos do planeta e até da lua. Achei curioso pensar que a geografia estuda tudo isso onde a gente anda e cava os túneis. De repente, o controle escorregou na minha pata e mudou de canal sozinho para um tal de mapa meteorológico.",
+    "aprendeu": "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0132.svg",
+    "titulo_desenho": "A Terra e os movimentos",
+    "via": "Coordenadas geográficas",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

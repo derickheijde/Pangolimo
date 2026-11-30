@@ -1,158 +1,158 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
+  "energia": 66,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.572
+      "recente": 2.507
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.143
+      "recente": 1.114
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.749
+      "recente": 1.705
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.701
+      "recente": 0.683
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.873
+      "recente": 1.826
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.548
+      "recente": 1.509
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.696
+      "recente": 1.653
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.947
+      "recente": 1.898
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.812
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.804
-    },
-    {
-      "tema": "Filogenia",
-      "peso": 2,
-      "recente": 1.764
+      "recente": 1.759
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.555
+      "recente": 0.541
+    },
+    {
+      "tema": "Filogenia",
+      "peso": 2,
+      "recente": 1.72
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.434
-    },
-    {
-      "tema": "Tchernoviaceae",
-      "peso": 2,
-      "recente": 1.663
+      "recente": 1.398
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.058
+      "recente": 1.031
+    },
+    {
+      "tema": "Tchernoviaceae",
+      "peso": 2,
+      "recente": 1.621
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.012
+      "recente": 0.987
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.533
+      "recente": 1.494
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.427
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.398
+      "recente": 1.363
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.382
+      "recente": 1.347
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.282
+      "recente": 1.25
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.277
+      "recente": 1.245
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.161
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.835
+      "recente": 0.814
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.039
+      "recente": 1.013
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.928
-    },
-    {
-      "tema": "Mamífero",
-      "peso": 2,
-      "recente": 0.861
+      "recente": 0.905
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.249
+      "recente": 0.243
     },
     {
-      "tema": "Lua",
+      "tema": "Mamífero",
+      "peso": 2,
+      "recente": 0.839
+    },
+    {
+      "tema": "Biblioteca Técnica Nacional de Praga",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Satélites naturais",
+      "tema": "Praga",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o guepardo é um felino que vive na savana e consegue correr a cento e quinze quilômetros por hora para caçar suas presas.",
     "Aprendi que as hienas têm músculos maxilares muito poderosos e vivem nas savanas da África e da Ásia.",
     "Aprendi que o caracal é um género de felinos encontrados na África e na Ásia, e que o gato-dourado-africano faz parte do mesmo grupo.",
     "Aprendi que existem milhões de espécies de animais diferentes na Terra, e a maioria delas são insetos.",
@@ -203,17 +202,22 @@
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
-    "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias."
+    "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
+    "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos."
   ],
-  "proximo_tema": "Biblioteca Técnica Nacional de Praga",
-  "ultima_execucao": "2026-11-30T03:48+00:00",
+  "proximo_tema": "Coordenadas geográficas",
+  "ultima_execucao": "2026-11-30T05:33+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
-  "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Internet",
+  "fome": 56,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-11-30T08:29+00:00"
+  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Biblioteca Técnica Nacional de Praga",
   "via_do_proximo": {
-    "de": "Internet",
+    "de": "Biblioteca Técnica Nacional de Praga",
     "sorteado": true,
     "lang": "pt"
   },
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 45,
+  "tedio": 56,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -255,53 +259,33 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 129,
+        "id": 133,
         "tipo": "coruja",
-        "desde": "2026-11-30T01:10:22+00:00",
-        "ate": "2026-11-30T02:53:13+00:00"
+        "desde": "2026-11-30T05:53:57+00:00",
+        "ate": "2026-11-30T07:00:03+00:00"
       },
       {
-        "id": 131,
+        "id": 134,
         "tipo": "ratinho",
-        "desde": "2026-11-30T02:05:14+00:00",
-        "ate": "2026-11-30T02:13:13+00:00",
+        "desde": "2026-11-30T06:35:25+00:00",
+        "ate": "2026-11-30T06:42:57+00:00",
         "fim": {
-          "quando": "2026-11-30T02:13:07+00:00",
+          "quando": "2026-11-30T06:42:51+00:00",
           "resultado": "fugiu"
         }
       },
       {
-        "id": 132,
+        "id": 135,
         "tipo": "ratinho",
-        "desde": "2026-11-30T02:25:41+00:00",
-        "ate": "2026-11-30T02:32:00+00:00",
+        "desde": "2026-11-30T06:45:25+00:00",
+        "ate": "2026-11-30T06:54:49+00:00",
         "fim": {
-          "quando": "2026-11-30T02:31:54+00:00",
+          "quando": "2026-11-30T06:54:43+00:00",
           "resultado": "fugiu"
         }
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T15:20:41+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-11-28T21:17:04+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-11-28T23:28:01+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-11-29T01:34:23+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-11-29T04:14:16+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-11-29T04:36:53+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -441,9 +425,29 @@
       {
         "quando": "2026-11-30T02:31:54+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-30T05:53:57+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-11-30T06:35:25+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-11-30T06:42:51+00:00",
+        "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-30T06:45:25+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-11-30T06:54:43+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 132,
-    "agenda_ate": "2026-11-30T05:18:23+00:00"
+    "seq": 135,
+    "agenda_ate": "2026-11-30T07:03:45+00:00"
   }
 }

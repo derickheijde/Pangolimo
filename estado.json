@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 43,
+  "energia": 57,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.226
+      "recente": 2.211
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.988
+      "recente": 0.981
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.514
+      "recente": 1.504
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.606
+      "recente": 0.602
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.34
+      "recente": 1.331
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.622
+      "recente": 1.611
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.896
+      "recente": 1.883
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.845
+      "recente": 1.832
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.467
+      "recente": 1.457
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.685
+      "recente": 1.673
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.48
+      "recente": 0.477
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.599
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.562
+      "recente": 1.551
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.242
+      "recente": 1.233
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.528
+      "recente": 1.517
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.915
+      "recente": 0.909
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.877
+      "recente": 0.871
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.439
+      "recente": 1.429
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.327
+      "recente": 1.318
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.268
+      "recente": 1.259
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.203
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.195
+      "recente": 1.187
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.104
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.107
+      "recente": 1.099
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.024
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.723
+      "recente": 0.718
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.893
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.216
+      "recente": 0.215
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.797
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.74
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos."
   ],
   "proximo_tema": "Blindagem",
-  "ultima_execucao": "2026-11-30T13:42+00:00",
+  "ultima_execucao": "2026-11-30T14:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 34,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -428,6 +428,6 @@
       }
     ],
     "seq": 136,
-    "agenda_ate": "2026-11-30T15:12:21+00:00"
+    "agenda_ate": "2026-11-30T15:40:43+00:00"
   }
 }

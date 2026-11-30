@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
+  "energia": 47,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.35
+      "recente": 2.301
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.044
+      "recente": 1.022
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.598
+      "recente": 1.565
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.639
+      "recente": 0.626
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.414
+      "recente": 1.385
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.712
+      "recente": 1.677
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.959
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.948
+      "recente": 1.908
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.548
+      "recente": 1.516
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.778
+      "recente": 1.741
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.506
+      "recente": 0.496
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.699
+      "recente": 1.664
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.614
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.579
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.311
+      "recente": 1.284
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.966
+      "recente": 0.946
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.925
+      "recente": 0.906
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.519
+      "recente": 1.488
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.4
+      "recente": 1.371
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.311
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.278
+      "recente": 1.252
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.262
+      "recente": 1.236
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.149
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.168
+      "recente": 1.144
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.065
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.763
+      "recente": 0.747
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.949
+      "recente": 0.929
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.848
+      "recente": 0.83
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.228
+      "recente": 0.223
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.786
+      "recente": 0.77
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856."
   ],
   "proximo_tema": "Batalha de Sinop",
-  "ultima_execucao": "2026-11-30T09:59+00:00",
+  "ultima_execucao": "2026-11-30T11:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 15,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Guerra da Crimeia",
   "via_do_proximo": {
     "de": "Guerra da Crimeia",
@@ -223,7 +223,7 @@
     "tema": "Guerra da Crimeia",
     "desde": "2026-11-30T09:59+00:00"
   },
-  "tedio": 83,
+  "tedio": 92,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -417,6 +417,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T11:29:30+00:00"
+    "agenda_ate": "2026-11-30T12:55:57+00:00"
   }
 }

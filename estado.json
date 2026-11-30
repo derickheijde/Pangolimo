@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 66,
+  "energia": 71,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.507
+      "recente": 2.494
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.114
+      "recente": 1.108
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.705
+      "recente": 1.696
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.683
+      "recente": 0.679
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.826
+      "recente": 1.817
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.509
+      "recente": 1.501
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.653
+      "recente": 1.644
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.898
+      "recente": 1.888
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.812
+      "recente": 1.803
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.759
+      "recente": 1.75
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.541
+      "recente": 0.538
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.711
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.398
+      "recente": 1.391
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.031
+      "recente": 1.026
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.621
+      "recente": 1.613
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.987
+      "recente": 0.982
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.494
+      "recente": 1.486
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.427
+      "recente": 1.42
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.363
+      "recente": 1.356
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.347
+      "recente": 1.34
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.244
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.245
+      "recente": 1.239
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.161
+      "recente": 1.155
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.814
+      "recente": 0.81
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.013
+      "recente": 1.008
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.905
+      "recente": 0.9
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.243
+      "recente": 0.242
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.839
+      "recente": 0.835
     },
     {
       "tema": "Biblioteca Técnica Nacional de Praga",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Praga",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos."
   ],
   "proximo_tema": "Coordenadas geográficas",
-  "ultima_execucao": "2026-11-30T05:33+00:00",
+  "ultima_execucao": "2026-11-30T05:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 14,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-11-30T08:29+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Biblioteca Técnica Nacional de Praga",
   "via_do_proximo": {
     "de": "Biblioteca Técnica Nacional de Praga",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 56,
+  "tedio": 58,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -448,6 +448,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T07:03:45+00:00"
+    "agenda_ate": "2026-11-30T07:24:38+00:00"
   }
 }

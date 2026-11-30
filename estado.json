@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 88,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.636
+      "recente": 2.589
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.172
+      "recente": 1.151
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.793
-    },
-    {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 1.919
+      "recente": 1.761
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.719
+      "recente": 0.706
+    },
+    {
+      "tema": "Eoceno",
+      "peso": 3,
+      "recente": 1.885
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.586
+      "recente": 1.558
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.738
+      "recente": 1.707
+    },
+    {
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 1.96
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.905
+      "recente": 1.871
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.849
+      "recente": 1.816
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.808
-    },
-    {
-      "tema": "Charles Hose",
-      "peso": 3,
-      "recente": 1.469
+      "recente": 1.776
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.569
+      "recente": 0.559
+    },
+    {
+      "tema": "Charles Hose",
+      "peso": 3,
+      "recente": 1.443
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.704
+      "recente": 1.674
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.084
+      "recente": 1.065
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.038
+      "recente": 1.019
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.571
+      "recente": 1.543
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.501
+      "recente": 1.474
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.433
+      "recente": 1.407
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.391
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.313
+      "recente": 1.29
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.285
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.221
+      "recente": 1.199
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.856
+      "recente": 0.841
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.046
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.934
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.883
+      "recente": 0.867
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.256
+      "recente": 0.251
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.41
+      "recente": 0.403
     },
     {
-      "tema": "Savana",
-      "peso": 2,
-      "recente": 0.7
-    },
-    {
-      "tema": "Internet",
+      "tema": "Biblioteca Técnica Nacional de Praga",
       "peso": 1,
-      "recente": 0.977
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a savana é um bioma plano com grama e árvores espalhadas que cobre milhões de quilômetros quadrados pelo mundo.",
     "Aprendi que o guepardo é um felino que vive na savana e consegue correr a cento e quinze quilômetros por hora para caçar suas presas.",
     "Aprendi que as hienas têm músculos maxilares muito poderosos e vivem nas savanas da África e da Ásia.",
     "Aprendi que o caracal é um género de felinos encontrados na África e na Ásia, e que o gato-dourado-africano faz parte do mesmo grupo.",
@@ -203,18 +202,19 @@
     "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
-    "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet."
+    "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
+    "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias."
   ],
-  "proximo_tema": "Internet",
-  "ultima_execucao": "2026-11-30T02:07+00:00",
+  "proximo_tema": "Biblioteca Técnica Nacional de Praga",
+  "ultima_execucao": "2026-11-30T03:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 33,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Digital object identifier",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Internet",
   "via_do_proximo": {
-    "de": "Digital object identifier",
-    "sorteado": false,
+    "de": "Internet",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 35,
+  "tedio": 42,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 126,
-        "tipo": "coruja",
-        "desde": "2026-11-29T23:04:48+00:00",
-        "ate": "2026-11-30T00:16:17+00:00"
-      },
       {
         "id": 129,
         "tipo": "coruja",
@@ -450,6 +444,6 @@
       }
     ],
     "seq": 132,
-    "agenda_ate": "2026-11-30T03:37:15+00:00"
+    "agenda_ate": "2026-11-30T04:51:57+00:00"
   }
 }

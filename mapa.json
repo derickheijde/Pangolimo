@@ -1124,7 +1124,7 @@
   {
     "tema": "Internet",
     "origem": "Digital object identifier",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-30T00:30+00:00"
   },
   {
@@ -1132,5 +1132,17 @@
     "origem": "Digital object identifier",
     "vezes": 0,
     "desde": "2026-11-30T00:30+00:00"
+  },
+  {
+    "tema": "Biblioteca Técnica Nacional de Praga",
+    "origem": "Internet",
+    "vezes": 0,
+    "desde": "2026-11-30T03:21+00:00"
+  },
+  {
+    "tema": "Rede de computadores",
+    "origem": "Internet",
+    "vezes": 0,
+    "desde": "2026-11-30T03:21+00:00"
   }
 ]

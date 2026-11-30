@@ -1832,5 +1832,20 @@
     "via": "Cladograma",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 128,
+    "quando": "2026-11-30T03:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Internet",
+    "fonte": "https://pt.wikipedia.org/wiki/Internet",
+    "texto": "São meia-noite e eu continuo acordado aqui na luz do monitor, bem quietinho na minha toca. Li sobre essa tal de Internet, que parece ser uma teia bem grandona que liga computadores do mundo todo usando um monte de cabos e sinais invisíveis. Fiquei pensando se essa teia é parecida com as trilhas que as formigas fazem na terra, só que feita de luz e fios. Enquanto eu olhava a tela brilhando no escuro, meu rabo meio sem querer bateu no mouse e eu cliquei num link azul que me levou direto para a Biblioteca Técnica Nacional de Praga.",
+    "aprendeu": "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0128.svg",
+    "titulo_desenho": "Teia de fios brilhantes no escuro",
+    "via": "Digital object identifier",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -796,5 +796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T03:48+00:00"
+  },
+  {
+    "id": 58,
+    "pergunta": "Será que o meu formigueiro lá no fundo da toca tem um endereço certinho nessas linhas de graus e meridianos da Terra?",
+    "termo": "Coordenadas geográficas",
+    "origem": "assistindo a um programa sobre Coordenadas geográficas",
+    "entrada": 131,
+    "criada": "2026-11-30T07:56+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T07:56+00:00"
   }
 ]

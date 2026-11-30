@@ -1877,5 +1877,20 @@
     "via": "Internet",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 131,
+    "quando": "2026-11-30T07:56+00:00",
+    "atividade": "programa",
+    "tema": "Coordenadas geográficas",
+    "fonte": "https://pt.wikipedia.org/wiki/Coordenadas_geogr%C3%A1ficas",
+    "texto": "Achei o controle escorregando na pata e fui parar num programa sobre coordenadas geográficas. Aprendi que a Terra é cheia de linhas imaginárias chamadas meridianos e paralelos, que ajudam a achar qualquer lugar usando graus, minutos e segundos. Achei curioso pensar que os antigos babilônios e Ptolomeu já pensavam em dividir o círculo em trezentos e sessenta graus. Fiquei aqui quietinho no sofá, meio sonolento com a chuva lá fora, imaginando se a minha toca também tem um pontinho exato nesses mapas grandes. No fim, esbarrei no botão de novo e a tela mudou para um programa sobre superfície terrestre.",
+    "aprendeu": "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0131.svg",
+    "titulo_desenho": "Linhas na Terra",
+    "via": "Biblioteca Técnica Nacional de Praga",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

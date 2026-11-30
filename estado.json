@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 65,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.494
+      "recente": 2.422
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.108
+      "recente": 1.076
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.696
+      "recente": 1.647
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.679
+      "recente": 0.659
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.817
+      "recente": 1.764
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.501
+      "recente": 1.457
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.644
+      "recente": 1.596
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.888
+      "recente": 1.833
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.803
-    },
-    {
-      "tema": "Cladograma",
-      "peso": 2,
-      "recente": 1.75
+      "recente": 1.751
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.538
+      "recente": 0.522
+    },
+    {
+      "tema": "Cladograma",
+      "peso": 2,
+      "recente": 1.699
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.711
+      "recente": 1.661
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.391
+      "recente": 1.351
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.026
+      "recente": 0.996
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.613
+      "recente": 1.566
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.982
+      "recente": 0.953
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.486
+      "recente": 1.443
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.379
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.356
+      "recente": 1.317
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.34
+      "recente": 1.301
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.244
+      "recente": 1.208
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.239
+      "recente": 1.203
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.155
+      "recente": 1.121
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.81
+      "recente": 0.786
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.008
+      "recente": 0.979
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.9
+      "recente": 0.874
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.242
+      "recente": 0.235
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.835
+      "recente": 0.811
     },
     {
-      "tema": "Biblioteca Técnica Nacional de Praga",
+      "tema": "Coordenadas geográficas",
       "peso": 1,
-      "recente": 0.995
+      "recente": 1.0
     },
     {
-      "tema": "Praga",
+      "tema": "Superfície terrestre",
       "peso": 1,
-      "recente": 0.995
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as hienas têm músculos maxilares muito poderosos e vivem nas savanas da África e da Ásia.",
     "Aprendi que o caracal é um género de felinos encontrados na África e na Ásia, e que o gato-dourado-africano faz parte do mesmo grupo.",
     "Aprendi que existem milhões de espécies de animais diferentes na Terra, e a maioria delas são insetos.",
     "Aprendi que aranha da parede pode ser uma visita bem mansa quando a gente não se assusta.",
@@ -203,31 +202,32 @@
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
-    "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos."
+    "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
+    "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra."
   ],
-  "proximo_tema": "Coordenadas geográficas",
-  "ultima_execucao": "2026-11-30T05:54+00:00",
+  "proximo_tema": "Superfície terrestre",
+  "ultima_execucao": "2026-11-30T07:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 34,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-11-30T08:29+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Biblioteca Técnica Nacional de Praga",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Coordenadas geográficas",
   "via_do_proximo": {
-    "de": "Biblioteca Técnica Nacional de Praga",
+    "de": "Coordenadas geográficas",
     "sorteado": true,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um documentário de natureza",
-    "tema": null,
-    "desde": "2026-11-29T21:31+00:00"
+    "descricao": "um programa sobre Coordenadas geográficas",
+    "tema": "Coordenadas geográficas",
+    "desde": "2026-11-30T07:56+00:00"
   },
-  "tedio": 58,
+  "tedio": 70,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -448,6 +448,6 @@
       }
     ],
     "seq": 135,
-    "agenda_ate": "2026-11-30T07:24:38+00:00"
+    "agenda_ate": "2026-11-30T09:26:34+00:00"
   }
 }

@@ -1168,5 +1168,17 @@
     "origem": "Biblioteca Técnica Nacional de Praga",
     "vezes": 0,
     "desde": "2026-11-30T05:33+00:00"
+  },
+  {
+    "tema": "Coordenadas geográficas",
+    "origem": "Biblioteca Técnica Nacional de Praga",
+    "vezes": 1,
+    "desde": "2026-11-30T07:56+00:00"
+  },
+  {
+    "tema": "Superfície terrestre",
+    "origem": "Coordenadas geográficas",
+    "vezes": 0,
+    "desde": "2026-11-30T07:56+00:00"
   }
 ]

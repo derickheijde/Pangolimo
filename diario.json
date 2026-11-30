@@ -1982,5 +1982,20 @@
     "via": "Fragata",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 138,
+    "quando": "2026-11-30T16:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Tanque de combate",
+    "fonte": "https://pt.wikipedia.org/wiki/Tanque_de_combate",
+    "texto": "Estava olhando a tela do computador e cliquei sem querer num lugar chamado tanque de combate. É uma máquina de ferro muito pesada que anda sobre lagartas, igualzinho a um trator forte. Vi que ela tem uma blindagem grossa para se proteger e consegue passar por cima da lama sem afundar. Fiquei um pouco pensativo sobre como deve ser barulhento ficar lá dentro com todo aquele metal pesado.",
+    "aprendeu": "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0138.svg",
+    "titulo_desenho": "Carro de ferro na lama",
+    "via": "Blindagem",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

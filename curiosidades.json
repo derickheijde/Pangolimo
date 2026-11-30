@@ -894,5 +894,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T15:26+00:00"
+  },
+  {
+    "id": 65,
+    "pergunta": "Será que o peso dessas máquinas pesadas faz a terra tremer lá no fundo do meu formigueiro?",
+    "termo": "vibração no solo",
+    "origem": "lendo sobre Tanque de combate",
+    "entrada": 138,
+    "criada": "2026-11-30T16:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T16:44+00:00"
   }
 ]

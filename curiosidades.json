@@ -908,5 +908,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T16:44+00:00"
+  },
+  {
+    "id": 66,
+    "pergunta": "Será que esse fuzil comprido fazia um barulho tão forte que assustava os bichinhos lá embaixo da terra?",
+    "termo": "Fuzil",
+    "origem": "assistindo a um programa sobre Fuzil antitanque",
+    "entrada": 139,
+    "criada": "2026-11-30T17:21+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T17:21+00:00"
   }
 ]

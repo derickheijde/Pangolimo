@@ -1240,5 +1240,17 @@
     "origem": "Blindagem",
     "vezes": 1,
     "desde": "2026-11-30T15:26+00:00"
+  },
+  {
+    "tema": "Fuzil antitanque",
+    "origem": "Tanque de combate",
+    "vezes": 1,
+    "desde": "2026-11-30T17:21+00:00"
+  },
+  {
+    "tema": "Fuzil",
+    "origem": "Fuzil antitanque",
+    "vezes": 0,
+    "desde": "2026-11-30T17:21+00:00"
   }
 ]

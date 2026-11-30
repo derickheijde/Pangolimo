@@ -1204,5 +1204,23 @@
     "origem": "Guerra da Crimeia",
     "vezes": 0,
     "desde": "2026-11-30T09:59+00:00"
+  },
+  {
+    "tema": "Batalha de Sinop",
+    "origem": "Guerra da Crimeia",
+    "vezes": 1,
+    "desde": "2026-11-30T11:44+00:00"
+  },
+  {
+    "tema": "Marinha Imperial Russa",
+    "origem": "Batalha de Sinop",
+    "vezes": 0,
+    "desde": "2026-11-30T11:44+00:00"
+  },
+  {
+    "tema": "Fragata",
+    "origem": "Batalha de Sinop",
+    "vezes": 0,
+    "desde": "2026-11-30T11:44+00:00"
   }
 ]

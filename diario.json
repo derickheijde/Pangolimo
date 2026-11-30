@@ -1937,5 +1937,20 @@
     "via": "Mapa meteorológico",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 135,
+    "quando": "2026-11-30T11:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Batalha de Sinop",
+    "fonte": "https://pt.wikipedia.org/wiki/Batalha_de_Sinop",
+    "texto": "Hum... acabei clicando num lugar errado enquanto lia sobre aquela guerra antiga e fui parar numa tal Batalha de Sinop. Vi que foi num porto no mar, lá em 1853, com navios atirando uns nos outros. Fiquei meio sonolento com tantos barcos e nomes compridos, mas achei curioso como eles lutavam na água. Minhas patinhas andam meio pesadas hoje de manhã.",
+    "aprendeu": "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0135.svg",
+    "titulo_desenho": "Navio tortinho no mar",
+    "via": "Guerra da Crimeia",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

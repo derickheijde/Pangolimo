@@ -852,5 +852,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T09:59+00:00"
+  },
+  {
+    "id": 62,
+    "pergunta": "Será que esses barcos grandes de madeira conseguiam flutuar mesmo sendo tão pesados e cheios de canhões?",
+    "termo": "Fragata",
+    "origem": "lendo sobre Batalha de Sinop",
+    "entrada": 135,
+    "criada": "2026-11-30T11:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-11-30T11:44+00:00"
   }
 ]

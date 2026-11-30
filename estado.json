@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
+  "energia": 75,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.886
+      "recente": 0.879
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.999
+      "recente": 1.982
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.545
+      "recente": 0.54
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.964
+      "recente": 1.948
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.36
+      "recente": 1.349
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.204
+      "recente": 1.194
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.456
+      "recente": 1.444
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.703
+      "recente": 1.689
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.642
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.317
+      "recente": 1.306
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.43
+      "recente": 0.426
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.512
+      "recente": 1.499
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.435
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.821
+      "recente": 0.814
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.115
+      "recente": 1.106
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.402
+      "recente": 1.39
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.787
+      "recente": 0.78
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.372
+      "recente": 1.36
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.28
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.183
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.127
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.086
+      "recente": 1.077
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.062
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.649
+      "recente": 0.644
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.917
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.807
+      "recente": 0.8
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.194
+      "recente": 0.192
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.714
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas."
   ],
   "proximo_tema": "Bomba",
-  "ultima_execucao": "2026-11-30T21:04+00:00",
+  "ultima_execucao": "2026-11-30T21:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 33,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Engenharia militar",
@@ -265,13 +265,15 @@
         "tipo": "borboleta",
         "desde": "2026-11-30T21:47:59+00:00",
         "ate": "2026-11-30T22:56:01+00:00"
+      },
+      {
+        "id": 144,
+        "tipo": "cobra",
+        "desde": "2026-11-30T23:08:28+00:00",
+        "ate": "2026-11-30T23:54:40+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T07:00:03+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-11-29T09:03:56+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -427,9 +429,13 @@
       {
         "quando": "2026-11-30T21:47:59+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-11-30T23:08:28+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 143,
-    "agenda_ate": "2026-11-30T22:34:22+00:00"
+    "seq": 144,
+    "agenda_ate": "2026-11-30T23:09:00+00:00"
   }
 }

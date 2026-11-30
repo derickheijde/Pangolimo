@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 25,
+  "energia": 61,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 2.699
+      "recente": 2.652
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 1.2
+      "recente": 1.179
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.836
+      "recente": 1.804
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.965
+      "recente": 1.931
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.736
+      "recente": 0.723
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.624
+      "recente": 1.596
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.78
+      "recente": 1.749
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.951
+      "recente": 1.917
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.893
+      "recente": 1.86
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.851
+      "recente": 1.819
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.504
+      "recente": 1.478
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.582
+      "recente": 0.572
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.714
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 1.11
+      "recente": 1.091
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 1.062
+      "recente": 1.044
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.609
+      "recente": 1.581
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.537
+      "recente": 1.51
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.467
+      "recente": 1.442
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.45
+      "recente": 1.425
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 1.344
+      "recente": 1.321
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.316
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.228
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.876
+      "recente": 0.861
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 1.09
+      "recente": 1.071
     },
     {
       "tema": "Petaurillus hosei",
       "peso": 2,
-      "recente": 0.974
+      "recente": 0.957
     },
     {
       "tema": "Mamífero",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.888
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.263
+      "recente": 0.258
     },
     {
       "tema": "Plantae",
       "peso": 3,
-      "recente": 0.419
+      "recente": 0.412
     },
     {
       "tema": "Savana",
       "peso": 2,
-      "recente": 0.716
+      "recente": 0.704
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet."
   ],
   "proximo_tema": "Internet",
-  "ultima_execucao": "2026-11-30T00:30+00:00",
+  "ultima_execucao": "2026-11-30T01:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
+  "fome": 26,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Digital object identifier",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-11-29T21:31+00:00"
   },
-  "tedio": 25,
+  "tedio": 32,
   "cena": {
     "id": 130,
     "quando": "2026-11-30T00:01:57+00:00",
@@ -261,16 +261,6 @@
         "ate": "2026-11-30T00:03:56+00:00"
       },
       {
-        "id": 125,
-        "tipo": "ratinho",
-        "desde": "2026-11-29T22:41:58+00:00",
-        "ate": "2026-11-29T23:09:07+00:00",
-        "fim": {
-          "quando": "2026-11-29T23:09:01+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 126,
         "tipo": "coruja",
         "desde": "2026-11-29T23:04:48+00:00",
@@ -281,25 +271,29 @@
         "tipo": "coruja",
         "desde": "2026-11-30T01:10:22+00:00",
         "ate": "2026-11-30T02:53:13+00:00"
+      },
+      {
+        "id": 131,
+        "tipo": "ratinho",
+        "desde": "2026-11-30T02:05:14+00:00",
+        "ate": "2026-11-30T02:13:13+00:00",
+        "fim": {
+          "quando": "2026-11-30T02:13:07+00:00",
+          "resultado": "fugiu"
+        }
+      },
+      {
+        "id": 132,
+        "tipo": "ratinho",
+        "desde": "2026-11-30T02:25:41+00:00",
+        "ate": "2026-11-30T02:32:00+00:00",
+        "fim": {
+          "quando": "2026-11-30T02:31:54+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-28T11:31:48+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-11-28T12:08:39+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-11-28T12:30:02+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-11-28T13:46:28+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-11-28T15:20:41+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -443,9 +437,25 @@
       {
         "quando": "2026-11-30T01:10:22+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-11-30T02:05:14+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-11-30T02:13:07+00:00",
+        "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-11-30T02:25:41+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-11-30T02:31:54+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 130,
-    "agenda_ate": "2026-11-30T02:00:55+00:00"
+    "seq": 132,
+    "agenda_ate": "2026-11-30T03:12:29+00:00"
   }
 }

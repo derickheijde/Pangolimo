@@ -2147,5 +2147,20 @@
     "via": "Silabário",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 149,
+    "quando": "2026-12-01T14:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Império Acádio",
+    "fonte": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Ac%C3%A1dio",
+    "texto": "Hum... estou tão sonolento hoje, com meus 86 de energia, mas decidi olhar a tela do computador mesmo assim. Fiquei sabendo de um tal de Império Acádio que uniu um monte de gente antigamente na Mesopotâmia. O texto falava que o fundador chamava Sargão e que eles mandavam expedições militares para longe. Fiquei pensando se nessa época eles já usavam engenharia militar para cavar tocas grandes na terra.",
+    "aprendeu": "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0149.svg",
+    "titulo_desenho": "Império na terra",
+    "via": "História da escrita",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 86,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.714
+      "recente": 0.699
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.962
+      "recente": 1.92
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.439
+      "recente": 0.43
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.611
+      "recente": 1.577
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.096
+      "recente": 1.073
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.584
+      "recente": 1.55
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.97
+      "recente": 0.949
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.347
+      "recente": 0.34
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.172
+      "recente": 1.147
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.344
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.063
+      "recente": 1.04
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.336
+      "recente": 1.307
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.661
+      "recente": 0.647
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.633
+      "recente": 0.619
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.219
+      "recente": 1.193
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.899
+      "recente": 0.88
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.142
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.129
+      "recente": 1.105
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.082
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.039
+      "recente": 1.017
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.94
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.915
+      "recente": 0.895
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.856
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.844
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.524
+      "recente": 0.513
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.789
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.785
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.156
+      "recente": 0.153
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.729
     },
     {
       "tema": "História da China",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.979
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho."
   ],
   "proximo_tema": "Império Acádio",
-  "ultima_execucao": "2026-12-01T11:54+00:00",
+  "ultima_execucao": "2026-12-01T13:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 16,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "História da escrita",
   "via_do_proximo": {
     "de": "História da escrita",
@@ -223,23 +223,11 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 99,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 150,
-        "tipo": "coruja",
-        "desde": "2026-12-01T08:35:09+00:00",
-        "ate": "2026-12-01T10:57:26+00:00"
-      },
-      {
-        "id": 151,
-        "tipo": "borboleta",
-        "desde": "2026-12-01T09:05:12+00:00",
-        "ate": "2026-12-01T10:47:44+00:00"
-      },
       {
         "id": 152,
         "tipo": "lagarta",
@@ -422,6 +410,6 @@
       }
     ],
     "seq": 154,
-    "agenda_ate": "2026-12-01T13:24:11+00:00"
+    "agenda_ate": "2026-12-01T14:53:48+00:00"
   }
 }

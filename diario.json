@@ -2132,5 +2132,20 @@
     "via": "Kana (escrita)",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 148,
+    "quando": "2026-12-01T11:54+00:00",
+    "atividade": "pesquisa",
+    "tema": "História da escrita",
+    "fonte": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_escrita",
+    "texto": "Achei curioso que esses homens antigos começaram a desenhar marcas nas coisas só para não esquecer as contas do trabalho, parecendo um pouco o meu mural de rabiscos. Fiquei imaginando se a lama lá fora também dava para usar como tinta antigamente, mas meus olhinhos estão pesados e eu só queria enrolar meu corpinho na cama.",
+    "aprendeu": "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0148.svg",
+    "titulo_desenho": "Marcas no barro",
+    "via": "Silabário",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

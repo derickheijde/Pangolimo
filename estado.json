@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 81,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.725
+      "recente": 0.714
     },
     {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 1.635
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 1.962
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.446
+      "recente": 0.439
+    },
+    {
+      "tema": "Sistemática molecular",
+      "peso": 3,
+      "recente": 1.611
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.113
+      "recente": 1.096
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.608
+      "recente": 1.584
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.985
+      "recente": 0.97
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.352
+      "recente": 0.347
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.19
+      "recente": 1.172
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.373
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.079
+      "recente": 1.063
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.356
+      "recente": 1.336
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.671
-    },
-    {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 1.237
+      "recente": 0.661
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.643
+      "recente": 0.633
+    },
+    {
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 1.219
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.913
+      "recente": 0.899
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.185
+      "recente": 1.167
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.146
+      "recente": 1.129
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.106
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.055
+      "recente": 1.039
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.961
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.929
+      "recente": 0.915
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.875
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.862
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.532
+      "recente": 0.524
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.818
+      "recente": 0.806
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.814
-    },
-    {
-      "tema": "Dipluridae",
-      "peso": 2,
-      "recente": 0.756
+      "recente": 0.802
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.158
+      "recente": 0.156
     },
     {
-      "tema": "Silabário",
-      "peso": 1,
-      "recente": 0.977
+      "tema": "Dipluridae",
+      "peso": 2,
+      "recente": 0.745
     },
     {
-      "tema": "História da escrita",
+      "tema": "História da China",
       "peso": 1,
-      "recente": 0.977
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
     "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
     "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
@@ -203,17 +202,18 @@
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
     "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
-    "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras."
+    "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
+    "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho."
   ],
-  "proximo_tema": "História da escrita",
-  "ultima_execucao": "2026-12-01T10:52+00:00",
+  "proximo_tema": "Império Acádio",
+  "ultima_execucao": "2026-12-01T11:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 52,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Silabário",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "História da escrita",
   "via_do_proximo": {
-    "de": "Silabário",
+    "de": "História da escrita",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 93,
+  "tedio": 99,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -422,6 +422,6 @@
       }
     ],
     "seq": 154,
-    "agenda_ate": "2026-12-01T12:22:27+00:00"
+    "agenda_ate": "2026-12-01T13:24:11+00:00"
   }
 }

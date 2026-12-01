@@ -1304,7 +1304,19 @@
   {
     "tema": "História da escrita",
     "origem": "Silabário",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-01T09:16+00:00"
+  },
+  {
+    "tema": "História da China",
+    "origem": "História da escrita",
+    "vezes": 0,
+    "desde": "2026-12-01T11:54+00:00"
+  },
+  {
+    "tema": "Império Acádio",
+    "origem": "História da escrita",
+    "vezes": 0,
+    "desde": "2026-12-01T11:54+00:00"
   }
 ]

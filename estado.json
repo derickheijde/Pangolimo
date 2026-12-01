@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 46,
+  "energia": 41,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.813
+      "recente": 0.796
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.834
+      "recente": 1.796
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.499
+      "recente": 0.489
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.248
+      "recente": 1.222
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.766
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.105
+      "recente": 1.082
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.335
+      "recente": 1.307
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.394
+      "recente": 0.386
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.563
+      "recente": 1.531
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.52
+      "recente": 1.489
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.209
+      "recente": 1.184
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.387
+      "recente": 1.358
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.754
+      "recente": 0.738
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.302
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.024
+      "recente": 1.003
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.721
+      "recente": 0.706
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.259
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.258
+      "recente": 1.232
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.184
+      "recente": 1.16
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.094
+      "recente": 1.071
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.042
+      "recente": 1.02
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.975
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.982
+      "recente": 0.962
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.898
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.893
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.596
+      "recente": 0.584
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.831
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.178
+      "recente": 0.174
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.725
     },
     {
       "tema": "Língua japonesa",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.979
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão."
   ],
   "proximo_tema": "Kana (escrita)",
-  "ultima_execucao": "2026-12-01T02:58+00:00",
+  "ultima_execucao": "2026-12-01T04:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 44,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-01T04:40+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Língua japonesa",
   "via_do_proximo": {
     "de": "Língua japonesa",
@@ -222,32 +222,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Fuzil antitanque",
-    "tema": "Fuzil antitanque",
-    "desde": "2026-11-30T17:21+00:00"
+    "genero": "novela",
+    "descricao": "uma novela",
+    "tema": null,
+    "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 45,
+  "tedio": 54,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 145,
-        "tipo": "coruja",
-        "desde": "2026-11-30T23:23:27+00:00",
-        "ate": "2026-12-01T02:11:12+00:00"
-      },
-      {
-        "id": 146,
-        "tipo": "ratinho",
-        "desde": "2026-12-01T01:19:57+00:00",
-        "ate": "2026-12-01T01:22:40+00:00",
-        "fim": {
-          "quando": "2026-12-01T01:22:34+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 147,
         "tipo": "ratinho",
@@ -418,6 +402,6 @@
       }
     ],
     "seq": 147,
-    "agenda_ate": "2026-12-01T04:28:35+00:00"
+    "agenda_ate": "2026-12-01T05:54:46+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 40,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,150 +9,150 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.67
+      "recente": 0.658
     },
     {
       "tema": "Grécia Antiga",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.965
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.412
+      "recente": 0.405
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.839
+      "recente": 1.807
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.51
+      "recente": 1.484
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.028
+      "recente": 1.01
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.326
+      "recente": 0.32
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.909
+      "recente": 0.893
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.485
+      "recente": 1.459
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.099
+      "recente": 1.08
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.997
+      "recente": 0.98
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.265
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.252
+      "recente": 1.23
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.62
+      "recente": 0.609
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.593
-    },
-    {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 1.143
+      "recente": 0.583
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.843
+      "recente": 0.828
+    },
+    {
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 1.123
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.094
+      "recente": 1.075
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.058
+      "recente": 1.04
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.037
+      "recente": 1.019
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.974
+      "recente": 0.957
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.901
+      "recente": 0.885
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.843
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.806
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.795
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.491
-    },
-    {
-      "tema": "Scipionyx",
-      "peso": 2,
-      "recente": 0.756
-    },
-    {
-      "tema": "Cretáceo",
-      "peso": 2,
-      "recente": 0.752
+      "recente": 0.482
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.147
+      "recente": 0.144
     },
     {
-      "tema": "História antiga",
+      "tema": "Scipionyx",
+      "peso": 2,
+      "recente": 0.743
+    },
+    {
+      "tema": "Cretáceo",
+      "peso": 2,
+      "recente": 0.739
+    },
+    {
+      "tema": "Grécia",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
     "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
@@ -203,18 +202,19 @@
     "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
-    "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis."
+    "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
+    "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas."
   ],
-  "proximo_tema": "Grécia",
-  "ultima_execucao": "2026-12-01T16:20+00:00",
+  "proximo_tema": "Comédia",
+  "ultima_execucao": "2026-12-01T17:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 58,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Grécia Antiga",
+  "origem_do_proximo": "Grécia",
   "via_do_proximo": {
-    "de": "Grécia Antiga",
-    "sorteado": false,
+    "de": "Grécia",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -245,13 +245,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-01T17:20:53+00:00",
         "ate": "2026-12-01T18:22:43+00:00"
+      },
+      {
+        "id": 158,
+        "tipo": "borboleta",
+        "desde": "2026-12-01T18:57:25+00:00",
+        "ate": "2026-12-01T20:54:01+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T23:04:48+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-11-29T23:09:01+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-01T17:20:53+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-01T18:57:25+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 157,
-    "agenda_ate": "2026-12-01T17:50:28+00:00"
+    "seq": 158,
+    "agenda_ate": "2026-12-01T19:02:45+00:00"
   }
 }

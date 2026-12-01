@@ -1062,5 +1062,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-01T16:20+00:00"
+  },
+  {
+    "id": 77,
+    "pergunta": "Será que as formigas que andam pelas ilhas da Grécia conseguem ver o mar azul de lá de cima das pedras?",
+    "termo": "ilhas",
+    "origem": "lendo sobre Grécia",
+    "entrada": 151,
+    "criada": "2026-12-01T17:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-01T17:32+00:00"
   }
 ]

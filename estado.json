@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 22,
+  "energia": 70,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.742
+      "recente": 0.725
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.673
+      "recente": 1.635
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.456
+      "recente": 0.446
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.139
+      "recente": 1.113
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.646
+      "recente": 1.608
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.008
+      "recente": 0.985
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.36
+      "recente": 0.352
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.218
+      "recente": 1.19
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.427
+      "recente": 1.394
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.104
+      "recente": 1.079
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.388
+      "recente": 1.356
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.687
+      "recente": 0.671
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.266
+      "recente": 1.237
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.658
+      "recente": 0.643
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.934
+      "recente": 0.913
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.213
+      "recente": 1.185
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.146
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.149
+      "recente": 1.123
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.08
+      "recente": 1.055
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.975
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.929
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.909
+      "recente": 0.888
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.875
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.544
+      "recente": 0.532
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.818
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.814
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.756
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.162
+      "recente": 0.158
     },
     {
       "tema": "Silabário",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.977
     },
     {
       "tema": "História da escrita",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.977
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras."
   ],
   "proximo_tema": "História da escrita",
-  "ultima_execucao": "2026-12-01T09:16+00:00",
+  "ultima_execucao": "2026-12-01T10:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 48,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Silabário",
@@ -223,23 +223,11 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 83,
+  "tedio": 93,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 148,
-        "tipo": "ratinho",
-        "desde": "2026-12-01T06:55:19+00:00",
-        "ate": "2026-12-01T07:49:09+00:00"
-      },
-      {
-        "id": 149,
-        "tipo": "aranha",
-        "desde": "2026-12-01T07:20:25+00:00",
-        "ate": "2026-12-01T07:52:22+00:00"
-      },
       {
         "id": 150,
         "tipo": "coruja",
@@ -257,17 +245,21 @@
         "tipo": "lagarta",
         "desde": "2026-12-01T10:10:19+00:00",
         "ate": "2026-12-01T12:30:00+00:00"
+      },
+      {
+        "id": 153,
+        "tipo": "passarinho",
+        "desde": "2026-12-01T11:41:01+00:00",
+        "ate": "2026-12-01T12:54:35+00:00"
+      },
+      {
+        "id": 154,
+        "tipo": "esquilo",
+        "desde": "2026-12-01T11:59:54+00:00",
+        "ate": "2026-12-01T12:43:01+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T21:50:00+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-11-29T22:04:33+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
-      },
       {
         "quando": "2026-11-29T22:29:23+00:00",
         "texto": "Pangolimo ficou observando uma lagarta"
@@ -419,9 +411,17 @@
       {
         "quando": "2026-12-01T10:10:19+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-01T11:41:01+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-01T11:59:54+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 152,
-    "agenda_ate": "2026-12-01T10:46:45+00:00"
+    "seq": 154,
+    "agenda_ate": "2026-12-01T12:22:27+00:00"
   }
 }

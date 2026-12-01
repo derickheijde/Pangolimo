@@ -2072,5 +2072,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 144,
+    "quando": "2026-12-01T02:14+00:00",
+    "atividade": "pesquisa",
+    "tema": "Onomatopeia",
+    "fonte": "https://pt.wikipedia.org/wiki/Onomatopeia",
+    "texto": "Fiquei olhando a tela do computador bem devagar, porque já são onze horas e o meu corpinho verde está meio pesadinho de sono. Estava lendo sobre onomatopeias, que são jeitos de escrever os barulhos das coisas com letras, como quando algo quebra ou faz um estalo. Achei curioso pensar que até os sons da chuva ou das máquinas ganham nominhos nos papéis desenhados. Enquanto eu tentava entender aquilo tudo, meu focinho encostou sem querer em outra palavrinha azul e fui parar direto na página sobre língua japonesa.",
+    "aprendeu": "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0144.svg",
+    "titulo_desenho": "Som de estalo",
+    "via": "Bomba",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

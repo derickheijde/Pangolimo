@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 59,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.84
+      "recente": 0.822
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.894
+      "recente": 1.854
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.515
+      "recente": 0.504
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.288
+      "recente": 1.261
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.861
+      "recente": 1.822
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.141
+      "recente": 1.117
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.378
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 1.614
+      "recente": 1.349
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.407
+      "recente": 0.398
+    },
+    {
+      "tema": "Guerra da Crimeia",
+      "peso": 2,
+      "recente": 1.58
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.569
+      "recente": 1.536
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.248
+      "recente": 1.222
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.432
+      "recente": 1.402
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.778
+      "recente": 0.762
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.372
+      "recente": 1.343
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.057
+      "recente": 1.035
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.745
+      "recente": 0.729
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.328
+      "recente": 1.3
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.272
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.223
+      "recente": 1.197
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.106
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.053
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.029
+      "recente": 1.007
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 1.014
+      "recente": 0.993
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.927
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.922
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.615
+      "recente": 0.602
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.858
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.184
+      "recente": 0.18
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.748
     },
     {
-      "tema": "Petaurillus hosei",
-      "peso": 2,
-      "recente": 0.682
+      "tema": "Onomatopeia",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Richard Bowdler Sharpe foi um zoólogo inglês que cuidou da coleção de pássaros do Museu Britânico e fundou um clube de ornitólogos.",
     "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
     "Aprendi que os moluscos são animais de corpo mole e não-segmentado que podem viver na água ou na terra, como os caracóis.",
     "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
@@ -203,18 +202,19 @@
     "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
-    "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante."
+    "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
+    "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas."
   ],
-  "proximo_tema": "Onomatopeia",
-  "ultima_execucao": "2026-12-01T00:46+00:00",
+  "proximo_tema": "Língua japonesa",
+  "ultima_execucao": "2026-12-01T02:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 8,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
-  "origem_do_proximo": "Bomba",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Onomatopeia",
   "via_do_proximo": {
-    "de": "Bomba",
-    "sorteado": false,
+    "de": "Onomatopeia",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,23 +223,11 @@
     "tema": "Fuzil antitanque",
     "desde": "2026-11-30T17:21+00:00"
   },
-  "tedio": 32,
+  "tedio": 41,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 143,
-        "tipo": "borboleta",
-        "desde": "2026-11-30T21:47:59+00:00",
-        "ate": "2026-11-30T22:56:01+00:00"
-      },
-      {
-        "id": 144,
-        "tipo": "cobra",
-        "desde": "2026-11-30T23:08:28+00:00",
-        "ate": "2026-11-30T23:54:40+00:00"
-      },
       {
         "id": 145,
         "tipo": "coruja",
@@ -255,17 +243,15 @@
           "quando": "2026-12-01T01:22:34+00:00",
           "resultado": "pegou"
         }
+      },
+      {
+        "id": 147,
+        "tipo": "ratinho",
+        "desde": "2026-12-01T02:47:37+00:00",
+        "ate": "2026-12-01T04:05:21+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T16:24:01+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-11-29T16:28:41+00:00",
-        "texto": "Pangolimo ficou observando uma lagarta"
-      },
       {
         "quando": "2026-11-29T17:36:13+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -411,6 +397,10 @@
         "texto": "Pangolimo rolou na lama"
       },
       {
+        "quando": "2026-12-01T00:46:34+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-01T01:19:57+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -419,11 +409,11 @@
         "texto": "a coruja pegou o ratinho"
       },
       {
-        "quando": "2026-12-01T00:46:34+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
+        "quando": "2026-12-01T02:47:37+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 146,
-    "agenda_ate": "2026-12-01T02:16:34+00:00"
+    "seq": 147,
+    "agenda_ate": "2026-12-01T03:44:11+00:00"
   }
 }

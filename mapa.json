@@ -1274,7 +1274,7 @@
   {
     "tema": "Onomatopeia",
     "origem": "Bomba",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-30T22:21+00:00"
   },
   {
@@ -1282,5 +1282,11 @@
     "origem": "Bomba",
     "vezes": 0,
     "desde": "2026-11-30T22:21+00:00"
+  },
+  {
+    "tema": "Língua japonesa",
+    "origem": "Onomatopeia",
+    "vezes": 0,
+    "desde": "2026-12-01T02:14+00:00"
   }
 ]

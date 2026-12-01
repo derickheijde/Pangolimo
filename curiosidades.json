@@ -964,5 +964,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-11-30T22:21+00:00"
+  },
+  {
+    "id": 70,
+    "pergunta": "Será que a lama guarda os rastros da gente por muitos dias se ninguém vier varrer com o vento?",
+    "termo": "Superfície terrestre",
+    "origem": "rolando na lama",
+    "entrada": 143,
+    "criada": "2026-12-01T00:06+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-01T00:06+00:00"
   }
 ]

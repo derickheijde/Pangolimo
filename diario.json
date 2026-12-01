@@ -2057,5 +2057,20 @@
     "via": "Engenharia militar",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 143,
+    "quando": "2026-12-01T00:06+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei com um pouquinho de tédio e resolvi me esparramar na lama fresquinha aqui do quintal. Meu limo verde misturou com a terra escura e fiquei me sentindo meio pesado, mas foi tão gostoso rolar devagarzinho na grama úmida. Deixei um rastro bem brilhante por onde passei, e até os esquilos pararam na cerca para me olhar meio encabulados.",
+    "aprendeu": "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0143.svg",
+    "titulo_desenho": "Eu e a lama no quintal",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "rolando na lama"
   }
 ]

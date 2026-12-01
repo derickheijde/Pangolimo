@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 41,
+  "energia": 29,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.796
+      "recente": 0.779
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.796
+      "recente": 1.757
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.489
+      "recente": 0.479
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.222
+      "recente": 1.196
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.766
+      "recente": 1.728
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.082
+      "recente": 1.059
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.307
+      "recente": 1.279
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.386
+      "recente": 0.378
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.531
-    },
-    {
-      "tema": "Superfície terrestre",
-      "peso": 2,
-      "recente": 1.489
+      "recente": 1.498
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.184
+      "recente": 1.159
+    },
+    {
+      "tema": "Superfície terrestre",
+      "peso": 2,
+      "recente": 1.457
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.358
+      "recente": 1.329
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.738
-    },
-    {
-      "tema": "Digital object identifier",
-      "peso": 2,
-      "recente": 1.302
-    },
-    {
-      "tema": "Charles Hose",
-      "peso": 3,
-      "recente": 1.003
+      "recente": 0.722
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.706
+      "recente": 0.691
+    },
+    {
+      "tema": "Charles Hose",
+      "peso": 3,
+      "recente": 0.981
+    },
+    {
+      "tema": "Digital object identifier",
+      "peso": 2,
+      "recente": 1.274
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.232
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.206
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.16
+      "recente": 1.135
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.048
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.02
+      "recente": 0.998
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.954
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.962
+      "recente": 0.941
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.898
+      "recente": 0.879
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.874
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.584
+      "recente": 0.571
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.831
+      "recente": 0.813
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.174
+      "recente": 0.17
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.709
     },
     {
-      "tema": "Língua japonesa",
+      "tema": "Kana (escrita)",
       "peso": 1,
-      "recente": 0.979
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os moluscos são animais de corpo mole e não-segmentado que podem viver na água ou na terra, como os caracóis.",
     "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
@@ -203,21 +202,18 @@
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
-    "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão."
+    "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
+    "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas."
   ],
-  "proximo_tema": "Kana (escrita)",
-  "ultima_execucao": "2026-12-01T04:24+00:00",
+  "proximo_tema": "Silabário",
+  "ultima_execucao": "2026-12-01T05:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-01T04:40+00:00"
-  },
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Língua japonesa",
+  "fome": 59,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Kana (escrita)",
   "via_do_proximo": {
-    "de": "Língua japonesa",
+    "de": "Kana (escrita)",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 54,
+  "tedio": 63,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -237,17 +233,21 @@
         "tipo": "ratinho",
         "desde": "2026-12-01T02:47:37+00:00",
         "ate": "2026-12-01T04:05:21+00:00"
+      },
+      {
+        "id": 148,
+        "tipo": "ratinho",
+        "desde": "2026-12-01T06:55:19+00:00",
+        "ate": "2026-12-01T07:49:09+00:00"
+      },
+      {
+        "id": 149,
+        "tipo": "aranha",
+        "desde": "2026-12-01T07:20:25+00:00",
+        "ate": "2026-12-01T07:52:22+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T17:36:13+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-11-29T18:01:19+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-11-29T18:51:42+00:00",
         "texto": "uma borboleta chegou voando"
@@ -399,9 +399,17 @@
       {
         "quando": "2026-12-01T02:47:37+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-01T06:55:19+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-01T07:20:25+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 147,
-    "agenda_ate": "2026-12-01T05:54:46+00:00"
+    "seq": 149,
+    "agenda_ate": "2026-12-01T07:24:04+00:00"
   }
 }

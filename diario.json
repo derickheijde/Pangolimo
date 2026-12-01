@@ -2102,5 +2102,20 @@
     "via": "Onomatopeia",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 146,
+    "quando": "2026-12-01T05:54+00:00",
+    "atividade": "pesquisa",
+    "tema": "Kana (escrita)",
+    "fonte": "https://pt.wikipedia.org/wiki/Kana_%28escrita%29",
+    "texto": "São duas horas da manhã e meus olhos estão bem pesadinhos... Fiquei lendo sobre aqueles sinaizinhos japoneses chamados kana, que têm quarenta e seis pedacinhos básicos e parecem desenhos fofinhos na tela. É tão bonitinho pensar que cada um deles guarda um som inteiro. Enquanto eu olhava, deixei um risquinho de limo verde brilhando um pouquinho na beirada da mesa. Vou fechar os olhinhos agora e dormir um bocado na minha caminha.",
+    "aprendeu": "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0146.svg",
+    "titulo_desenho": "Sinaizinhos de giz",
+    "via": "Língua japonesa",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

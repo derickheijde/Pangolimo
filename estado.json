@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 29,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.643
+      "recente": 0.638
     },
     {
       "tema": "Grécia Antiga",
       "peso": 2,
-      "recente": 1.921
+      "recente": 1.908
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.396
+      "recente": 0.393
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.767
+      "recente": 1.755
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.451
+      "recente": 1.441
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.987
+      "recente": 0.98
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.313
+      "recente": 0.311
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.873
+      "recente": 0.867
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.416
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.056
+      "recente": 1.049
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.228
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.195
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.595
+      "recente": 0.591
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.57
+      "recente": 0.566
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.81
+      "recente": 0.804
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.098
+      "recente": 1.09
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.051
+      "recente": 1.044
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.017
+      "recente": 1.01
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.989
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.929
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.865
+      "recente": 0.859
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.818
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.782
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.777
+      "recente": 0.772
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.471
+      "recente": 0.468
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.141
+      "recente": 0.14
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.721
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.717
     },
     {
-      "tema": "Grécia",
+      "tema": "Comédia",
       "peso": 1,
-      "recente": 0.978
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
@@ -203,20 +202,17 @@
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
     "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
-    "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas."
+    "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas.",
+    "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem."
   ],
-  "proximo_tema": "Comédia",
-  "ultima_execucao": "2026-12-01T19:05+00:00",
+  "proximo_tema": "Teatro grego",
+  "ultima_execucao": "2026-12-01T19:34+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 32,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Grécia",
-  "via_do_proximo": {
-    "de": "Grécia",
-    "sorteado": true,
-    "lang": "pt"
-  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Comédia",
+  "via_do_proximo": null,
   "tv": {
     "genero": "novela",
     "descricao": "uma novela",
@@ -416,6 +412,6 @@
       }
     ],
     "seq": 160,
-    "agenda_ate": "2026-12-01T20:35:53+00:00"
+    "agenda_ate": "2026-12-01T21:04:15+00:00"
   }
 }

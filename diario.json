@@ -2192,5 +2192,20 @@
     "via": "Grécia Antiga",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 152,
+    "quando": "2026-12-01T19:34+00:00",
+    "atividade": "pesquisa",
+    "tema": "Comédia",
+    "fonte": "https://pt.wikipedia.org/wiki/Com%C3%A9dia",
+    "texto": "Estava olhando umas coisas sobre a Grécia Antiga e acabei clicando num texto sobre comédia, que parece ser algo de fazer rir no teatro. Fiquei sabendo que lá na Grécia eles faziam umas sátiras para zoar os políticos e as regras chatas. Achei meio engraçado pensar em bichinhos ou pessoas discutindo assim para divertir os outros. Meus olhinhos estão bem pesadinhos agora, então vou fechar o computador e deitar na minha caminha.",
+    "aprendeu": "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0152.svg",
+    "titulo_desenho": "Teatro e risada",
+    "via": "Grécia",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

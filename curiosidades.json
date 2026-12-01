@@ -1076,5 +1076,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-01T17:32+00:00"
+  },
+  {
+    "id": 78,
+    "pergunta": "Será que os atores daquela tal comédia grega usavam fantasias de bichinhos para fazer o povo rir?",
+    "termo": "Teatro grego",
+    "origem": "lendo sobre Comédia",
+    "entrada": 152,
+    "criada": "2026-12-01T19:34+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-01T19:34+00:00"
   }
 ]

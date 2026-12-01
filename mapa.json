@@ -1352,7 +1352,13 @@
   {
     "tema": "Comédia",
     "origem": "Grécia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-01T17:32+00:00"
+  },
+  {
+    "tema": "Teatro grego",
+    "origem": "Comédia",
+    "vezes": 0,
+    "desde": "2026-12-01T19:34+00:00"
   }
 ]

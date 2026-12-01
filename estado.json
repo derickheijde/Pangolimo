@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 46,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,150 +9,150 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.822
+      "recente": 0.813
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.854
+      "recente": 1.834
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.504
+      "recente": 0.499
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.261
+      "recente": 1.248
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.803
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.117
+      "recente": 1.105
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.349
+      "recente": 1.335
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.398
+      "recente": 0.394
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.58
+      "recente": 1.563
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.52
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.222
+      "recente": 1.209
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.402
+      "recente": 1.387
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.762
+      "recente": 0.754
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.343
+      "recente": 1.329
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 1.035
+      "recente": 1.024
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.729
+      "recente": 0.721
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.3
+      "recente": 1.286
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.258
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.197
+      "recente": 1.184
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.094
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 1.053
+      "recente": 1.042
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 1.007
+      "recente": 0.996
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.993
+      "recente": 0.982
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.917
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.922
+      "recente": 0.912
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.602
+      "recente": 0.596
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.849
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.18
+      "recente": 0.178
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.74
     },
     {
-      "tema": "Onomatopeia",
+      "tema": "Língua japonesa",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
     "Aprendi que os moluscos são animais de corpo mole e não-segmentado que podem viver na água ou na terra, como os caracóis.",
     "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
@@ -203,18 +202,23 @@
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
-    "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas."
+    "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
+    "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão."
   ],
-  "proximo_tema": "Língua japonesa",
-  "ultima_execucao": "2026-12-01T02:14+00:00",
+  "proximo_tema": "Kana (escrita)",
+  "ultima_execucao": "2026-12-01T02:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
-  "evento": null,
+  "fome": 30,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-01T04:40+00:00"
+  },
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Onomatopeia",
+  "origem_do_proximo": "Língua japonesa",
   "via_do_proximo": {
-    "de": "Onomatopeia",
-    "sorteado": true,
+    "de": "Língua japonesa",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +227,7 @@
     "tema": "Fuzil antitanque",
     "desde": "2026-11-30T17:21+00:00"
   },
-  "tedio": 41,
+  "tedio": 45,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -414,6 +418,6 @@
       }
     ],
     "seq": 147,
-    "agenda_ate": "2026-12-01T03:44:11+00:00"
+    "agenda_ate": "2026-12-01T04:28:35+00:00"
   }
 }

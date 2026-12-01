@@ -1286,7 +1286,13 @@
   {
     "tema": "Língua japonesa",
     "origem": "Onomatopeia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-01T02:14+00:00"
+  },
+  {
+    "tema": "Kana (escrita)",
+    "origem": "Língua japonesa",
+    "vezes": 0,
+    "desde": "2026-12-01T02:58+00:00"
   }
 ]

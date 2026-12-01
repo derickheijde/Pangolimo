@@ -1048,5 +1048,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-01T14:52+00:00"
+  },
+  {
+    "id": 76,
+    "pergunta": "Será que os bichinhos que moravam na Grécia Antiga andavam por cima das ruínas daquelas cidades chamadas pólis?",
+    "termo": "Grécia",
+    "origem": "lendo sobre Grécia Antiga",
+    "entrada": 150,
+    "criada": "2026-12-01T16:20+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-01T16:20+00:00"
   }
 ]

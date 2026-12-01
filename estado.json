@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 52,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,150 +9,150 @@
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.684
+      "recente": 0.67
+    },
+    {
+      "tema": "Grécia Antiga",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.421
+      "recente": 0.412
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.879
+      "recente": 1.839
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.543
+      "recente": 1.51
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.05
+      "recente": 1.028
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.333
+      "recente": 0.326
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.929
+      "recente": 0.909
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.517
+      "recente": 1.485
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.123
+      "recente": 1.099
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.018
+      "recente": 0.997
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.315
+      "recente": 1.287
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.279
+      "recente": 1.252
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.633
+      "recente": 0.62
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.606
+      "recente": 0.593
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.168
+      "recente": 1.143
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.861
+      "recente": 0.843
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.094
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.058
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.037
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.995
+      "recente": 0.974
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.92
+      "recente": 0.901
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.858
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.82
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.826
+      "recente": 0.809
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.502
+      "recente": 0.491
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.772
+      "recente": 0.756
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.752
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.15
+      "recente": 0.147
     },
     {
-      "tema": "Dipluridae",
-      "peso": 2,
-      "recente": 0.713
-    },
-    {
-      "tema": "Império Acádio",
+      "tema": "História antiga",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
     "Aprendi que o Cretáceo é um período da Terra que fica entre o Jurássico e o Paleogeno, há milhões de anos.",
     "Aprendi que o Daurlong foi um dinossauro parecido com um dragão que viveu na China há 120 milhões de anos.",
     "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
@@ -203,17 +202,18 @@
     "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
     "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
-    "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia."
+    "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
+    "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis."
   ],
-  "proximo_tema": "Grécia Antiga",
-  "ultima_execucao": "2026-12-01T14:52+00:00",
+  "proximo_tema": "Grécia",
+  "ultima_execucao": "2026-12-01T16:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 46,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Império Acádio",
+  "origem_do_proximo": "Grécia Antiga",
   "via_do_proximo": {
-    "de": "Império Acádio",
+    "de": "Grécia Antiga",
     "sorteado": false,
     "lang": "pt"
   },
@@ -229,12 +229,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 153,
-        "tipo": "passarinho",
-        "desde": "2026-12-01T11:41:01+00:00",
-        "ate": "2026-12-01T12:54:35+00:00"
-      },
-      {
         "id": 155,
         "tipo": "cobra",
         "desde": "2026-12-01T15:13:09+00:00",
@@ -245,13 +239,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-01T16:01:24+00:00",
         "ate": "2026-12-01T17:04:25+00:00"
+      },
+      {
+        "id": 157,
+        "tipo": "passarinho",
+        "desde": "2026-12-01T17:20:53+00:00",
+        "ate": "2026-12-01T18:22:43+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T23:03:25+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
       {
         "quando": "2026-11-29T23:04:48+00:00",
         "texto": "uma coruja pousou num galho"
@@ -407,9 +403,13 @@
       {
         "quando": "2026-12-01T16:01:24+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-01T17:20:53+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 156,
-    "agenda_ate": "2026-12-01T16:22:24+00:00"
+    "seq": 157,
+    "agenda_ate": "2026-12-01T17:50:28+00:00"
   }
 }

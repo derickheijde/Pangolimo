@@ -2162,5 +2162,20 @@
     "via": "História da escrita",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 150,
+    "quando": "2026-12-01T16:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Grécia Antiga",
+    "fonte": "https://pt.wikipedia.org/wiki/Gr%C3%A9cia_Antiga",
+    "texto": "Estava olhando umas coisas sobre o Império Acádio e cliquei num link que falava da Grécia Antiga. Descobri que lá existiam várias cidades chamadas pólis que eram meio espalhadas e conversavam entre si. Fiquei pensando se os bichinhos de lá também andavam por pedras antigas e deixavam rastros brilhantes como o meu. O sol está meio fraco e me deu um soninho leve enquanto lia tudo aquilo.",
+    "aprendeu": "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0150.svg",
+    "titulo_desenho": "Colunas tortas",
+    "via": "Império Acádio",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

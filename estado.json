@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 23,
+  "energia": 62,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.844
+      "recente": 2.791
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.619
+      "recente": 0.607
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.381
+      "recente": 0.374
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.701
+      "recente": 1.669
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.397
+      "recente": 1.371
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.95
+      "recente": 0.932
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.301
+      "recente": 0.295
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.841
+      "recente": 0.825
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.347
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.017
+      "recente": 0.998
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.922
+      "recente": 0.905
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.168
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.573
+      "recente": 0.562
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.159
+      "recente": 1.137
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.548
+      "recente": 0.538
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.78
+      "recente": 0.765
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.057
+      "recente": 1.037
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.013
+      "recente": 0.994
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.98
+      "recente": 0.962
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.941
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.9
+      "recente": 0.883
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.817
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.778
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.744
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.454
+      "recente": 0.446
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.734
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.136
+      "recente": 0.133
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.7
+      "recente": 0.687
     },
     {
       "tema": "Teatro grego",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.975
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.683
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio."
   ],
   "proximo_tema": "Arte da Grécia Antiga",
-  "ultima_execucao": "2026-12-01T21:42+00:00",
+  "ultima_execucao": "2026-12-01T23:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
+  "fome": 56,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Teatro grego",
@@ -229,22 +229,10 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 158,
-        "tipo": "borboleta",
-        "desde": "2026-12-01T18:57:25+00:00",
-        "ate": "2026-12-01T20:54:01+00:00"
-      },
-      {
         "id": 159,
         "tipo": "passarinho",
         "desde": "2026-12-01T19:52:20+00:00",
         "ate": "2026-12-01T21:01:55+00:00"
-      },
-      {
-        "id": 160,
-        "tipo": "esquilo",
-        "desde": "2026-12-01T20:03:44+00:00",
-        "ate": "2026-12-01T20:58:13+00:00"
       },
       {
         "id": 161,
@@ -416,6 +404,6 @@
       }
     ],
     "seq": 161,
-    "agenda_ate": "2026-12-01T23:12:33+00:00"
+    "agenda_ate": "2026-12-02T00:30:08+00:00"
   }
 }

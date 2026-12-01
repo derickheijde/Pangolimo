@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
-  "dormindo": false,
-  "acao": "comendo",
+  "energia": 22,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.76
+      "recente": 0.742
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.714
+      "recente": 1.673
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.467
+      "recente": 0.456
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.167
+      "recente": 1.139
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.646
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.033
-    },
-    {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 1.248
+      "recente": 1.008
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.369
+      "recente": 0.36
+    },
+    {
+      "tema": "Eoceno",
+      "peso": 3,
+      "recente": 1.218
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.462
+      "recente": 1.427
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.131
+      "recente": 1.104
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.422
-    },
-    {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 1.297
+      "recente": 1.388
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.704
+      "recente": 0.687
+    },
+    {
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 1.266
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.674
+      "recente": 0.658
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.957
+      "recente": 0.934
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.243
+      "recente": 1.213
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.173
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.177
+      "recente": 1.149
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.107
+      "recente": 1.08
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.023
+      "recente": 0.998
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.974
+      "recente": 0.951
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.931
+      "recente": 0.909
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.918
-    },
-    {
-      "tema": "Scipionyx",
-      "peso": 2,
-      "recente": 0.858
-    },
-    {
-      "tema": "Cretáceo",
-      "peso": 2,
-      "recente": 0.853
+      "recente": 0.896
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.557
+      "recente": 0.544
+    },
+    {
+      "tema": "Scipionyx",
+      "peso": 2,
+      "recente": 0.837
+    },
+    {
+      "tema": "Cretáceo",
+      "peso": 2,
+      "recente": 0.833
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.774
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.166
+      "recente": 0.162
     },
     {
-      "tema": "Zoólogo",
-      "peso": 2,
-      "recente": 0.692
-    },
-    {
-      "tema": "Kana (escrita)",
+      "tema": "Silabário",
       "peso": 1,
-      "recente": 0.976
+      "recente": 1.0
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o filo é um agrupamento usado na ciência para organizar os seres vivos que partilham características evolutivas comuns.",
     "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
     "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
     "Aprendi que durante o Eoceno a Terra era bem mais quente e os bosques tropicais se espalhavam por todo o globo até perto dos polos.",
@@ -203,17 +202,18 @@
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
-    "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas."
+    "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
+    "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras."
   ],
-  "proximo_tema": "Silabário",
-  "ultima_execucao": "2026-12-01T07:36+00:00",
+  "proximo_tema": "História da escrita",
+  "ultima_execucao": "2026-12-01T09:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 42,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Kana (escrita)",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Silabário",
   "via_do_proximo": {
-    "de": "Kana (escrita)",
+    "de": "Silabário",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 73,
+  "tedio": 83,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -251,13 +251,15 @@
         "tipo": "borboleta",
         "desde": "2026-12-01T09:05:12+00:00",
         "ate": "2026-12-01T10:47:44+00:00"
+      },
+      {
+        "id": 152,
+        "tipo": "lagarta",
+        "desde": "2026-12-01T10:10:19+00:00",
+        "ate": "2026-12-01T12:30:00+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T19:44:23+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-11-29T21:50:00+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -413,9 +415,13 @@
       {
         "quando": "2026-12-01T09:05:12+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-01T10:10:19+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 151,
-    "agenda_ate": "2026-12-01T09:06:02+00:00"
+    "seq": 152,
+    "agenda_ate": "2026-12-01T10:46:45+00:00"
   }
 }

@@ -2117,5 +2117,20 @@
     "via": "Língua japonesa",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 147,
+    "quando": "2026-12-01T09:16+00:00",
+    "atividade": "pesquisa",
+    "tema": "Silabário",
+    "fonte": "https://pt.wikipedia.org/wiki/Silab%C3%A1rio",
+    "texto": "São seis horas da manhã e a luz do sol já está clarinha lá fora, mas os meus olhinhos estão bem pesados de sono... Fiquei aqui no computador olhando sobre esse negócio de silabário, que são vários símbolos que juntam sons para formar as palavras. Achei curioso que os caracteres para os sons não parecem ter parentesco entre si, cada um tem um jeito próprio. Agora vou fechar a casinha e deitar na minha caminha para dormir um pouco.",
+    "aprendeu": "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0147.svg",
+    "titulo_desenho": "Símbolos tortos",
+    "via": "Kana (escrita)",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

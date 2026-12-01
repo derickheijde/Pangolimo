@@ -2207,5 +2207,20 @@
     "via": "Grécia",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 153,
+    "quando": "2026-12-01T21:16+00:00",
+    "atividade": "pesquisa",
+    "tema": "Teatro grego",
+    "fonte": "https://pt.wikipedia.org/wiki/Teatro_na_Gr%C3%A9cia_Antiga",
+    "texto": "Estava olhando a telinha do computador e vi que as histórias de teatro lá na Grécia antiga começaram por causa de festas para um tal de Dionísio, que gostava de plantas e vinho. As pessoas usavam máscaras e cantavam juntas naquelas procissões grandonas. Meu olhinho está bem pesadinho agora, acho que vou só deitar na minha caminha e deixar um risquinho verde brilhante no chão até lá.",
+    "aprendeu": "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0153.svg",
+    "titulo_desenho": "Mascara e sol",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

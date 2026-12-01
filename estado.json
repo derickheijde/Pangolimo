@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 29,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 10,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "animais noturnos",
-      "peso": 7,
-      "recente": 0.638
+      "tema": "Grécia Antiga",
+      "peso": 3,
+      "recente": 2.862
     },
     {
-      "tema": "Grécia Antiga",
-      "peso": 2,
-      "recente": 1.908
+      "tema": "animais noturnos",
+      "peso": 7,
+      "recente": 0.623
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.393
+      "recente": 0.383
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.755
+      "recente": 1.712
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.441
+      "recente": 1.406
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.98
+      "recente": 0.956
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.311
+      "recente": 0.303
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.867
+      "recente": 0.846
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.382
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.049
+      "recente": 1.024
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.951
+      "recente": 0.928
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.228
-    },
-    {
-      "tema": "Superfície terrestre",
-      "peso": 2,
-      "recente": 1.195
+      "recente": 1.198
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.591
+      "recente": 0.577
+    },
+    {
+      "tema": "Superfície terrestre",
+      "peso": 2,
+      "recente": 1.166
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.566
+      "recente": 0.552
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.804
+      "recente": 0.785
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.09
+      "recente": 1.064
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.044
+      "recente": 1.019
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.01
+      "recente": 0.986
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.965
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.929
+      "recente": 0.906
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.838
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.818
+      "recente": 0.798
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.782
-    },
-    {
-      "tema": "Avialae",
-      "peso": 2,
-      "recente": 0.772
+      "recente": 0.763
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.468
+      "recente": 0.457
+    },
+    {
+      "tema": "Avialae",
+      "peso": 2,
+      "recente": 0.753
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.14
+      "recente": 0.137
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.721
+      "recente": 0.704
+    },
+    {
+      "tema": "Teatro grego",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.717
-    },
-    {
-      "tema": "Comédia",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.7
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os Eudromaeosauria eram dinossauros terópodes grandes, com penas, que viveram no período Cretáceo.",
     "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
@@ -203,16 +202,21 @@
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
     "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
     "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas.",
-    "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem."
+    "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem.",
+    "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio."
   ],
-  "proximo_tema": "Teatro grego",
-  "ultima_execucao": "2026-12-01T19:34+00:00",
+  "proximo_tema": "Arte da Grécia Antiga",
+  "ultima_execucao": "2026-12-01T21:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 49,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Comédia",
-  "via_do_proximo": null,
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Teatro grego",
+  "via_do_proximo": {
+    "de": "Teatro grego",
+    "sorteado": false,
+    "lang": "pt"
+  },
   "tv": {
     "genero": "novela",
     "descricao": "uma novela",
@@ -224,12 +228,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 157,
-        "tipo": "passarinho",
-        "desde": "2026-12-01T17:20:53+00:00",
-        "ate": "2026-12-01T18:22:43+00:00"
-      },
       {
         "id": 158,
         "tipo": "borboleta",
@@ -247,13 +245,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-01T20:03:44+00:00",
         "ate": "2026-12-01T20:58:13+00:00"
+      },
+      {
+        "id": 161,
+        "tipo": "ratinho",
+        "desde": "2026-12-01T22:43:32+00:00",
+        "ate": "2026-12-01T23:45:41+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T00:01:57+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
-      },
       {
         "quando": "2026-11-30T01:10:22+00:00",
         "texto": "uma coruja pousou num galho"
@@ -409,9 +409,13 @@
       {
         "quando": "2026-12-01T20:03:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-01T22:43:32+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 160,
-    "agenda_ate": "2026-12-01T21:04:15+00:00"
+    "seq": 161,
+    "agenda_ate": "2026-12-01T22:46:00+00:00"
   }
 }

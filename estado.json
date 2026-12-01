@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 29,
+  "energia": 34,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.779
+      "recente": 0.76
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.757
+      "recente": 1.714
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.479
+      "recente": 0.467
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 1.196
+      "recente": 1.167
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.728
+      "recente": 1.686
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 1.059
+      "recente": 1.033
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 1.279
+      "recente": 1.248
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.378
+      "recente": 0.369
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.498
+      "recente": 1.462
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 1.159
+      "recente": 1.131
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.457
+      "recente": 1.422
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.297
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.722
+      "recente": 0.704
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.691
+      "recente": 0.674
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.981
+      "recente": 0.957
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 1.274
+      "recente": 1.243
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.202
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 1.206
+      "recente": 1.177
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 1.135
+      "recente": 1.107
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 1.048
+      "recente": 1.023
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.974
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.954
+      "recente": 0.931
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.918
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.879
+      "recente": 0.858
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.853
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.571
+      "recente": 0.557
     },
     {
       "tema": "Dipluridae",
       "peso": 2,
-      "recente": 0.813
+      "recente": 0.793
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.17
+      "recente": 0.166
     },
     {
       "tema": "Zoólogo",
       "peso": 2,
-      "recente": 0.709
+      "recente": 0.692
     },
     {
       "tema": "Kana (escrita)",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.976
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas."
   ],
   "proximo_tema": "Silabário",
-  "ultima_execucao": "2026-12-01T05:54+00:00",
+  "ultima_execucao": "2026-12-01T07:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Kana (escrita)",
   "via_do_proximo": {
     "de": "Kana (escrita)",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-01T04:24+00:00"
   },
-  "tedio": 63,
+  "tedio": 73,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 147,
-        "tipo": "ratinho",
-        "desde": "2026-12-01T02:47:37+00:00",
-        "ate": "2026-12-01T04:05:21+00:00"
-      },
       {
         "id": 148,
         "tipo": "ratinho",
@@ -245,17 +239,21 @@
         "tipo": "aranha",
         "desde": "2026-12-01T07:20:25+00:00",
         "ate": "2026-12-01T07:52:22+00:00"
+      },
+      {
+        "id": 150,
+        "tipo": "coruja",
+        "desde": "2026-12-01T08:35:09+00:00",
+        "ate": "2026-12-01T10:57:26+00:00"
+      },
+      {
+        "id": 151,
+        "tipo": "borboleta",
+        "desde": "2026-12-01T09:05:12+00:00",
+        "ate": "2026-12-01T10:47:44+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-29T18:51:42+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-11-29T19:26:46+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-11-29T19:44:23+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -407,9 +405,17 @@
       {
         "quando": "2026-12-01T07:20:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-01T08:35:09+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-01T09:05:12+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 149,
-    "agenda_ate": "2026-12-01T07:24:04+00:00"
+    "seq": 151,
+    "agenda_ate": "2026-12-01T09:06:02+00:00"
   }
 }

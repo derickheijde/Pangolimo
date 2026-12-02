@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 53,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.864
+      "recente": 2.772
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.03
+      "recente": 1.965
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.441
+      "recente": 0.427
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.272
+      "recente": 0.263
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.742
+      "recente": 1.686
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.669
+      "recente": 1.616
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.6
+      "recente": 1.549
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.532
+      "recente": 1.483
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.215
+      "recente": 0.208
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.998
+      "recente": 0.966
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.677
+      "recente": 0.655
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.215
+      "recente": 1.176
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.6
+      "recente": 0.581
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.728
+      "recente": 0.705
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.408
+      "recente": 0.395
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.392
+      "recente": 0.379
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.98
+      "recente": 0.949
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.659
+      "recente": 0.638
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.557
+      "recente": 0.539
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.85
+      "recente": 0.823
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.827
+      "recente": 0.801
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.731
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.701
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.679
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.095
+      "recente": 0.092
     },
     {
       "tema": "Eubeia (unidade regional)",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.96
     },
     {
       "tema": "Esquiro",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.96
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.686
+      "recente": 0.664
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.642
+      "recente": 0.621
     },
     {
       "tema": "Delos",
       "peso": 1,
-      "recente": 0.926
+      "recente": 0.896
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental."
   ],
   "proximo_tema": "aranhas",
-  "ultima_execucao": "2026-12-02T20:48+00:00",
+  "ultima_execucao": "2026-12-02T23:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 1,
   "evento": null,
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "comida",
   "origem_do_proximo": null,
   "via_do_proximo": null,
   "tv": {
@@ -219,7 +219,7 @@
     "tema": null,
     "desde": "2026-12-02T15:58+00:00"
   },
-  "tedio": 80,
+  "tedio": 94,
   "cena": {
     "id": 176,
     "quando": "2026-12-02T20:48:40+00:00",
@@ -264,10 +264,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T21:47:59+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-11-30T22:51:43+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -430,6 +426,6 @@
       }
     ],
     "seq": 176,
-    "agenda_ate": "2026-12-02T22:18:40+00:00"
+    "agenda_ate": "2026-12-03T00:33:02+00:00"
   }
 }

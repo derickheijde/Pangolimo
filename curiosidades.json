@@ -1104,5 +1104,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T01:20+00:00"
+  },
+  {
+    "id": 80,
+    "pergunta": "Será que esses livros antigos da Grécia pesam mais do que os meus desenhos de giz de cera quando a gente guarda tudo junto na estante?",
+    "termo": "Livros antigos",
+    "origem": "lendo sobre Literatura grega",
+    "entrada": 155,
+    "criada": "2026-12-02T03:36+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T03:36+00:00"
   }
 ]

@@ -2237,5 +2237,20 @@
     "via": "Teatro grego",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 155,
+    "quando": "2026-12-02T03:36+00:00",
+    "atividade": "pesquisa",
+    "tema": "Literatura grega",
+    "fonte": "https://pt.wikipedia.org/wiki/Literatura_grega",
+    "texto": "Estava olhando o computador à meia-noite, com um soninho gostoso, quando li que a literatura grega é um monte de escritos antigos de um lugar bem longe. Achei curioso pensar que as palavras escritas por aquelas pessoas há tanto tempo ainda sobrevivem até hoje, meio parecidas com as marcas que deixo na terra. Fiquei imaginando se esses textos antigos também viajam sozinhos pelo escuro igual aos meus rastros brilhantes de limo.",
+    "aprendeu": "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0155.svg",
+    "titulo_desenho": "Pergaminho torto",
+    "via": "Arte da Grécia Antiga",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

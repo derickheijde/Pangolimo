@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 87,
+  "energia": 70,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.697
+      "recente": 2.61
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.587
+      "recente": 0.568
+    },
+    {
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 1.968
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.362
+      "recente": 0.35
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.325
+      "recente": 1.282
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.612
-    },
-    {
-      "tema": "Esquilo",
-      "peso": 4,
-      "recente": 0.901
+      "recente": 1.56
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.285
+      "recente": 0.276
+    },
+    {
+      "tema": "Esquilo",
+      "peso": 4,
+      "recente": 0.872
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.797
+      "recente": 0.771
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.259
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.965
+      "recente": 0.934
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.875
+      "recente": 0.847
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.543
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 1.128
+      "recente": 0.525
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.52
+      "recente": 0.503
+    },
+    {
+      "tema": "Guerra da Crimeia",
+      "peso": 2,
+      "recente": 1.092
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.063
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.74
+      "recente": 0.716
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.97
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.93
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.929
+      "recente": 0.899
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.91
+      "recente": 0.881
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.853
+      "recente": 0.825
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.764
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.752
-    },
-    {
-      "tema": "Tardigrada",
-      "peso": 3,
-      "recente": 0.43
+      "recente": 0.728
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.128
+      "recente": 0.124
+    },
+    {
+      "tema": "Tardigrada",
+      "peso": 3,
+      "recente": 0.416
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.696
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.709
+      "recente": 0.686
     },
     {
       "tema": "Arte da Grécia Antiga",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.968
     },
     {
       "tema": "Arte minoica",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.968
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
@@ -203,17 +202,18 @@
     "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas.",
     "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem.",
     "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
-    "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C."
+    "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
+    "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos."
   ],
-  "proximo_tema": "Literatura grega",
-  "ultima_execucao": "2026-12-02T01:20+00:00",
+  "proximo_tema": "Plutarco",
+  "ultima_execucao": "2026-12-02T03:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
+  "fome": 33,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Arte da Grécia Antiga",
+  "origem_do_proximo": "Literatura grega",
   "via_do_proximo": {
-    "de": "Arte da Grécia Antiga",
+    "de": "Literatura grega",
     "sorteado": false,
     "lang": "pt"
   },
@@ -229,26 +229,10 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 161,
-        "tipo": "ratinho",
-        "desde": "2026-12-01T22:43:32+00:00",
-        "ate": "2026-12-01T23:45:41+00:00"
-      },
-      {
         "id": 162,
         "tipo": "coruja",
         "desde": "2026-12-02T00:46:10+00:00",
         "ate": "2026-12-02T02:14:41+00:00"
-      },
-      {
-        "id": 163,
-        "tipo": "ratinho",
-        "desde": "2026-12-02T01:19:30+00:00",
-        "ate": "2026-12-02T01:24:46+00:00",
-        "fim": {
-          "quando": "2026-12-02T01:24:40+00:00",
-          "resultado": "pegou"
-        }
       },
       {
         "id": 164,
@@ -259,13 +243,15 @@
           "quando": "2026-12-02T01:54:23+00:00",
           "resultado": "pegou"
         }
+      },
+      {
+        "id": 165,
+        "tipo": "aranha",
+        "desde": "2026-12-02T04:46:20+00:00",
+        "ate": "2026-12-02T06:08:18+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T05:53:57+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-11-30T06:35:25+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -421,9 +407,13 @@
       {
         "quando": "2026-12-02T01:54:23+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-02T04:46:20+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 164,
-    "agenda_ate": "2026-12-02T02:50:42+00:00"
+    "seq": 165,
+    "agenda_ate": "2026-12-02T05:06:26+00:00"
   }
 }

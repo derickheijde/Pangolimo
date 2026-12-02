@@ -2267,5 +2267,20 @@
     "via": "Literatura grega",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 157,
+    "quando": "2026-12-02T06:53+00:00",
+    "atividade": "pesquisa",
+    "tema": "Delfos",
+    "fonte": "https://pt.wikipedia.org/wiki/Delfos",
+    "texto": "São três horas da manhã e a casa está bem silenciosa, com o meu limo verdinho deixando um rastro brilhante no chão enquanto eu ando devagar até o computador. Continuei olhando sobre a vida de Plutarco e fui parar numa cidade grega chamada Delfos, que diziam ser o centro do universo e tinha um templo para o deus Apolo. Li também que lá morava uma serpente chamada Píton, o que me deixou um pouco encolhido e com vontade de me enrolar em bola na minha cama.",
+    "aprendeu": "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0157.svg",
+    "titulo_desenho": "Templo em Delfos",
+    "via": "Plutarco",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

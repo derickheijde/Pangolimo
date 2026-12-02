@@ -1388,7 +1388,13 @@
   {
     "tema": "Delfos",
     "origem": "Plutarco",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-02T03:58+00:00"
+  },
+  {
+    "tema": "Mitologia grega",
+    "origem": "Delfos",
+    "vezes": 0,
+    "desde": "2026-12-02T06:53+00:00"
   }
 ]

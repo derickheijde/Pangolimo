@@ -1132,5 +1132,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T03:58+00:00"
+  },
+  {
+    "id": 82,
+    "pergunta": "Será que aquela serpente Píton de Delfos era parecida com a cobrinha rara que às vezes passa rastejando lá no fundo do meu quintal?",
+    "termo": "Píton",
+    "origem": "lendo sobre Delfos",
+    "entrada": 157,
+    "criada": "2026-12-02T06:53+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T06:53+00:00"
   }
 ]

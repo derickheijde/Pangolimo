@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 51,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.506
+      "recente": 2.488
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.545
+      "recente": 0.541
+    },
+    {
+      "tema": "Delfos",
+      "peso": 2,
+      "recente": 1.958
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.889
+      "recente": 1.876
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.336
+      "recente": 0.334
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.231
+      "recente": 1.222
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.497
+      "recente": 1.486
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.264
+      "recente": 0.262
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.837
+      "recente": 0.831
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.74
+      "recente": 0.735
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.209
+      "recente": 1.201
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.897
+      "recente": 0.891
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.813
+      "recente": 0.807
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.504
+      "recente": 0.5
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.483
+      "recente": 0.48
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.048
+      "recente": 1.041
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.013
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.687
+      "recente": 0.682
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.931
+      "recente": 0.924
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.887
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.857
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.846
+      "recente": 0.84
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.786
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.734
-    },
-    {
-      "tema": "Cavalinha (planta)",
-      "peso": 2,
-      "recente": 0.699
+      "recente": 0.729
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.119
+      "recente": 0.118
+    },
+    {
+      "tema": "Mitologia grega",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.4
+      "recente": 0.397
     },
     {
-      "tema": "Plutarco",
-      "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Delfos",
-      "peso": 1,
-      "recente": 0.965
+      "tema": "Cavalinha (planta)",
+      "peso": 2,
+      "recente": 0.694
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.663
     },
     {
-      "tema": "Avialae",
-      "peso": 2,
-      "recente": 0.658
+      "tema": "Plutarco",
+      "peso": 1,
+      "recente": 0.958
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
     "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo.",
@@ -203,20 +202,17 @@
     "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
     "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
     "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
-    "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma."
+    "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
+    "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso."
   ],
-  "proximo_tema": "Delfos",
-  "ultima_execucao": "2026-12-02T06:24+00:00",
+  "proximo_tema": "Píton (mitologia)",
+  "ultima_execucao": "2026-12-02T06:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 18,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Plutarco",
-  "via_do_proximo": {
-    "de": "Plutarco",
-    "sorteado": false,
-    "lang": "pt"
-  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Delfos",
+  "via_do_proximo": null,
   "tv": {
     "genero": "documentario",
     "descricao": "um programa sobre Plutarco",
@@ -244,18 +240,20 @@
         "id": 167,
         "tipo": "ratinho",
         "desde": "2026-12-02T07:23:25+00:00",
-        "ate": "2026-12-02T08:30:16+00:00"
+        "ate": "2026-12-02T08:08:51+00:00",
+        "fim": {
+          "quando": "2026-12-02T08:08:45+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 168,
+        "tipo": "coruja",
+        "desde": "2026-12-02T08:04:55+00:00",
+        "ate": "2026-12-02T09:05:45+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T06:45:25+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-11-30T06:54:43+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-11-30T14:56:04+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -407,9 +405,17 @@
       {
         "quando": "2026-12-02T07:23:25+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-02T08:04:55+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-02T08:08:45+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 167,
-    "agenda_ate": "2026-12-02T07:54:52+00:00"
+    "seq": 168,
+    "agenda_ate": "2026-12-02T08:23:15+00:00"
   }
 }

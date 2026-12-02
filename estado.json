@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
-  "dormindo": false,
-  "acao": "comendo",
+  "energia": 24,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.294
+      "recente": 2.282
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.498
+      "recente": 0.495
+    },
+    {
+      "tema": "Éolo",
+      "peso": 2,
+      "recente": 1.957
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.884
-    },
-    {
-      "tema": "Delfos",
-      "peso": 2,
-      "recente": 1.806
+      "recente": 1.875
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.308
+      "recente": 0.306
+    },
+    {
+      "tema": "Delfos",
+      "peso": 2,
+      "recente": 1.797
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.73
-    },
-    {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 1.127
+      "recente": 1.721
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.242
+      "recente": 0.241
+    },
+    {
+      "tema": "Sistemática molecular",
+      "peso": 3,
+      "recente": 1.121
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.371
+      "recente": 1.364
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.766
+      "recente": 0.762
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.677
+      "recente": 0.674
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.822
+      "recente": 0.818
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.108
+      "recente": 1.102
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.461
-    },
-    {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 0.744
+      "recente": 0.459
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.443
+      "recente": 0.441
+    },
+    {
+      "tema": "filo",
+      "peso": 3,
+      "recente": 0.74
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.96
+      "recente": 0.955
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.929
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.629
+      "recente": 0.626
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.848
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.818
+      "recente": 0.814
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.786
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.775
+      "recente": 0.771
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.721
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.108
+      "recente": 0.107
     },
     {
-      "tema": "Píton (mitologia)",
+      "tema": "Ilhas gregas",
       "peso": 1,
-      "recente": 0.962
+      "recente": 1.0
     },
     {
-      "tema": "Éolo",
+      "tema": "Ventos",
       "peso": 1,
-      "recente": 0.962
+      "recente": 1.0
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.672
+      "recente": 0.669
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.366
-    },
-    {
-      "tema": "Cavalinha (planta)",
-      "peso": 2,
-      "recente": 0.64
+      "recente": 0.364
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
     "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo.",
     "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano.",
     "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
@@ -203,17 +202,18 @@
     "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
     "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
-    "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo."
+    "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
+    "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens."
   ],
-  "proximo_tema": "Éolo",
-  "ultima_execucao": "2026-12-02T12:28+00:00",
+  "proximo_tema": "Delos",
+  "ultima_execucao": "2026-12-02T12:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Píton (mitologia)",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Éolo",
   "via_do_proximo": {
-    "de": "Píton (mitologia)",
+    "de": "Éolo",
     "sorteado": true,
     "lang": "pt"
   },
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 170,
-    "agenda_ate": "2026-12-02T13:58:10+00:00"
+    "agenda_ate": "2026-12-02T14:18:55+00:00"
   }
 }

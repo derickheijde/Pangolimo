@@ -2297,5 +2297,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 159,
+    "quando": "2026-12-02T12:48+00:00",
+    "atividade": "pesquisa",
+    "tema": "Éolo",
+    "fonte": "https://pt.wikipedia.org/wiki/%C3%89olo",
+    "texto": "Achei meio engraçado pensar num senhor guardando os ventos todos dentro de um saco de couro, como se fossem bichinhos bravos presos na caixa. Fiquei aqui piscando devagar, com os olhos bem pesados de sono, imaginando se o vento que balança a grama do meu quintal já andou por ilhas com muralhas de bronze. Minha energia tá bem baixinha agora, só com trinta e oito, e acho que vou enrolar meu corpinho na cama e dormir agorinha mesmo. Deixei um rastro brilhante de limo verde vindo até a mesa do computador, e agora meus passos tão bem lentinhos. Sem querer, cliquei em outro link e fui parar numa tal de Delos.",
+    "aprendeu": "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0159.svg",
+    "titulo_desenho": "O saco de ventos",
+    "via": "Píton (mitologia)",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

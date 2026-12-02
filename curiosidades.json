@@ -820,10 +820,16 @@
     "criada": "2026-11-30T08:24+00:00",
     "status": "aberta",
     "resposta": "",
-    "notas": [],
+    "notas": [
+      {
+        "quando": "2026-12-02T12:48+00:00",
+        "texto": "Parece que os ventos vêm de longe, talvez até de ilhas com muralhas de bronze, e não só do mapa meteorológico da telinha.",
+        "tipo": "consideracao"
+      }
+    ],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-11-30T08:24+00:00"
+    "atualizada": "2026-12-02T12:48+00:00"
   },
   {
     "id": 60,
@@ -1160,5 +1166,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T09:50+00:00"
+  },
+  {
+    "id": 84,
+    "pergunta": "Será que esse saco de ventos do Éolo era parecido com aqueles sacos pesados que a gente acha revirando o lixo lá perto da cerca?",
+    "termo": "saco de ventos",
+    "origem": "lendo sobre Éolo",
+    "entrada": 159,
+    "criada": "2026-12-02T12:48+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T12:48+00:00"
   }
 ]

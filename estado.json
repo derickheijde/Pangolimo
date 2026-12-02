@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 68,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.596
+      "recente": 2.506
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.565
+      "recente": 0.545
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.957
+      "recente": 1.889
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.348
+      "recente": 0.336
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.275
+      "recente": 1.231
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.551
+      "recente": 1.497
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.274
+      "recente": 0.264
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.867
+      "recente": 0.837
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.767
+      "recente": 0.74
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.252
+      "recente": 1.209
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.929
+      "recente": 0.897
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.842
+      "recente": 0.813
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.522
+      "recente": 0.504
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.5
+      "recente": 0.483
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.086
+      "recente": 1.048
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.057
+      "recente": 1.02
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.712
+      "recente": 0.687
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.965
+      "recente": 0.931
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.893
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.863
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.846
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.792
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.734
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.699
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.123
+      "recente": 0.119
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.414
+      "recente": 0.4
     },
     {
       "tema": "Plutarco",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.965
     },
     {
       "tema": "Delfos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.965
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.668
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.658
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma."
   ],
   "proximo_tema": "Delfos",
-  "ultima_execucao": "2026-12-02T03:58+00:00",
+  "ultima_execucao": "2026-12-02T06:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 13,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Plutarco",
   "via_do_proximo": {
     "de": "Plutarco",
@@ -229,27 +229,25 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 162,
-        "tipo": "coruja",
-        "desde": "2026-12-02T00:46:10+00:00",
-        "ate": "2026-12-02T02:14:41+00:00"
-      },
-      {
         "id": 165,
         "tipo": "aranha",
         "desde": "2026-12-02T04:46:20+00:00",
         "ate": "2026-12-02T06:08:18+00:00"
+      },
+      {
+        "id": 166,
+        "tipo": "aranha",
+        "desde": "2026-12-02T06:50:19+00:00",
+        "ate": "2026-12-02T08:09:15+00:00"
+      },
+      {
+        "id": 167,
+        "tipo": "ratinho",
+        "desde": "2026-12-02T07:23:25+00:00",
+        "ate": "2026-12-02T08:30:16+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T06:35:25+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-11-30T06:42:51+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-11-30T06:45:25+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -401,9 +399,17 @@
       {
         "quando": "2026-12-02T04:46:20+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-02T06:50:19+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-02T07:23:25+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 165,
-    "agenda_ate": "2026-12-02T05:28:57+00:00"
+    "seq": 167,
+    "agenda_ate": "2026-12-02T07:54:52+00:00"
   }
 }

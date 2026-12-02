@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 63,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.61
+      "recente": 2.596
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.568
+      "recente": 0.565
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.968
+      "recente": 1.957
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.35
+      "recente": 0.348
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.282
+      "recente": 1.275
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.56
+      "recente": 1.551
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.276
+      "recente": 0.274
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.872
+      "recente": 0.867
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.771
+      "recente": 0.767
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.252
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.934
+      "recente": 0.929
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.847
+      "recente": 0.842
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.525
+      "recente": 0.522
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.503
+      "recente": 0.5
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.092
+      "recente": 1.086
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.057
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.716
+      "recente": 0.712
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.965
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.93
+      "recente": 0.925
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.894
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.876
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.82
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.76
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.728
+      "recente": 0.724
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.124
+      "recente": 0.123
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.414
+    },
+    {
+      "tema": "Plutarco",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Delfos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.692
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.686
-    },
-    {
-      "tema": "Arte da Grécia Antiga",
-      "peso": 1,
-      "recente": 0.968
-    },
-    {
-      "tema": "Arte minoica",
-      "peso": 1,
-      "recente": 0.968
+      "recente": 0.682
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
     "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
@@ -203,25 +202,26 @@
     "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem.",
     "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
     "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
-    "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos."
+    "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
+    "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma."
   ],
-  "proximo_tema": "Plutarco",
-  "ultima_execucao": "2026-12-02T03:36+00:00",
+  "proximo_tema": "Delfos",
+  "ultima_execucao": "2026-12-02T03:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Literatura grega",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Plutarco",
   "via_do_proximo": {
-    "de": "Literatura grega",
+    "de": "Plutarco",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma novela",
-    "tema": null,
-    "desde": "2026-12-01T04:24+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Plutarco",
+    "tema": "Plutarco",
+    "desde": "2026-12-02T03:58+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -233,16 +233,6 @@
         "tipo": "coruja",
         "desde": "2026-12-02T00:46:10+00:00",
         "ate": "2026-12-02T02:14:41+00:00"
-      },
-      {
-        "id": 164,
-        "tipo": "ratinho",
-        "desde": "2026-12-02T01:46:44+00:00",
-        "ate": "2026-12-02T01:54:29+00:00",
-        "fim": {
-          "quando": "2026-12-02T01:54:23+00:00",
-          "resultado": "pegou"
-        }
       },
       {
         "id": 165,
@@ -414,6 +404,6 @@
       }
     ],
     "seq": 165,
-    "agenda_ate": "2026-12-02T05:06:26+00:00"
+    "agenda_ate": "2026-12-02T05:28:57+00:00"
   }
 }

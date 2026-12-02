@@ -2252,5 +2252,20 @@
     "via": "Arte da Grécia Antiga",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 156,
+    "quando": "2026-12-02T03:58+00:00",
+    "atividade": "programa",
+    "tema": "Plutarco",
+    "fonte": "https://pt.wikipedia.org/wiki/Plutarco",
+    "texto": "Estava no sofá, piscando meio devagar por causa do sono, quando passei para um programa sobre um homem chamado Plutarco que viveu na Grécia Antiga. Ele viajou bastante, foi até o Egito e virou sacerdote de um deus chamado Apolo lá em Delfos. Achei curioso como ele andava por tantos lugares diferentes escrevendo sobre a vida dos outros. Fiquei enroladinho no sofá, meio quentinho, pensando se ele levava um monte de pergaminhos pesados nas viagens dele.",
+    "aprendeu": "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0156.svg",
+    "titulo_desenho": "Homem com pergaminho",
+    "via": "Literatura grega",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

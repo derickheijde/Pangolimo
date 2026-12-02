@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 33,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.384
+      "recente": 2.372
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.518
+      "recente": 0.515
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.958
+      "recente": 1.948
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.876
+      "recente": 1.867
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.32
+      "recente": 0.318
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.798
+      "recente": 1.789
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.171
+      "recente": 1.165
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.251
+      "recente": 0.25
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.424
+      "recente": 1.417
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.796
+      "recente": 0.792
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.704
+      "recente": 0.7
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.854
+      "recente": 0.85
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.151
+      "recente": 1.145
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.479
+      "recente": 0.477
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.773
+      "recente": 0.769
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.46
+      "recente": 0.458
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.997
+      "recente": 0.992
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.966
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.653
+      "recente": 0.65
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.885
+      "recente": 0.881
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.85
+      "recente": 0.846
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.821
+      "recente": 0.817
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.801
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.749
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.113
+      "recente": 0.112
     },
     {
       "tema": "Píton (mitologia)",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Éolo",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.699
+      "recente": 0.695
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.38
+      "recente": 0.378
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.662
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo."
   ],
   "proximo_tema": "Éolo",
-  "ultima_execucao": "2026-12-02T09:50+00:00",
+  "ultima_execucao": "2026-12-02T10:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 51,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Píton (mitologia)",
@@ -228,22 +228,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 166,
-        "tipo": "aranha",
-        "desde": "2026-12-02T06:50:19+00:00",
-        "ate": "2026-12-02T08:09:15+00:00"
-      },
-      {
-        "id": 167,
-        "tipo": "ratinho",
-        "desde": "2026-12-02T07:23:25+00:00",
-        "ate": "2026-12-02T08:08:51+00:00",
-        "fim": {
-          "quando": "2026-12-02T08:08:45+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 168,
         "tipo": "coruja",
@@ -426,6 +410,6 @@
       }
     ],
     "seq": 170,
-    "agenda_ate": "2026-12-02T11:20:28+00:00"
+    "agenda_ate": "2026-12-02T11:40:54+00:00"
   }
 }

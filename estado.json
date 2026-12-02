@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 87,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.713
+      "recente": 2.697
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.59
+      "recente": 0.587
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.364
-    },
-    {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 1.622
+      "recente": 0.362
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.333
+      "recente": 1.325
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 1.612
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.906
+      "recente": 0.901
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.287
+      "recente": 0.285
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.802
+      "recente": 0.797
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.309
+      "recente": 1.301
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.88
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 1.135
+      "recente": 0.875
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.546
+      "recente": 0.543
     },
     {
-      "tema": "Superfície terrestre",
+      "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.128
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.523
+      "recente": 0.52
+    },
+    {
+      "tema": "Superfície terrestre",
+      "peso": 2,
+      "recente": 1.099
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.744
+      "recente": 0.74
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.008
+      "recente": 1.002
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.967
+      "recente": 0.961
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.935
+      "recente": 0.929
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.915
+      "recente": 0.91
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.853
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.795
+      "recente": 0.79
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.756
-    },
-    {
-      "tema": "Carbónico",
-      "peso": 2,
-      "recente": 0.723
+      "recente": 0.752
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.433
-    },
-    {
-      "tema": "Avialae",
-      "peso": 2,
-      "recente": 0.713
+      "recente": 0.43
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.129
+      "recente": 0.128
     },
     {
-      "tema": "Scipionyx",
+      "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.719
     },
     {
-      "tema": "Teatro grego",
+      "tema": "Avialae",
+      "peso": 2,
+      "recente": 0.709
+    },
+    {
+      "tema": "Arte da Grécia Antiga",
       "peso": 1,
-      "recente": 0.948
+      "recente": 1.0
     },
     {
-      "tema": "Cretáceo",
-      "peso": 2,
-      "recente": 0.664
+      "tema": "Literatura grega",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Arte minoica",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Velociraptor foi um dinossauro menor do que os outros dromaeossaurídeos, com crânio longo e penas.",
     "Aprendi que Avialae é um grupo que junta as aves e os dinossauros com asas mais parecidos com elas.",
     "Aprendi que o período Carbônico foi uma época antiga cheia de grandes florestas e pântanos que deram origem a muita terra de carvão mineral.",
     "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
@@ -203,17 +202,18 @@
     "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
     "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas.",
     "Aprendi que a comédia surgiu na Grécia Antiga com peças de teatro e sátiras para fazer as pessoas rirem.",
-    "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio."
+    "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
+    "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C."
   ],
-  "proximo_tema": "Arte da Grécia Antiga",
-  "ultima_execucao": "2026-12-02T00:56+00:00",
+  "proximo_tema": "Literatura grega",
+  "ultima_execucao": "2026-12-02T01:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 10,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Teatro grego",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Arte da Grécia Antiga",
   "via_do_proximo": {
-    "de": "Teatro grego",
+    "de": "Arte da Grécia Antiga",
     "sorteado": false,
     "lang": "pt"
   },
@@ -424,6 +424,6 @@
       }
     ],
     "seq": 164,
-    "agenda_ate": "2026-12-02T02:26:31+00:00"
+    "agenda_ate": "2026-12-02T02:50:42+00:00"
   }
 }

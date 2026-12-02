@@ -2222,5 +2222,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 154,
+    "quando": "2026-12-02T01:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Arte da Grécia Antiga",
+    "fonte": "https://pt.wikipedia.org/wiki/Arte_da_Gr%C3%A9cia_Antiga",
+    "texto": "São dez horas da noite e meus olhinhos estão pesados, mas continuei olhando para a tela um pouquinho mais. Li que a arte lá na Grécia Antiga durou centenas de anos até os romanos chegarem. Fico imaginando como seria desenhar com tantas regras de proporção que eles inventaram. Meu rastro brilhante verde-limo ficou ali no chão da toca enquanto eu pensava nisso.",
+    "aprendeu": "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0154.svg",
+    "titulo_desenho": "Estátua grega tortinha",
+    "via": "Teatro grego",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

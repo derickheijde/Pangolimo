@@ -1360,5 +1360,23 @@
     "origem": "Comédia",
     "vezes": 1,
     "desde": "2026-12-01T19:34+00:00"
+  },
+  {
+    "tema": "Arte da Grécia Antiga",
+    "origem": "Teatro grego",
+    "vezes": 1,
+    "desde": "2026-12-02T01:20+00:00"
+  },
+  {
+    "tema": "Literatura grega",
+    "origem": "Arte da Grécia Antiga",
+    "vezes": 0,
+    "desde": "2026-12-02T01:20+00:00"
+  },
+  {
+    "tema": "Arte minoica",
+    "origem": "Arte da Grécia Antiga",
+    "vezes": 0,
+    "desde": "2026-12-02T01:20+00:00"
   }
 ]

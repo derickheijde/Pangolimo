@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 77,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.193
+      "recente": 2.179
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.476
+      "recente": 0.473
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.869
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.802
+      "recente": 1.791
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.294
+      "recente": 0.292
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.727
+      "recente": 1.716
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.654
+      "recente": 1.644
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.232
+      "recente": 0.231
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.078
+      "recente": 1.071
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.732
+      "recente": 0.727
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.311
+      "recente": 1.303
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.648
+      "recente": 0.644
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.052
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.441
+      "recente": 0.438
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.424
+      "recente": 0.421
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.711
+      "recente": 0.707
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.912
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.602
+      "recente": 0.598
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.887
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.815
+      "recente": 0.81
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.777
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.756
+      "recente": 0.751
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.736
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.103
+      "recente": 0.102
     },
     {
       "tema": "Delos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Míconos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Anatólia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.689
     },
     {
       "tema": "Ilhas gregas",
       "peso": 1,
-      "recente": 0.961
+      "recente": 0.955
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis."
   ],
   "proximo_tema": "Míconos",
-  "ultima_execucao": "2026-12-02T15:32+00:00",
+  "ultima_execucao": "2026-12-02T15:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 40,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Delos",
   "via_do_proximo": {
     "de": "Delos",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Plutarco",
-    "tema": "Plutarco",
-    "desde": "2026-12-02T03:58+00:00"
+    "genero": "desenho",
+    "descricao": "um desenho animado",
+    "tema": null,
+    "desde": "2026-12-02T15:58+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -239,13 +239,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-02T16:08:42+00:00",
         "ate": "2026-12-02T17:20:06+00:00"
+      },
+      {
+        "id": 173,
+        "tipo": "esquilo",
+        "desde": "2026-12-02T17:20:47+00:00",
+        "ate": "2026-12-02T18:06:05+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T18:32:04+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-11-30T18:47:55+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -401,9 +403,13 @@
       {
         "quando": "2026-12-02T16:08:42+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-02T17:20:47+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 172,
-    "agenda_ate": "2026-12-02T17:02:25+00:00"
+    "seq": 173,
+    "agenda_ate": "2026-12-02T17:28:11+00:00"
   }
 }

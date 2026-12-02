@@ -2312,5 +2312,20 @@
     "via": "Píton (mitologia)",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 160,
+    "quando": "2026-12-02T15:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Delos",
+    "fonte": "https://pt.wikipedia.org/wiki/Delos",
+    "texto": "Eu cliquei sem querer num lugar chamado Delos e acabei descobrindo que é uma ilha onde nasceram dois deuses chamados Apolo e Ártemis. Fiquei imaginando como deve ser morar num lugar cercado por água por todos os lados, bem diferente da minha toca e do meu formigueiro. O texto falava de vestígios antigos e de um monte chamado Cinto no meio da ilha. O meu limo verde deixou uma marquinha brilhante na beirada da mesa enquanto eu lia tudo isso devagar.",
+    "aprendeu": "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0160.svg",
+    "titulo_desenho": "Ilha de Delos",
+    "via": "Éolo",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

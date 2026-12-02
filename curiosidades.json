@@ -1180,5 +1180,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T12:48+00:00"
+  },
+  {
+    "id": 85,
+    "pergunta": "Será que os bichinhos que moram em ilhas tão pequenas conseguem ouvir o som do mar batendo nas pedras o dia inteiro?",
+    "termo": "Míconos",
+    "origem": "lendo sobre Delos",
+    "entrada": 160,
+    "criada": "2026-12-02T15:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T15:32+00:00"
   }
 ]

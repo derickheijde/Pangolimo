@@ -2282,5 +2282,20 @@
     "via": "Plutarco",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 158,
+    "quando": "2026-12-02T09:50+00:00",
+    "atividade": "pesquisa",
+    "tema": "Píton (mitologia)",
+    "fonte": "https://pt.wikipedia.org/wiki/P%C3%ADton_%28mitologia%29",
+    "texto": "Estava aqui quietinho no computador, meio com sono, quando li sobre uma serpente enorme chamada Píton que nasceu do lodo na Terra e vivia lá em Delfos. O deus Apolo acabou derrotando essa cobra perto de uma fonte, e achei curioso que o nome do oráculo veio da decomposição dela. Fiquei pensando se cobras tão grandes assim conseguiriam se esconder embaixo da terra sem fazer o meu formigueiro desabar. Enquanto eu via isso, acabei clicando sem querer num link que me levou direto para uma página sobre Éolo.",
+    "aprendeu": "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0158.svg",
+    "titulo_desenho": "cobra no lodo",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

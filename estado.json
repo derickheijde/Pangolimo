@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 33,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.488
+      "recente": 2.384
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.541
+      "recente": 0.518
     },
     {
-      "tema": "Delfos",
+      "tema": "Mitologia grega",
       "peso": 2,
       "recente": 1.958
     },
     {
-      "tema": "Literatura grega",
+      "tema": "Delfos",
       "peso": 2,
       "recente": 1.876
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.334
+      "recente": 0.32
+    },
+    {
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 1.798
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.222
-    },
-    {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 1.486
+      "recente": 1.171
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.262
+      "recente": 0.251
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 1.424
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.831
+      "recente": 0.796
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.735
-    },
-    {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 1.201
+      "recente": 0.704
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.891
+      "recente": 0.854
     },
     {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 0.807
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 1.151
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.5
+      "recente": 0.479
+    },
+    {
+      "tema": "filo",
+      "peso": 3,
+      "recente": 0.773
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.48
+      "recente": 0.46
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.041
+      "recente": 0.997
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.013
+      "recente": 0.971
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.682
+      "recente": 0.653
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.924
+      "recente": 0.885
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.85
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.821
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.805
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.786
-    },
-    {
-      "tema": "Pteridophyta",
-      "peso": 2,
-      "recente": 0.729
+      "recente": 0.753
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.118
+      "recente": 0.113
     },
     {
-      "tema": "Mitologia grega",
+      "tema": "Píton (mitologia)",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Éolo",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Pteridophyta",
+      "peso": 2,
+      "recente": 0.699
+    },
+    {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.397
+      "recente": 0.38
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.694
-    },
-    {
-      "tema": "Carbónico",
-      "peso": 2,
-      "recente": 0.663
-    },
-    {
-      "tema": "Plutarco",
-      "peso": 1,
-      "recente": 0.958
+      "recente": 0.665
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o gênero Equisetum agrupa as cavalinhas, também conhecidas por nomes como rabo-de-cavalo.",
     "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
     "Aprendi que os fetos leptosporangiados são o maior grupo de pteridófitas, com milhares de espécies no mundo.",
     "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano.",
@@ -203,16 +202,21 @@
     "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
     "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
-    "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso."
+    "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
+    "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo."
   ],
-  "proximo_tema": "Píton (mitologia)",
-  "ultima_execucao": "2026-12-02T06:53+00:00",
+  "proximo_tema": "Éolo",
+  "ultima_execucao": "2026-12-02T09:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 48,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Delfos",
-  "via_do_proximo": null,
+  "origem_do_proximo": "Píton (mitologia)",
+  "via_do_proximo": {
+    "de": "Píton (mitologia)",
+    "sorteado": true,
+    "lang": "pt"
+  },
   "tv": {
     "genero": "documentario",
     "descricao": "um programa sobre Plutarco",
@@ -224,12 +228,6 @@
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 165,
-        "tipo": "aranha",
-        "desde": "2026-12-02T04:46:20+00:00",
-        "ate": "2026-12-02T06:08:18+00:00"
-      },
       {
         "id": 166,
         "tipo": "aranha",
@@ -251,17 +249,21 @@
         "tipo": "coruja",
         "desde": "2026-12-02T08:04:55+00:00",
         "ate": "2026-12-02T09:05:45+00:00"
+      },
+      {
+        "id": 169,
+        "tipo": "borboleta",
+        "desde": "2026-12-02T10:20:10+00:00",
+        "ate": "2026-12-02T11:38:25+00:00"
+      },
+      {
+        "id": 170,
+        "tipo": "aranha",
+        "desde": "2026-12-02T10:24:18+00:00",
+        "ate": "2026-12-02T11:43:22+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T14:56:04+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-11-30T15:45:46+00:00",
-        "texto": "Pangolimo ficou observando um esquilo"
-      },
       {
         "quando": "2026-11-30T16:47:35+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -413,9 +415,17 @@
       {
         "quando": "2026-12-02T08:08:45+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-02T10:20:10+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-02T10:24:18+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 168,
-    "agenda_ate": "2026-12-02T08:23:15+00:00"
+    "seq": 170,
+    "agenda_ate": "2026-12-02T11:20:28+00:00"
   }
 }

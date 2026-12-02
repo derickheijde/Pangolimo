@@ -1146,5 +1146,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T06:53+00:00"
+  },
+  {
+    "id": 83,
+    "pergunta": "Será que o lodo de onde nasceu essa serpente gigante é parecido com a lama fresca que fica no fundo do meu quintal?",
+    "termo": "lodo",
+    "origem": "lendo sobre Píton (mitologia)",
+    "entrada": 158,
+    "criada": "2026-12-02T09:50+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T09:50+00:00"
   }
 ]

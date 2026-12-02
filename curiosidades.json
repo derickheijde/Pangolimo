@@ -1208,5 +1208,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T18:38+00:00"
+  },
+  {
+    "id": 87,
+    "pergunta": "Será que na ilha de Eubeia tem formigueiros parecidos com o meu canto da sala?",
+    "termo": "Eubeia",
+    "origem": "lendo sobre Eubeia (unidade regional)",
+    "entrada": 162,
+    "criada": "2026-12-02T20:17+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T20:17+00:00"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 66,
+  "energia": 51,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.956
+      "recente": 2.886
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.096
+      "recente": 2.046
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.455
-    },
-    {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 1.798
+      "recente": 0.444
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.281
+      "recente": 0.274
+    },
+    {
+      "tema": "Éolo",
+      "peso": 2,
+      "recente": 1.755
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.723
+      "recente": 1.682
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.651
+      "recente": 1.612
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.544
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.222
+      "recente": 0.217
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.031
+      "recente": 1.006
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.699
+      "recente": 0.682
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.254
+      "recente": 1.224
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.62
+      "recente": 0.605
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.752
+      "recente": 0.734
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.421
-    },
-    {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 1.012
+      "recente": 0.411
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.405
+      "recente": 0.395
+    },
+    {
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 0.988
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.68
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 0.878
+      "recente": 0.664
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.575
+      "recente": 0.561
+    },
+    {
+      "tema": "Guerra da Crimeia",
+      "peso": 2,
+      "recente": 0.857
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.853
+      "recente": 0.833
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.761
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.73
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.706
     },
     {
-      "tema": "Filogenia",
-      "peso": 2,
-      "recente": 0.708
+      "tema": "Eubeia (unidade regional)",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Esquiro",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.098
+      "recente": 0.096
+    },
+    {
+      "tema": "Filogenia",
+      "peso": 2,
+      "recente": 0.691
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.663
+      "recente": 0.647
     },
     {
       "tema": "Delos",
       "peso": 1,
-      "recente": 0.956
-    },
-    {
-      "tema": "Anatólia",
-      "peso": 1,
-      "recente": 0.956
-    },
-    {
-      "tema": "Ilhas gregas",
-      "peso": 1,
-      "recente": 0.919
+      "recente": 0.933
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
     "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
     "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
@@ -203,20 +202,17 @@
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
     "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
-    "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá."
+    "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
+    "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental."
   ],
-  "proximo_tema": "Eubeia (unidade regional)",
-  "ultima_execucao": "2026-12-02T18:38+00:00",
+  "proximo_tema": "Esquiro",
+  "ultima_execucao": "2026-12-02T20:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 15,
+  "fome": 32,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Míconos",
-  "via_do_proximo": {
-    "de": "Míconos",
-    "sorteado": false,
-    "lang": "pt"
-  },
+  "origem_do_proximo": "Eubeia (unidade regional)",
+  "via_do_proximo": null,
   "tv": {
     "genero": "desenho",
     "descricao": "um desenho animado",
@@ -229,35 +225,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 171,
-        "tipo": "borboleta",
-        "desde": "2026-12-02T15:40:05+00:00",
-        "ate": "2026-12-02T17:21:18+00:00"
-      },
-      {
-        "id": 172,
-        "tipo": "passarinho",
-        "desde": "2026-12-02T16:08:42+00:00",
-        "ate": "2026-12-02T17:20:06+00:00"
-      },
-      {
-        "id": 173,
-        "tipo": "esquilo",
-        "desde": "2026-12-02T17:20:47+00:00",
-        "ate": "2026-12-02T18:06:05+00:00"
-      },
-      {
         "id": 174,
         "tipo": "passarinho",
         "desde": "2026-12-02T19:38:37+00:00",
         "ate": "2026-12-02T21:22:47+00:00"
+      },
+      {
+        "id": 175,
+        "tipo": "aranha",
+        "desde": "2026-12-02T20:41:25+00:00",
+        "ate": "2026-12-02T21:15:42+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T21:26:21+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-11-30T21:47:59+00:00",
         "texto": "uma borboleta chegou voando"
@@ -413,9 +393,13 @@
       {
         "quando": "2026-12-02T19:38:37+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-02T20:41:25+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 174,
-    "agenda_ate": "2026-12-02T20:08:11+00:00"
+    "seq": 175,
+    "agenda_ate": "2026-12-02T21:47:57+00:00"
   }
 }

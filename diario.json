@@ -2342,5 +2342,20 @@
     "via": "Delos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 162,
+    "quando": "2026-12-02T20:17+00:00",
+    "atividade": "pesquisa",
+    "tema": "Eubeia (unidade regional)",
+    "fonte": "https://pt.wikipedia.org/wiki/Eubeia_%28unidade_regional%29",
+    "texto": "Hum... Senti um soninho leve enquanto olhava a tela do computador, mas li que Eubeia é uma ilha que fica perto de uma parte da Grécia Continental. Achei curioso que o nome é meio parecido com o do Éolo, que guarda os ventos, embora sejam coisas diferentes. Fiquei aqui pensando se a terra de lá é parecida com a lama fresca do meu quintal. Deixei um rastro verde brilhante no chão da casinha enquanto andava até a janela para ver o tempo calmo.",
+    "aprendeu": "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0162.svg",
+    "titulo_desenho": "Ilha de Eubeia",
+    "via": "Míconos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

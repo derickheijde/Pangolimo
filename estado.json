@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.773
+      "recente": 2.713
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.603
+      "recente": 0.59
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.372
+      "recente": 0.364
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.622
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.362
+      "recente": 1.333
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.926
+      "recente": 0.906
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.293
+      "recente": 0.287
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.82
+      "recente": 0.802
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 1.338
+      "recente": 1.309
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.992
+      "recente": 0.971
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.899
+      "recente": 0.88
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 1.16
+      "recente": 1.135
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.558
+      "recente": 0.546
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.106
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.535
+      "recente": 0.523
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.76
+      "recente": 0.744
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 1.03
+      "recente": 1.008
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.988
+      "recente": 0.967
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.956
+      "recente": 0.935
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.935
+      "recente": 0.915
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.858
     },
     {
       "tema": "Pteridophyta",
       "peso": 2,
-      "recente": 0.812
+      "recente": 0.795
     },
     {
       "tema": "Cavalinha (planta)",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.756
     },
     {
       "tema": "Carbónico",
       "peso": 2,
-      "recente": 0.739
+      "recente": 0.723
     },
     {
       "tema": "Tardigrada",
       "peso": 3,
-      "recente": 0.443
+      "recente": 0.433
     },
     {
       "tema": "Avialae",
       "peso": 2,
-      "recente": 0.729
+      "recente": 0.713
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.132
+      "recente": 0.129
     },
     {
       "tema": "Scipionyx",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.668
     },
     {
       "tema": "Teatro grego",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.948
     },
     {
       "tema": "Cretáceo",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.664
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio."
   ],
   "proximo_tema": "Arte da Grécia Antiga",
-  "ultima_execucao": "2026-12-01T23:26+00:00",
+  "ultima_execucao": "2026-12-02T00:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Teatro grego",
   "via_do_proximo": {
     "de": "Teatro grego",
@@ -239,25 +239,29 @@
         "tipo": "coruja",
         "desde": "2026-12-02T00:46:10+00:00",
         "ate": "2026-12-02T02:14:41+00:00"
+      },
+      {
+        "id": 163,
+        "tipo": "ratinho",
+        "desde": "2026-12-02T01:19:30+00:00",
+        "ate": "2026-12-02T01:24:46+00:00",
+        "fim": {
+          "quando": "2026-12-02T01:24:40+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 164,
+        "tipo": "ratinho",
+        "desde": "2026-12-02T01:46:44+00:00",
+        "ate": "2026-12-02T01:54:29+00:00",
+        "fim": {
+          "quando": "2026-12-02T01:54:23+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-11-30T02:05:14+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-11-30T02:13:07+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
-      {
-        "quando": "2026-11-30T02:25:41+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-11-30T02:31:54+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-11-30T05:53:57+00:00",
         "texto": "uma coruja pousou num galho"
@@ -401,9 +405,25 @@
       {
         "quando": "2026-12-02T00:46:10+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-02T01:19:30+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-02T01:24:40+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-02T01:46:44+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-02T01:54:23+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 162,
-    "agenda_ate": "2026-12-02T00:56:54+00:00"
+    "seq": 164,
+    "agenda_ate": "2026-12-02T02:26:31+00:00"
   }
 }

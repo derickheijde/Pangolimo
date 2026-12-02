@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 82,
+  "energia": 66,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "Míconos",
+      "peso": 3,
+      "recente": 2.956
+    },
+    {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.111
+      "recente": 2.096
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.458
+      "recente": 0.455
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.811
-    },
-    {
-      "tema": "Mitologia grega",
-      "peso": 2,
-      "recente": 1.735
+      "recente": 1.798
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.283
+      "recente": 0.281
+    },
+    {
+      "tema": "Mitologia grega",
+      "peso": 2,
+      "recente": 1.723
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.663
+      "recente": 1.651
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.593
+      "recente": 1.582
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.224
+      "recente": 0.222
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.038
+      "recente": 1.031
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.704
+      "recente": 0.699
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.263
+      "recente": 1.254
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.624
+      "recente": 0.62
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.757
-    },
-    {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 1.019
+      "recente": 0.752
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.424
+      "recente": 0.421
+    },
+    {
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 1.012
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.408
+      "recente": 0.405
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.685
+      "recente": 0.68
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.878
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.579
+      "recente": 0.575
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.853
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.78
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.748
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.728
+      "recente": 0.723
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.708
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.099
-    },
-    {
-      "tema": "Delos",
-      "peso": 1,
-      "recente": 0.963
-    },
-    {
-      "tema": "Míconos",
-      "peso": 1,
-      "recente": 0.963
-    },
-    {
-      "tema": "Anatólia",
-      "peso": 1,
-      "recente": 0.963
+      "recente": 0.098
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.663
+    },
+    {
+      "tema": "Delos",
+      "peso": 1,
+      "recente": 0.956
+    },
+    {
+      "tema": "Anatólia",
+      "peso": 1,
+      "recente": 0.956
     },
     {
       "tema": "Ilhas gregas",
       "peso": 1,
-      "recente": 0.925
+      "recente": 0.919
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a diversificação das samambaias ocorreu há mais de 400 milhões de anos, no Devoniano.",
     "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
     "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
@@ -203,17 +202,18 @@
     "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
     "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
-    "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis."
+    "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
+    "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá."
   ],
-  "proximo_tema": "Míconos",
-  "ultima_execucao": "2026-12-02T18:09+00:00",
+  "proximo_tema": "Eubeia (unidade regional)",
+  "ultima_execucao": "2026-12-02T18:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
+  "fome": 15,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Delos",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Míconos",
   "via_do_proximo": {
-    "de": "Delos",
+    "de": "Míconos",
     "sorteado": false,
     "lang": "pt"
   },
@@ -416,6 +416,6 @@
       }
     ],
     "seq": 174,
-    "agenda_ate": "2026-12-02T19:39:04+00:00"
+    "agenda_ate": "2026-12-02T20:08:11+00:00"
   }
 }

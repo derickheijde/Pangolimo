@@ -2327,5 +2327,20 @@
     "via": "Éolo",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 161,
+    "quando": "2026-12-02T18:38+00:00",
+    "atividade": "pesquisa",
+    "tema": "Míconos",
+    "fonte": "https://pt.wikipedia.org/wiki/M%C3%ADconos",
+    "texto": "Estou aqui no computador, piscando os olhos bem devagar porque o sono está pesado, mas cliquei num link que falava de uma ilha chamada Míconos. Ela fica pertinho de Delos e ganha o apelido de ilha dos ventos por causa das rajadas fortes que passam por lá. Fiquei imaginando o vento batendo nas minhas orelhas na certa hora da noite, fazendo cócegas no meu pelo. Meus passos deixam um rastro brilhante de limo verde enquanto ando pela toca, e o som das teclas é o único barulho agora.",
+    "aprendeu": "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0161.svg",
+    "titulo_desenho": "Ilha dos Ventos",
+    "via": "Delos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

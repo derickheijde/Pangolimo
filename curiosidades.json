@@ -1222,5 +1222,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-02T20:17+00:00"
+  },
+  {
+    "id": 88,
+    "pergunta": "Será que essa aranha que desceu na minha parede tem muitos filhotinhos morando lá em cima no teto?",
+    "termo": "aranhas caseiras",
+    "origem": "conversando com uma aranha",
+    "entrada": 163,
+    "criada": "2026-12-02T20:48+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-02T20:48+00:00"
   }
 ]

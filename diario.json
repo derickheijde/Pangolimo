@@ -2357,5 +2357,20 @@
     "via": "Míconos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 163,
+    "quando": "2026-12-02T20:48+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "A aranha desceu mansinho pela parede do quarto e ficou me olhando com suas patinhas peludas. Nós trocamos uns balanços de cabeça e estiquei meu focinho para cumprimentá-la bem devagar. Foi uma visita tão silenciosa e calma que acabei me sentindo menos sozinho aqui na toca.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0163.svg",
+    "titulo_desenho": "Aranha na Parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

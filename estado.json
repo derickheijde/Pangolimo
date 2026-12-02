@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 48,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.886
+      "recente": 2.864
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 2.046
+      "recente": 2.03
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.444
+      "recente": 0.441
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.274
+      "recente": 0.272
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.755
+      "recente": 1.742
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.682
+      "recente": 1.669
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.6
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.544
+      "recente": 1.532
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.217
+      "recente": 0.215
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 1.006
+      "recente": 0.998
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.682
+      "recente": 0.677
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.224
+      "recente": 1.215
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.605
+      "recente": 0.6
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.734
+      "recente": 0.728
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.411
+      "recente": 0.408
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.395
+      "recente": 0.392
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.988
+      "recente": 0.98
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.664
+      "recente": 0.659
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.561
+      "recente": 0.557
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.85
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.827
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.761
+      "recente": 0.755
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.724
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.706
-    },
-    {
-      "tema": "Eubeia (unidade regional)",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Esquiro",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.701
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.096
+      "recente": 0.095
+    },
+    {
+      "tema": "Eubeia (unidade regional)",
+      "peso": 1,
+      "recente": 0.992
+    },
+    {
+      "tema": "Esquiro",
+      "peso": 1,
+      "recente": 0.992
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.691
+      "recente": 0.686
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.647
+      "recente": 0.642
     },
     {
       "tema": "Delos",
       "peso": 1,
-      "recente": 0.933
+      "recente": 0.926
     }
   ],
   "gostos": {
@@ -205,13 +205,13 @@
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental."
   ],
-  "proximo_tema": "Esquiro",
-  "ultima_execucao": "2026-12-02T20:17+00:00",
+  "proximo_tema": "aranhas",
+  "ultima_execucao": "2026-12-02T20:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Eubeia (unidade regional)",
+  "ultima_atividade": "aranha",
+  "origem_do_proximo": null,
   "via_do_proximo": null,
   "tv": {
     "genero": "desenho",
@@ -219,8 +219,34 @@
     "tema": null,
     "desde": "2026-12-02T15:58+00:00"
   },
-  "tedio": 100,
-  "cena": null,
+  "tedio": 80,
+  "cena": {
+    "id": 176,
+    "quando": "2026-12-02T20:48:40+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "👀"
+      },
+      {
+        "q": "p",
+        "e": "🙂"
+      },
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "😊"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a aranha desceu para espiar o que ele fazia",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
@@ -397,9 +423,13 @@
       {
         "quando": "2026-12-02T20:41:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-02T20:48:40+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 175,
-    "agenda_ate": "2026-12-02T21:47:57+00:00"
+    "seq": 176,
+    "agenda_ate": "2026-12-02T22:18:40+00:00"
   }
 }

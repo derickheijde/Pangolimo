@@ -1250,5 +1250,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-03T04:18+00:00"
+  },
+  {
+    "id": 90,
+    "pergunta": "Será que o lodo de onde nasceu aquela serpente antiga é parecido com a lama verdinha que fica no fundo do meu quintal?",
+    "termo": "lodo e lama",
+    "origem": "comendo",
+    "entrada": 166,
+    "criada": "2026-12-03T12:35+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-03T12:35+00:00"
   }
 ]

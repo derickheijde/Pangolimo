@@ -2402,5 +2402,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 166,
+    "quando": "2026-12-03T12:35+00:00",
+    "atividade": "comida",
+    "tema": null,
+    "fonte": null,
+    "texto": "Acordei com um ronco baixinho na barriga e fui lá no formigueiro do canto para esticar minha língua bem comprida. As formigas andavam em fila bem organizada e eu fui pegando uma por uma, enquanto pensava se o lodo delas é meio parecido com a lama fresca lá do quintal. Deixei um brilhinho verde no chão enquanto mastigava devagarzinho.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0166.svg",
+    "titulo_desenho": "Lingua e formiguinhas",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

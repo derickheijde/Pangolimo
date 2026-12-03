@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 37,
+  "energia": 33,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.669
+      "recente": 2.586
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.891
+      "recente": 1.832
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.411
+      "recente": 0.398
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.253
+      "recente": 0.245
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.623
+      "recente": 1.572
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.555
+      "recente": 1.507
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.491
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 2,
-      "recente": 1.427
+      "recente": 1.445
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.2
+      "recente": 0.194
     },
     {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 0.93
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 1.383
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.631
+      "recente": 0.611
     },
     {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 1.131
+      "tema": "Sistemática molecular",
+      "peso": 3,
+      "recente": 0.901
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.559
+      "recente": 0.542
     },
     {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 0.678
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 1.096
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.38
+      "recente": 0.368
+    },
+    {
+      "tema": "Eoceno",
+      "peso": 3,
+      "recente": 0.657
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.365
-    },
-    {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 0.913
+      "recente": 0.354
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.614
+      "recente": 0.595
+    },
+    {
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 0.885
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.519
+      "recente": 0.503
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.767
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.772
+      "recente": 0.748
     },
     {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 0.703
-    },
-    {
-      "tema": "Digital object identifier",
-      "peso": 2,
-      "recente": 0.674
-    },
-    {
-      "tema": "Cladograma",
-      "peso": 2,
-      "recente": 0.655
+      "tema": "Lua",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.088
+      "recente": 0.085
     },
     {
-      "tema": "Eubeia (unidade regional)",
-      "peso": 1,
-      "recente": 0.924
+      "tema": "Internet",
+      "peso": 2,
+      "recente": 0.681
     },
     {
-      "tema": "Esquiro",
-      "peso": 1,
-      "recente": 0.924
+      "tema": "Digital object identifier",
+      "peso": 2,
+      "recente": 0.653
+    },
+    {
+      "tema": "Cladograma",
+      "peso": 2,
+      "recente": 0.635
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.64
+      "recente": 0.62
+    },
+    {
+      "tema": "Eubeia (unidade regional)",
+      "peso": 1,
+      "recente": 0.895
+    },
+    {
+      "tema": "Esquiro",
+      "peso": 1,
+      "recente": 0.895
     },
     {
       "tema": "Tchernoviaceae",
       "peso": 2,
-      "recente": 0.598
-    },
-    {
-      "tema": "Delos",
-      "peso": 1,
-      "recente": 0.863
+      "recente": 0.579
     }
   ],
   "gostos": {
@@ -205,12 +205,12 @@
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental."
   ],
-  "proximo_tema": "aranhas",
-  "ultima_execucao": "2026-12-03T01:40+00:00",
+  "proximo_tema": "crateras da lua",
+  "ultima_execucao": "2026-12-03T03:51+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "lua",
   "origem_do_proximo": null,
   "via_do_proximo": null,
   "tv": {
@@ -219,27 +219,19 @@
     "tema": null,
     "desde": "2026-12-02T15:58+00:00"
   },
-  "tedio": 10,
+  "tedio": 23,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 177,
+        "id": 178,
         "tipo": "ratinho",
-        "desde": "2026-12-03T00:36:48+00:00",
-        "ate": "2026-12-03T01:39:02+00:00"
+        "desde": "2026-12-03T03:52:18+00:00",
+        "ate": "2026-12-03T04:58:27+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-01T00:06:45+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-01T00:46:34+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
       {
         "quando": "2026-12-01T01:19:57+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -395,9 +387,13 @@
       {
         "quando": "2026-12-03T01:40:10+00:00",
         "texto": "Pangolimo brincou na grama"
+      },
+      {
+        "quando": "2026-12-03T03:52:18+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 177,
-    "agenda_ate": "2026-12-03T03:10:10+00:00"
+    "seq": 178,
+    "agenda_ate": "2026-12-03T05:21:26+00:00"
   }
 }

@@ -2372,5 +2372,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 164,
+    "quando": "2026-12-03T03:51+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Sentei um pouquinho aqui no parapeito da janela para ver a lua brilhar lá no alto do céu calmo. Fiquei me perguntando se lá em cima tem algum lugar macio onde a gente possa descansar as patas e fechar os olhos. Meus olhinhos já estão bem pesados de sono e acho que vou deitar na minha caminha.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0164.svg",
+    "titulo_desenho": "Lua redondinha na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

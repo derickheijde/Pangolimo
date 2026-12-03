@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 33,
-  "dormindo": false,
-  "acao": "olhando_lua",
+  "energia": 19,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.586
+      "recente": 2.569
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.832
+      "recente": 1.82
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.398
+      "recente": 0.395
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.245
+      "recente": 0.243
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.572
+      "recente": 1.561
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.507
+      "recente": 1.497
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.435
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.194
+      "recente": 0.193
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.383
+      "recente": 1.374
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.611
+      "recente": 0.607
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.901
+      "recente": 0.895
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.542
+      "recente": 0.538
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.096
+      "recente": 1.089
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.368
+      "recente": 0.366
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.657
+      "recente": 0.653
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.354
+      "recente": 0.352
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.595
+      "recente": 0.591
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.885
+      "recente": 0.879
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.503
+      "recente": 0.5
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.767
+      "recente": 0.762
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.743
     },
     {
-      "tema": "Lua",
+      "tema": "crateras da lua",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Selene",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "A Lua na mitologia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Lua",
+      "peso": 1,
+      "recente": 0.993
+    },
+    {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.085
+      "recente": 0.084
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.681
+      "recente": 0.676
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.653
+      "recente": 0.649
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.635
+      "recente": 0.631
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.62
-    },
-    {
-      "tema": "Eubeia (unidade regional)",
-      "peso": 1,
-      "recente": 0.895
-    },
-    {
-      "tema": "Esquiro",
-      "peso": 1,
-      "recente": 0.895
-    },
-    {
-      "tema": "Tchernoviaceae",
-      "peso": 2,
-      "recente": 0.579
+      "recente": 0.616
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a filogenia molecular usa diferenças em sequências de DNA para desenhar árvores que mostram as relações evolutivas entre os organismos.",
     "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
     "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
@@ -203,23 +202,28 @@
     "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
-    "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental."
+    "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
+    "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês."
   ],
-  "proximo_tema": "crateras da lua",
-  "ultima_execucao": "2026-12-03T03:51+00:00",
+  "proximo_tema": "Selene",
+  "ultima_execucao": "2026-12-03T04:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 55,
   "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": null,
-  "via_do_proximo": null,
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "crateras da lua",
+  "via_do_proximo": {
+    "de": "crateras da lua",
+    "sorteado": false,
+    "lang": "pt"
+  },
   "tv": {
     "genero": "desenho",
     "descricao": "um desenho animado",
     "tema": null,
     "desde": "2026-12-02T15:58+00:00"
   },
-  "tedio": 23,
+  "tedio": 26,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -394,6 +398,6 @@
       }
     ],
     "seq": 178,
-    "agenda_ate": "2026-12-03T05:21:26+00:00"
+    "agenda_ate": "2026-12-03T05:48:56+00:00"
   }
 }

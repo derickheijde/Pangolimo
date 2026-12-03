@@ -2387,5 +2387,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 165,
+    "quando": "2026-12-03T04:18+00:00",
+    "atividade": "pesquisa",
+    "tema": "crateras da lua",
+    "fonte": "https://pt.wikipedia.org/wiki/Fases_da_Lua",
+    "texto": "Achei curioso que a Lua muda de carinha toda semana, crescendo e diminuindo no céu enquanto o Sol e a Terra ficam dançando juntos. Dá uma preguicinha boa pensar nesse ciclo todo que demora quase um mês inteiro. Fiquei olhando pela janela da casinha, enroladinho no meu limo verde, pensando em como a luz dela viaja tanto até chegar aqui no meu quintal.",
+    "aprendeu": "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0165.svg",
+    "titulo_desenho": "Lua redondinha no céu",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

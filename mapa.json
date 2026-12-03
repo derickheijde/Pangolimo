@@ -1450,5 +1450,23 @@
     "origem": "Eubeia (unidade regional)",
     "vezes": 0,
     "desde": "2026-12-02T20:17+00:00"
+  },
+  {
+    "tema": "crateras da lua",
+    "origem": null,
+    "vezes": 1,
+    "desde": "2026-12-03T04:18+00:00"
+  },
+  {
+    "tema": "Selene",
+    "origem": "crateras da lua",
+    "vezes": 0,
+    "desde": "2026-12-03T04:18+00:00"
+  },
+  {
+    "tema": "A Lua na mitologia",
+    "origem": "crateras da lua",
+    "vezes": 0,
+    "desde": "2026-12-03T04:18+00:00"
   }
 ]

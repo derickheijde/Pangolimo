@@ -1,135 +1,135 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 93,
+  "energia": 90,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.366
+      "recente": 2.351
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.676
+      "recente": 1.665
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.364
+      "recente": 0.362
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.224
+      "recente": 0.223
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.438
+      "recente": 1.429
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.378
+      "recente": 1.369
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.322
+      "recente": 1.314
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.178
+      "recente": 0.177
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.265
+      "recente": 1.257
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.559
+      "recente": 0.555
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.824
+      "recente": 0.819
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.495
+      "recente": 0.492
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.997
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.338
+      "recente": 0.336
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.602
+      "recente": 0.598
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.324
+      "recente": 0.322
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.544
+      "recente": 0.541
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.804
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.461
+      "recente": 0.458
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.702
+      "recente": 0.698
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.684
+      "recente": 0.68
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.914
     },
     {
       "tema": "Selene",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.914
     },
     {
       "tema": "A Lua na mitologia",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.914
     },
     {
       "tema": "Lua",
       "peso": 1,
-      "recente": 0.915
+      "recente": 0.909
     },
     {
       "tema": "tocas e túneis",
@@ -139,22 +139,22 @@
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.619
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.598
+      "recente": 0.594
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.582
+      "recente": 0.578
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.567
+      "recente": 0.563
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês."
   ],
   "proximo_tema": "Selene",
-  "ultima_execucao": "2026-12-03T09:59+00:00",
+  "ultima_execucao": "2026-12-03T10:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 43,
+  "fome": 47,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-03T13:01+00:00"
   },
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "crateras da lua",
   "via_do_proximo": {
     "de": "crateras da lua",
@@ -222,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "um desenho animado",
+    "genero": "documentario",
+    "descricao": "um documentário sobre saúde mental",
     "tema": null,
-    "desde": "2026-12-02T15:58+00:00"
+    "desde": "2026-12-03T10:25+00:00"
   },
-  "tedio": 40,
+  "tedio": 43,
   "cena": {
     "id": 181,
     "quando": "2026-12-03T07:09:12+00:00",
@@ -428,6 +428,6 @@
       }
     ],
     "seq": 181,
-    "agenda_ate": "2026-12-03T11:29:44+00:00"
+    "agenda_ate": "2026-12-03T11:55:06+00:00"
   }
 }

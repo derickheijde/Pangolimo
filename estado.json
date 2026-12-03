@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 96,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.569
+      "recente": 2.482
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.82
+      "recente": 1.758
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.395
+      "recente": 0.382
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.243
+      "recente": 0.235
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.561
+      "recente": 1.508
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.497
+      "recente": 1.446
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.386
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.193
+      "recente": 0.186
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.374
+      "recente": 1.327
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.607
+      "recente": 0.586
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.895
+      "recente": 0.865
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.538
+      "recente": 0.52
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.052
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.366
+      "recente": 0.354
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.653
+      "recente": 0.631
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.352
+      "recente": 0.34
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.591
+      "recente": 0.571
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.879
+      "recente": 0.849
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.5
+      "recente": 0.483
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.736
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.743
+      "recente": 0.718
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.966
     },
     {
       "tema": "Selene",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.966
     },
     {
       "tema": "A Lua na mitologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.966
     },
     {
       "tema": "Lua",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.959
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.084
+      "recente": 0.081
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.653
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.649
+      "recente": 0.627
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.631
+      "recente": 0.61
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.616
+      "recente": 0.595
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês."
   ],
   "proximo_tema": "Selene",
-  "ultima_execucao": "2026-12-03T04:18+00:00",
+  "ultima_execucao": "2026-12-03T06:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 10,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "crateras da lua",
   "via_do_proximo": {
     "de": "crateras da lua",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-02T15:58+00:00"
   },
-  "tedio": 26,
+  "tedio": 40,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
@@ -233,13 +233,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-03T03:52:18+00:00",
         "ate": "2026-12-03T04:58:27+00:00"
+      },
+      {
+        "id": 179,
+        "tipo": "aranha",
+        "desde": "2026-12-03T06:49:08+00:00",
+        "ate": "2026-12-03T07:21:07+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-01T01:19:57+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-01T01:22:34+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -395,9 +397,13 @@
       {
         "quando": "2026-12-03T03:52:18+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-03T06:49:08+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 178,
-    "agenda_ate": "2026-12-03T05:48:56+00:00"
+    "seq": 179,
+    "agenda_ate": "2026-12-03T08:11:22+00:00"
   }
 }

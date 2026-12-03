@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 80,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 2.02
+      "recente": 1.959
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.431
+      "recente": 1.388
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.311
+      "recente": 0.302
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.193
+      "recente": 0.187
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.229
+      "recente": 1.192
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.152
+      "recente": 0.147
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.177
+      "recente": 1.141
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.096
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.048
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.477
+      "recente": 0.463
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.704
+      "recente": 0.683
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.421
+      "recente": 0.408
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.832
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.289
+      "recente": 0.28
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.276
+      "recente": 0.268
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.514
+      "recente": 0.498
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.464
+      "recente": 0.45
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.672
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.394
+      "recente": 0.382
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.581
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.067
+      "recente": 0.065
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.584
+      "recente": 0.566
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.534
+      "recente": 0.518
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 0.786
+      "recente": 0.762
     },
     {
       "tema": "Selene",
       "peso": 1,
-      "recente": 0.786
+      "recente": 0.762
     },
     {
       "tema": "A Lua na mitologia",
       "peso": 1,
-      "recente": 0.786
+      "recente": 0.762
     },
     {
       "tema": "Lua",
       "peso": 1,
-      "recente": 0.781
+      "recente": 0.757
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.512
+      "recente": 0.497
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.497
+      "recente": 0.482
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.485
+      "recente": 0.47
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês."
   ],
   "proximo_tema": "Selene",
-  "ultima_execucao": "2026-12-03T20:49+00:00",
+  "ultima_execucao": "2026-12-03T22:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-03T21:43+00:00"
-  },
-  "ultima_atividade": "quintal",
+  "fome": 17,
+  "evento": null,
+  "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "crateras da lua",
   "via_do_proximo": {
     "de": "crateras da lua",
@@ -227,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-03T10:25+00:00"
   },
-  "tedio": 0,
+  "tedio": 13,
   "cena": null,
   "sem_quintal_ate": "2026-11-25T01:14:06+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 184,
-        "tipo": "aranha",
-        "desde": "2026-12-03T19:51:41+00:00",
-        "ate": "2026-12-03T20:22:25+00:00"
-      },
       {
         "id": 185,
         "tipo": "esquilo",
@@ -254,22 +244,20 @@
         "id": 187,
         "tipo": "ratinho",
         "desde": "2026-12-03T22:13:14+00:00",
-        "ate": "2026-12-03T23:07:48+00:00"
+        "ate": "2026-12-03T23:04:00+00:00",
+        "fim": {
+          "quando": "2026-12-03T23:03:54+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 188,
+        "tipo": "coruja",
+        "desde": "2026-12-03T22:57:50+00:00",
+        "ate": "2026-12-04T01:44:04+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-01T19:52:20+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-01T20:03:44+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-01T22:43:32+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-02T00:46:10+00:00",
         "texto": "uma coruja pousou num galho"
@@ -407,6 +395,10 @@
         "texto": "Pangolimo brincou na grama"
       },
       {
+        "quando": "2026-12-03T20:49:05+00:00",
+        "texto": "Pangolimo rolou na lama"
+      },
+      {
         "quando": "2026-12-03T21:57:27+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
       },
@@ -419,11 +411,19 @@
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
-        "quando": "2026-12-03T20:49:05+00:00",
-        "texto": "Pangolimo rolou na lama"
+        "quando": "2026-12-03T22:57:50+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-03T23:03:54+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-03T22:56:21+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
-    "seq": 187,
-    "agenda_ate": "2026-12-03T22:19:05+00:00"
+    "seq": 188,
+    "agenda_ate": "2026-12-04T00:26:21+00:00"
   }
 }

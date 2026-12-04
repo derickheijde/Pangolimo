@@ -2537,5 +2537,20 @@
     "via": "Ritmo no poema",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 175,
+    "quando": "2026-12-04T19:27+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sílaba",
+    "fonte": "https://pt.wikipedia.org/wiki/S%C3%ADlaba",
+    "texto": "São dezesseis horas e meus olhinhos já estão bem pesadinhos de sono. Fiquei um tempão olhando para a tela do computador, vendo como as palavras são cortadas em pedacinhos chamados de sílabas. Achei curioso que cada pedacinho tem que ter uma vogalzinha, igual a um passarinho em cada galho. Fui tentar separar o meu próprio nome assim, pa-ngo-lim, e deixei um rastro de limo verde na mesa. Depois, sem querer, cliquei num link que dizia Wikimedia e fui parar numa página que eu ainda nem conheço.",
+    "aprendeu": "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0175.svg",
+    "titulo_desenho": "Pedaços de palavras",
+    "via": "Métrica (poesia)",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

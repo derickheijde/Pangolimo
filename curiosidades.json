@@ -1362,5 +1362,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T17:20+00:00"
+  },
+  {
+    "id": 98,
+    "pergunta": "Será que as palavras compridinhas como a minha têm mais sílabas do que os passos que dou até o formigueiro?",
+    "termo": "Sílaba",
+    "origem": "lendo sobre Sílaba",
+    "entrada": 175,
+    "criada": "2026-12-04T19:27+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T19:27+00:00"
   }
 ]

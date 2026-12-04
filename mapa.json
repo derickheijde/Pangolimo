@@ -1526,7 +1526,13 @@
   {
     "tema": "Sílaba",
     "origem": "Métrica (poesia)",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-04T17:20+00:00"
+  },
+  {
+    "tema": "Wikimedia",
+    "origem": "Sílaba",
+    "vezes": 0,
+    "desde": "2026-12-04T19:27+00:00"
   }
 ]

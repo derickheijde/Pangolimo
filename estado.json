@@ -1,135 +1,115 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 48,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.767
+      "recente": 2.741
+    },
+    {
+      "tema": "Métrica (poesia)",
+      "peso": 2,
+      "recente": 1.938
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.512
+      "recente": 1.498
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.77
-    },
-    {
-      "tema": "Hécate",
-      "peso": 2,
-      "recente": 1.658
+      "recente": 1.753
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.234
+      "recente": 0.232
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.145
+      "recente": 0.144
+    },
+    {
+      "tema": "Hécate",
+      "peso": 2,
+      "recente": 1.642
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.393
+      "recente": 1.38
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.073
+      "recente": 1.063
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.114
+      "recente": 0.113
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.359
+      "recente": 0.356
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.921
-    },
-    {
-      "tema": "Mitologia grega",
-      "peso": 2,
-      "recente": 0.88
+      "recente": 0.912
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.312
+      "recente": 0.309
+    },
+    {
+      "tema": "Mitologia grega",
+      "peso": 2,
+      "recente": 0.872
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.846
+      "recente": 0.838
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.529
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 2,
-      "recente": 0.809
+      "recente": 0.524
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.214
+      "recente": 0.212
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.206
+      "recente": 0.204
+    },
+    {
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 0.801
+    },
+    {
+      "tema": "Sílaba",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.384
-    },
-    {
-      "tema": "Ritmo no poema",
-      "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Métrica (poesia)",
-      "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Modernismo",
-      "peso": 1,
-      "recente": 0.931
-    },
-    {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 0.644
-    },
-    {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 0.349
-    },
-    {
-      "tema": "Teoria da literatura",
-      "peso": 1,
-      "recente": 0.906
+      "recente": 0.38
     },
     {
       "tema": "tocas e túneis",
@@ -137,24 +117,44 @@
       "recente": 0.052
     },
     {
-      "tema": "Hesíodo",
+      "tema": "filo",
+      "peso": 3,
+      "recente": 0.346
+    },
+    {
+      "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.866
+      "recente": 0.938
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 0.638
+    },
+    {
+      "tema": "Modernismo",
+      "peso": 1,
+      "recente": 0.922
+    },
+    {
+      "tema": "Teoria da literatura",
+      "peso": 1,
+      "recente": 0.897
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.294
+      "recente": 0.291
     },
     {
-      "tema": "Selenolatria",
+      "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.804
+      "recente": 0.858
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.519
+      "recente": 0.514
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
     "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
     "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
     "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
@@ -203,17 +202,18 @@
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
     "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
-    "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo."
+    "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
+    "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema."
   ],
-  "proximo_tema": "Métrica (poesia)",
-  "ultima_execucao": "2026-12-04T16:41+00:00",
+  "proximo_tema": "Sílaba",
+  "ultima_execucao": "2026-12-04T17:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 31,
   "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Ritmo no poema",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Métrica (poesia)",
   "via_do_proximo": {
-    "de": "Ritmo no poema",
+    "de": "Métrica (poesia)",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,17 +223,11 @@
     "tema": "Métrica (poesia)",
     "desde": "2026-12-04T14:50+00:00"
   },
-  "tedio": 56,
+  "tedio": 60,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 199,
-        "tipo": "borboleta",
-        "desde": "2026-12-04T13:34:11+00:00",
-        "ate": "2026-12-04T15:06:48+00:00"
-      },
       {
         "id": 201,
         "tipo": "esquilo",
@@ -242,10 +236,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T23:36:43+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-03T00:36:48+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -399,15 +389,15 @@
         "texto": "Pangolimo comeu cupins no cupinzeiro"
       },
       {
-        "quando": "2026-12-04T17:20:18+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
         "quando": "2026-12-04T16:41:00+00:00",
         "texto": "Pangolimo brincou na grama"
+      },
+      {
+        "quando": "2026-12-04T17:20:18+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
     "seq": 201,
-    "agenda_ate": "2026-12-04T18:11:00+00:00"
+    "agenda_ate": "2026-12-04T18:50:44+00:00"
   }
 }

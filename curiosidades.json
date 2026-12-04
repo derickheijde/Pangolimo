@@ -1342,11 +1342,25 @@
     "origem": "lendo sobre Ritmo no poema",
     "entrada": 173,
     "criada": "2026-12-04T12:52+00:00",
+    "status": "respondida",
+    "resposta": "Descobri que a métrica organiza os versos com regras parecidas com o ritmo forte que ouço na natureza.",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T17:20+00:00"
+  },
+  {
+    "id": 97,
+    "pergunta": "Será que dá para medir os passos de um pangolim sonolento e transformar num poema com essa métrica certinha?",
+    "termo": "Métrica",
+    "origem": "lendo sobre Métrica (poesia)",
+    "entrada": 174,
+    "criada": "2026-12-04T17:20+00:00",
     "status": "aberta",
     "resposta": "",
     "notas": [],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-12-04T12:52+00:00"
+    "atualizada": "2026-12-04T17:20+00:00"
   }
 ]

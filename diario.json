@@ -2522,5 +2522,20 @@
     "via": "Verso livre",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 174,
+    "quando": "2026-12-04T17:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Métrica (poesia)",
+    "fonte": "https://pt.wikipedia.org/wiki/M%C3%A9trica_%28poesia%29",
+    "texto": "São duas horas da tarde e o sol bate fraquinho na janela da minha toca, mas meus olhinhos estão pesados de sono e a energia tá meio baixa. Fiquei um tempão olhando para essa tela brilhante e lendo sobre como medem os pedacinhos dos versos, descobrindo que alguns poemas seguem uma régua bem certinha de sílabas. Eu gostei de saber disso porque lembrei dos meus versos livres que não têm regra nenhuma, parecendo só o meu rastro verde-limo ziguezagueando pelo chão da sala. Fiquei pensando se a poesia dos ventos lá de Míconos também tem essa medida exata ou se voa solta igual a uma pluma.",
+    "aprendeu": "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0174.svg",
+    "titulo_desenho": "Linhas tortas e rastro verde",
+    "via": "Ritmo no poema",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

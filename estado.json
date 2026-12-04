@@ -1,120 +1,125 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 99,
+  "energia": 79,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.555
+      "recente": 2.536
+    },
+    {
+      "tema": "Wikimedia",
+      "peso": 2,
+      "recente": 1.954
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.893
+      "recente": 1.879
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.807
-    },
-    {
-      "tema": "Míconos",
-      "peso": 3,
-      "recente": 1.396
+      "recente": 1.794
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.217
+      "recente": 0.215
     },
     {
-      "tema": "Poesia",
-      "peso": 2,
-      "recente": 1.635
+      "tema": "Míconos",
+      "peso": 3,
+      "recente": 1.386
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.134
+      "recente": 0.133
+    },
+    {
+      "tema": "Poesia",
+      "peso": 2,
+      "recente": 1.623
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.531
-    },
-    {
-      "tema": "Selene",
-      "peso": 2,
-      "recente": 1.286
-    },
-    {
-      "tema": "Grécia Antiga",
-      "peso": 3,
-      "recente": 0.991
+      "recente": 1.52
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.104
+      "recente": 0.103
+    },
+    {
+      "tema": "Grécia Antiga",
+      "peso": 3,
+      "recente": 0.984
+    },
+    {
+      "tema": "Selene",
+      "peso": 2,
+      "recente": 1.277
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.332
+      "recente": 0.33
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.289
+      "recente": 0.287
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.843
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.812
-    },
-    {
-      "tema": "Delfos",
-      "peso": 2,
-      "recente": 0.782
-    },
-    {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 0.489
+      "recente": 0.806
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.198
+      "recente": 0.197
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.19
+      "recente": 0.189
+    },
+    {
+      "tema": "Sistemática molecular",
+      "peso": 3,
+      "recente": 0.485
+    },
+    {
+      "tema": "Delfos",
+      "peso": 2,
+      "recente": 0.776
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.747
+      "recente": 0.742
     },
     {
-      "tema": "Wikimedia",
+      "tema": "Enciclopédia online",
       "peso": 1,
-      "recente": 0.961
+      "recente": 1.0
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.355
+      "recente": 0.352
     },
     {
       "tema": "tocas e túneis",
@@ -124,37 +129,32 @@
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.322
+      "recente": 0.32
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.594
+      "recente": 0.59
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.875
-    },
-    {
-      "tema": "Modernismo",
-      "peso": 1,
-      "recente": 0.859
+      "recente": 0.869
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.271
+      "recente": 0.269
+    },
+    {
+      "tema": "Modernismo",
+      "peso": 1,
+      "recente": 0.853
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.836
-    },
-    {
-      "tema": "Hesíodo",
-      "peso": 1,
-      "recente": 0.8
+      "recente": 0.83
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
     "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
     "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
     "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
@@ -203,18 +202,19 @@
     "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
     "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
-    "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal."
+    "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
+    "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados."
   ],
-  "proximo_tema": "Wikimedia",
-  "ultima_execucao": "2026-12-04T22:09+00:00",
+  "proximo_tema": "Enciclopédia online",
+  "ultima_execucao": "2026-12-04T22:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Sílaba",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Wikimedia",
   "via_do_proximo": {
-    "de": "Sílaba",
-    "sorteado": true,
+    "de": "Wikimedia",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-04T17:43+00:00"
   },
-  "tedio": 14,
+  "tedio": 17,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 203,
-        "tipo": "passarinho",
-        "desde": "2026-12-04T19:04:37+00:00",
-        "ate": "2026-12-04T20:15:20+00:00"
-      },
       {
         "id": 204,
         "tipo": "lagarta",
@@ -438,6 +432,6 @@
       }
     ],
     "seq": 209,
-    "agenda_ate": "2026-12-04T23:39:15+00:00"
+    "agenda_ate": "2026-12-05T00:09:29+00:00"
   }
 }

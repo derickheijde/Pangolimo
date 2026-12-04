@@ -2552,5 +2552,20 @@
     "via": "Métrica (poesia)",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 176,
+    "quando": "2026-12-04T22:39+00:00",
+    "atividade": "pesquisa",
+    "tema": "Wikimedia",
+    "fonte": "https://pt.wikipedia.org/wiki/Wikimedia",
+    "texto": "Estava olhando para a palavra sílaba, mas cliquei num lugar errado e fui parar numa tal de Wikimedia. Fiquei sabendo que é uma grande reunião de pessoas do mundo todo que ajudam a escrever coisas juntas, como se fosse um formigueiro gigantesco onde cada um traz um pedacinho. Eu achei bonito pensar em tanta gente colaborando assim, parecendo até as formigas trabalhadeiras lá do meu canto. Meu corpinho verde deixou um brilho na tecla enquanto eu lia devagar.",
+    "aprendeu": "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0176.svg",
+    "titulo_desenho": "O formigueiro de pessoas",
+    "via": "Sílaba",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

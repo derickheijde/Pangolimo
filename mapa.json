@@ -1532,7 +1532,13 @@
   {
     "tema": "Wikimedia",
     "origem": "Sílaba",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-04T19:27+00:00"
+  },
+  {
+    "tema": "Enciclopédia online",
+    "origem": "Wikimedia",
+    "vezes": 0,
+    "desde": "2026-12-04T22:39+00:00"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 66,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,107 +9,107 @@
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.723
+      "recente": 1.71
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.889
+      "recente": 1.875
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.266
+      "recente": 0.264
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.166
+      "recente": 0.165
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.588
+      "recente": 1.576
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.221
+      "recente": 1.212
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.13
+      "recente": 0.129
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.048
+      "recente": 1.04
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.996
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.407
+      "recente": 0.404
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.957
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.358
+      "recente": 0.355
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.914
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.602
+      "recente": 0.598
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.246
+      "recente": 0.244
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.236
+      "recente": 0.234
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.438
+      "recente": 0.435
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.726
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.396
+      "recente": 0.393
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "Poesia",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "tocas e túneis",
@@ -119,42 +119,42 @@
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.335
+      "recente": 0.333
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.916
+      "recente": 0.909
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.591
+      "recente": 0.587
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.511
+      "recente": 0.507
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.498
+      "recente": 0.494
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.456
+      "recente": 0.453
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.437
+      "recente": 0.434
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.424
+      "recente": 0.421
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia."
   ],
   "proximo_tema": "Poesia",
-  "ultima_execucao": "2026-12-04T07:45+00:00",
+  "ultima_execucao": "2026-12-04T08:15+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 42,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -227,7 +227,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 30,
+  "tedio": 33,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -421,6 +421,6 @@
       }
     ],
     "seq": 197,
-    "agenda_ate": "2026-12-04T09:15:54+00:00"
+    "agenda_ate": "2026-12-04T09:45:50+00:00"
   }
 }

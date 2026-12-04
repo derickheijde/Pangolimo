@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 77,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,112 +9,112 @@
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.594
+      "recente": 2.576
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.921
+      "recente": 1.908
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.822
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.417
+      "recente": 1.407
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.221
+      "recente": 0.219
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.659
+      "recente": 1.648
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.136
+      "recente": 0.135
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.554
+      "recente": 1.543
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.305
+      "recente": 1.296
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.006
+      "recente": 0.999
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.106
+      "recente": 0.105
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.337
+      "recente": 0.335
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.293
+      "recente": 0.291
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.856
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.819
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.788
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.496
+      "recente": 0.493
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.201
+      "recente": 0.2
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.193
+      "recente": 0.192
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.753
     },
     {
       "tema": "Wikimedia",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.969
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.36
+      "recente": 0.358
     },
     {
       "tema": "tocas e túneis",
@@ -124,37 +124,37 @@
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.327
+      "recente": 0.325
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.603
+      "recente": 0.599
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.882
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.872
+      "recente": 0.866
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.275
+      "recente": 0.273
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.849
+      "recente": 0.843
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.812
+      "recente": 0.806
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal."
   ],
   "proximo_tema": "Wikimedia",
-  "ultima_execucao": "2026-12-04T21:08+00:00",
+  "ultima_execucao": "2026-12-04T21:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 61,
+  "fome": 63,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Sílaba",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-04T17:43+00:00"
   },
-  "tedio": 8,
+  "tedio": 11,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -428,6 +428,6 @@
       }
     ],
     "seq": 207,
-    "agenda_ate": "2026-12-04T22:38:11+00:00"
+    "agenda_ate": "2026-12-04T23:06:21+00:00"
   }
 }

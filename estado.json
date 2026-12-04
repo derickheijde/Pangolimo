@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 65,
   "dormindo": false,
-  "acao": "observando_visita",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.891
+      "recente": 2.842
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.58
+      "recente": 1.553
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.849
+      "recente": 1.818
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.732
+      "recente": 1.703
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.244
+      "recente": 0.24
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.152
+      "recente": 0.149
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.456
+      "recente": 1.431
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.121
+      "recente": 1.102
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.119
+      "recente": 0.117
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.375
+      "recente": 0.369
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.962
+      "recente": 0.946
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.92
+      "recente": 0.904
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.327
+      "recente": 0.321
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.869
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.553
+      "recente": 0.544
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.831
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.224
+      "recente": 0.22
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.216
+      "recente": 0.212
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.401
+      "recente": 0.394
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.989
+      "recente": 0.972
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 1,
-      "recente": 0.989
+      "recente": 0.972
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.956
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.662
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.364
+      "recente": 0.358
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.947
+      "recente": 0.931
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.054
+      "recente": 0.053
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.904
+      "recente": 0.889
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.307
+      "recente": 0.302
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.826
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.542
+      "recente": 0.533
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo."
   ],
   "proximo_tema": "Métrica (poesia)",
-  "ultima_execucao": "2026-12-04T13:40+00:00",
+  "ultima_execucao": "2026-12-04T14:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 54,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Ritmo no poema",
@@ -219,11 +219,11 @@
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Verso livre",
-    "tema": "Verso livre",
-    "desde": "2026-12-04T11:43+00:00"
+    "descricao": "um programa sobre Métrica (poesia)",
+    "tema": "Métrica (poesia)",
+    "desde": "2026-12-04T14:50+00:00"
   },
-  "tedio": 57,
+  "tedio": 64,
   "cena": {
     "id": 200,
     "quando": "2026-12-04T13:40:03+00:00",
@@ -243,12 +243,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 198,
-        "tipo": "esquilo",
-        "desde": "2026-12-04T11:42:56+00:00",
-        "ate": "2026-12-04T12:44:25+00:00"
-      },
-      {
         "id": 199,
         "tipo": "borboleta",
         "desde": "2026-12-04T13:34:11+00:00",
@@ -256,10 +250,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T19:38:37+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-02T20:41:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -422,6 +412,6 @@
       }
     ],
     "seq": 200,
-    "agenda_ate": "2026-12-04T15:10:03+00:00"
+    "agenda_ate": "2026-12-04T16:20:43+00:00"
   }
 }

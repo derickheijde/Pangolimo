@@ -1,120 +1,120 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 30,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 25,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.658
+      "recente": 2.641
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.969
+      "recente": 1.956
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.879
+      "recente": 1.867
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.452
+      "recente": 1.443
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.226
+      "recente": 0.225
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.7
+      "recente": 1.689
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.139
+      "recente": 0.138
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.582
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.338
+      "recente": 1.329
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.031
+      "recente": 1.024
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.109
+      "recente": 0.108
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.345
+      "recente": 0.343
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.3
+      "recente": 0.298
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.878
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.84
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.812
+      "recente": 0.807
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.508
+      "recente": 0.505
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.206
+      "recente": 0.205
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.198
+      "recente": 0.197
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.777
+      "recente": 0.772
     },
     {
       "tema": "Wikimedia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.369
+      "recente": 0.367
     },
     {
       "tema": "tocas e túneis",
@@ -124,37 +124,37 @@
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.335
+      "recente": 0.333
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.618
+      "recente": 0.614
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.91
+      "recente": 0.904
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.894
+      "recente": 0.888
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.282
+      "recente": 0.28
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.87
+      "recente": 0.864
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.832
+      "recente": 0.827
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal."
   ],
   "proximo_tema": "Wikimedia",
-  "ultima_execucao": "2026-12-04T19:27+00:00",
+  "ultima_execucao": "2026-12-04T19:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 56,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Sílaba",
   "via_do_proximo": {
     "de": "Sílaba",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-04T17:43+00:00"
   },
-  "tedio": 32,
+  "tedio": 0,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -425,9 +425,13 @@
       {
         "quando": "2026-12-04T20:56:19+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-04T19:53:59+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 206,
-    "agenda_ate": "2026-12-04T20:57:45+00:00"
+    "agenda_ate": "2026-12-04T21:23:59+00:00"
   }
 }

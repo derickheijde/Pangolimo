@@ -1334,5 +1334,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T11:43+00:00"
+  },
+  {
+    "id": 96,
+    "pergunta": "Será que o ritmo forte desses trovões da tempestade de hoje seguem uma métrica parecida com a poesia de cavalo que eu li?",
+    "termo": "Métrica (poesia)",
+    "origem": "lendo sobre Ritmo no poema",
+    "entrada": 173,
+    "criada": "2026-12-04T12:52+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T12:52+00:00"
   }
 ]

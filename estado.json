@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
+  "energia": 69,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.974
+      "recente": 2.925
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.625
+      "recente": 1.598
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.871
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.782
+      "recente": 1.752
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.251
+      "recente": 0.247
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.157
+      "recente": 0.154
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.498
+      "recente": 1.473
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.153
+      "recente": 1.134
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.122
-    },
-    {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 0.989
+      "recente": 0.12
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.385
+      "recente": 0.379
+    },
+    {
+      "tema": "Éolo",
+      "peso": 2,
+      "recente": 0.973
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.931
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.337
+      "recente": 0.331
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.909
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 2,
-      "recente": 0.869
+      "recente": 0.894
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.568
+      "recente": 0.559
+    },
+    {
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 0.855
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.231
+      "recente": 0.227
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.223
+      "recente": 0.219
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.413
+      "recente": 0.406
     },
     {
-      "tema": "Modernismo",
+      "tema": "Ritmo no poema",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 0.692
+      "tema": "Métrica (poesia)",
+      "peso": 1,
+      "recente": 1.0
     },
     {
-      "tema": "Teoria da literatura",
+      "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.983
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 0.681
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.374
+      "recente": 0.368
+    },
+    {
+      "tema": "Teoria da literatura",
+      "peso": 1,
+      "recente": 0.958
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.056
+      "recente": 0.055
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.915
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.316
+      "recente": 0.311
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.85
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.557
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 0.483
-    },
-    {
-      "tema": "Superfície terrestre",
-      "peso": 2,
-      "recente": 0.47
+      "recente": 0.548
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
     "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
     "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
@@ -203,22 +202,23 @@
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
-    "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos."
+    "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
+    "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo."
   ],
-  "proximo_tema": "Ritmo no poema",
-  "ultima_execucao": "2026-12-04T11:43+00:00",
+  "proximo_tema": "Métrica (poesia)",
+  "ultima_execucao": "2026-12-04T12:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 34,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
     "ate": "2026-12-04T13:14+00:00"
   },
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Verso livre",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Ritmo no poema",
   "via_do_proximo": {
-    "de": "Verso livre",
-    "sorteado": true,
+    "de": "Ritmo no poema",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": "Verso livre",
     "desde": "2026-12-04T11:43+00:00"
   },
-  "tedio": 55,
+  "tedio": 62,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -263,13 +263,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-04T11:42:56+00:00",
         "ate": "2026-12-04T12:44:25+00:00"
+      },
+      {
+        "id": 199,
+        "tipo": "borboleta",
+        "desde": "2026-12-04T13:34:11+00:00",
+        "ate": "2026-12-04T15:06:48+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T17:20:47+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-02T19:38:37+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -425,9 +427,13 @@
       {
         "quando": "2026-12-04T11:42:56+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-04T13:34:11+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 198,
-    "agenda_ate": "2026-12-04T13:13:54+00:00"
+    "seq": 199,
+    "agenda_ate": "2026-12-04T14:22:33+00:00"
   }
 }

@@ -2507,5 +2507,20 @@
     "via": "Poesia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 173,
+    "quando": "2026-12-04T12:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Ritmo no poema",
+    "fonte": "https://pt.wikipedia.org/wiki/Ritmo_no_poema",
+    "texto": "Hum... eu cliquei sem querer num link sobre ritmo no poema e acabei lendo umas coisas meio complicadas sobre sílabas e pulinhos nos versos. Minha energia tá meio baixa hoje com essa chuva forte lá fora, então minha cabeça deu uma pesada e fiquei com um soninho bom. Mas achei engraçado pensar que as palavras podem ter um compasso igualzinho ao galope de um cavalo. Fiquei enroladinho na minha caminha, ouvindo o barulho da chuva bater na janela e deixando um rastro de limo verdinho no chão do quarto.",
+    "aprendeu": "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0173.svg",
+    "titulo_desenho": "Verso com galope na chuva",
+    "via": "Verso livre",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

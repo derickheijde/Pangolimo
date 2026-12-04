@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 66,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.71
+      "recente": 1.678
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.875
+      "recente": 1.84
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.264
+      "recente": 0.259
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.165
+      "recente": 0.162
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.576
+      "recente": 1.547
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.212
+      "recente": 1.19
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.129
+      "recente": 0.127
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.04
+      "recente": 1.021
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.978
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.404
+      "recente": 0.397
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.957
+      "recente": 0.939
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.355
+      "recente": 0.348
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.914
+      "recente": 0.897
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.598
+      "recente": 0.587
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.244
+      "recente": 0.239
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.234
+      "recente": 0.23
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.435
+      "recente": 0.427
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.713
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.393
+      "recente": 0.386
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.96
     },
     {
       "tema": "Poesia",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.96
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.058
+      "recente": 0.057
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.333
+      "recente": 0.327
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.909
+      "recente": 0.892
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.587
+      "recente": 0.576
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.507
+      "recente": 0.498
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.494
+      "recente": 0.485
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.453
+      "recente": 0.445
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.434
+      "recente": 0.426
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.421
+      "recente": 0.413
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia."
   ],
   "proximo_tema": "Poesia",
-  "ultima_execucao": "2026-12-04T08:15+00:00",
+  "ultima_execucao": "2026-12-04T09:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-04T09:29+00:00"
-  },
+  "fome": 47,
+  "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Hesíodo",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 33,
+  "tedio": 41,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -421,6 +417,6 @@
       }
     ],
     "seq": 197,
-    "agenda_ate": "2026-12-04T09:45:50+00:00"
+    "agenda_ate": "2026-12-04T11:02:34+00:00"
   }
 }

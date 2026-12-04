@@ -1,115 +1,120 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 83,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.678
+      "recente": 1.67
+    },
+    {
+      "tema": "Poesia",
+      "peso": 2,
+      "recente": 1.955
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.84
+      "recente": 1.831
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.259
+      "recente": 0.258
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.162
+      "recente": 0.161
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.547
+      "recente": 1.539
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.19
+      "recente": 1.184
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.127
+      "recente": 0.126
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.021
-    },
-    {
-      "tema": "Mitologia grega",
-      "peso": 2,
-      "recente": 0.978
+      "recente": 1.016
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.397
+      "recente": 0.395
     },
     {
-      "tema": "Delfos",
+      "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.939
+      "recente": 0.973
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.348
+      "recente": 0.346
+    },
+    {
+      "tema": "Delfos",
+      "peso": 2,
+      "recente": 0.934
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.893
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.587
+      "recente": 0.584
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.239
+      "recente": 0.238
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.23
+      "recente": 0.229
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.427
+      "recente": 0.425
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.71
+    },
+    {
+      "tema": "Teoria da literatura",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Verso livre",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.386
-    },
-    {
-      "tema": "Hesíodo",
-      "peso": 1,
-      "recente": 0.96
-    },
-    {
-      "tema": "Poesia",
-      "peso": 1,
-      "recente": 0.96
+      "recente": 0.384
     },
     {
       "tema": "tocas e túneis",
@@ -117,44 +122,39 @@
       "recente": 0.057
     },
     {
+      "tema": "Hesíodo",
+      "peso": 1,
+      "recente": 0.955
+    },
+    {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.327
+      "recente": 0.325
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.888
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.576
+      "recente": 0.573
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.498
+      "recente": 0.496
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.485
+      "recente": 0.483
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.445
-    },
-    {
-      "tema": "Digital object identifier",
-      "peso": 2,
-      "recente": 0.426
-    },
-    {
-      "tema": "Cladograma",
-      "peso": 2,
-      "recente": 0.413
+      "recente": 0.443
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
@@ -203,17 +202,18 @@
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
-    "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia."
+    "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
+    "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras."
   ],
-  "proximo_tema": "Poesia",
-  "ultima_execucao": "2026-12-04T09:32+00:00",
+  "proximo_tema": "Verso livre",
+  "ultima_execucao": "2026-12-04T09:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Hesíodo",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Poesia",
   "via_do_proximo": {
-    "de": "Hesíodo",
+    "de": "Poesia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 41,
+  "tedio": 43,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -417,6 +417,6 @@
       }
     ],
     "seq": 197,
-    "agenda_ate": "2026-12-04T11:02:34+00:00"
+    "agenda_ate": "2026-12-04T11:22:23+00:00"
   }
 }

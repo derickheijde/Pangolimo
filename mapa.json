@@ -1490,7 +1490,19 @@
   {
     "tema": "Poesia",
     "origem": "Hesíodo",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-04T06:44+00:00"
+  },
+  {
+    "tema": "Teoria da literatura",
+    "origem": "Poesia",
+    "vezes": 0,
+    "desde": "2026-12-04T09:52+00:00"
+  },
+  {
+    "tema": "Verso livre",
+    "origem": "Poesia",
+    "vezes": 0,
+    "desde": "2026-12-04T09:52+00:00"
   }
 ]

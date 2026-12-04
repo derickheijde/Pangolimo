@@ -2477,5 +2477,20 @@
     "via": "Hécate",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 171,
+    "quando": "2026-12-04T09:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Poesia",
+    "fonte": "https://pt.wikipedia.org/wiki/Poesia",
+    "texto": "Acordei bem cedo com o som calmo lá fora e fui direto para o computador ver o artigo sobre poesia, que veio daquele tal de Hesíodo. Li que a palavra vem do grego e fala sobre criar coisas com a imaginação e com ritmo, quase como uma música silenciosa. Fiquei pensando nos versos escritos e em como as palavras podem dançar na página devagar. Com meu rostinho meio colado na tela, achei bonito pensar que a poesia é mais sabor do que saber, como disse aquele duque antigo.",
+    "aprendeu": "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0171.svg",
+    "titulo_desenho": "Palavras com giz",
+    "via": "Hesíodo",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

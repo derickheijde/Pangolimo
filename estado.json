@@ -1,120 +1,120 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 99,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.576
+      "recente": 2.555
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.893
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.807
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.407
+      "recente": 1.396
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.219
+      "recente": 0.217
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.635
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.135
+      "recente": 0.134
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.531
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.296
+      "recente": 1.286
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.105
+      "recente": 0.104
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.335
+      "recente": 0.332
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.291
+      "recente": 0.289
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.856
+      "recente": 0.849
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.819
+      "recente": 0.812
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.782
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.493
+      "recente": 0.489
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.2
+      "recente": 0.198
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.192
+      "recente": 0.19
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.747
     },
     {
       "tema": "Wikimedia",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.961
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.358
+      "recente": 0.355
     },
     {
       "tema": "tocas e túneis",
@@ -124,37 +124,37 @@
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.325
+      "recente": 0.322
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.594
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.882
+      "recente": 0.875
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.866
+      "recente": 0.859
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.273
+      "recente": 0.271
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.836
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.8
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal."
   ],
   "proximo_tema": "Wikimedia",
-  "ultima_execucao": "2026-12-04T21:36+00:00",
+  "ultima_execucao": "2026-12-04T22:09+00:00",
   "tipo": "Limo / Terra",
-  "fome": 63,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Sílaba",
   "via_do_proximo": {
     "de": "Sílaba",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-04T17:43+00:00"
   },
-  "tedio": 11,
+  "tedio": 14,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 202,
-        "tipo": "esquilo",
-        "desde": "2026-12-04T18:53:43+00:00",
-        "ate": "2026-12-04T20:05:08+00:00"
-      },
       {
         "id": 203,
         "tipo": "passarinho",
@@ -263,21 +257,25 @@
         "tipo": "aranha",
         "desde": "2026-12-04T22:32:56+00:00",
         "ate": "2026-12-04T23:21:17+00:00"
+      },
+      {
+        "id": 208,
+        "tipo": "coruja",
+        "desde": "2026-12-04T23:06:22+00:00",
+        "ate": "2026-12-05T00:38:12+00:00"
+      },
+      {
+        "id": 209,
+        "tipo": "ratinho",
+        "desde": "2026-12-04T23:30:28+00:00",
+        "ate": "2026-12-04T23:34:33+00:00",
+        "fim": {
+          "quando": "2026-12-04T23:34:27+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T13:02:52+00:00",
-        "texto": "Pangolimo conversou com um passarinho"
-      },
-      {
-        "quando": "2026-12-03T15:47:55+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
-      {
-        "quando": "2026-12-03T16:09:59+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-03T18:15:08+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
@@ -425,9 +423,21 @@
       {
         "quando": "2026-12-04T22:32:56+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-04T23:06:22+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-04T23:30:28+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-04T23:34:27+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 207,
-    "agenda_ate": "2026-12-04T23:06:21+00:00"
+    "seq": 209,
+    "agenda_ate": "2026-12-04T23:39:15+00:00"
   }
 }

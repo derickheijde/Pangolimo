@@ -1,110 +1,110 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 42,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.834
+      "recente": 1.825
+    },
+    {
+      "tema": "Hécate",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.283
+      "recente": 0.282
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.681
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.176
+      "recente": 0.175
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.299
+      "recente": 1.293
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.138
+      "recente": 0.137
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.11
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.068
-    },
-    {
-      "tema": "Delfos",
-      "peso": 2,
-      "recente": 1.026
+      "recente": 1.063
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.433
+      "recente": 0.431
     },
     {
-      "tema": "Literatura grega",
+      "tema": "Delfos",
       "peso": 2,
-      "recente": 0.98
+      "recente": 1.021
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.381
+      "recente": 0.379
+    },
+    {
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 0.975
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.64
+      "recente": 0.637
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.262
+      "recente": 0.261
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.251
+      "recente": 0.25
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.775
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.466
+      "recente": 0.464
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.421
+      "recente": 0.419
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.975
-    },
-    {
-      "tema": "Charles Hose",
-      "peso": 3,
-      "recente": 0.357
+      "recente": 0.97
     },
     {
       "tema": "tocas e túneis",
@@ -112,49 +112,49 @@
       "recente": 0.061
     },
     {
+      "tema": "Charles Hose",
+      "peso": 3,
+      "recente": 0.355
+    },
+    {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.629
+      "recente": 0.626
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.544
+      "recente": 0.541
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.53
+      "recente": 0.527
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.485
+      "recente": 0.483
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.465
+      "recente": 0.463
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.451
+      "recente": 0.449
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.44
+      "recente": 0.438
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 0.714
-    },
-    {
-      "tema": "A Lua na mitologia",
-      "peso": 1,
-      "recente": 0.714
+      "recente": 0.71
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
@@ -203,21 +202,22 @@
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
-    "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua."
+    "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
+    "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares."
   ],
-  "proximo_tema": "Hécate",
-  "ultima_execucao": "2026-12-04T03:28+00:00",
+  "proximo_tema": "Hesíodo",
+  "ultima_execucao": "2026-12-04T03:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 3,
+  "fome": 6,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-04T06:22+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Selene",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Hécate",
   "via_do_proximo": {
-    "de": "Selene",
+    "de": "Hécate",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 24,
+  "tedio": 26,
   "cena": {
     "id": 189,
     "quando": "2026-12-03T23:27:53+00:00",
@@ -266,12 +266,6 @@
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 188,
-        "tipo": "coruja",
-        "desde": "2026-12-03T22:57:50+00:00",
-        "ate": "2026-12-04T01:44:04+00:00"
-      },
       {
         "id": 190,
         "tipo": "aranha",
@@ -490,6 +484,6 @@
       }
     ],
     "seq": 196,
-    "agenda_ate": "2026-12-04T04:58:32+00:00"
+    "agenda_ate": "2026-12-04T05:18:35+00:00"
   }
 }

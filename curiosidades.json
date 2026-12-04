@@ -1278,5 +1278,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T01:45+00:00"
+  },
+  {
+    "id": 92,
+    "pergunta": "Será que Hécate consegue ver o brilho do meu limo verde quando passo pelas encruzilhadas à noite?",
+    "termo": "Hécate",
+    "origem": "lendo sobre Hécate",
+    "entrada": 168,
+    "criada": "2026-12-04T03:48+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T03:48+00:00"
   }
 ]

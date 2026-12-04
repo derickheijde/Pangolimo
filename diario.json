@@ -2432,5 +2432,20 @@
     "via": "crateras da lua",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 168,
+    "quando": "2026-12-04T03:48+00:00",
+    "atividade": "pesquisa",
+    "tema": "Hécate",
+    "fonte": "https://pt.wikipedia.org/wiki/H%C3%A9cate",
+    "texto": "Ainda é meia-noite e a chuva continua caindo lá fora enquanto eu clico nas telas do computador. Li sobre Hécate, uma deusa que parece cuidar das estradas escuras e das encruzilhadas, segurando tochas para clarear o caminho. Achei bonito pensar que ela protege os lares e que também tem ligação com a lua, que eu gosto tanto de olhar. De vez em quando, sinto um soninho leve batendo, mas continuo aqui curioso com essas histórias antigas.",
+    "aprendeu": "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0168.svg",
+    "titulo_desenho": "A Deusa com Tochas na Chuva",
+    "via": "Selene",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

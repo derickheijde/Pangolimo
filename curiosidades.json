@@ -1292,5 +1292,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T03:48+00:00"
+  },
+  {
+    "id": 93,
+    "pergunta": "Será que os poemas desse tal de Hesíodo falavam dos bichinhos pequenininhos que andam pela grama na Grécia antiga?",
+    "termo": "Poesia",
+    "origem": "lendo sobre Hesíodo",
+    "entrada": 170,
+    "criada": "2026-12-04T06:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T06:44+00:00"
   }
 ]

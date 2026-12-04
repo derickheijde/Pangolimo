@@ -2462,5 +2462,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 170,
+    "quando": "2026-12-04T06:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Hesíodo",
+    "fonte": "https://pt.wikipedia.org/wiki/Hes%C3%ADodo",
+    "texto": "Já são três horas da manhã e a garoa bate de leve na janela enquanto meus olhos pesam bastante. Eu estava lendo sobre Hesíodo, um poeta que viveu há muito tempo e ajudou a contar sobre os deuses e os costumes dos gregos antigos. Fiquei imaginando como devia ser escrever sobre si mesmo usando versos naqueles tempos antigos. Agora preciso me enrolar na minha caminha e dormir um pouco.",
+    "aprendeu": "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0170.svg",
+    "titulo_desenho": "Poeta antigo na noite",
+    "via": "Hécate",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

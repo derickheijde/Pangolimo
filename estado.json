@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 39,
-  "dormindo": false,
-  "acao": "conversando_toca",
+  "energia": 20,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.781
+      "recente": 1.749
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.952
+      "recente": 1.917
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.275
+      "recente": 0.27
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.171
+      "recente": 0.168
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.641
+      "recente": 1.612
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.262
+      "recente": 1.239
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.134
+      "recente": 0.132
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.083
+      "recente": 1.064
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.037
+      "recente": 1.018
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.421
+      "recente": 0.413
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.978
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.37
+      "recente": 0.363
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.935
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.622
+      "recente": 0.611
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.255
+      "recente": 0.25
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.244
-    },
-    {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 0.756
+      "recente": 0.24
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.453
+      "recente": 0.445
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 0.742
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.409
+      "recente": 0.402
+    },
+    {
+      "tema": "Hesíodo",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Poesia",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.06
-    },
-    {
-      "tema": "Selenolatria",
-      "peso": 1,
-      "recente": 0.947
+      "recente": 0.059
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.346
+      "recente": 0.34
+    },
+    {
+      "tema": "Selenolatria",
+      "peso": 1,
+      "recente": 0.93
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.611
+      "recente": 0.6
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.528
+      "recente": 0.519
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.514
+      "recente": 0.505
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.471
+      "recente": 0.463
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.452
+      "recente": 0.444
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.438
-    },
-    {
-      "tema": "Filogenia",
-      "peso": 2,
-      "recente": 0.427
-    },
-    {
-      "tema": "crateras da lua",
-      "peso": 1,
-      "recente": 0.693
+      "recente": 0.43
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
     "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
@@ -203,21 +202,22 @@
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
-    "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares."
+    "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
+    "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia."
   ],
-  "proximo_tema": "Hesíodo",
-  "ultima_execucao": "2026-12-04T05:29+00:00",
+  "proximo_tema": "Poesia",
+  "ultima_execucao": "2026-12-04T06:44+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 36,
   "evento": {
     "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-04T06:22+00:00"
+    "tipo": "garoa",
+    "ate": "2026-12-04T09:29+00:00"
   },
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Hécate",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Hesíodo",
   "via_do_proximo": {
-    "de": "Hécate",
+    "de": "Hesíodo",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 16,
+  "tedio": 24,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -259,12 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 192,
-        "tipo": "coruja",
-        "desde": "2026-12-04T02:42:45+00:00",
-        "ate": "2026-12-04T04:14:33+00:00"
-      },
-      {
         "id": 195,
         "tipo": "aranha",
         "desde": "2026-12-04T04:32:59+00:00",
@@ -278,10 +272,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T15:40:05+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-02T16:08:42+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -444,6 +434,6 @@
       }
     ],
     "seq": 197,
-    "agenda_ate": "2026-12-04T06:59:14+00:00"
+    "agenda_ate": "2026-12-04T08:14:07+00:00"
   }
 }

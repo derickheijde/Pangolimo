@@ -2417,5 +2417,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 167,
+    "quando": "2026-12-04T01:45+00:00",
+    "atividade": "programa",
+    "tema": "Selene",
+    "fonte": "https://pt.wikipedia.org/wiki/Selene",
+    "texto": "Fiquei quietinho no sofá olhando para a televisão, vendo um programa sobre uma deusa chamada Selene que é a própria lua. Achei curioso que ela é irmã do sol e do alvorecer, e que o nome dela parece ter a ver com luz. Minha cauda verde deixou um brilho fraquinho no estofado enquanto eu assistia com sono.",
+    "aprendeu": "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0167.svg",
+    "titulo_desenho": "A lua brilhante de Selene",
+    "via": "crateras da lua",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

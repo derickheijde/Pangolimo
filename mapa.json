@@ -1460,7 +1460,7 @@
   {
     "tema": "Selene",
     "origem": "crateras da lua",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-03T04:18+00:00"
   },
   {
@@ -1468,5 +1468,11 @@
     "origem": "crateras da lua",
     "vezes": 0,
     "desde": "2026-12-03T04:18+00:00"
+  },
+  {
+    "tema": "Selenolatria",
+    "origem": "Selene",
+    "vezes": 0,
+    "desde": "2026-12-04T01:45+00:00"
   }
 ]

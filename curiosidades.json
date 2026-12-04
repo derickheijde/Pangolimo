@@ -1264,5 +1264,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-03T12:35+00:00"
+  },
+  {
+    "id": 91,
+    "pergunta": "Será que a deusa Selene viaja pelo céu escuro bem devagarzinha do mesmo jeito que a lua faz?",
+    "termo": "Selene",
+    "origem": "assistindo a um programa sobre Selene",
+    "entrada": 167,
+    "criada": "2026-12-04T01:45+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T01:45+00:00"
   }
 ]

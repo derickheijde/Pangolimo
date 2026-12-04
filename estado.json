@@ -1,110 +1,110 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 54,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.889
-    },
-    {
-      "tema": "Grécia Antiga",
-      "peso": 3,
-      "recente": 1.338
+      "recente": 1.88
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.291
+      "recente": 0.29
+    },
+    {
+      "tema": "Selene",
+      "peso": 2,
+      "recente": 1.732
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.181
+      "recente": 0.18
     },
     {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 1.149
+      "tema": "Grécia Antiga",
+      "peso": 3,
+      "recente": 1.332
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.142
+      "recente": 0.141
+    },
+    {
+      "tema": "Éolo",
+      "peso": 2,
+      "recente": 1.144
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.1
+      "recente": 1.095
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.057
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 2,
-      "recente": 1.01
+      "recente": 1.052
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.446
+      "recente": 0.444
     },
     {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 0.659
+      "tema": "Literatura grega",
+      "peso": 2,
+      "recente": 1.005
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.393
+      "recente": 0.391
     },
     {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 0.803
+      "tema": "Sistemática molecular",
+      "peso": 3,
+      "recente": 0.656
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.27
+      "recente": 0.269
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.258
+      "recente": 0.257
+    },
+    {
+      "tema": "História da escrita",
+      "peso": 2,
+      "recente": 0.799
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.48
+      "recente": 0.478
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.434
+      "recente": 0.432
     },
     {
-      "tema": "Engenharia militar",
-      "peso": 2,
-      "recente": 0.648
+      "tema": "Selenolatria",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.368
-    },
-    {
-      "tema": "Guerra da Crimeia",
-      "peso": 2,
-      "recente": 0.561
+      "recente": 0.366
     },
     {
       "tema": "tocas e túneis",
@@ -112,49 +112,49 @@
       "recente": 0.063
     },
     {
+      "tema": "Engenharia militar",
+      "peso": 2,
+      "recente": 0.645
+    },
+    {
+      "tema": "Guerra da Crimeia",
+      "peso": 2,
+      "recente": 0.558
+    },
+    {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.546
+      "recente": 0.543
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.499
-    },
-    {
-      "tema": "crateras da lua",
-      "peso": 1,
-      "recente": 0.735
-    },
-    {
-      "tema": "Selene",
-      "peso": 1,
-      "recente": 0.735
-    },
-    {
-      "tema": "A Lua na mitologia",
-      "peso": 1,
-      "recente": 0.735
-    },
-    {
-      "tema": "Lua",
-      "peso": 1,
-      "recente": 0.73
+      "recente": 0.497
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.479
+      "recente": 0.477
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.464
+      "recente": 0.462
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.453
+      "recente": 0.451
+    },
+    {
+      "tema": "crateras da lua",
+      "peso": 1,
+      "recente": 0.732
+    },
+    {
+      "tema": "A Lua na mitologia",
+      "peso": 1,
+      "recente": 0.732
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
     "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
     "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
     "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
@@ -203,27 +202,28 @@
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
-    "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês."
+    "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
+    "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua."
   ],
-  "proximo_tema": "Selene",
-  "ultima_execucao": "2026-12-04T01:26+00:00",
+  "proximo_tema": "Hécate",
+  "ultima_execucao": "2026-12-04T01:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 45,
   "evento": null,
-  "ultima_atividade": "recuo",
-  "origem_do_proximo": "crateras da lua",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Selene",
   "via_do_proximo": {
-    "de": "crateras da lua",
+    "de": "Selene",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um documentário sobre saúde mental",
-    "tema": null,
-    "desde": "2026-12-03T10:25+00:00"
+    "descricao": "um programa sobre Selene",
+    "tema": "Selene",
+    "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 12,
+  "tedio": 14,
   "cena": {
     "id": 189,
     "quando": "2026-12-03T23:27:53+00:00",
@@ -299,17 +299,19 @@
           "quando": "2026-12-04T03:00:46+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 194,
+        "tipo": "ratinho",
+        "desde": "2026-12-04T03:15:34+00:00",
+        "ate": "2026-12-04T03:23:30+00:00",
+        "fim": {
+          "quando": "2026-12-04T03:23:24+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T08:04:55+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-02T08:08:45+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-02T10:20:10+00:00",
         "texto": "uma borboleta chegou voando"
@@ -461,9 +463,17 @@
       {
         "quando": "2026-12-04T03:00:46+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-04T03:15:34+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-04T03:23:24+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 193,
-    "agenda_ate": "2026-12-04T02:56:49+00:00"
+    "seq": 194,
+    "agenda_ate": "2026-12-04T03:15:42+00:00"
   }
 }

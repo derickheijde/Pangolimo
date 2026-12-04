@@ -2492,5 +2492,20 @@
     "via": "Hesíodo",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 172,
+    "quando": "2026-12-04T11:43+00:00",
+    "atividade": "programa",
+    "tema": "Verso livre",
+    "fonte": "https://pt.wikipedia.org/wiki/Verso_livre",
+    "texto": "A chuva forte ainda chacoalha lá fora e eu fiquei deitado no sofá quentinho vendo a televisão. Vi um programa sobre versos livres, que são aqueles poemas que não seguem uma regra certinha de tamanho e contagem de sílabas como os antigos. Achei curioso pensar que os poetas podiam soltar as palavras sem se prender tanto nas amarras da métrica, igualzinho ao vento que sopra livre pela nossa árvore do quintal. No final, acabei esbarrando no botão errado do controle remoto e caí num programa sobre ritmo no poema.",
+    "aprendeu": "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0172.svg",
+    "titulo_desenho": "Palavras soltas na chuva",
+    "via": "Poesia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

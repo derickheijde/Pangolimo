@@ -1,120 +1,125 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 88,
+  "energia": 84,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "Verso livre",
+      "peso": 3,
+      "recente": 2.974
+    },
+    {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.636
+      "recente": 1.625
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.915
+      "recente": 1.903
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.794
+      "recente": 1.782
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.253
+      "recente": 0.251
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.158
+      "recente": 0.157
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.508
+      "recente": 1.498
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.16
+      "recente": 1.153
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.123
+      "recente": 0.122
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.995
+      "recente": 0.989
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.387
+      "recente": 0.385
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.953
+      "recente": 0.947
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.339
+      "recente": 0.337
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.915
+      "recente": 0.909
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.869
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.572
+      "recente": 0.568
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.233
+      "recente": 0.231
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.224
+      "recente": 0.223
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.413
+    },
+    {
+      "tema": "Modernismo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.692
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.98
-    },
-    {
-      "tema": "Verso livre",
-      "peso": 1,
-      "recente": 0.98
+      "recente": 0.974
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.376
+      "recente": 0.374
     },
     {
       "tema": "tocas e túneis",
@@ -124,37 +129,32 @@
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.318
+      "recente": 0.316
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.87
+      "recente": 0.864
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.561
+      "recente": 0.557
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.486
+      "recente": 0.483
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.473
-    },
-    {
-      "tema": "Internet",
-      "peso": 2,
-      "recente": 0.434
+      "recente": 0.47
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
     "Aprendi que a internet é um sistema global de redes de computadores interligadas que ligam milhões de dispositivos por meio de várias tecnologias.",
     "Aprendi que a Biblioteca Técnica Nacional de Praga foi inaugurada em 2009 após ser desenhada por um grupo de arquitetos.",
     "Aprendi que as coordenadas geográficas usam linhas imaginárias de meridianos e paralelos medidas em graus para localizar qualquer ponto na superfície da Terra.",
@@ -203,31 +202,32 @@
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
-    "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras."
+    "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
+    "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos."
   ],
-  "proximo_tema": "Verso livre",
-  "ultima_execucao": "2026-12-04T11:17+00:00",
+  "proximo_tema": "Ritmo no poema",
+  "ultima_execucao": "2026-12-04T11:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 22,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
     "ate": "2026-12-04T13:14+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Poesia",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Verso livre",
   "via_do_proximo": {
-    "de": "Poesia",
-    "sorteado": false,
+    "de": "Verso livre",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Selene",
-    "tema": "Selene",
-    "desde": "2026-12-04T01:45+00:00"
+    "descricao": "um programa sobre Verso livre",
+    "tema": "Verso livre",
+    "desde": "2026-12-04T11:43+00:00"
   },
-  "tedio": 52,
+  "tedio": 55,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -428,6 +428,6 @@
       }
     ],
     "seq": 198,
-    "agenda_ate": "2026-12-04T12:47:23+00:00"
+    "agenda_ate": "2026-12-04T13:13:54+00:00"
   }
 }

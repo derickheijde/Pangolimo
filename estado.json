@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
+  "energia": 88,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.67
+      "recente": 1.636
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.955
+      "recente": 1.915
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.831
+      "recente": 1.794
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.258
+      "recente": 0.253
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.161
+      "recente": 0.158
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.539
+      "recente": 1.508
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.184
+      "recente": 1.16
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.126
+      "recente": 0.123
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.016
+      "recente": 0.995
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.395
+      "recente": 0.387
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.973
+      "recente": 0.953
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.346
+      "recente": 0.339
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.915
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.875
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.584
+      "recente": 0.572
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.238
+      "recente": 0.233
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.229
+      "recente": 0.224
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.425
+      "recente": 0.416
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.71
+      "recente": 0.696
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "Verso livre",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.384
+      "recente": 0.376
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.057
+      "recente": 0.056
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.936
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.325
+      "recente": 0.318
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.87
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.573
+      "recente": 0.561
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.496
+      "recente": 0.486
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.483
+      "recente": 0.473
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.443
+      "recente": 0.434
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras."
   ],
   "proximo_tema": "Verso livre",
-  "ultima_execucao": "2026-12-04T09:52+00:00",
+  "ultima_execucao": "2026-12-04T11:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 18,
+  "evento": {
+    "nome": "clima",
+    "tipo": "tempestade",
+    "ate": "2026-12-04T13:14+00:00"
+  },
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Poesia",
   "via_do_proximo": {
     "de": "Poesia",
@@ -223,7 +227,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 43,
+  "tedio": 52,
   "cena": {
     "id": 197,
     "quando": "2026-12-04T05:29:14+00:00",
@@ -253,12 +257,15 @@
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-02T16:08:42+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
+        "id": 198,
+        "tipo": "esquilo",
+        "desde": "2026-12-04T11:42:56+00:00",
+        "ate": "2026-12-04T12:44:25+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-02T17:20:47+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -414,9 +421,13 @@
       {
         "quando": "2026-12-04T05:29:14+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-04T11:42:56+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 197,
-    "agenda_ate": "2026-12-04T11:22:23+00:00"
+    "seq": 198,
+    "agenda_ate": "2026-12-04T12:47:23+00:00"
   }
 }

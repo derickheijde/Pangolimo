@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
+  "energia": 39,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.825
+      "recente": 1.781
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.952
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.282
-    },
-    {
-      "tema": "Selene",
-      "peso": 2,
-      "recente": 1.681
+      "recente": 0.275
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.175
+      "recente": 0.171
+    },
+    {
+      "tema": "Selene",
+      "peso": 2,
+      "recente": 1.641
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.293
+      "recente": 1.262
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.137
+      "recente": 0.134
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.11
+      "recente": 1.083
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.037
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.431
+      "recente": 0.421
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.021
+      "recente": 0.996
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.379
+      "recente": 0.37
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.952
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.637
+      "recente": 0.622
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.261
+      "recente": 0.255
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.25
+      "recente": 0.244
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.775
+      "recente": 0.756
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.464
+      "recente": 0.453
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.419
-    },
-    {
-      "tema": "Selenolatria",
-      "peso": 1,
-      "recente": 0.97
+      "recente": 0.409
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.061
+      "recente": 0.06
+    },
+    {
+      "tema": "Selenolatria",
+      "peso": 1,
+      "recente": 0.947
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.355
+      "recente": 0.346
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.626
+      "recente": 0.611
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.541
+      "recente": 0.528
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.527
+      "recente": 0.514
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.483
+      "recente": 0.471
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.463
+      "recente": 0.452
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.449
+      "recente": 0.438
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.438
+      "recente": 0.427
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 0.71
+      "recente": 0.693
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares."
   ],
   "proximo_tema": "Hesíodo",
-  "ultima_execucao": "2026-12-04T03:48+00:00",
+  "ultima_execucao": "2026-12-04T05:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 23,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-04T06:22+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Hécate",
   "via_do_proximo": {
     "de": "Hécate",
@@ -227,86 +227,42 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 26,
+  "tedio": 16,
   "cena": {
-    "id": 189,
-    "quando": "2026-12-03T23:27:53+00:00",
-    "tipo": "briga",
-    "visitante": "coruja",
+    "id": 197,
+    "quando": "2026-12-04T05:29:14+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
     "conversa": [
       {
         "q": "v",
-        "e": "😠"
+        "e": "🕸️"
       },
       {
         "q": "p",
-        "e": "😨"
+        "e": "😮"
       },
       {
         "q": "v",
-        "e": "💢"
+        "e": "🕷️"
       },
       {
         "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "v",
-        "e": "😤"
-      },
-      {
-        "q": "p",
-        "e": "😣"
+        "e": "🤩"
       }
     ],
-    "resultado": "perdeu",
-    "assunto": null,
-    "iniciou": null
+    "resultado": "amizade",
+    "assunto": "a aranha mostrou a teia que está tecendo",
+    "iniciou": "pangolimo"
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 190,
-        "tipo": "aranha",
-        "desde": "2026-12-04T01:38:50+00:00",
-        "ate": "2026-12-04T02:14:16+00:00"
-      },
-      {
-        "id": 191,
-        "tipo": "ratinho",
-        "desde": "2026-12-04T02:09:41+00:00",
-        "ate": "2026-12-04T02:52:45+00:00",
-        "fim": {
-          "quando": "2026-12-04T02:52:39+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 192,
         "tipo": "coruja",
         "desde": "2026-12-04T02:42:45+00:00",
         "ate": "2026-12-04T04:14:33+00:00"
-      },
-      {
-        "id": 193,
-        "tipo": "ratinho",
-        "desde": "2026-12-04T02:55:47+00:00",
-        "ate": "2026-12-04T03:00:52+00:00",
-        "fim": {
-          "quando": "2026-12-04T03:00:46+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
-        "id": 194,
-        "tipo": "ratinho",
-        "desde": "2026-12-04T03:15:34+00:00",
-        "ate": "2026-12-04T03:23:30+00:00",
-        "fim": {
-          "quando": "2026-12-04T03:23:24+00:00",
-          "resultado": "pegou"
-        }
       },
       {
         "id": 195,
@@ -481,9 +437,13 @@
       {
         "quando": "2026-12-04T04:53:55+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-04T05:29:14+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 196,
-    "agenda_ate": "2026-12-04T05:18:35+00:00"
+    "seq": 197,
+    "agenda_ate": "2026-12-04T06:59:14+00:00"
   }
 }

@@ -2447,5 +2447,20 @@
     "via": "Selene",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 169,
+    "quando": "2026-12-04T05:29+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "A aranha desceu mansinho pela parede do quarto e me mostrou a teia delicada que ela estava tecendo no canto escuro. Fiquei um tempinho olhando os fios brilhantes e achei tudo tão calmo, mesmo com a chuva forte caindo lá fora. Agora meus olhos estão pesados de sono e acho que já vou me enrolar na cama.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

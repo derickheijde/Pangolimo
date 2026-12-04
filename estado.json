@@ -1,125 +1,125 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 71,
   "dormindo": false,
-  "acao": "observando_aranha",
-  "humor": "sonolento",
+  "acao": "olhando_lua",
+  "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.515
+      "recente": 2.499
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.938
+      "recente": 1.925
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.864
+      "recente": 1.852
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.779
+      "recente": 1.767
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.213
+      "recente": 0.212
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.375
+      "recente": 1.366
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.132
+      "recente": 0.131
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.6
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.508
+      "recente": 1.498
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.102
+      "recente": 0.101
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.976
+      "recente": 0.97
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.259
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.327
+      "recente": 0.325
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.285
+      "recente": 0.283
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.831
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.794
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.195
+      "recente": 0.194
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.187
+      "recente": 0.186
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.481
+      "recente": 0.478
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.731
+    },
+    {
+      "tema": "Luar",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Enciclopédia online",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 0.349
+      "recente": 0.986
     },
     {
       "tema": "tocas e túneis",
@@ -127,34 +127,34 @@
       "recente": 0.049
     },
     {
+      "tema": "Eoceno",
+      "peso": 3,
+      "recente": 0.347
+    },
+    {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.317
+      "recente": 0.315
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.585
-    },
-    {
-      "tema": "Ritmo no poema",
-      "peso": 1,
-      "recente": 0.862
+      "recente": 0.581
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.267
+      "recente": 0.265
+    },
+    {
+      "tema": "Ritmo no poema",
+      "peso": 1,
+      "recente": 0.856
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.846
-    },
-    {
-      "tema": "Teoria da literatura",
-      "peso": 1,
-      "recente": 0.823
+      "recente": 0.84
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados."
   ],
   "proximo_tema": "Enciclopédia online",
-  "ultima_execucao": "2026-12-04T23:13+00:00",
+  "ultima_execucao": "2026-12-04T23:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
+  "fome": 22,
   "evento": null,
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Wikimedia",
   "via_do_proximo": {
     "de": "Wikimedia",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-04T17:43+00:00"
   },
-  "tedio": 10,
+  "tedio": 13,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -281,17 +281,15 @@
           "quando": "2026-12-04T23:34:27+00:00",
           "resultado": "pegou"
         }
+      },
+      {
+        "id": 211,
+        "tipo": "coruja",
+        "desde": "2026-12-05T00:52:09+00:00",
+        "ate": "2026-12-05T02:28:17+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T18:15:08+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-12-03T18:41:06+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-03T19:51:41+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -437,6 +435,10 @@
         "texto": "uma coruja pousou num galho"
       },
       {
+        "quando": "2026-12-04T23:13:03+00:00",
+        "texto": "Pangolimo ficou observando a aranha na parede"
+      },
+      {
         "quando": "2026-12-04T23:30:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -445,11 +447,11 @@
         "texto": "a coruja pegou o ratinho"
       },
       {
-        "quando": "2026-12-04T23:13:03+00:00",
-        "texto": "Pangolimo ficou observando a aranha na parede"
+        "quando": "2026-12-05T00:52:09+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 210,
-    "agenda_ate": "2026-12-05T00:43:03+00:00"
+    "seq": 211,
+    "agenda_ate": "2026-12-05T01:10:10+00:00"
   }
 }

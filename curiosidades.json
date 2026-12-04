@@ -1390,5 +1390,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T22:39+00:00"
+  },
+  {
+    "id": 100,
+    "pergunta": "Será que a luz da lua ajuda os bichinhos noturnos a enxergarem melhor os caminhos na mata?",
+    "termo": "animais noturnos luar",
+    "origem": "olhando a lua",
+    "entrada": 177,
+    "criada": "2026-12-04T23:40+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-04T23:40+00:00"
   }
 ]

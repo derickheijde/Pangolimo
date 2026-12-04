@@ -2567,5 +2567,20 @@
     "via": "Sílaba",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 177,
+    "quando": "2026-12-04T23:40+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei quietinho no parapeito da janela sentindo o ventinho fresco e vendo a lua clarear o quintal. A luz branca dela bateu no limo das minhas costas e deixou uma marquinha brilhante na madeira. Parecia que a noite inteira estava respirando bem devagar junto comigo.",
+    "aprendeu": "",
+    "humor": "sereno",
+    "desenho": "desenhos/0177.svg",
+    "titulo_desenho": "A lua vista da janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

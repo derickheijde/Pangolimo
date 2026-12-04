@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 65,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "brincando_grama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.818
+      "recente": 2.767
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.54
+      "recente": 1.512
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.77
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.658
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.238
+      "recente": 0.234
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.148
+      "recente": 0.145
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.419
+      "recente": 1.393
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.093
+      "recente": 1.073
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.116
+      "recente": 0.114
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.366
+      "recente": 0.359
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.938
+      "recente": 0.921
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.88
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.318
+      "recente": 0.312
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.846
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.539
+      "recente": 0.529
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.809
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.218
+      "recente": 0.214
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.21
+      "recente": 0.206
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.391
+      "recente": 0.384
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.947
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.947
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.931
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.656
+      "recente": 0.644
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.355
+      "recente": 0.349
     },
     {
       "tema": "Teoria da literatura",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.906
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.053
+      "recente": 0.052
     },
     {
       "tema": "Hesíodo",
       "peso": 1,
-      "recente": 0.882
+      "recente": 0.866
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.299
+      "recente": 0.294
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 0.819
+      "recente": 0.804
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.529
+      "recente": 0.519
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo."
   ],
   "proximo_tema": "Métrica (poesia)",
-  "ultima_execucao": "2026-12-04T15:25+00:00",
+  "ultima_execucao": "2026-12-04T16:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 24,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Ritmo no poema",
   "via_do_proximo": {
     "de": "Ritmo no poema",
@@ -223,22 +223,8 @@
     "tema": "Métrica (poesia)",
     "desde": "2026-12-04T14:50+00:00"
   },
-  "tedio": 68,
-  "cena": {
-    "id": 200,
-    "quando": "2026-12-04T13:40:03+00:00",
-    "tipo": "observa",
-    "visitante": "borboleta",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "🤔"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 56,
+  "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
@@ -247,17 +233,15 @@
         "tipo": "borboleta",
         "desde": "2026-12-04T13:34:11+00:00",
         "ate": "2026-12-04T15:06:48+00:00"
+      },
+      {
+        "id": 201,
+        "tipo": "esquilo",
+        "desde": "2026-12-04T17:20:18+00:00",
+        "ate": "2026-12-04T18:04:20+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T20:41:25+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-02T20:48:40+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
       {
         "quando": "2026-12-02T23:36:43+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -413,9 +397,17 @@
       {
         "quando": "2026-12-04T15:25:08+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-04T17:20:18+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-04T16:41:00+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
-    "seq": 200,
-    "agenda_ate": "2026-12-04T16:55:08+00:00"
+    "seq": 201,
+    "agenda_ate": "2026-12-04T18:11:00+00:00"
   }
 }

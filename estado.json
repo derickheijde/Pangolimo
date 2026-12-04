@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 59,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.88
+      "recente": 1.834
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.29
+      "recente": 0.283
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.732
+      "recente": 1.689
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.18
+      "recente": 0.176
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 1.332
+      "recente": 1.299
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.141
+      "recente": 0.138
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.116
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.068
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 1.052
+      "recente": 1.026
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.444
+      "recente": 0.433
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.98
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.391
+      "recente": 0.381
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.656
+      "recente": 0.64
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.269
+      "recente": 0.262
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.257
+      "recente": 0.251
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.779
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.478
+      "recente": 0.466
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.432
+      "recente": 0.421
     },
     {
       "tema": "Selenolatria",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.975
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.366
+      "recente": 0.357
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.063
+      "recente": 0.061
     },
     {
       "tema": "Engenharia militar",
       "peso": 2,
-      "recente": 0.645
+      "recente": 0.629
     },
     {
       "tema": "Guerra da Crimeia",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.544
     },
     {
       "tema": "Superfície terrestre",
       "peso": 2,
-      "recente": 0.543
+      "recente": 0.53
     },
     {
       "tema": "Internet",
       "peso": 2,
-      "recente": 0.497
+      "recente": 0.485
     },
     {
       "tema": "Digital object identifier",
       "peso": 2,
-      "recente": 0.477
+      "recente": 0.465
     },
     {
       "tema": "Cladograma",
       "peso": 2,
-      "recente": 0.462
+      "recente": 0.451
     },
     {
       "tema": "Filogenia",
       "peso": 2,
-      "recente": 0.451
+      "recente": 0.44
     },
     {
       "tema": "crateras da lua",
       "peso": 1,
-      "recente": 0.732
+      "recente": 0.714
     },
     {
       "tema": "A Lua na mitologia",
       "peso": 1,
-      "recente": 0.732
+      "recente": 0.714
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua."
   ],
   "proximo_tema": "Hécate",
-  "ultima_execucao": "2026-12-04T01:45+00:00",
+  "ultima_execucao": "2026-12-04T03:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
-  "evento": null,
-  "ultima_atividade": "programa",
+  "fome": 3,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-04T06:22+00:00"
+  },
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Selene",
   "via_do_proximo": {
     "de": "Selene",
@@ -223,7 +227,7 @@
     "tema": "Selene",
     "desde": "2026-12-04T01:45+00:00"
   },
-  "tedio": 14,
+  "tedio": 24,
   "cena": {
     "id": 189,
     "quando": "2026-12-03T23:27:53+00:00",
@@ -309,17 +313,21 @@
           "quando": "2026-12-04T03:23:24+00:00",
           "resultado": "pegou"
         }
+      },
+      {
+        "id": 195,
+        "tipo": "aranha",
+        "desde": "2026-12-04T04:32:59+00:00",
+        "ate": "2026-12-04T05:33:33+00:00"
+      },
+      {
+        "id": 196,
+        "tipo": "ratinho",
+        "desde": "2026-12-04T04:53:55+00:00",
+        "ate": "2026-12-04T05:43:04+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-02T10:20:10+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-02T10:24:18+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-02T15:40:05+00:00",
         "texto": "uma borboleta chegou voando"
@@ -471,9 +479,17 @@
       {
         "quando": "2026-12-04T03:23:24+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-04T04:32:59+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-04T04:53:55+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 194,
-    "agenda_ate": "2026-12-04T03:15:42+00:00"
+    "seq": 196,
+    "agenda_ate": "2026-12-04T04:58:32+00:00"
   }
 }

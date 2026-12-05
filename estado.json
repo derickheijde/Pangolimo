@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
+  "energia": 67,
   "dormindo": false,
-  "acao": "assistindo_programa",
-  "humor": "sereno",
+  "acao": "desenhando",
+  "humor": "pensativo",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.972
+      "recente": 2.933
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.255
+      "recente": 2.225
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.87
+      "recente": 1.845
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.85
+      "recente": 1.826
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.806
+      "recente": 1.782
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.738
+      "recente": 1.715
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.191
+      "recente": 0.188
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.648
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.117
+      "recente": 0.115
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.574
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.232
+      "recente": 1.216
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.424
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.353
+      "recente": 1.335
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.091
+      "recente": 0.09
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.875
+      "recente": 0.864
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.136
+      "recente": 1.121
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.292
+      "recente": 0.288
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.256
+      "recente": 0.253
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.174
+      "recente": 0.172
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.168
+      "recente": 0.166
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.739
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.432
+      "recente": 0.426
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.708
     },
     {
-      "tema": "IBM",
+      "tema": "Wayback Machine",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Arquivamento da web",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "IBM",
+      "peso": 1,
+      "recente": 0.987
+    },
+    {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.683
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.959
     },
     {
       "tema": "Formas de armazenamento de dados",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.959
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.66
-    },
-    {
-      "tema": "tocas e túneis",
-      "peso": 4,
-      "recente": 0.045
-    },
-    {
-      "tema": "Internet",
-      "peso": 1,
-      "recente": 0.916
+      "recente": 0.651
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
     "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
     "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
@@ -203,17 +202,18 @@
     "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
     "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica.",
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
-    "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado."
+    "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
+    "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web."
   ],
-  "proximo_tema": "Wayback Machine",
-  "ultima_execucao": "2026-12-05T06:40+00:00",
+  "proximo_tema": "Arquivamento da web",
+  "ultima_execucao": "2026-12-05T07:34+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Disco rígido",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Wayback Machine",
   "via_do_proximo": {
-    "de": "Disco rígido",
+    "de": "Wayback Machine",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Disco rígido",
     "desde": "2026-12-05T06:40+00:00"
   },
-  "tedio": 54,
+  "tedio": 59,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -263,21 +263,25 @@
         "tipo": "coruja",
         "desde": "2026-12-05T07:30:32+00:00",
         "ate": "2026-12-05T08:47:05+00:00"
+      },
+      {
+        "id": 216,
+        "tipo": "ratinho",
+        "desde": "2026-12-05T08:36:56+00:00",
+        "ate": "2026-12-05T08:45:44+00:00",
+        "fim": {
+          "quando": "2026-12-05T08:45:38+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 217,
+        "tipo": "aranha",
+        "desde": "2026-12-05T08:47:29+00:00",
+        "ate": "2026-12-05T09:23:16+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T22:56:21+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-12-03T22:57:50+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-03T23:03:54+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-03T23:27:53+00:00",
         "texto": "Pangolimo brigou com uma coruja, perdeu e voltou para a toca"
@@ -425,9 +429,21 @@
       {
         "quando": "2026-12-05T07:39:35+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-05T08:36:56+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-05T08:45:38+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-05T08:47:29+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 215,
-    "agenda_ate": "2026-12-05T08:10:51+00:00"
+    "seq": 217,
+    "agenda_ate": "2026-12-05T09:04:53+00:00"
   }
 }

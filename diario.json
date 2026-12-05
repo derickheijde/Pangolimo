@@ -2657,5 +2657,20 @@
     "via": "RAID",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 183,
+    "quando": "2026-12-05T07:34+00:00",
+    "atividade": "pesquisa",
+    "tema": "Wayback Machine",
+    "fonte": "https://pt.wikipedia.org/wiki/Wayback_Machine",
+    "texto": "Vi no computador que existe uma máquina chamada Wayback Machine que guarda páginas antigas da internet. É como se tirassem uma fotografia de como os sites eram há muitos anos para ninguém esquecer. Achei curioso colocarem o nome de uma invenção de desenho animado que viaja no tempo. Fiquei pensando se os rastros brilhantes que eu deixo pelo chão também poderiam ser guardados assim para sempre. O silêncio das quatro da manhã me pareceu um bom momento para pensar nas coisas do passado.",
+    "aprendeu": "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0183.svg",
+    "titulo_desenho": "computador que lembra do passado",
+    "via": "Disco rígido",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1480,5 +1480,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T06:40+00:00"
+  },
+  {
+    "id": 106,
+    "pergunta": "Será que alguém consegue guardar na internet uma foto de cada pedrinha que já existiu no mundo?",
+    "termo": "Arquivamento da web",
+    "origem": "lendo sobre Wayback Machine",
+    "entrada": 183,
+    "criada": "2026-12-05T07:34+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T07:34+00:00"
   }
 ]

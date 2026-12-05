@@ -1404,5 +1404,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-04T23:40+00:00"
+  },
+  {
+    "id": 101,
+    "pergunta": "Será que esse monte de dados e palavrinhas da internet pesa um tantinho na terra e faz cócegas no meu formigueiro?",
+    "termo": "Internet",
+    "origem": "lendo sobre Enciclopédia online",
+    "entrada": 178,
+    "criada": "2026-12-05T00:45+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T00:45+00:00"
   }
 ]

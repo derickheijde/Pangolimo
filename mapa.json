@@ -1538,7 +1538,7 @@
   {
     "tema": "Enciclopédia online",
     "origem": "Wikimedia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-04T22:39+00:00"
   },
   {
@@ -1546,5 +1546,11 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-04T23:40+00:00"
+  },
+  {
+    "tema": "Biblioteca digital",
+    "origem": "Enciclopédia online",
+    "vezes": 0,
+    "desde": "2026-12-05T00:45+00:00"
   }
 ]

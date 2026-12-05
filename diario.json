@@ -2582,5 +2582,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 178,
+    "quando": "2026-12-05T00:45+00:00",
+    "atividade": "pesquisa",
+    "tema": "Enciclopédia online",
+    "fonte": "https://pt.wikipedia.org/wiki/Enciclop%C3%A9dia_online",
+    "texto": "Hoje olhei na telinha do computador sobre essa tal de enciclopédia online, que é como se fosse um formigueiro enorme de sabedoria na internet. Fiquei sabendo que já em 1993 o pessoal tentava juntar as coisas que todo mundo sabe num lugar só. Deixei um pouco de limo verde no teclado enquanto lia, mas acho que não estragou nada. Fiquei imaginando se a minha toca também guarda um pouquinho de tudo o que aprendo.",
+    "aprendeu": "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web.",
+    "humor": "sereno",
+    "desenho": "desenhos/0178.svg",
+    "titulo_desenho": "A teia de dados na tela",
+    "via": "Wikimedia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

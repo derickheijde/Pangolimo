@@ -1,125 +1,135 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 52,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.479
+      "recente": 2.459
+    },
+    {
+      "tema": "Enciclopédia online",
+      "peso": 2,
+      "recente": 1.97
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.91
+      "recente": 1.895
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.837
+      "recente": 1.822
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.753
+      "recente": 1.739
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.21
+      "recente": 0.208
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.355
+      "recente": 1.344
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.13
+      "recente": 0.129
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.587
+      "recente": 1.574
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.486
+      "recente": 1.474
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.1
+      "recente": 0.099
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.962
+      "recente": 0.954
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.249
+      "recente": 1.239
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.322
+      "recente": 0.319
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.281
+      "recente": 0.279
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.824
-    },
-    {
-      "tema": "Mitologia grega",
-      "peso": 2,
-      "recente": 0.788
+      "recente": 0.817
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.192
+      "recente": 0.19
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.185
+      "recente": 0.184
+    },
+    {
+      "tema": "Mitologia grega",
+      "peso": 2,
+      "recente": 0.782
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.474
+      "recente": 0.47
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.753
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.719
+    },
+    {
+      "tema": "Internet",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Biblioteca digital",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 1,
-      "recente": 0.978
+      "recente": 0.984
     },
     {
       "tema": "tocas e túneis",
@@ -129,32 +139,22 @@
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.344
+      "recente": 0.341
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.313
+      "recente": 0.311
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.576
+      "recente": 0.571
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.263
-    },
-    {
-      "tema": "Ritmo no poema",
-      "peso": 1,
-      "recente": 0.849
-    },
-    {
-      "tema": "Modernismo",
-      "peso": 1,
-      "recente": 0.833
+      "recente": 0.261
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
     "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
     "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
@@ -203,17 +202,18 @@
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
     "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
-    "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados."
+    "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
+    "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web."
   ],
-  "proximo_tema": "Enciclopédia online",
-  "ultima_execucao": "2026-12-05T00:12+00:00",
+  "proximo_tema": "Biblioteca digital",
+  "ultima_execucao": "2026-12-05T00:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 33,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Wikimedia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Enciclopédia online",
   "via_do_proximo": {
-    "de": "Wikimedia",
+    "de": "Enciclopédia online",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 16,
+  "tedio": 19,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -440,6 +440,6 @@
       }
     ],
     "seq": 211,
-    "agenda_ate": "2026-12-05T01:42:44+00:00"
+    "agenda_ate": "2026-12-05T02:15:04+00:00"
   }
 }

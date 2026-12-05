@@ -1670,7 +1670,7 @@
   {
     "tema": "Proteína",
     "origem": "Núcleo celular",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T19:40+00:00"
   },
   {
@@ -1684,5 +1684,17 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-05T20:12+00:00"
+  },
+  {
+    "tema": "Ciência dos alimentos",
+    "origem": "Proteína",
+    "vezes": 0,
+    "desde": "2026-12-05T20:32+00:00"
+  },
+  {
+    "tema": "Carboidratos",
+    "origem": "Proteína",
+    "vezes": 0,
+    "desde": "2026-12-05T20:32+00:00"
   }
 ]

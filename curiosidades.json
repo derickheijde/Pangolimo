@@ -1620,5 +1620,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T20:12+00:00"
+  },
+  {
+    "id": 116,
+    "pergunta": "Será que essas correntes de aminoácidos das proteínas brilham no escuro igualzinho ao meu limo verde?",
+    "termo": "Aminoácidos",
+    "origem": "lendo sobre Proteína",
+    "entrada": 195,
+    "criada": "2026-12-05T20:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T20:32+00:00"
   }
 ]

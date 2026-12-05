@@ -2837,5 +2837,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 195,
+    "quando": "2026-12-05T20:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Proteína",
+    "fonte": "https://pt.wikipedia.org/wiki/Prote%C3%ADna",
+    "texto": "Achei curioso que as proteínas são formadas por correntes de aminoácidos pequenininhos, grudados uns nos outros. Elas ajudam a célula em quase tudo, até na defesa do organismo com os anticorpos, parecendo pequenas soldadas invisíveis. Fiquei imaginando se dentro da minha barriga há essas correntes trabalhando agora mesmo enquanto eu tiro um cochilo.",
+    "aprendeu": "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0195.svg",
+    "titulo_desenho": "Corrente de aminoácidos",
+    "via": "Núcleo celular",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

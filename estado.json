@@ -1,105 +1,110 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 61,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.977
+      "recente": 0.972
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.44
+      "recente": 2.428
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.851
+      "recente": 1.842
+    },
+    {
+      "tema": "Proteína",
+      "peso": 2,
+      "recente": 1.987
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.979
+      "recente": 1.969
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.918
+      "recente": 1.908
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.851
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.833
+      "recente": 1.824
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.801
+      "recente": 1.792
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.778
+      "recente": 1.769
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.693
+      "recente": 1.685
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.658
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.159
+      "recente": 0.158
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.535
+      "recente": 1.527
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.521
+      "recente": 1.513
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.475
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.427
+      "recente": 1.42
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.372
+      "recente": 1.365
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.012
+      "recente": 1.007
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.301
     },
     {
       "tema": "soldados formigas",
@@ -109,52 +114,47 @@
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.185
+      "recente": 1.179
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.11
+      "recente": 1.104
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.721
+      "recente": 0.717
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.932
+      "recente": 0.927
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.239
+      "recente": 0.238
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.207
+      "recente": 0.206
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.145
+      "recente": 0.144
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.139
+      "recente": 0.138
     },
     {
-      "tema": "comportamento de aranhas",
+      "tema": "Ciência dos alimentos",
       "peso": 1,
       "recente": 1.0
-    },
-    {
-      "tema": "Proteína",
-      "peso": 1,
-      "recente": 0.992
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
     "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
     "Aprendi que a Grécia é um país localizado no sul da Europa, com uma capital chamada Atenas e milhares de ilhas.",
@@ -203,17 +202,18 @@
     "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
     "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
-    "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula."
+    "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula.",
+    "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares."
   ],
-  "proximo_tema": "Proteína",
-  "ultima_execucao": "2026-12-05T20:12+00:00",
+  "proximo_tema": "Carboidratos",
+  "ultima_execucao": "2026-12-05T20:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 20,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Núcleo celular",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Proteína",
   "via_do_proximo": {
-    "de": "Núcleo celular",
+    "de": "Proteína",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 80,
+  "tedio": 82,
   "cena": {
     "id": 225,
     "quando": "2026-12-05T20:12:05+00:00",
@@ -265,17 +265,15 @@
         "tipo": "aranha",
         "desde": "2026-12-05T19:29:25+00:00",
         "ate": "2026-12-05T20:22:27+00:00"
+      },
+      {
+        "id": 226,
+        "tipo": "coruja",
+        "desde": "2026-12-05T22:01:53+00:00",
+        "ate": "2026-12-05T23:42:21+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T03:15:34+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-04T03:23:24+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-04T04:32:59+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -431,9 +429,13 @@
       {
         "quando": "2026-12-05T20:12:05+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-05T22:01:53+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 225,
-    "agenda_ate": "2026-12-05T21:42:05+00:00"
+    "seq": 226,
+    "agenda_ate": "2026-12-05T22:02:42+00:00"
   }
 }

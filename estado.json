@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 74,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.743
+      "recente": 2.723
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.098
+      "recente": 1.09
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.081
+      "recente": 2.065
+    },
+    {
+      "tema": "Formiga-alada",
+      "peso": 2,
+      "recente": 1.985
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.889
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.875
+      "recente": 1.861
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.725
+      "recente": 1.712
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.708
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 2,
-      "recente": 1.665
+      "recente": 1.695
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.177
+      "recente": 0.176
+    },
+    {
+      "tema": "Enciclopédia online",
+      "peso": 2,
+      "recente": 1.653
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.592
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.541
+      "recente": 1.53
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.461
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.137
+      "recente": 1.129
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.321
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.081
+      "recente": 0.08
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.248
+      "recente": 1.239
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.808
+      "recente": 0.802
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.049
+      "recente": 1.041
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.269
+      "recente": 0.267
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.236
+      "recente": 0.234
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.162
+      "recente": 0.161
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.156
+      "recente": 0.155
+    },
+    {
+      "tema": "Voo nupcial",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Asa",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.398
-    },
-    {
-      "tema": "Formiga-alada",
-      "peso": 1,
-      "recente": 0.992
+      "recente": 0.395
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.691
-    },
-    {
-      "tema": "Direito autoral",
-      "peso": 1,
-      "recente": 0.963
+      "recente": 0.686
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.663
+      "recente": 0.658
+    },
+    {
+      "tema": "Direito autoral",
+      "peso": 1,
+      "recente": 0.956
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.639
-    },
-    {
-      "tema": "Wayback Machine",
-      "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "IBM",
-      "peso": 1,
-      "recente": 0.923
+      "recente": 0.634
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
@@ -203,17 +202,18 @@
     "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
-    "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial."
+    "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
+    "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois."
   ],
-  "proximo_tema": "Formiga-alada",
-  "ultima_execucao": "2026-12-05T12:10+00:00",
+  "proximo_tema": "Voo nupcial",
+  "ultima_execucao": "2026-12-05T12:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 12,
+  "fome": 17,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "rainhas das formigas",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Formiga-alada",
   "via_do_proximo": {
-    "de": "rainhas das formigas",
+    "de": "Formiga-alada",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 78,
+  "tedio": 81,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -412,6 +412,6 @@
       }
     ],
     "seq": 219,
-    "agenda_ate": "2026-12-05T13:40:14+00:00"
+    "agenda_ate": "2026-12-05T14:11:06+00:00"
   }
 }

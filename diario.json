@@ -2717,5 +2717,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 187,
+    "quando": "2026-12-05T12:41+00:00",
+    "atividade": "pesquisa",
+    "tema": "Formiga-alada",
+    "fonte": "https://pt.wikipedia.org/wiki/Formiga-alada",
+    "texto": "Hoje fiquei olhando para a tela do computador e li um pouquinho sobre as formigas-aladas, que são aqueles machos que voam com a rainha no dia do voo nupcial. Achei curioso que eles nascem em sociedades já prontas e depois que encontram a rainha acabam morrendo logo em seguida, deixando ela arrancar as próprias asas com as mandíbulas. Fiquei meio sonolento enquanto lia, enroladinho aqui no meu canto, imaginando como deve ser grande a ventania lá em cima para quem só anda pelo chão como eu.",
+    "aprendeu": "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0187.svg",
+    "titulo_desenho": "Asas no Voo",
+    "via": "rainhas das formigas",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

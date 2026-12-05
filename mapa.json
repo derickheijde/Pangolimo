@@ -1610,7 +1610,13 @@
   {
     "tema": "Formiga-alada",
     "origem": "rainhas das formigas",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T11:38+00:00"
+  },
+  {
+    "tema": "Asa",
+    "origem": "Formiga-alada",
+    "vezes": 0,
+    "desde": "2026-12-05T12:41+00:00"
   }
 ]

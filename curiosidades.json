@@ -1536,5 +1536,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T11:38+00:00"
+  },
+  {
+    "id": 110,
+    "pergunta": "Será que essas formigas-aladas conseguem enxergar a minha casinha e o meu rastro verde brilhante lá de cima enquanto voam nas alturas?",
+    "termo": "Voo nupcial",
+    "origem": "lendo sobre Formiga-alada",
+    "entrada": 187,
+    "criada": "2026-12-05T12:41+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T12:41+00:00"
   }
 ]

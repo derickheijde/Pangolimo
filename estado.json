@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 18,
+  "energia": 49,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sereno",
@@ -9,152 +9,152 @@
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.404
+      "recente": 2.368
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.993
+      "recente": 1.963
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.971
+      "recente": 1.942
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.926
+      "recente": 1.897
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.852
+      "recente": 1.824
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.781
+      "recente": 1.754
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.204
+      "recente": 0.201
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.701
+      "recente": 1.676
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.126
+      "recente": 0.124
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.314
+      "recente": 1.294
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.539
+      "recente": 1.516
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.441
+      "recente": 1.42
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.096
+      "recente": 0.095
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.932
+      "recente": 0.918
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.193
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.312
+      "recente": 0.307
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.273
+      "recente": 0.269
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.787
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.186
+      "recente": 0.183
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.18
+      "recente": 0.177
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.753
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.46
+      "recente": 0.453
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.737
+      "recente": 0.726
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.693
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.963
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.948
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.048
+      "recente": 0.047
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.334
+      "recente": 0.329
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.304
+      "recente": 0.299
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.55
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica."
   ],
   "proximo_tema": "RAID",
-  "ultima_execucao": "2026-12-05T02:18+00:00",
+  "ultima_execucao": "2026-12-05T03:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 53,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 28,
+  "tedio": 34,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -247,12 +247,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 208,
-        "tipo": "coruja",
-        "desde": "2026-12-04T23:06:22+00:00",
-        "ate": "2026-12-05T00:38:12+00:00"
-      },
-      {
         "id": 211,
         "tipo": "coruja",
         "desde": "2026-12-05T00:52:09+00:00",
@@ -267,13 +261,15 @@
           "quando": "2026-12-05T02:22:03+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 213,
+        "tipo": "coruja",
+        "desde": "2026-12-05T04:01:01+00:00",
+        "ate": "2026-12-05T05:39:08+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T20:49:05+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-03T21:57:27+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -429,9 +425,13 @@
       {
         "quando": "2026-12-05T02:22:03+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-05T04:01:01+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 212,
-    "agenda_ate": "2026-12-05T03:48:12+00:00"
+    "seq": 213,
+    "agenda_ate": "2026-12-05T04:50:22+00:00"
   }
 }

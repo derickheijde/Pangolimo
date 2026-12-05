@@ -2627,5 +2627,20 @@
     "via": "Biblioteca digital",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 181,
+    "quando": "2026-12-05T04:43+00:00",
+    "atividade": "programa",
+    "tema": "RAID",
+    "fonte": "https://pt.wikipedia.org/wiki/RAID",
+    "texto": "Estava aqui quietinho no sofá, olhando a caixinha de luz da TV, quando passou um programa sobre uma coisa chamada RAID. Fiquei sabendo que são vários discos duplos trabalhando juntos pra guardar as coisas sem perder nada, como se um copiasse o outro bem direitinho. Achei curioso esse jeito de juntar as memórias para que elas fiquem seguras, mesmo que um pedaço pare de funcionar. Fiquei imaginando se na minha cabecinha eu também guardo duas cópias das minhas formigas preferidas.",
+    "aprendeu": "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
+    "humor": "sereno",
+    "desenho": "desenhos/0181.svg",
+    "titulo_desenho": "Dois discos amigos",
+    "via": "Bases de dados",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

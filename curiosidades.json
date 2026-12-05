@@ -1452,5 +1452,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T02:18+00:00"
+  },
+  {
+    "id": 104,
+    "pergunta": "Será que esses discos que guardam tantas coisas juntas fazem um barulho parecido com o ralar das patinhas dos cupins na madeira?",
+    "termo": "Disco rígido",
+    "origem": "assistindo a um programa sobre RAID",
+    "entrada": 181,
+    "criada": "2026-12-05T04:43+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T04:43+00:00"
   }
 ]

@@ -1558,5 +1558,23 @@
     "origem": "Biblioteca digital",
     "vezes": 1,
     "desde": "2026-12-05T01:48+00:00"
+  },
+  {
+    "tema": "RAID",
+    "origem": "Bases de dados",
+    "vezes": 1,
+    "desde": "2026-12-05T04:43+00:00"
+  },
+  {
+    "tema": "Disco rígido",
+    "origem": "RAID",
+    "vezes": 0,
+    "desde": "2026-12-05T04:43+00:00"
+  },
+  {
+    "tema": "Formas de armazenamento de dados",
+    "origem": "RAID",
+    "vezes": 0,
+    "desde": "2026-12-05T04:43+00:00"
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 86,
+  "dormindo": false,
+  "acao": "assistindo_programa",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.354
+      "recente": 2.32
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.952
+      "recente": 1.924
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.931
+      "recente": 1.903
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.886
+      "recente": 1.859
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.814
+      "recente": 1.788
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.719
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.2
+      "recente": 0.197
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.642
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.123
+      "recente": 0.121
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.287
+      "recente": 1.268
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.507
+      "recente": 1.485
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.412
+      "recente": 1.392
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.094
+      "recente": 0.093
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.913
+      "recente": 0.9
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.186
+      "recente": 1.169
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.305
+      "recente": 0.301
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.267
-    },
-    {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 0.782
+      "recente": 0.263
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.182
+      "recente": 0.179
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.176
+      "recente": 0.173
     },
     {
-      "tema": "Mitologia grega",
+      "tema": "Éolo",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.771
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.45
+      "recente": 0.444
+    },
+    {
+      "tema": "Mitologia grega",
+      "peso": 2,
+      "recente": 0.738
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.712
+    },
+    {
+      "tema": "RAID",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Disco rígido",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Formas de armazenamento de dados",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.689
-    },
-    {
-      "tema": "Internet",
-      "peso": 1,
-      "recente": 0.957
-    },
-    {
-      "tema": "Luar",
-      "peso": 1,
-      "recente": 0.943
+      "recente": 0.679
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.047
+      "recente": 0.046
     },
     {
-      "tema": "Eoceno",
-      "peso": 3,
-      "recente": 0.327
+      "tema": "Internet",
+      "peso": 1,
+      "recente": 0.943
     },
     {
-      "tema": "filo",
-      "peso": 3,
-      "recente": 0.297
-    },
-    {
-      "tema": "História da escrita",
-      "peso": 2,
-      "recente": 0.547
+      "tema": "Luar",
+      "peso": 1,
+      "recente": 0.929
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
     "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
     "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
     "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
@@ -203,31 +202,28 @@
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
     "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web.",
     "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
-    "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica."
+    "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica.",
+    "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas."
   ],
-  "proximo_tema": "RAID",
-  "ultima_execucao": "2026-12-05T03:43+00:00",
+  "proximo_tema": "Disco rígido",
+  "ultima_execucao": "2026-12-05T04:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-05T03:51+00:00"
-  },
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Bases de dados",
+  "fome": 59,
+  "evento": null,
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "RAID",
   "via_do_proximo": {
-    "de": "Bases de dados",
+    "de": "RAID",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "jornal",
-    "descricao": "o telejornal",
-    "tema": null,
-    "desde": "2026-12-05T00:12+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre RAID",
+    "tema": "RAID",
+    "desde": "2026-12-05T04:43+00:00"
   },
-  "tedio": 36,
+  "tedio": 42,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -246,22 +242,6 @@
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 211,
-        "tipo": "coruja",
-        "desde": "2026-12-05T00:52:09+00:00",
-        "ate": "2026-12-05T02:28:17+00:00"
-      },
-      {
-        "id": 212,
-        "tipo": "ratinho",
-        "desde": "2026-12-05T02:15:56+00:00",
-        "ate": "2026-12-05T02:22:09+00:00",
-        "fim": {
-          "quando": "2026-12-05T02:22:03+00:00",
-          "resultado": "fugiu"
-        }
-      },
       {
         "id": 213,
         "tipo": "coruja",
@@ -432,6 +412,6 @@
       }
     ],
     "seq": 213,
-    "agenda_ate": "2026-12-05T05:13:52+00:00"
+    "agenda_ate": "2026-12-05T06:13:16+00:00"
   }
 }

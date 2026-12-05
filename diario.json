@@ -2732,5 +2732,20 @@
     "via": "rainhas das formigas",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 188,
+    "quando": "2026-12-05T13:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Voo nupcial",
+    "fonte": "https://pt.wikipedia.org/wiki/Sa%C3%BAva",
+    "texto": "São dez horas da manhã e a luz está bem calminha aqui na minha toca. Fiquei curioso lendo sobre as saúvas e descobri que são formigas-cortadeiras bem ativas que cultivam um fungo lá no escuro do formigueiro. Fico imaginando como elas conseguem carregar pedaços tão grandes de folhas sem cansar as patinhas. Deixei um rastro brilhante verdinho na beirada da mesa enquanto lia isso.",
+    "aprendeu": "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0188.svg",
+    "titulo_desenho": "Saúva carregando folha",
+    "via": "Formiga-alada",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1550,5 +1550,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T12:41+00:00"
+  },
+  {
+    "id": 111,
+    "pergunta": "Será que esse fungo que as saúvas cultivam no escuro cresce parecido com os cogumelos que nascem perto da árvore do meu quintal?",
+    "termo": "Fungo",
+    "origem": "lendo sobre Voo nupcial",
+    "entrada": 188,
+    "criada": "2026-12-05T13:26+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T13:26+00:00"
   }
 ]

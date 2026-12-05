@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
+  "energia": 59,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.723
+      "recente": 2.693
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.09
+      "recente": 1.078
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.065
+      "recente": 2.042
+    },
+    {
+      "tema": "Voo nupcial",
+      "peso": 2,
+      "recente": 1.989
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.985
+      "recente": 1.963
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.889
+      "recente": 1.868
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.861
+      "recente": 1.841
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.712
+      "recente": 1.693
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.695
+      "recente": 1.676
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.176
+      "recente": 0.174
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.653
+      "recente": 1.635
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.575
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.53
+      "recente": 1.513
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.461
+      "recente": 1.445
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.129
+      "recente": 1.117
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.307
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.08
+      "recente": 0.079
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.239
+      "recente": 1.225
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.802
+      "recente": 0.793
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.041
+      "recente": 1.03
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.267
+      "recente": 0.264
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.234
+      "recente": 0.231
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.161
+      "recente": 0.159
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.155
+      "recente": 0.153
     },
     {
-      "tema": "Voo nupcial",
+      "tema": "Fungo",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Asa",
+      "tema": "Espécie",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.395
+      "recente": 0.391
+    },
+    {
+      "tema": "Asa",
+      "peso": 1,
+      "recente": 0.989
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.686
+      "recente": 0.679
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.658
-    },
-    {
-      "tema": "Direito autoral",
-      "peso": 1,
-      "recente": 0.956
-    },
-    {
-      "tema": "Delfos",
-      "peso": 2,
-      "recente": 0.634
+      "recente": 0.651
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
     "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
@@ -203,17 +202,18 @@
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
-    "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois."
+    "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
+    "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam."
   ],
-  "proximo_tema": "Voo nupcial",
-  "ultima_execucao": "2026-12-05T12:41+00:00",
+  "proximo_tema": "Espécie",
+  "ultima_execucao": "2026-12-05T13:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
+  "fome": 25,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Formiga-alada",
+  "origem_do_proximo": "Voo nupcial",
   "via_do_proximo": {
-    "de": "Formiga-alada",
+    "de": "Voo nupcial",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 81,
+  "tedio": 86,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -247,13 +247,15 @@
         "tipo": "aranha",
         "desde": "2026-12-05T13:23:27+00:00",
         "ate": "2026-12-05T14:23:23+00:00"
+      },
+      {
+        "id": 220,
+        "tipo": "esquilo",
+        "desde": "2026-12-05T14:31:05+00:00",
+        "ate": "2026-12-05T15:40:16+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T02:09:41+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-04T02:42:45+00:00",
         "texto": "uma coruja pousou num galho"
@@ -409,9 +411,13 @@
       {
         "quando": "2026-12-05T13:23:27+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-05T14:31:05+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 219,
-    "agenda_ate": "2026-12-05T14:11:06+00:00"
+    "seq": 220,
+    "agenda_ate": "2026-12-05T14:56:38+00:00"
   }
 }

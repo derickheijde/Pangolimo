@@ -182,7 +182,7 @@
   {
     "tema": "voo nupcial",
     "origem": "rainhas das formigas",
-    "vezes": 1,
+    "vezes": 2,
     "desde": "2026-11-22T19:08+00:00"
   },
   {
@@ -1618,5 +1618,17 @@
     "origem": "Formiga-alada",
     "vezes": 0,
     "desde": "2026-12-05T12:41+00:00"
+  },
+  {
+    "tema": "Fungo",
+    "origem": "Voo nupcial",
+    "vezes": 0,
+    "desde": "2026-12-05T13:26+00:00"
+  },
+  {
+    "tema": "Espécie",
+    "origem": "Voo nupcial",
+    "vezes": 0,
+    "desde": "2026-12-05T13:26+00:00"
   }
 ]

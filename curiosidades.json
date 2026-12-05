@@ -1606,5 +1606,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T19:40+00:00"
+  },
+  {
+    "id": 115,
+    "pergunta": "Será que essa aranha da parede gosta de ficar pendurada só olhando a luz do meu computador?",
+    "termo": "comportamento de aranhas",
+    "origem": "conversando com uma aranha",
+    "entrada": 194,
+    "criada": "2026-12-05T20:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T20:12+00:00"
   }
 ]

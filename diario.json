@@ -2822,5 +2822,20 @@
     "via": "Reprodução sexuada",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 194,
+    "quando": "2026-12-05T20:12+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "A aranha desceu devagar pela parede bem pertinho da minha cama enquanto eu estava deitado. A gente trocou uns toquezinhos com as patinhas e ficou se olhando num silêncio bom. Deixei um rastro de limo verde no chão quando andei devagar para perto dela.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0194.svg",
+    "titulo_desenho": "Aranha na parede da toca",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

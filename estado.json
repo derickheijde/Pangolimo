@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 75,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.985
+      "recente": 0.977
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.459
+      "recente": 2.44
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.865
+      "recente": 1.851
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.994
+      "recente": 1.979
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.933
+      "recente": 1.918
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.874
+      "recente": 1.86
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.847
+      "recente": 1.833
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.815
+      "recente": 1.801
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.792
+      "recente": 1.778
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.706
+      "recente": 1.693
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.666
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.16
+      "recente": 0.159
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.547
+      "recente": 1.535
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.533
+      "recente": 1.521
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.482
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.438
+      "recente": 1.427
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.383
+      "recente": 1.372
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.02
+      "recente": 1.012
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.308
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.07
+      "recente": 0.069
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.194
+      "recente": 1.185
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.119
+      "recente": 1.11
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.727
+      "recente": 0.721
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.939
+      "recente": 0.932
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.241
+      "recente": 0.239
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.209
+      "recente": 0.207
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.146
+      "recente": 0.145
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.14
+      "recente": 0.139
+    },
+    {
+      "tema": "comportamento de aranhas",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Proteína",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Célula vegetal",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula."
   ],
   "proximo_tema": "Proteína",
-  "ultima_execucao": "2026-12-05T19:40+00:00",
+  "ultima_execucao": "2026-12-05T20:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 15,
+  "fome": 20,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Núcleo celular",
   "via_do_proximo": {
     "de": "Núcleo celular",
@@ -223,20 +223,20 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 100,
+  "tedio": 80,
   "cena": {
-    "id": 221,
-    "quando": "2026-12-05T13:54:24+00:00",
+    "id": 225,
+    "quando": "2026-12-05T20:12:05+00:00",
     "tipo": "conversa",
     "visitante": "aranha",
     "conversa": [
       {
         "q": "v",
-        "e": "🕸️"
+        "e": "👀"
       },
       {
         "q": "p",
-        "e": "😮"
+        "e": "🙂"
       },
       {
         "q": "v",
@@ -244,22 +244,16 @@
       },
       {
         "q": "p",
-        "e": "🤩"
+        "e": "😊"
       }
     ],
     "resultado": "amizade",
-    "assunto": "a aranha mostrou a teia que está tecendo",
+    "assunto": "a aranha desceu para espiar o que ele fazia",
     "iniciou": "visitante"
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 222,
-        "tipo": "esquilo",
-        "desde": "2026-12-05T16:53:55+00:00",
-        "ate": "2026-12-05T17:57:30+00:00"
-      },
       {
         "id": 223,
         "tipo": "passarinho",
@@ -433,9 +427,13 @@
       {
         "quando": "2026-12-05T19:29:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-05T20:12:05+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 224,
-    "agenda_ate": "2026-12-05T21:10:20+00:00"
+    "seq": 225,
+    "agenda_ate": "2026-12-05T21:42:05+00:00"
   }
 }

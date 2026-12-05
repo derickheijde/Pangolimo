@@ -1658,7 +1658,7 @@
   {
     "tema": "Núcleo celular",
     "origem": "Reprodução sexuada",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T19:15+00:00"
   },
   {
@@ -1666,5 +1666,17 @@
     "origem": "Reprodução sexuada",
     "vezes": 0,
     "desde": "2026-12-05T19:15+00:00"
+  },
+  {
+    "tema": "Proteína",
+    "origem": "Núcleo celular",
+    "vezes": 0,
+    "desde": "2026-12-05T19:40+00:00"
+  },
+  {
+    "tema": "Célula vegetal",
+    "origem": "Núcleo celular",
+    "vezes": 0,
+    "desde": "2026-12-05T19:40+00:00"
   }
 ]

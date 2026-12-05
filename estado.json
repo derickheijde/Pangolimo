@@ -1,100 +1,105 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 94,
+  "energia": 77,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.991
+      "recente": 0.985
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.474
+      "recente": 2.459
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.876
+      "recente": 1.865
+    },
+    {
+      "tema": "Núcleo celular",
+      "peso": 2,
+      "recente": 1.994
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.945
+      "recente": 1.933
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.885
+      "recente": 1.874
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.858
+      "recente": 1.847
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.826
+      "recente": 1.815
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.792
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.716
+      "recente": 1.706
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.679
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.161
+      "recente": 0.16
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.556
+      "recente": 1.547
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.542
+      "recente": 1.533
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.493
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.438
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.391
-    },
-    {
-      "tema": "Métrica (poesia)",
-      "peso": 2,
-      "recente": 1.326
+      "recente": 1.383
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.026
+      "recente": 1.02
+    },
+    {
+      "tema": "Métrica (poesia)",
+      "peso": 2,
+      "recente": 1.318
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +109,52 @@
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.194
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.126
+      "recente": 1.119
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.731
+      "recente": 0.727
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.945
+      "recente": 0.939
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.242
+      "recente": 0.241
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.21
+      "recente": 0.209
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.147
+      "recente": 0.146
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.141
+      "recente": 0.14
     },
     {
-      "tema": "Núcleo celular",
+      "tema": "Proteína",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Genoma",
+      "tema": "Célula vegetal",
       "peso": 1,
       "recente": 1.0
-    },
-    {
-      "tema": "Sistemática molecular",
-      "peso": 3,
-      "recente": 0.358
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
     "Aprendi que a Grécia Antiga era formada por uma coleção de comunidades chamadas pólis.",
@@ -203,17 +202,18 @@
     "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
     "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
-    "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos."
+    "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
+    "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula."
   ],
-  "proximo_tema": "Núcleo celular",
-  "ultima_execucao": "2026-12-05T19:15+00:00",
+  "proximo_tema": "Proteína",
+  "ultima_execucao": "2026-12-05T19:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 15,
   "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Reprodução sexuada",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Núcleo celular",
   "via_do_proximo": {
-    "de": "Reprodução sexuada",
+    "de": "Núcleo celular",
     "sorteado": false,
     "lang": "pt"
   },
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 224,
-    "agenda_ate": "2026-12-05T20:45:00+00:00"
+    "agenda_ate": "2026-12-05T21:10:20+00:00"
   }
 }

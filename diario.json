@@ -2807,5 +2807,20 @@
     "via": "Princípio de Fisher",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 193,
+    "quando": "2026-12-05T19:40+00:00",
+    "atividade": "pesquisa",
+    "tema": "Núcleo celular",
+    "fonte": "https://pt.wikipedia.org/wiki/N%C3%BAcleo_celular",
+    "texto": "Eu estava olhando sobre reprodução sexuada e fui parar numa coisa chamada núcleo celular, que fica bem guardadinho lá dentro. Tem umas coisas chamadas DNA que parecem guardar um monte de segredos pequenininhos da gente. Fiquei imaginando se o meu limo verde também tem umas coisinhas guardadas assim bem no fundo de cada pedacinho meu. O texto dizia que ele controla o que acontece e até tem umas portinhas para conversar com o resto da célula. Achei meio estranho e bonito de pensar que tem um mundinho desse jeito dentro da gente sem a gente ver.",
+    "aprendeu": "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0193.svg",
+    "titulo_desenho": "Bolinha com outro dentro",
+    "via": "Reprodução sexuada",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

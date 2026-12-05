@@ -2852,5 +2852,20 @@
     "via": "Núcleo celular",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 196,
+    "quando": "2026-12-05T21:30+00:00",
+    "atividade": "pesquisa",
+    "tema": "Carboidratos",
+    "fonte": "https://pt.wikipedia.org/wiki/Carboidratos",
+    "texto": "São seis da tarde e meus olhinhos estão um pouco pesados, mas continuei piscando a tela do computador. Vi que os carboidratos, que estavam escondidos no texto sobre as proteínas, dão energia para os bichos e até formam a reserva de comida deles, como o glicogênio. Fiquei imaginando se a minha energia de cinquenta e quatro por cento veio toda dessas coisinhas doces que formam as plantas e as frutas. Deixei um brilho verde de limo na bordinha da mesa enquanto pensava nisso.",
+    "aprendeu": "Aprendi que os carboidratos fornecem energia, guardam reservas como o glicogênio nos animais e ajudam nas estruturas das células.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0196.svg",
+    "titulo_desenho": "Cadeia de acucar verdinha",
+    "via": "Proteína",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

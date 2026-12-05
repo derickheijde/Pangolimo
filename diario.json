@@ -2747,5 +2747,20 @@
     "via": "Formiga-alada",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 189,
+    "quando": "2026-12-05T13:54+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje a aranha desceu bem devagar pela parede do meu quarto e me mostrou a teia nova que ela estava tecendo com tanto capricho. A gente conversou só com mexidinhas de cabeça e uns estalos baixinhos, e foi uma visita bem calma enquanto eu tentava afastar o sono. Deixei um rastro brilhante de limo no chão perto dela, só para mostrar que gostei da companhia.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0189.svg",
+    "titulo_desenho": "Teia e limo na parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 56,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.693
+      "recente": 2.675
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.078
+      "recente": 1.071
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.042
+      "recente": 2.028
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.989
+      "recente": 1.975
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.95
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.868
+      "recente": 1.855
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.841
+      "recente": 1.828
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.693
-    },
-    {
-      "tema": "Biblioteca digital",
-      "peso": 2,
-      "recente": 1.676
+      "recente": 1.681
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.174
+      "recente": 0.173
+    },
+    {
+      "tema": "Biblioteca digital",
+      "peso": 2,
+      "recente": 1.665
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.635
+      "recente": 1.624
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.575
+      "recente": 1.564
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.513
+      "recente": 1.503
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.435
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.117
+      "recente": 1.109
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.307
+      "recente": 1.298
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.079
+      "recente": 0.078
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.225
+      "recente": 1.217
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.793
+      "recente": 0.788
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.03
+      "recente": 1.023
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.264
+      "recente": 0.262
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.231
+      "recente": 0.229
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.159
+      "recente": 0.158
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.153
+      "recente": 0.152
     },
     {
       "tema": "Fungo",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Espécie",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.391
+      "recente": 0.388
     },
     {
       "tema": "Asa",
       "peso": 1,
-      "recente": 0.989
+      "recente": 0.982
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.674
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.651
+      "recente": 0.647
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam."
   ],
   "proximo_tema": "Espécie",
-  "ultima_execucao": "2026-12-05T13:26+00:00",
+  "ultima_execucao": "2026-12-05T13:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Voo nupcial",
   "via_do_proximo": {
     "de": "Voo nupcial",
@@ -223,21 +223,33 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 86,
+  "tedio": 69,
   "cena": {
-    "id": 218,
-    "quando": "2026-12-05T09:11:50+00:00",
-    "tipo": "observa",
+    "id": 221,
+    "quando": "2026-12-05T13:54:24+00:00",
+    "tipo": "conversa",
     "visitante": "aranha",
     "conversa": [
       {
+        "q": "v",
+        "e": "🕸️"
+      },
+      {
         "q": "p",
-        "e": "🤔"
+        "e": "😮"
+      },
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "🤩"
       }
     ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
+    "resultado": "amizade",
+    "assunto": "a aranha mostrou a teia que está tecendo",
+    "iniciou": "visitante"
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -415,9 +427,13 @@
       {
         "quando": "2026-12-05T14:31:05+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-05T13:54:24+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 220,
-    "agenda_ate": "2026-12-05T14:56:38+00:00"
+    "seq": 221,
+    "agenda_ate": "2026-12-05T15:24:24+00:00"
   }
 }

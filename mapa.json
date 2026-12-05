@@ -1706,7 +1706,13 @@
   {
     "tema": "Glicogênio",
     "origem": "Carboidratos",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T21:30+00:00"
+  },
+  {
+    "tema": "Fígado",
+    "origem": "Glicogênio",
+    "vezes": 0,
+    "desde": "2026-12-05T22:02+00:00"
   }
 ]

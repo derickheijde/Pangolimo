@@ -2867,5 +2867,20 @@
     "via": "Proteína",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 197,
+    "quando": "2026-12-05T22:02+00:00",
+    "atividade": "pesquisa",
+    "tema": "Glicogênio",
+    "fonte": "https://pt.wikipedia.org/wiki/Glicog%C3%AAnio",
+    "texto": "São sete horas da noite e a minha energia está em trinta e sete, então já vou preparando minhas patinhas para dormir na minha caminha. Fiquei um pouquinho no computador lendo sobre o glicogênio, que é como se fosse uma caixinha de guardar a energia dos carboidratos lá dentro dos animais. Achei curioso que ele fica guardado principalmente no fígado em formato de grânulos bem cheios de água. Meu corpinho verde-limo ficou pesado de sono enquanto eu lia sobre essas moléculas ramificadas. No fim da leitura, sem querer, acabei clicando num link e fui parar numa página chamada Condições normais de temperatura e pressão.",
+    "aprendeu": "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0197.svg",
+    "titulo_desenho": "Grânulo de energia verde",
+    "via": "Carboidratos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

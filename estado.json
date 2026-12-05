@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 21,
+  "energia": 34,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,107 +9,107 @@
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.951
+      "recente": 0.945
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.375
+      "recente": 2.36
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.802
+      "recente": 1.79
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.987
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.944
+      "recente": 1.931
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.927
+      "recente": 1.915
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.866
+      "recente": 1.854
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.81
+      "recente": 1.798
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.785
+      "recente": 1.773
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.753
+      "recente": 1.742
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.73
+      "recente": 1.719
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.155
+      "recente": 0.154
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.637
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.622
+      "recente": 1.612
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.483
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.48
+      "recente": 1.47
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.434
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.389
+      "recente": 1.38
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.335
+      "recente": 1.326
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.985
+      "recente": 0.979
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.273
+      "recente": 1.265
     },
     {
       "tema": "soldados formigas",
@@ -119,42 +119,42 @@
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.147
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.08
+      "recente": 1.073
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.702
+      "recente": 0.697
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.901
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.233
+      "recente": 0.231
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.201
+      "recente": 0.2
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.141
+      "recente": 0.14
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.135
+      "recente": 0.134
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos."
   ],
   "proximo_tema": "Condições normais de temperatura e pressão",
-  "ultima_execucao": "2026-12-05T22:02+00:00",
+  "ultima_execucao": "2026-12-05T22:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 39,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Glicogênio",
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 51,
+  "tedio": 54,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -233,12 +233,6 @@
         "tipo": "passarinho",
         "desde": "2026-12-05T18:50:38+00:00",
         "ate": "2026-12-05T20:44:16+00:00"
-      },
-      {
-        "id": 224,
-        "tipo": "aranha",
-        "desde": "2026-12-05T19:29:25+00:00",
-        "ate": "2026-12-05T20:22:27+00:00"
       },
       {
         "id": 226,
@@ -410,6 +404,6 @@
       }
     ],
     "seq": 226,
-    "agenda_ate": "2026-12-05T23:32:18+00:00"
+    "agenda_ate": "2026-12-05T23:58:54+00:00"
   }
 }

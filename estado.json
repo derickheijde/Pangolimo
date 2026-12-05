@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 61,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sereno",
@@ -9,132 +9,132 @@
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.368
+      "recente": 2.354
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.952
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.942
+      "recente": 1.931
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.897
+      "recente": 1.886
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.814
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.754
+      "recente": 1.744
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.201
+      "recente": 0.2
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.676
+      "recente": 1.666
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.124
+      "recente": 0.123
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.294
+      "recente": 1.287
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.516
+      "recente": 1.507
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.412
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.095
+      "recente": 0.094
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.918
+      "recente": 0.913
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.186
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.307
+      "recente": 0.305
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.269
+      "recente": 0.267
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.782
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.183
+      "recente": 0.182
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.177
+      "recente": 0.176
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.749
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.453
+      "recente": 0.45
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.722
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.689
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.957
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.943
     },
     {
       "tema": "tocas e túneis",
@@ -144,17 +144,17 @@
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.329
+      "recente": 0.327
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.299
+      "recente": 0.297
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.55
+      "recente": 0.547
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica."
   ],
   "proximo_tema": "RAID",
-  "ultima_execucao": "2026-12-05T03:20+00:00",
+  "ultima_execucao": "2026-12-05T03:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 55,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 34,
+  "tedio": 36,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -432,6 +432,6 @@
       }
     ],
     "seq": 213,
-    "agenda_ate": "2026-12-05T04:50:22+00:00"
+    "agenda_ate": "2026-12-05T05:13:52+00:00"
   }
 }

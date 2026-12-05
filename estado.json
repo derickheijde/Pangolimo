@@ -1,125 +1,125 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 69,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "assistindo_tv",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.499
+      "recente": 2.479
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.925
+      "recente": 1.91
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.852
+      "recente": 1.837
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.767
+      "recente": 1.753
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.212
+      "recente": 0.21
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.366
+      "recente": 1.355
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.131
+      "recente": 0.13
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.6
+      "recente": 1.587
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.498
+      "recente": 1.486
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.101
+      "recente": 0.1
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.97
+      "recente": 0.962
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.249
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.325
+      "recente": 0.322
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.283
+      "recente": 0.281
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.831
+      "recente": 0.824
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.794
+      "recente": 0.788
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.194
+      "recente": 0.192
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.186
+      "recente": 0.185
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.478
+      "recente": 0.474
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.759
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.725
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Enciclopédia online",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.978
     },
     {
       "tema": "tocas e túneis",
@@ -129,32 +129,32 @@
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.347
+      "recente": 0.344
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.315
+      "recente": 0.313
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.581
+      "recente": 0.576
     },
     {
       "tema": "Charles Hose",
       "peso": 3,
-      "recente": 0.265
+      "recente": 0.263
     },
     {
       "tema": "Ritmo no poema",
       "peso": 1,
-      "recente": 0.856
+      "recente": 0.849
     },
     {
       "tema": "Modernismo",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.833
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados."
   ],
   "proximo_tema": "Enciclopédia online",
-  "ultima_execucao": "2026-12-04T23:40+00:00",
+  "ultima_execucao": "2026-12-05T00:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 27,
   "evento": null,
-  "ultima_atividade": "lua",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Wikimedia",
   "via_do_proximo": {
     "de": "Wikimedia",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um show de música",
+    "genero": "jornal",
+    "descricao": "o telejornal",
     "tema": null,
-    "desde": "2026-12-04T17:43+00:00"
+    "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 13,
+  "tedio": 16,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -242,18 +242,6 @@
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 204,
-        "tipo": "lagarta",
-        "desde": "2026-12-04T19:53:07+00:00",
-        "ate": "2026-12-04T21:57:03+00:00"
-      },
-      {
-        "id": 205,
-        "tipo": "esquilo",
-        "desde": "2026-12-04T20:45:06+00:00",
-        "ate": "2026-12-04T22:11:55+00:00"
-      },
       {
         "id": 206,
         "tipo": "passarinho",
@@ -452,6 +440,6 @@
       }
     ],
     "seq": 211,
-    "agenda_ate": "2026-12-05T01:10:10+00:00"
+    "agenda_ate": "2026-12-05T01:42:44+00:00"
   }
 }

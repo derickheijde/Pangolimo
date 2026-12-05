@@ -1,145 +1,145 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 91,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.32
+      "recente": 2.299
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.924
+      "recente": 1.907
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.886
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.842
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.788
+      "recente": 1.772
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.719
+      "recente": 1.703
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.197
+      "recente": 0.195
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.642
+      "recente": 1.627
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.121
+      "recente": 0.12
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.268
+      "recente": 1.257
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.485
+      "recente": 1.472
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.392
+      "recente": 1.379
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.093
+      "recente": 0.092
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.9
+      "recente": 0.892
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.158
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.301
+      "recente": 0.298
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.263
+      "recente": 0.261
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.179
+      "recente": 0.177
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.173
+      "recente": 0.171
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.764
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.444
+      "recente": 0.44
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.731
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.712
+      "recente": 0.706
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Disco rígido",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Formas de armazenamento de dados",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.673
     },
     {
       "tema": "tocas e túneis",
@@ -149,12 +149,12 @@
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.934
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.929
+      "recente": 0.921
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas."
   ],
   "proximo_tema": "Disco rígido",
-  "ultima_execucao": "2026-12-05T04:43+00:00",
+  "ultima_execucao": "2026-12-05T05:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 7,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "RAID",
   "via_do_proximo": {
     "de": "RAID",
@@ -223,7 +223,7 @@
     "tema": "RAID",
     "desde": "2026-12-05T04:43+00:00"
   },
-  "tedio": 42,
+  "tedio": 46,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -247,13 +247,15 @@
         "tipo": "coruja",
         "desde": "2026-12-05T04:01:01+00:00",
         "ate": "2026-12-05T05:39:08+00:00"
+      },
+      {
+        "id": 214,
+        "tipo": "ratinho",
+        "desde": "2026-12-05T06:40:13+00:00",
+        "ate": "2026-12-05T08:04:47+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T21:57:27+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-03T22:06:18+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -409,9 +411,13 @@
       {
         "quando": "2026-12-05T04:01:01+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-05T06:40:13+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 213,
-    "agenda_ate": "2026-12-05T06:13:16+00:00"
+    "seq": 214,
+    "agenda_ate": "2026-12-05T06:50:47+00:00"
   }
 }

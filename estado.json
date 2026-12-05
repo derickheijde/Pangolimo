@@ -1,70 +1,70 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 91,
+  "energia": 89,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.299
+      "recente": 2.287
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.907
+      "recente": 1.897
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.886
+      "recente": 1.876
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.842
+      "recente": 1.832
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.772
+      "recente": 1.763
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.703
+      "recente": 1.694
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.195
+      "recente": 0.194
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.618
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.12
+      "recente": 0.119
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.257
+      "recente": 1.25
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.464
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.372
     },
     {
       "tema": "soldados formigas",
@@ -74,72 +74,72 @@
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.158
+      "recente": 1.152
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.298
+      "recente": 0.296
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.261
+      "recente": 0.26
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.177
+      "recente": 0.176
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.171
+      "recente": 0.17
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.76
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.44
+      "recente": 0.438
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.727
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.702
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.986
     },
     {
       "tema": "Disco rígido",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.986
     },
     {
       "tema": "Formas de armazenamento de dados",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.986
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.669
     },
     {
       "tema": "tocas e túneis",
@@ -149,12 +149,12 @@
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.934
+      "recente": 0.929
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.921
+      "recente": 0.916
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas."
   ],
   "proximo_tema": "Disco rígido",
-  "ultima_execucao": "2026-12-05T05:20+00:00",
+  "ultima_execucao": "2026-12-05T05:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 7,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "RAID",
   "via_do_proximo": {
     "de": "RAID",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre RAID",
-    "tema": "RAID",
-    "desde": "2026-12-05T04:43+00:00"
+    "genero": "reality",
+    "descricao": "um reality show",
+    "tema": null,
+    "desde": "2026-12-05T05:42+00:00"
   },
-  "tedio": 46,
+  "tedio": 48,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -418,6 +418,6 @@
       }
     ],
     "seq": 214,
-    "agenda_ate": "2026-12-05T06:50:47+00:00"
+    "agenda_ate": "2026-12-05T07:12:17+00:00"
   }
 }

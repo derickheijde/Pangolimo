@@ -1,140 +1,140 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 33,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 18,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sereno",
   "interesses": [
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.422
+      "recente": 2.404
+    },
+    {
+      "tema": "Bases de dados",
+      "peso": 2,
+      "recente": 1.993
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.985
+      "recente": 1.971
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.94
+      "recente": 1.926
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.866
+      "recente": 1.852
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.794
-    },
-    {
-      "tema": "Métrica (poesia)",
-      "peso": 2,
-      "recente": 1.713
+      "recente": 1.781
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.205
+      "recente": 0.204
+    },
+    {
+      "tema": "Métrica (poesia)",
+      "peso": 2,
+      "recente": 1.701
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.127
+      "recente": 0.126
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.324
+      "recente": 1.314
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.55
+      "recente": 1.539
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.452
+      "recente": 1.441
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.097
+      "recente": 0.096
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.939
+      "recente": 0.932
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.22
+      "recente": 1.211
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.314
+      "recente": 0.312
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.275
+      "recente": 0.273
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.799
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.187
+      "recente": 0.186
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.181
+      "recente": 0.18
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.764
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.463
+      "recente": 0.46
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.742
+      "recente": 0.737
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.708
-    },
-    {
-      "tema": "Bases de dados",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.703
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.962
     },
     {
       "tema": "tocas e túneis",
@@ -144,17 +144,17 @@
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.336
+      "recente": 0.334
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.306
+      "recente": 0.304
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.562
+      "recente": 0.558
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
     "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
     "Aprendi que um tanque de combate é um veículo blindado pesado que usa lagartas para se mover em terrenos difíceis.",
@@ -203,22 +202,23 @@
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
     "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web.",
-    "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos."
+    "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
+    "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica."
   ],
-  "proximo_tema": "Bases de dados",
-  "ultima_execucao": "2026-12-05T01:48+00:00",
+  "proximo_tema": "RAID",
+  "ultima_execucao": "2026-12-05T02:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 49,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-05T03:51+00:00"
   },
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Biblioteca digital",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Bases de dados",
   "via_do_proximo": {
-    "de": "Biblioteca digital",
-    "sorteado": true,
+    "de": "Bases de dados",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 25,
+  "tedio": 28,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -432,6 +432,6 @@
       }
     ],
     "seq": 212,
-    "agenda_ate": "2026-12-05T03:18:45+00:00"
+    "agenda_ate": "2026-12-05T03:48:12+00:00"
   }
 }

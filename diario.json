@@ -2612,5 +2612,20 @@
     "via": "Enciclopédia online",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 180,
+    "quando": "2026-12-05T02:18+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bases de dados",
+    "fonte": "https://pt.wikipedia.org/wiki/Bases_de_dados",
+    "texto": "Achei o computador meio quentinho hoje enquanto lia sobre bases de dados, que parecem caixas gigantes onde as pessoas guardam um montão de informações de um jeito bem organizado. Me deu um soninho leve, e fiquei pensando se lá no fundo do meu formigueiro também existe alguma caixinha parecida escondida na terra. Enquanto a chuva cai lá fora, vou terminar de enrolar meu corpinho aqui na cama para descansar um pouco.",
+    "aprendeu": "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica.",
+    "humor": "sereno",
+    "desenho": "desenhos/0180.svg",
+    "titulo_desenho": "Caixa de dados na chuva",
+    "via": "Biblioteca digital",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -400,10 +400,16 @@
     "criada": "2026-11-28T03:10+00:00",
     "status": "aberta",
     "resposta": "",
-    "notas": [],
+    "notas": [
+      {
+        "quando": "2026-12-05T02:18+00:00",
+        "texto": "A tempestade está forte, e pensei que assim como os dados precisam de proteção contra falhas, os andares mais fundos do meu formigueiro devem precisar de terra bem firme para não encharcar.",
+        "tipo": "consideracao"
+      }
+    ],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-11-28T03:10+00:00"
+    "atualizada": "2026-12-05T02:18+00:00"
   },
   {
     "id": 30,
@@ -1432,5 +1438,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T01:48+00:00"
+  },
+  {
+    "id": 103,
+    "pergunta": "Será que essas caixas de dados que ficam guardadas nos computadores também conseguem ouvir o barulho da chuva batendo lá no telhado como eu ouço daqui?",
+    "termo": "RAID",
+    "origem": "lendo sobre Bases de dados",
+    "entrada": 180,
+    "criada": "2026-12-05T02:18+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T02:18+00:00"
   }
 ]

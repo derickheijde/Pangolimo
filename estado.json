@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 99,
+  "energia": 94,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "Disco rígido",
-      "peso": 3,
-      "recente": 2.502
-    },
-    {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.002
+      "recente": 0.991
+    },
+    {
+      "tema": "Disco rígido",
+      "peso": 3,
+      "recente": 2.474
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.897
+      "recente": 1.876
+    },
+    {
+      "tema": "Reprodução sexuada",
+      "peso": 2,
+      "recente": 1.945
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.906
+      "recente": 1.885
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.879
+      "recente": 1.858
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.846
+      "recente": 1.826
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.823
+      "recente": 1.803
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.735
+      "recente": 1.716
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.708
+      "recente": 1.689
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.163
+      "recente": 0.161
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.573
+      "recente": 1.556
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.559
+      "recente": 1.542
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.519
+      "recente": 1.502
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.447
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.391
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.326
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.037
+      "recente": 1.026
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.071
+      "recente": 0.07
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.214
+      "recente": 1.201
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.139
+      "recente": 1.126
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.739
+      "recente": 0.731
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.956
+      "recente": 0.945
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.245
+      "recente": 0.242
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.212
+      "recente": 0.21
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.149
+      "recente": 0.147
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.143
+      "recente": 0.141
     },
     {
-      "tema": "Reprodução sexuada",
+      "tema": "Núcleo celular",
       "peso": 1,
-      "recente": 0.956
+      "recente": 1.0
     },
     {
-      "tema": "Seleção sexual",
+      "tema": "Genoma",
       "peso": 1,
-      "recente": 0.956
-    },
-    {
-      "tema": "Ernst Mayr",
-      "peso": 1,
-      "recente": 0.949
+      "recente": 1.0
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.362
+      "recente": 0.358
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
     "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
     "Aprendi que a escrita surgiu na Idade do Bronze como uma necessidade para organizar a economia e os registros de trabalho.",
     "Aprendi que o Império Acádio foi o primeiro império multiétnico conhecido na História, situado na Mesopotâmia.",
@@ -203,27 +202,28 @@
     "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
     "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
     "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
-    "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies."
+    "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
+    "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos."
   ],
-  "proximo_tema": "Reprodução sexuada",
-  "ultima_execucao": "2026-12-05T18:29+00:00",
+  "proximo_tema": "Núcleo celular",
+  "ultima_execucao": "2026-12-05T19:15+00:00",
   "tipo": "Limo / Terra",
-  "fome": 3,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Princípio de Fisher",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Reprodução sexuada",
   "via_do_proximo": {
-    "de": "Princípio de Fisher",
+    "de": "Reprodução sexuada",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "reality",
-    "descricao": "um reality show",
-    "tema": null,
-    "desde": "2026-12-05T18:00+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Reprodução sexuada",
+    "tema": "Reprodução sexuada",
+    "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 97,
+  "tedio": 100,
   "cena": {
     "id": 221,
     "quando": "2026-12-05T13:54:24+00:00",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 224,
-    "agenda_ate": "2026-12-05T19:59:31+00:00"
+    "agenda_ate": "2026-12-05T20:45:00+00:00"
   }
 }

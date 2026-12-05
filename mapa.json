@@ -1646,7 +1646,7 @@
   {
     "tema": "Reprodução sexuada",
     "origem": "Princípio de Fisher",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T15:28+00:00"
   },
   {
@@ -1654,5 +1654,17 @@
     "origem": "Princípio de Fisher",
     "vezes": 0,
     "desde": "2026-12-05T15:28+00:00"
+  },
+  {
+    "tema": "Núcleo celular",
+    "origem": "Reprodução sexuada",
+    "vezes": 0,
+    "desde": "2026-12-05T19:15+00:00"
+  },
+  {
+    "tema": "Genoma",
+    "origem": "Reprodução sexuada",
+    "vezes": 0,
+    "desde": "2026-12-05T19:15+00:00"
   }
 ]

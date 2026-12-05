@@ -2792,5 +2792,20 @@
     "via": "Espécie",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 192,
+    "quando": "2026-12-05T19:15+00:00",
+    "atividade": "programa",
+    "tema": "Reprodução sexuada",
+    "fonte": "https://pt.wikipedia.org/wiki/Reprodu%C3%A7%C3%A3o_sexuada",
+    "texto": "Fiquei deitado no sofá assistindo a um programa na televisão sobre como a vida começa juntando pequenininhas partes chamadas gâmetas. Achei curioso que esses pedacinhos se combinam para formar um bichinho inteirinho com dois conjuntos de cromossomas. Fiquei pensando se o meu corpinho e o limo verde também funcionam assim por dentro. Enquanto o programa passava, meu rastro brilhante molhava um pouquinho a almofada do sofá. Tentei prestar atenção, mas a sonolência estava pesando bastante nos meus olhinhos.",
+    "aprendeu": "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0192.svg",
+    "titulo_desenho": "Dois olhinhos juntando pecinhas",
+    "via": "Princípio de Fisher",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

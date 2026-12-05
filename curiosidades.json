@@ -1418,5 +1418,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T00:45+00:00"
+  },
+  {
+    "id": 102,
+    "pergunta": "Será que essas estantes de livros feitos de luz cabem dentro de uma caixinha pequena igual ao meu computador?",
+    "termo": "Bases de dados",
+    "origem": "lendo sobre Biblioteca digital",
+    "entrada": 179,
+    "criada": "2026-12-05T01:48+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T01:48+00:00"
   }
 ]

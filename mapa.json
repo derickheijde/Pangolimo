@@ -1550,7 +1550,13 @@
   {
     "tema": "Biblioteca digital",
     "origem": "Enciclopédia online",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T00:45+00:00"
+  },
+  {
+    "tema": "Bases de dados",
+    "origem": "Biblioteca digital",
+    "vezes": 0,
+    "desde": "2026-12-05T01:48+00:00"
   }
 ]

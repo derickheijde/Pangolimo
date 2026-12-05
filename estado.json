@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 33,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sereno",
@@ -9,152 +9,152 @@
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.459
+      "recente": 2.422
+    },
+    {
+      "tema": "Biblioteca digital",
+      "peso": 2,
+      "recente": 1.985
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.97
+      "recente": 1.94
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.895
+      "recente": 1.866
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.794
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.739
+      "recente": 1.713
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.208
-    },
-    {
-      "tema": "Míconos",
-      "peso": 3,
-      "recente": 1.344
+      "recente": 0.205
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.129
+      "recente": 0.127
+    },
+    {
+      "tema": "Míconos",
+      "peso": 3,
+      "recente": 1.324
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.55
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.474
+      "recente": 1.452
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.099
+      "recente": 0.097
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.954
+      "recente": 0.939
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.239
+      "recente": 1.22
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.319
+      "recente": 0.314
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.279
+      "recente": 0.275
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.805
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.19
+      "recente": 0.187
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.184
+      "recente": 0.181
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.77
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.47
+      "recente": 0.463
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.742
     },
     {
       "tema": "Literatura grega",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.708
+    },
+    {
+      "tema": "Bases de dados",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Internet",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Biblioteca digital",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Luar",
       "peso": 1,
-      "recente": 0.984
+      "recente": 0.969
     },
     {
       "tema": "tocas e túneis",
       "peso": 4,
-      "recente": 0.049
+      "recente": 0.048
     },
     {
       "tema": "Eoceno",
       "peso": 3,
-      "recente": 0.341
+      "recente": 0.336
     },
     {
       "tema": "filo",
       "peso": 3,
-      "recente": 0.311
+      "recente": 0.306
     },
     {
       "tema": "História da escrita",
       "peso": 2,
-      "recente": 0.571
-    },
-    {
-      "tema": "Charles Hose",
-      "peso": 3,
-      "recente": 0.261
+      "recente": 0.562
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Guerra da Crimeia foi um conflito entre o Império Russo e uma coligação de potências entre 1853 e 1856.",
     "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
     "Aprendi que fragatas são navios de guerra que mudaram de tamanho e função ao longo dos séculos.",
     "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
@@ -203,18 +202,23 @@
     "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
-    "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web."
+    "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web.",
+    "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos."
   ],
-  "proximo_tema": "Biblioteca digital",
-  "ultima_execucao": "2026-12-05T00:45+00:00",
+  "proximo_tema": "Bases de dados",
+  "ultima_execucao": "2026-12-05T01:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
-  "evento": null,
+  "fome": 44,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-05T03:51+00:00"
+  },
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Enciclopédia online",
+  "origem_do_proximo": "Biblioteca digital",
   "via_do_proximo": {
-    "de": "Enciclopédia online",
-    "sorteado": false,
+    "de": "Biblioteca digital",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-05T00:12+00:00"
   },
-  "tedio": 19,
+  "tedio": 25,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -243,49 +247,29 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 206,
-        "tipo": "passarinho",
-        "desde": "2026-12-04T20:56:19+00:00",
-        "ate": "2026-12-04T22:52:18+00:00"
-      },
-      {
-        "id": 207,
-        "tipo": "aranha",
-        "desde": "2026-12-04T22:32:56+00:00",
-        "ate": "2026-12-04T23:21:17+00:00"
-      },
-      {
         "id": 208,
         "tipo": "coruja",
         "desde": "2026-12-04T23:06:22+00:00",
         "ate": "2026-12-05T00:38:12+00:00"
       },
       {
-        "id": 209,
-        "tipo": "ratinho",
-        "desde": "2026-12-04T23:30:28+00:00",
-        "ate": "2026-12-04T23:34:33+00:00",
-        "fim": {
-          "quando": "2026-12-04T23:34:27+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
         "id": 211,
         "tipo": "coruja",
         "desde": "2026-12-05T00:52:09+00:00",
         "ate": "2026-12-05T02:28:17+00:00"
+      },
+      {
+        "id": 212,
+        "tipo": "ratinho",
+        "desde": "2026-12-05T02:15:56+00:00",
+        "ate": "2026-12-05T02:22:09+00:00",
+        "fim": {
+          "quando": "2026-12-05T02:22:03+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T19:51:41+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-03T20:23:11+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-03T20:49:05+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -437,9 +421,17 @@
       {
         "quando": "2026-12-05T00:52:09+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-05T02:15:56+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-05T02:22:03+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 211,
-    "agenda_ate": "2026-12-05T02:15:04+00:00"
+    "seq": 212,
+    "agenda_ate": "2026-12-05T03:18:45+00:00"
   }
 }

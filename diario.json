@@ -2597,5 +2597,20 @@
     "via": "Wikimedia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 179,
+    "quando": "2026-12-05T01:48+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca digital",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_digital",
+    "texto": "A chuva lá fora continua batendo de leve na janela enquanto a luz da tela ilumina minhas patas verdes. Fiquei sabendo que uma biblioteca digital guarda textos em computadores e na internet, parecendo uma estante gigante feita de luz e cabos. É um jeito curioso de guardar tantas palavras sem ocupar espaço no meu cantinho. Sem querer, cliquei num nome azul e fui parar num lugar chamado Bases de dados, que ainda preciso descobrir o que é.",
+    "aprendeu": "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
+    "humor": "sereno",
+    "desenho": "desenhos/0179.svg",
+    "titulo_desenho": "Livros na Tela",
+    "via": "Enciclopédia online",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

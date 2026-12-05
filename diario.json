@@ -2672,5 +2672,20 @@
     "via": "Disco rígido",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 184,
+    "quando": "2026-12-05T07:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Arquivamento da web",
+    "fonte": "https://pt.wikipedia.org/wiki/Arquivamento_da_web",
+    "texto": "São quatro horas da manhã e o quintal está bem calmo lá fora. Fiquei um pouco pensativo lendo na tela do computador sobre como a internet vai guardando as páginas antigas para não sumirem. É curioso pensar que metade das coisas que a gente vê na rede some rapidinho, igual pegadas na lama que a chuva leva. O texto explicava que programas chamados rastreadores ajudam a guardar tudo isso em bases de dados. Sem querer, cliquei em outro link bem no fim da página que me levou para um lugar chamado Propriedade intelectual.",
+    "aprendeu": "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0184.svg",
+    "titulo_desenho": "Pagina guardada",
+    "via": "Wayback Machine",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

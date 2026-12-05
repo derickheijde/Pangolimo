@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 47,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "pensativo",
@@ -9,152 +9,152 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.933
+      "recente": 2.915
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.225
+      "recente": 2.211
+    },
+    {
+      "tema": "Arquivamento da web",
+      "peso": 2,
+      "recente": 1.994
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.845
+      "recente": 1.834
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.826
+      "recente": 1.815
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.782
+      "recente": 1.771
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.715
+      "recente": 1.705
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.188
+      "recente": 0.187
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.638
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.115
+      "recente": 0.114
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.564
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.216
+      "recente": 1.209
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.424
+      "recente": 1.415
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.335
+      "recente": 1.327
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.09
+      "recente": 0.089
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.864
+      "recente": 0.859
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.121
+      "recente": 1.114
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.288
+      "recente": 0.286
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.253
+      "recente": 0.251
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.172
+      "recente": 0.171
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.166
+      "recente": 0.165
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.739
+      "recente": 0.735
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.426
+      "recente": 0.423
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.708
+      "recente": 0.704
+    },
+    {
+      "tema": "Propriedade intelectual",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Wayback Machine",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Arquivamento da web",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "IBM",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.981
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.679
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.953
     },
     {
       "tema": "Formas de armazenamento de dados",
       "peso": 1,
-      "recente": 0.959
-    },
-    {
-      "tema": "Literatura grega",
-      "peso": 2,
-      "recente": 0.651
+      "recente": 0.953
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
     "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
@@ -203,18 +202,19 @@
     "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica.",
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
     "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
-    "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web."
+    "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
+    "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo."
   ],
-  "proximo_tema": "Arquivamento da web",
-  "ultima_execucao": "2026-12-05T07:34+00:00",
+  "proximo_tema": "Propriedade intelectual",
+  "ultima_execucao": "2026-12-05T07:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 34,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Wayback Machine",
+  "origem_do_proximo": "Arquivamento da web",
   "via_do_proximo": {
-    "de": "Wayback Machine",
-    "sorteado": false,
+    "de": "Arquivamento da web",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Disco rígido",
     "desde": "2026-12-05T06:40+00:00"
   },
-  "tedio": 59,
+  "tedio": 62,
   "cena": {
     "id": 210,
     "quando": "2026-12-04T23:13:03+00:00",
@@ -242,12 +242,6 @@
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 213,
-        "tipo": "coruja",
-        "desde": "2026-12-05T04:01:01+00:00",
-        "ate": "2026-12-05T05:39:08+00:00"
-      },
       {
         "id": 214,
         "tipo": "ratinho",
@@ -444,6 +438,6 @@
       }
     ],
     "seq": 217,
-    "agenda_ate": "2026-12-05T09:04:53+00:00"
+    "agenda_ate": "2026-12-05T09:29:18+00:00"
   }
 }

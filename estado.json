@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 47,
+  "energia": 44,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "observando_aranha",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.915
+      "recente": 2.864
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.211
+      "recente": 2.173
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.994
+      "recente": 1.959
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.802
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.815
+      "recente": 1.783
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.771
+      "recente": 1.74
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.705
+      "recente": 1.675
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.187
+      "recente": 0.184
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.638
+      "recente": 1.61
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.114
+      "recente": 0.112
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.537
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.209
+      "recente": 1.188
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.415
+      "recente": 1.39
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.327
+      "recente": 1.304
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.089
+      "recente": 0.087
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.859
+      "recente": 0.844
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.095
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.286
+      "recente": 0.281
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.251
+      "recente": 0.247
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.171
+      "recente": 0.168
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.165
+      "recente": 0.162
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.722
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.423
+      "recente": 0.416
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.692
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     },
     {
       "tema": "Wayback Machine",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.977
     },
     {
       "tema": "IBM",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.964
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.667
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.953
+      "recente": 0.936
     },
     {
       "tema": "Formas de armazenamento de dados",
       "peso": 1,
-      "recente": 0.953
+      "recente": 0.936
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo."
   ],
   "proximo_tema": "Propriedade intelectual",
-  "ultima_execucao": "2026-12-05T07:59+00:00",
+  "ultima_execucao": "2026-12-05T09:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 46,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Arquivamento da web",
   "via_do_proximo": {
     "de": "Arquivamento da web",
@@ -223,10 +223,10 @@
     "tema": "Disco rígido",
     "desde": "2026-12-05T06:40+00:00"
   },
-  "tedio": 62,
+  "tedio": 59,
   "cena": {
-    "id": 210,
-    "quando": "2026-12-04T23:13:03+00:00",
+    "id": 218,
+    "quando": "2026-12-05T09:11:50+00:00",
     "tipo": "observa",
     "visitante": "aranha",
     "conversa": [
@@ -435,9 +435,13 @@
       {
         "quando": "2026-12-05T08:47:29+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-05T09:11:50+00:00",
+        "texto": "Pangolimo ficou observando a aranha na parede"
       }
     ],
-    "seq": 217,
-    "agenda_ate": "2026-12-05T09:29:18+00:00"
+    "seq": 218,
+    "agenda_ate": "2026-12-05T10:41:50+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 72,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.576
+      "recente": 2.553
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.031
+      "recente": 1.022
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.953
+      "recente": 1.936
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.945
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.934
+      "recente": 1.917
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.901
+      "recente": 1.884
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.877
+      "recente": 1.86
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.786
+      "recente": 1.77
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.759
+      "recente": 1.743
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.167
+      "recente": 0.166
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.619
+      "recente": 1.605
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.59
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.55
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.506
+      "recente": 1.493
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.434
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.381
+      "recente": 1.369
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.068
+      "recente": 1.058
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.074
+      "recente": 0.073
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.239
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.172
+      "recente": 1.162
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.76
+      "recente": 0.753
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.985
+      "recente": 0.976
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.252
+      "recente": 0.25
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.219
+      "recente": 0.217
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.153
+      "recente": 0.152
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.147
+      "recente": 0.146
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.976
     },
     {
       "tema": "Seleção sexual",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.976
     },
     {
       "tema": "Ernst Mayr",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.969
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.373
+      "recente": 0.37
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies."
   ],
   "proximo_tema": "Reprodução sexuada",
-  "ultima_execucao": "2026-12-05T16:30+00:00",
+  "ultima_execucao": "2026-12-05T17:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 52,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Princípio de Fisher",
@@ -223,7 +223,7 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 85,
+  "tedio": 89,
   "cena": {
     "id": 221,
     "quando": "2026-12-05T13:54:24+00:00",
@@ -430,6 +430,6 @@
       }
     ],
     "seq": 222,
-    "agenda_ate": "2026-12-05T18:00:30+00:00"
+    "agenda_ate": "2026-12-05T18:37:15+00:00"
   }
 }

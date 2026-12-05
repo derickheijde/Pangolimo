@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 43,
+  "energia": 57,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.821
+      "recente": 2.803
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.141
+      "recente": 2.127
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.959
+      "recente": 1.946
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.929
+      "recente": 1.916
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.775
+      "recente": 1.763
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.756
+      "recente": 1.745
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.713
+      "recente": 1.702
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.181
+      "recente": 0.18
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.639
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.11
+      "recente": 0.109
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.585
+      "recente": 1.575
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.514
+      "recente": 1.504
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.17
+      "recente": 1.162
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.36
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.284
+      "recente": 1.276
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.085
+      "recente": 0.084
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.831
+      "recente": 0.826
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.072
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.277
+      "recente": 0.275
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.243
+      "recente": 0.241
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.166
+      "recente": 0.165
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.16
+      "recente": 0.159
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.706
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.409
+      "recente": 0.406
     },
     {
       "tema": "Direito autoral",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.985
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.681
+      "recente": 0.677
     },
     {
       "tema": "Wayback Machine",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.957
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.657
+      "recente": 0.653
     },
     {
       "tema": "IBM",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.944
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.922
+      "recente": 0.916
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas."
   ],
   "proximo_tema": "",
-  "ultima_execucao": "2026-12-05T10:13+00:00",
+  "ultima_execucao": "2026-12-05T10:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 55,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": null,
@@ -219,7 +219,7 @@
     "tema": "Disco rígido",
     "desde": "2026-12-05T06:40+00:00"
   },
-  "tedio": 66,
+  "tedio": 69,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -424,6 +424,6 @@
       }
     ],
     "seq": 218,
-    "agenda_ate": "2026-12-05T11:43:32+00:00"
+    "agenda_ate": "2026-12-05T12:10:02+00:00"
   }
 }

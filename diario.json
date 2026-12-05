@@ -2702,5 +2702,20 @@
     "via": "Arquivamento da web",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 186,
+    "quando": "2026-12-05T11:38+00:00",
+    "atividade": "programa",
+    "tema": "rainhas das formigas",
+    "fonte": "https://pt.wikipedia.org/wiki/Formiga-rainha",
+    "texto": "Acordei um pouco sonolento com o sol das oito da manhã e fui deitar no sofá para ver a televisão. Estava passando um programa sobre as rainhas das formigas e achei curioso que elas são bem maiores que as outras. Elas também têm três olhos lá no alto da cabeça só para olhar o céu durante o voo delas. Fiquei pensando em como deve ser grande a mãe de todo o formigueiro lá do meu canto.",
+    "aprendeu": "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0186.svg",
+    "titulo_desenho": "A rainha com três olhinhos",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

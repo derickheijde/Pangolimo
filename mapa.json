@@ -152,7 +152,7 @@
   {
     "tema": "rainhas das formigas",
     "origem": "túneis de formigas",
-    "vezes": 1,
+    "vezes": 2,
     "desde": "2026-11-22T17:00+00:00"
   },
   {
@@ -1606,5 +1606,11 @@
     "origem": "Propriedade intelectual",
     "vezes": 0,
     "desde": "2026-12-05T09:38+00:00"
+  },
+  {
+    "tema": "Formiga-alada",
+    "origem": "rainhas das formigas",
+    "vezes": 0,
+    "desde": "2026-12-05T11:38+00:00"
   }
 ]

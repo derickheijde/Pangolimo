@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 81,
+  "dormindo": false,
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.781
+      "recente": 2.764
+    },
+    {
+      "tema": "rainhas das formigas",
+      "peso": 8,
+      "recente": 1.107
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.11
+      "recente": 2.097
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.93
+      "recente": 1.918
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.901
+      "recente": 1.89
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.749
+      "recente": 1.738
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.721
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.678
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.179
+      "recente": 0.178
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.626
-    },
-    {
-      "tema": "rainhas das formigas",
-      "peso": 7,
-      "recente": 0.108
+      "recente": 1.616
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.562
+      "recente": 1.553
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.483
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.153
+      "recente": 1.146
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.349
-    },
-    {
-      "tema": "Hécate",
-      "peso": 2,
-      "recente": 1.266
+      "recente": 1.341
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.083
+      "recente": 0.082
+    },
+    {
+      "tema": "Hécate",
+      "peso": 2,
+      "recente": 1.258
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.819
+      "recente": 0.814
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.057
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.273
+      "recente": 0.271
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.239
+      "recente": 0.238
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.164
+      "recente": 0.163
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.158
-    },
-    {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 0.7
+      "recente": 0.157
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.403
+      "recente": 0.401
+    },
+    {
+      "tema": "Formiga-alada",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Éolo",
+      "peso": 2,
+      "recente": 0.696
     },
     {
       "tema": "Direito autoral",
       "peso": 1,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.672
-    },
-    {
-      "tema": "Wayback Machine",
-      "peso": 1,
-      "recente": 0.949
+      "recente": 0.668
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.648
+      "recente": 0.644
+    },
+    {
+      "tema": "Wayback Machine",
+      "peso": 1,
+      "recente": 0.943
     },
     {
       "tema": "IBM",
       "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "RAID",
-      "peso": 1,
-      "recente": 0.909
+      "recente": 0.93
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
     "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
@@ -203,23 +202,28 @@
     "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
     "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
-    "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas."
+    "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
+    "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial."
   ],
-  "proximo_tema": "",
-  "ultima_execucao": "2026-12-05T11:13+00:00",
+  "proximo_tema": "Formiga-alada",
+  "ultima_execucao": "2026-12-05T11:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 59,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": null,
-  "via_do_proximo": null,
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "rainhas das formigas",
+  "via_do_proximo": {
+    "de": "rainhas das formigas",
+    "sorteado": false,
+    "lang": "pt"
+  },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Disco rígido",
-    "tema": "Disco rígido",
-    "desde": "2026-12-05T06:40+00:00"
+    "descricao": "um programa sobre rainhas das formigas",
+    "tema": "rainhas das formigas",
+    "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 72,
+  "tedio": 75,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -237,14 +241,7 @@
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 217,
-        "tipo": "aranha",
-        "desde": "2026-12-05T08:47:29+00:00",
-        "ate": "2026-12-05T09:23:16+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-04T01:38:50+00:00",
@@ -408,6 +405,6 @@
       }
     ],
     "seq": 218,
-    "agenda_ate": "2026-12-05T12:43:24+00:00"
+    "agenda_ate": "2026-12-05T13:08:09+00:00"
   }
 }

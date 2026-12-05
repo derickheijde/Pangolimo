@@ -1522,5 +1522,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T09:38+00:00"
+  },
+  {
+    "id": 109,
+    "pergunta": "Será que essas asas que caem da rainha das formigas viram alguma coisa útil lá no fundo da terra?",
+    "termo": "Formiga-alada",
+    "origem": "assistindo a um programa sobre rainhas das formigas",
+    "entrada": 186,
+    "criada": "2026-12-05T11:38+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T11:38+00:00"
   }
 ]

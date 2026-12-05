@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 86,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.764
+      "recente": 2.743
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.107
+      "recente": 1.098
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.097
+      "recente": 2.081
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.918
+      "recente": 1.903
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.89
+      "recente": 1.875
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.738
+      "recente": 1.725
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.721
+      "recente": 1.708
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.678
+      "recente": 1.665
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.178
+      "recente": 0.177
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.616
+      "recente": 1.604
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.553
+      "recente": 1.541
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.483
+      "recente": 1.472
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.146
+      "recente": 1.137
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.331
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.082
+      "recente": 0.081
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.258
+      "recente": 1.248
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.814
+      "recente": 0.808
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.057
+      "recente": 1.049
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.271
+      "recente": 0.269
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.238
+      "recente": 0.236
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.163
+      "recente": 0.162
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.157
+      "recente": 0.156
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.401
+      "recente": 0.398
     },
     {
       "tema": "Formiga-alada",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.691
     },
     {
       "tema": "Direito autoral",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.663
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.644
+      "recente": 0.639
     },
     {
       "tema": "Wayback Machine",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.936
     },
     {
       "tema": "IBM",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.923
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial."
   ],
   "proximo_tema": "Formiga-alada",
-  "ultima_execucao": "2026-12-05T11:38+00:00",
+  "ultima_execucao": "2026-12-05T12:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 12,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "rainhas das formigas",
   "via_do_proximo": {
     "de": "rainhas das formigas",
@@ -223,7 +223,7 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 75,
+  "tedio": 78,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -241,12 +241,15 @@
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-04T01:38:50+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
+        "id": 219,
+        "tipo": "aranha",
+        "desde": "2026-12-05T13:23:27+00:00",
+        "ate": "2026-12-05T14:23:23+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-04T02:09:41+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -402,9 +405,13 @@
       {
         "quando": "2026-12-05T09:11:50+00:00",
         "texto": "Pangolimo ficou observando a aranha na parede"
+      },
+      {
+        "quando": "2026-12-05T13:23:27+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 218,
-    "agenda_ate": "2026-12-05T13:08:09+00:00"
+    "seq": 219,
+    "agenda_ate": "2026-12-05T13:40:14+00:00"
   }
 }

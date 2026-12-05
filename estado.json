@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 44,
-  "dormindo": false,
-  "acao": "observando_aranha",
-  "humor": "pensativo",
+  "energia": 25,
+  "dormindo": true,
+  "acao": "dormindo",
+  "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.864
+      "recente": 2.845
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.173
+      "recente": 2.159
+    },
+    {
+      "tema": "Propriedade intelectual",
+      "peso": 2,
+      "recente": 1.976
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.959
+      "recente": 1.946
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.802
+      "recente": 1.79
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.783
+      "recente": 1.771
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.74
-    },
-    {
-      "tema": "Wikimedia",
-      "peso": 2,
-      "recente": 1.675
+      "recente": 1.728
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.184
+      "recente": 0.183
     },
     {
-      "tema": "Sílaba",
+      "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.664
     },
     {
       "tema": "rainhas das formigas",
       "peso": 7,
-      "recente": 0.112
+      "recente": 0.111
+    },
+    {
+      "tema": "Sílaba",
+      "peso": 2,
+      "recente": 1.599
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.537
+      "recente": 1.527
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.188
+      "recente": 1.18
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.39
+      "recente": 1.381
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.304
+      "recente": 1.295
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.087
+      "recente": 0.086
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.844
+      "recente": 0.838
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.088
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.281
+      "recente": 0.279
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.247
+      "recente": 0.245
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.168
+      "recente": 0.167
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.162
+      "recente": 0.161
     },
     {
       "tema": "Éolo",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.717
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.413
+    },
+    {
+      "tema": "Direito autoral",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Mitologia grega",
       "peso": 2,
-      "recente": 0.692
-    },
-    {
-      "tema": "Propriedade intelectual",
-      "peso": 1,
-      "recente": 0.983
+      "recente": 0.687
     },
     {
       "tema": "Wayback Machine",
       "peso": 1,
-      "recente": 0.977
-    },
-    {
-      "tema": "IBM",
-      "peso": 1,
-      "recente": 0.964
+      "recente": 0.971
     },
     {
       "tema": "Delfos",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.663
+    },
+    {
+      "tema": "IBM",
+      "peso": 1,
+      "recente": 0.958
     },
     {
       "tema": "RAID",
       "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "Formas de armazenamento de dados",
-      "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
     "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
     "Aprendi que bomba é um dispositivo bélico com material explosivo projetado para causar destruição.",
     "Aprendi que a lama fresca gruda bem no meu limo verde e deixa o rastro ainda mais brilhante.",
@@ -203,27 +202,24 @@
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
     "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
     "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
-    "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo."
+    "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
+    "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas."
   ],
-  "proximo_tema": "Propriedade intelectual",
-  "ultima_execucao": "2026-12-05T09:11+00:00",
+  "proximo_tema": "",
+  "ultima_execucao": "2026-12-05T09:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 51,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Arquivamento da web",
-  "via_do_proximo": {
-    "de": "Arquivamento da web",
-    "sorteado": true,
-    "lang": "pt"
-  },
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": null,
+  "via_do_proximo": null,
   "tv": {
     "genero": "documentario",
     "descricao": "um programa sobre Disco rígido",
     "tema": "Disco rígido",
     "desde": "2026-12-05T06:40+00:00"
   },
-  "tedio": 59,
+  "tedio": 62,
   "cena": {
     "id": 218,
     "quando": "2026-12-05T09:11:50+00:00",
@@ -276,10 +272,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-03T23:27:53+00:00",
-        "texto": "Pangolimo brigou com uma coruja, perdeu e voltou para a toca"
-      },
       {
         "quando": "2026-12-04T01:38:50+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -442,6 +434,6 @@
       }
     ],
     "seq": 218,
-    "agenda_ate": "2026-12-05T10:41:50+00:00"
+    "agenda_ate": "2026-12-05T11:08:34+00:00"
   }
 }

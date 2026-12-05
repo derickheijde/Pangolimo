@@ -2687,5 +2687,20 @@
     "via": "Wayback Machine",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 185,
+    "quando": "2026-12-05T09:38+00:00",
+    "atividade": "pesquisa",
+    "tema": "Propriedade intelectual",
+    "fonte": "https://pt.wikipedia.org/wiki/Propriedade_intelectual",
+    "texto": "Minha pata escorregou no teclado sem querer e abriu essa página sobre propriedade intelectual. Pelo que entendi, é um jeito de proteger as coisas que as pessoas inventam com o pensamento, como livros, marcas e desenhos. Fiquei pensando se as folhas com rabiscos que penduro no meu mural também contam como uma criação dessas. O sol já começou a aparecer lá fora na janela e meus olhos estão ficando bem pesados. Agora vou só me enrolar na coberta quentinha e dormir até a noite chegar de novo.",
+    "aprendeu": "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0185.svg",
+    "titulo_desenho": "Folha de papel com cadeado",
+    "via": "Arquivamento da web",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

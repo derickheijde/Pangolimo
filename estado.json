@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 42,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.675
+      "recente": 2.633
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.071
+      "recente": 1.054
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 2.028
+      "recente": 1.996
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 1.977
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.975
+      "recente": 1.944
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.95
+      "recente": 1.919
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.855
+      "recente": 1.826
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.828
-    },
-    {
-      "tema": "Bases de dados",
-      "peso": 2,
-      "recente": 1.681
+      "recente": 1.799
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.173
+      "recente": 0.17
+    },
+    {
+      "tema": "Bases de dados",
+      "peso": 2,
+      "recente": 1.655
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.665
+      "recente": 1.639
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.624
+      "recente": 1.599
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.539
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.503
+      "recente": 1.479
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.412
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.109
+      "recente": 1.092
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.298
+      "recente": 1.278
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.078
+      "recente": 0.077
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.217
+      "recente": 1.198
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.788
+      "recente": 0.776
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.007
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.262
+      "recente": 0.258
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.229
+      "recente": 0.225
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.158
+      "recente": 0.156
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.152
+      "recente": 0.15
     },
     {
-      "tema": "Fungo",
+      "tema": "Princípio de Fisher",
       "peso": 1,
-      "recente": 0.993
+      "recente": 1.0
     },
     {
-      "tema": "Espécie",
+      "tema": "Ernst Mayr",
       "peso": 1,
-      "recente": 0.993
+      "recente": 1.0
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.388
+      "recente": 0.382
+    },
+    {
+      "tema": "Fungo",
+      "peso": 1,
+      "recente": 0.977
     },
     {
       "tema": "Asa",
       "peso": 1,
-      "recente": 0.982
-    },
-    {
-      "tema": "Éolo",
-      "peso": 2,
-      "recente": 0.674
-    },
-    {
-      "tema": "Mitologia grega",
-      "peso": 2,
-      "recente": 0.647
+      "recente": 0.967
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que onomatopeia é uma figura de linguagem usada para reproduzir sons por meio de fonemas.",
     "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
     "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
     "Aprendi que um silabário é um conjunto de símbolos de escrita que representam sílabas que compõem palavras.",
@@ -203,18 +202,19 @@
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
     "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
-    "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam."
+    "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
+    "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis."
   ],
-  "proximo_tema": "Espécie",
-  "ultima_execucao": "2026-12-05T13:54+00:00",
+  "proximo_tema": "Princípio de Fisher",
+  "ultima_execucao": "2026-12-05T14:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 41,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Voo nupcial",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Espécie",
   "via_do_proximo": {
-    "de": "Voo nupcial",
-    "sorteado": false,
+    "de": "Espécie",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "rainhas das formigas",
     "desde": "2026-12-05T11:38+00:00"
   },
-  "tedio": 69,
+  "tedio": 76,
   "cena": {
     "id": 221,
     "quando": "2026-12-05T13:54:24+00:00",
@@ -268,10 +268,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T02:42:45+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-04T02:52:39+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -425,15 +421,15 @@
         "texto": "uma aranha desceu pela parede da toca"
       },
       {
-        "quando": "2026-12-05T14:31:05+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
         "quando": "2026-12-05T13:54:24+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-05T14:31:05+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
     "seq": 221,
-    "agenda_ate": "2026-12-05T15:24:24+00:00"
+    "agenda_ate": "2026-12-05T16:29:43+00:00"
   }
 }

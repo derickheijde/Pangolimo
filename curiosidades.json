@@ -1564,5 +1564,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T13:26+00:00"
+  },
+  {
+    "id": 112,
+    "pergunta": "Será que os bichinhos pequenininhos que andam lá na grama sabem de qual espécie eles são?",
+    "termo": "classificação de espécies",
+    "origem": "lendo sobre Espécie",
+    "entrada": 190,
+    "criada": "2026-12-05T14:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T14:59+00:00"
   }
 ]

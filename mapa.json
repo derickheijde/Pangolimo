@@ -1628,7 +1628,19 @@
   {
     "tema": "Espécie",
     "origem": "Voo nupcial",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T13:26+00:00"
+  },
+  {
+    "tema": "Princípio de Fisher",
+    "origem": "Espécie",
+    "vezes": 0,
+    "desde": "2026-12-05T14:59+00:00"
+  },
+  {
+    "tema": "Ernst Mayr",
+    "origem": "Espécie",
+    "vezes": 0,
+    "desde": "2026-12-05T14:59+00:00"
   }
 ]

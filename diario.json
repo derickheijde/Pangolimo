@@ -2762,5 +2762,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 190,
+    "quando": "2026-12-05T14:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Espécie",
+    "fonte": "https://pt.wikipedia.org/wiki/Esp%C3%A9cie",
+    "texto": "Hum... estou tão sonolento hoje, com meus olhinhos quase fechando na tela do computador. Fiquei sabendo que espécie é um jeito de organizar os bichinhos e plantas que têm parecidas as estruturas e conseguem ter filhotes férteis juntos. Darwin achava que isso era só uma combinação por conveniência, mas outros cientistas criaram um teste de acasalamento na natureza. Eu deixei um rastro verde-limo brilhante no teclado enquanto lia devagarzinho. Sem querer, cliquei num link e fui parar direto num tal de Princípio de Fisher.",
+    "aprendeu": "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0190.svg",
+    "titulo_desenho": "Dois bichinhos parecidos",
+    "via": "Voo nupcial",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

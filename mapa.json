@@ -1568,7 +1568,7 @@
   {
     "tema": "Disco rígido",
     "origem": "RAID",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T04:43+00:00"
   },
   {
@@ -1576,5 +1576,11 @@
     "origem": "RAID",
     "vezes": 0,
     "desde": "2026-12-05T04:43+00:00"
+  },
+  {
+    "tema": "IBM",
+    "origem": "Disco rígido",
+    "vezes": 0,
+    "desde": "2026-12-05T06:40+00:00"
   }
 ]

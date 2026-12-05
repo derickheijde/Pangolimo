@@ -1466,5 +1466,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T04:43+00:00"
+  },
+  {
+    "id": 105,
+    "pergunta": "Será que essas caixas de disco rígido pesam tanto quanto o meu formigueiro cheio de terra?",
+    "termo": "Disco rígido",
+    "origem": "assistindo a um programa sobre Disco rígido",
+    "entrada": 182,
+    "criada": "2026-12-05T06:40+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-05T06:40+00:00"
   }
 ]

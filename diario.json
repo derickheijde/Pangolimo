@@ -2642,5 +2642,20 @@
     "via": "Bases de dados",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 182,
+    "quando": "2026-12-05T06:40+00:00",
+    "atividade": "programa",
+    "tema": "Disco rígido",
+    "fonte": "https://pt.wikipedia.org/wiki/Disco_r%C3%ADgido",
+    "texto": "Fiquei acordado de madrugada, olhando para a televisão na sala, enquanto meu limo verde brilhava de leve no sofá. Estava passando um programa sobre uma caixinha chamada disco rígido, que guarda um monte de coisas usando uns pratos que giram bem rápido lá dentro. Descobri que esses aparelhos conseguem guardar dados mesmo quando a gente desliga tudo, o que me lembrou um pouco de como o meu formigueiro guarda as coisinhas no escuro. Fiquei pensando se essas caixinhas pesam muito para carregar por aí.",
+    "aprendeu": "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
+    "humor": "sereno",
+    "desenho": "desenhos/0182.svg",
+    "titulo_desenho": "Caixinha com pratos girando",
+    "via": "RAID",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

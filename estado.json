@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 94,
+  "energia": 99,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.52
+      "recente": 2.502
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.009
+      "recente": 1.002
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.911
+      "recente": 1.897
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.92
+      "recente": 1.906
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.892
+      "recente": 1.879
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.846
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.836
+      "recente": 1.823
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.735
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.708
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.164
+      "recente": 0.163
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.584
+      "recente": 1.573
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.559
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.53
+      "recente": 1.519
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.473
+      "recente": 1.463
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.406
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.351
+      "recente": 1.341
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.044
+      "recente": 1.037
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.072
+      "recente": 0.071
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.223
+      "recente": 1.214
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.147
+      "recente": 1.139
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.744
+      "recente": 0.739
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.247
+      "recente": 0.245
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.214
+      "recente": 0.212
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.15
+      "recente": 0.149
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.144
+      "recente": 0.143
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Seleção sexual",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Ernst Mayr",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.949
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.365
+      "recente": 0.362
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies."
   ],
   "proximo_tema": "Reprodução sexuada",
-  "ultima_execucao": "2026-12-05T18:00+00:00",
+  "ultima_execucao": "2026-12-05T18:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 3,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Princípio de Fisher",
   "via_do_proximo": {
     "de": "Princípio de Fisher",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-05T18:00+00:00"
   },
-  "tedio": 94,
+  "tedio": 97,
   "cena": {
     "id": 221,
     "quando": "2026-12-05T13:54:24+00:00",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 224,
-    "agenda_ate": "2026-12-05T19:30:17+00:00"
+    "agenda_ate": "2026-12-05T19:59:31+00:00"
   }
 }

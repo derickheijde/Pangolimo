@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 94,
+  "dormindo": false,
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.538
+      "recente": 2.52
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 1.016
+      "recente": 1.009
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.925
+      "recente": 1.911
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.934
+      "recente": 1.92
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.906
+      "recente": 1.892
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.873
+      "recente": 1.859
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.849
+      "recente": 1.836
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.76
+      "recente": 1.747
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.733
+      "recente": 1.72
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.165
+      "recente": 0.164
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.596
+      "recente": 1.584
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.581
+      "recente": 1.57
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.541
+      "recente": 1.53
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.484
+      "recente": 1.473
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.416
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.361
+      "recente": 1.351
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.052
+      "recente": 1.044
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.073
+      "recente": 0.072
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.223
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.155
+      "recente": 1.147
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.749
+      "recente": 0.744
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.963
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.249
+      "recente": 0.247
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.216
+      "recente": 0.214
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.151
+      "recente": 0.15
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.145
+      "recente": 0.144
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 1,
-      "recente": 0.97
+      "recente": 0.963
     },
     {
       "tema": "Seleção sexual",
       "peso": 1,
-      "recente": 0.97
+      "recente": 0.963
     },
     {
       "tema": "Ernst Mayr",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Sistemática molecular",
       "peso": 3,
-      "recente": 0.368
+      "recente": 0.365
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies."
   ],
   "proximo_tema": "Reprodução sexuada",
-  "ultima_execucao": "2026-12-05T17:30+00:00",
+  "ultima_execucao": "2026-12-05T18:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 54,
+  "fome": 56,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Princípio de Fisher",
   "via_do_proximo": {
     "de": "Princípio de Fisher",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre rainhas das formigas",
-    "tema": "rainhas das formigas",
-    "desde": "2026-12-05T11:38+00:00"
+    "genero": "reality",
+    "descricao": "um reality show",
+    "tema": null,
+    "desde": "2026-12-05T18:00+00:00"
   },
-  "tedio": 91,
+  "tedio": 94,
   "cena": {
     "id": 221,
     "quando": "2026-12-05T13:54:24+00:00",
@@ -255,12 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 220,
-        "tipo": "esquilo",
-        "desde": "2026-12-05T14:31:05+00:00",
-        "ate": "2026-12-05T15:40:16+00:00"
-      },
-      {
         "id": 222,
         "tipo": "esquilo",
         "desde": "2026-12-05T16:53:55+00:00",
@@ -271,13 +265,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-05T18:50:38+00:00",
         "ate": "2026-12-05T20:44:16+00:00"
+      },
+      {
+        "id": 224,
+        "tipo": "aranha",
+        "desde": "2026-12-05T19:29:25+00:00",
+        "ate": "2026-12-05T20:22:27+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T03:00:46+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-12-04T03:15:34+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -433,9 +429,13 @@
       {
         "quando": "2026-12-05T18:50:38+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-05T19:29:25+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 223,
-    "agenda_ate": "2026-12-05T19:00:54+00:00"
+    "seq": 224,
+    "agenda_ate": "2026-12-05T19:30:17+00:00"
   }
 }

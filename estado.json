@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 54,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.972
+      "recente": 0.964
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.428
+      "recente": 2.409
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.842
+      "recente": 1.828
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.987
+      "recente": 1.971
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.969
+      "recente": 1.954
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.893
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.851
+      "recente": 1.836
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.81
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.792
+      "recente": 1.778
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.769
+      "recente": 1.755
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.685
+      "recente": 1.672
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.645
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.158
+      "recente": 0.157
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.527
+      "recente": 1.515
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.513
+      "recente": 1.501
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.475
+      "recente": 1.463
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.409
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.354
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 1.007
+      "recente": 0.999
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.291
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.069
+      "recente": 0.068
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.179
+      "recente": 1.17
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.104
+      "recente": 1.095
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.717
+      "recente": 0.711
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.92
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.238
+      "recente": 0.236
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.206
+      "recente": 0.204
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.144
+      "recente": 0.143
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.138
+      "recente": 0.137
     },
     {
       "tema": "Ciência dos alimentos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares."
   ],
   "proximo_tema": "Carboidratos",
-  "ultima_execucao": "2026-12-05T20:32+00:00",
+  "ultima_execucao": "2026-12-05T21:04+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 28,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Proteína",
   "via_do_proximo": {
     "de": "Proteína",
@@ -223,34 +223,8 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 82,
-  "cena": {
-    "id": 225,
-    "quando": "2026-12-05T20:12:05+00:00",
-    "tipo": "conversa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "👀"
-      },
-      {
-        "q": "p",
-        "e": "🙂"
-      },
-      {
-        "q": "v",
-        "e": "🕷️"
-      },
-      {
-        "q": "p",
-        "e": "😊"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "a aranha desceu para espiar o que ele fazia",
-    "iniciou": "visitante"
-  },
+  "tedio": 45,
+  "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
@@ -433,9 +407,13 @@
       {
         "quando": "2026-12-05T22:01:53+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-05T21:04:47+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 226,
-    "agenda_ate": "2026-12-05T22:02:42+00:00"
+    "agenda_ate": "2026-12-05T22:34:47+00:00"
   }
 }

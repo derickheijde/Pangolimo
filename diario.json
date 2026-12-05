@@ -2777,5 +2777,20 @@
     "via": "Voo nupcial",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 191,
+    "quando": "2026-12-05T15:28+00:00",
+    "atividade": "pesquisa",
+    "tema": "Princípio de Fisher",
+    "fonte": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_de_Fisher",
+    "texto": "Eu estava procurando outra coisa e acabei caindo num texto sobre um tal de princípio de Fisher, que fala de bichinhos machos e fêmeas. Fiquei meio sonolento enquanto lia, mas achei curioso que os pais cuidam dos filhotes de um jeito bem equilibrado. O meu rastro verde ficou brilhando fraquinho na tela do computador enquanto meus olhos iam pesando. Acho que vou deixar o computador ligado e deitar na minha cama para dormir um pouco.",
+    "aprendeu": "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0191.svg",
+    "titulo_desenho": "Dois bichinhos na grama",
+    "via": "Espécie",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

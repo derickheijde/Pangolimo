@@ -1634,7 +1634,7 @@
   {
     "tema": "Princípio de Fisher",
     "origem": "Espécie",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-05T14:59+00:00"
   },
   {
@@ -1642,5 +1642,17 @@
     "origem": "Espécie",
     "vezes": 0,
     "desde": "2026-12-05T14:59+00:00"
+  },
+  {
+    "tema": "Reprodução sexuada",
+    "origem": "Princípio de Fisher",
+    "vezes": 0,
+    "desde": "2026-12-05T15:28+00:00"
+  },
+  {
+    "tema": "Seleção sexual",
+    "origem": "Princípio de Fisher",
+    "vezes": 0,
+    "desde": "2026-12-05T15:28+00:00"
   }
 ]

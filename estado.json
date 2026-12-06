@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 53,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.899
+      "recente": 0.884
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.24
+      "recente": 2.202
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.701
+      "recente": 1.672
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.887
+      "recente": 1.855
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.802
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.788
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.761
+      "recente": 1.731
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.708
+      "recente": 1.679
     },
     {
       "tema": "Espécie",
-      "peso": 2,
-      "recente": 1.684
-    },
-    {
-      "tema": "Voo nupcial",
       "peso": 2,
       "recente": 1.655
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.147
+      "recente": 0.144
+    },
+    {
+      "tema": "Voo nupcial",
+      "peso": 2,
+      "recente": 1.627
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.633
+      "recente": 1.605
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.556
+      "recente": 1.529
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.531
+      "recente": 1.505
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.408
+      "recente": 1.384
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.396
+      "recente": 1.372
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.362
+      "recente": 1.339
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.311
-    },
-    {
-      "tema": "Sílaba",
-      "peso": 2,
-      "recente": 1.259
+      "recente": 1.288
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.064
+      "recente": 0.063
+    },
+    {
+      "tema": "Sílaba",
+      "peso": 2,
+      "recente": 1.237
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.931
+      "recente": 0.915
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.181
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.069
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.002
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.662
+      "recente": 0.651
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.84
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.219
+      "recente": 0.215
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.19
+      "recente": 0.187
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.133
+      "recente": 0.131
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.127
+      "recente": 0.125
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o teatro na Grécia Antiga começou com festas e procissões cheias de máscaras para um deus chamado Dionísio.",
     "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
     "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
@@ -203,18 +202,19 @@
     "Aprendi que os carboidratos fornecem energia, guardam reservas como o glicogênio nos animais e ajudam nas estruturas das células.",
     "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos.",
     "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
-    "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo."
+    "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
+    "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes."
   ],
-  "proximo_tema": "Bacia de infiltração",
-  "ultima_execucao": "2026-12-06T01:58+00:00",
+  "proximo_tema": "Água subterrânea",
+  "ultima_execucao": "2026-12-06T03:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 12,
+  "fome": 24,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Temperatura",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Bacia de infiltração",
   "via_do_proximo": {
-    "de": "Temperatura",
-    "sorteado": true,
+    "de": "Bacia de infiltração",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 76,
+  "tedio": 83,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -233,17 +233,21 @@
         "tipo": "cobra",
         "desde": "2026-12-06T02:04:16+00:00",
         "ate": "2026-12-06T02:59:17+00:00"
+      },
+      {
+        "id": 228,
+        "tipo": "ratinho",
+        "desde": "2026-12-06T04:15:16+00:00",
+        "ate": "2026-12-06T05:31:27+00:00"
+      },
+      {
+        "id": 229,
+        "tipo": "aranha",
+        "desde": "2026-12-06T04:32:43+00:00",
+        "ate": "2026-12-06T05:33:31+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T05:29:14+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
-      {
-        "quando": "2026-12-04T11:42:56+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-04T13:34:11+00:00",
         "texto": "uma borboleta chegou voando"
@@ -395,9 +399,17 @@
       {
         "quando": "2026-12-06T02:04:16+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-06T04:15:16+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-06T04:32:43+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 227,
-    "agenda_ate": "2026-12-06T03:28:16+00:00"
+    "seq": 229,
+    "agenda_ate": "2026-12-06T04:40:00+00:00"
   }
 }

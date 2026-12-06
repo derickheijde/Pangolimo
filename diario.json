@@ -2912,5 +2912,20 @@
     "via": "Condições normais de temperatura e pressão",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 200,
+    "quando": "2026-12-06T03:10+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bacia de infiltração",
+    "fonte": "https://pt.wikipedia.org/wiki/Bacia_de_reten%C3%A7%C3%A3o",
+    "texto": "São meia-noite e lá fora o tempo está bem calmo, mas meus olhos estão pesados de sono e minha energia está meio baixa hoje. Fui parar numa página sobre água da chuva guardada em lagos artificiais, que servem para ajudar a natureza quando a cidade cresce muito. Achei curioso como esses lugares juntam um bocado de água sem ir embora rápido. Deixei um rastro brilhante de limo verde na mesa enquanto lia devagar.",
+    "aprendeu": "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0200.svg",
+    "titulo_desenho": "Lagoa de chuva",
+    "via": "Temperatura",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

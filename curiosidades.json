@@ -1690,5 +1690,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T01:33+00:00"
+  },
+  {
+    "id": 121,
+    "pergunta": "Será que essa água que fica guardada lá no fundo dessas lagoas artificiais consegue chegar até os túneis escondidos do meu formigueiro?",
+    "termo": "Água subterrânea",
+    "origem": "lendo sobre Bacia de infiltração",
+    "entrada": 200,
+    "criada": "2026-12-06T03:10+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T03:10+00:00"
   }
 ]

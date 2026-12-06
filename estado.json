@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 61,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,87 +9,87 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.089
+      "recente": 1.082
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.829
+      "recente": 0.824
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.066
+      "recente": 2.053
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.568
+      "recente": 1.558
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.74
+      "recente": 1.729
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.691
+      "recente": 1.681
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.669
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.624
+      "recente": 1.614
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.564
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.553
+      "recente": 1.543
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.527
+      "recente": 1.518
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.506
+      "recente": 1.497
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.434
+      "recente": 1.425
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.413
+      "recente": 1.404
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.298
+      "recente": 1.29
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.28
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.249
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.209
+      "recente": 1.202
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.16
+      "recente": 1.153
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.859
+      "recente": 0.854
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.109
+      "recente": 1.102
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.004
+      "recente": 0.998
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.939
+      "recente": 0.933
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.61
+      "recente": 0.606
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.202
+      "recente": 0.201
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.783
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.176
+      "recente": 0.175
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.122
+      "recente": 0.121
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.117
+      "recente": 0.116
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
   ],
   "proximo_tema": "Objecto",
-  "ultima_execucao": "2026-12-06T07:33+00:00",
+  "ultima_execucao": "2026-12-06T07:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 60,
+  "fome": 62,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Impermeabilização dos solos",
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 89,
+  "tedio": 92,
   "cena": {
     "id": 230,
     "quando": "2026-12-06T04:18:16+00:00",
@@ -279,13 +279,15 @@
           "quando": "2026-12-06T08:34:44+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 234,
+        "tipo": "esquilo",
+        "desde": "2026-12-06T09:27:57+00:00",
+        "ate": "2026-12-06T10:50:17+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T18:53:43+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-04T19:04:37+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -441,9 +443,13 @@
       {
         "quando": "2026-12-06T08:34:44+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-06T09:27:57+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 233,
-    "agenda_ate": "2026-12-06T09:03:44+00:00"
+    "seq": 234,
+    "agenda_ate": "2026-12-06T09:28:39+00:00"
   }
 }

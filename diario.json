@@ -2942,5 +2942,20 @@
     "via": "Bacia de infiltração",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 202,
+    "quando": "2026-12-06T04:18+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei um tempinho no quintal olhando a noite calma com um ratinho pequeninho. A gente conversou só com silêncios e barulhinhos baixos, e meu limo verde deixava um rastro brilhante na grama. Foi uma conversa bem mansa e boa de ter antes de eu ir dormir.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0202.svg",
+    "titulo_desenho": "Ratinho na noite",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com um ratinho"
   }
 ]

@@ -1,95 +1,95 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 96,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.064
+      "recente": 1.057
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.81
+      "recente": 0.805
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.018
+      "recente": 2.004
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.531
+      "recente": 1.521
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.699
+      "recente": 1.688
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.652
+      "recente": 1.641
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.64
+      "recente": 1.629
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.586
+      "recente": 1.575
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.537
+      "recente": 1.527
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.517
+      "recente": 1.507
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.482
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.471
+      "recente": 1.461
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.401
+      "recente": 1.392
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.38
+      "recente": 1.371
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.268
+      "recente": 1.26
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.258
+      "recente": 1.25
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.22
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.173
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.133
+      "recente": 1.125
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.839
+      "recente": 0.833
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.083
+      "recente": 1.076
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.911
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.596
+      "recente": 0.592
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.198
+      "recente": 0.197
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.172
+      "recente": 0.171
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.119
+      "recente": 0.118
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.114
+      "recente": 0.113
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
   ],
   "proximo_tema": "Objecto",
-  "ultima_execucao": "2026-12-06T09:09+00:00",
+  "ultima_execucao": "2026-12-06T09:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 24,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Impermeabilização dos solos",
   "via_do_proximo": {
     "de": "Impermeabilização dos solos",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Reprodução sexuada",
-    "tema": "Reprodução sexuada",
-    "desde": "2026-12-05T19:15+00:00"
+    "genero": "comedia",
+    "descricao": "um programa de humor",
+    "tema": null,
+    "desde": "2026-12-06T09:36+00:00"
   },
-  "tedio": 99,
+  "tedio": 100,
   "cena": {
     "id": 230,
     "quando": "2026-12-06T04:18:16+00:00",
@@ -259,16 +259,6 @@
         "tipo": "coruja",
         "desde": "2026-12-06T06:34:23+00:00",
         "ate": "2026-12-06T08:58:53+00:00"
-      },
-      {
-        "id": 232,
-        "tipo": "ratinho",
-        "desde": "2026-12-06T07:19:21+00:00",
-        "ate": "2026-12-06T07:23:19+00:00",
-        "fim": {
-          "quando": "2026-12-06T07:23:13+00:00",
-          "resultado": "pegou"
-        }
       },
       {
         "id": 233,
@@ -450,6 +440,6 @@
       }
     ],
     "seq": 234,
-    "agenda_ate": "2026-12-06T10:39:38+00:00"
+    "agenda_ate": "2026-12-06T11:06:55+00:00"
   }
 }

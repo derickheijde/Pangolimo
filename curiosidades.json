@@ -1794,5 +1794,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T12:03+00:00"
+  },
+  {
+    "id": 128,
+    "pergunta": "Será que a lagarta consegue dormir bem aconchegada dentro daquele casulo apertadinho igual eu na minha caminha?",
+    "termo": "casulo",
+    "origem": "conversando com uma lagarta",
+    "entrada": 211,
+    "criada": "2026-12-06T16:03+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T16:03+00:00"
   }
 ]

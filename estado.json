@@ -1,85 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 95,
+  "energia": 91,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.97
+      "recente": 0.962
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.738
+      "recente": 0.732
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.839
+      "recente": 1.824
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.887
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.395
+      "recente": 1.384
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.548
+      "recente": 1.535
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.506
+      "recente": 1.494
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.494
+      "recente": 1.482
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.433
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.4
+      "recente": 1.389
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.382
+      "recente": 1.371
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.359
+      "recente": 1.348
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.328
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.277
-    },
-    {
-      "tema": "Arquivamento da web",
-      "peso": 2,
-      "recente": 1.257
+      "recente": 1.267
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +82,79 @@
       "recente": 0.057
     },
     {
+      "tema": "Arquivamento da web",
+      "peso": 2,
+      "recente": 1.247
+    },
+    {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.156
+      "recente": 1.147
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.146
+      "recente": 1.137
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.119
+      "recente": 1.11
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.067
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.763
+      "recente": 0.757
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.032
+      "recente": 1.024
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.987
+      "recente": 0.979
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.886
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.543
+      "recente": 0.539
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.831
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.182
+      "recente": 0.181
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.158
+      "recente": 0.157
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.107
+      "recente": 0.106
     },
     {
-      "tema": "Selene",
-      "peso": 2,
-      "recente": 0.703
+      "tema": "Casulo",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas."
   ],
   "proximo_tema": "José María Arguedas",
-  "ultima_execucao": "2026-12-06T15:29+00:00",
+  "ultima_execucao": "2026-12-06T16:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Antirrealismo",
   "via_do_proximo": {
     "de": "Antirrealismo",
@@ -223,32 +223,32 @@
     "tema": "Antirrealismo",
     "desde": "2026-12-06T12:03+00:00"
   },
-  "tedio": 57,
+  "tedio": 40,
   "cena": {
-    "id": 239,
-    "quando": "2026-12-06T15:29:24+00:00",
+    "id": 240,
+    "quando": "2026-12-06T16:03:12+00:00",
     "tipo": "conversa",
-    "visitante": "aranha",
+    "visitante": "lagarta",
     "conversa": [
       {
         "q": "v",
-        "e": "🕸️"
+        "e": "🐛"
+      },
+      {
+        "q": "p",
+        "e": "🤔"
+      },
+      {
+        "q": "v",
+        "e": "💤"
       },
       {
         "q": "p",
         "e": "😮"
-      },
-      {
-        "q": "v",
-        "e": "🕷️"
-      },
-      {
-        "q": "p",
-        "e": "🤩"
       }
     ],
     "resultado": "amizade",
-    "assunto": "a aranha mostrou a teia que está tecendo",
+    "assunto": "a lagarta falou do casulo",
     "iniciou": "visitante"
   },
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
@@ -274,10 +274,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T22:32:56+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-04T23:06:22+00:00",
         "texto": "uma coruja pousou num galho"
@@ -427,6 +423,10 @@
         "texto": "uma aranha desceu pela parede da toca"
       },
       {
+        "quando": "2026-12-06T15:29:24+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
         "quando": "2026-12-06T15:42:41+00:00",
         "texto": "uma lagarta subiu no tronco"
       },
@@ -435,11 +435,11 @@
         "texto": "uma cobra entrou no quintal"
       },
       {
-        "quando": "2026-12-06T15:29:24+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
+        "quando": "2026-12-06T16:03:12+00:00",
+        "texto": "Pangolimo conversou com uma lagarta"
       }
     ],
-    "seq": 239,
-    "agenda_ate": "2026-12-06T16:59:24+00:00"
+    "seq": 240,
+    "agenda_ate": "2026-12-06T17:33:12+00:00"
   }
 }

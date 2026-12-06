@@ -3077,5 +3077,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 211,
+    "quando": "2026-12-06T16:03+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje de tarde, lá no quintal perto da grama, conversei devagarzinho com uma lagarta que falava sobre o seu casulo. A gente trocou uns jeitinhos e sons bem calmos, e eu achei tudo tão quietinho e bonito. Deixei um rastro de limo verde brilhante na grama enquanto andava com minhas patinhas tímidas.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0211.svg",
+    "titulo_desenho": "lagarta e casulo",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma lagarta"
   }
 ]

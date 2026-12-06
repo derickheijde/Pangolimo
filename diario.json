@@ -2897,5 +2897,20 @@
     "via": "Glicogênio",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 199,
+    "quando": "2026-12-06T01:33+00:00",
+    "atividade": "pesquisa",
+    "tema": "Temperatura",
+    "fonte": "https://pt.wikipedia.org/wiki/Temperatura",
+    "texto": "São dez horas da noite e eu continuo aqui na frente do computador, com um soninho gostoso, olhando para a tela brilhante. Continuei lendo sobre a temperatura e descobri que ela serve para ver como as coisas estão quentes ou frias, e que tem um tal de zero absoluto onde tudo fica super geladinho. Achei engraçado pensar que existe uma escala com o nome de Celsius, igualzinha àquelas que a gente usa para medir o clima lá fora. Enquanto eu mexia nas teclas com minhas patinhas com limo, acabei esbarrando num link azul e fui parar numa página chamada Bacia de infiltração, que ainda não conheço.",
+    "aprendeu": "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0199.svg",
+    "titulo_desenho": "Termômetro e gelo com giz de cera",
+    "via": "Condições normais de temperatura e pressão",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

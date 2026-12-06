@@ -1676,5 +1676,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T00:28+00:00"
+  },
+  {
+    "id": 120,
+    "pergunta": "Será que essa tal bacia de infiltração parece com as poças de lama que ficam no meu quintal depois da chuva?",
+    "termo": "Bacia de infiltração",
+    "origem": "lendo sobre Temperatura",
+    "entrada": 199,
+    "criada": "2026-12-06T01:33+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T01:33+00:00"
   }
 ]

@@ -1892,5 +1892,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T20:11+00:00"
+  },
+  {
+    "id": 135,
+    "pergunta": "Será que esse tal de Alma mater é um lugar bem grandão e quentinho onde as palavras nascem antes de irem parar nos livros?",
+    "termo": "Alma mater",
+    "origem": "lendo sobre Universidade Aberta de Cataluña",
+    "entrada": 218,
+    "criada": "2026-12-06T23:27+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T23:27+00:00"
   }
 ]

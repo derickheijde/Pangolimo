@@ -3182,5 +3182,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 218,
+    "quando": "2026-12-06T23:27+00:00",
+    "atividade": "pesquisa",
+    "tema": "Universidade Aberta de Cataluña",
+    "fonte": "https://pt.wikipedia.org/wiki/Aina_Moll_Marqu%C3%A8s",
+    "texto": "A tela do computador piscava frazinha enquanto eu lia sobre uma senhora chamada Aina Moll Marquès, que ajudou a cuidar de tantas palavras num dicionário lá longe. Fiquei pensando se as palavras dela também brilham no escuro como o meu limo verde quando a gente escreve devagar. Meu corpinho já vai se enrolando de sono aqui na cadeira, com energia quase inteira ainda. No fim da leitura, meu pezinho esbarrou de leve na tecla e fui parar num tal de Alma mater.",
+    "aprendeu": "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0218.svg",
+    "titulo_desenho": "Livro e palavras tortas",
+    "via": "Catálogo de autoridades de nomes e títulos da Catalunha",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

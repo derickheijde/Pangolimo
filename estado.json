@@ -1,75 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 79,
   "dormindo": false,
-  "acao": "observando_aranha",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.869
+      "recente": 0.864
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.661
+      "recente": 0.657
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.647
+      "recente": 1.637
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.858
+      "recente": 1.846
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.704
+      "recente": 1.693
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.247
+      "recente": 1.239
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.385
+      "recente": 1.376
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.341
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.331
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.295
-    },
-    {
-      "tema": "Princípio de Fisher",
-      "peso": 2,
-      "recente": 1.252
-    },
-    {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 1.236
-    },
-    {
-      "tema": "Voo nupcial",
-      "peso": 2,
-      "recente": 1.217
+      "recente": 1.287
     },
     {
       "tema": "soldados formigas",
@@ -77,84 +62,99 @@
       "recente": 0.056
     },
     {
+      "tema": "Princípio de Fisher",
+      "peso": 2,
+      "recente": 1.244
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 1.228
+    },
+    {
+      "tema": "Voo nupcial",
+      "peso": 2,
+      "recente": 1.209
+    },
+    {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.198
+      "recente": 1.19
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.145
+      "recente": 1.138
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.125
+      "recente": 1.118
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.034
+      "recente": 1.027
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.02
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.004
+      "recente": 0.998
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.684
+      "recente": 0.68
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.958
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.924
+      "recente": 0.918
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.878
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.794
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.486
-    },
-    {
-      "tema": "Hécate",
-      "peso": 2,
-      "recente": 0.751
+      "recente": 0.483
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.165
+      "recente": 0.164
+    },
+    {
+      "tema": "Hécate",
+      "peso": 2,
+      "recente": 0.746
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.142
+      "recente": 0.141
     },
     {
-      "tema": "Cumulonimbus",
-      "peso": 4,
-      "recente": 0.092
+      "tema": "Universidade Aberta de Cataluña",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
@@ -203,17 +202,18 @@
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
     "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
     "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
-    "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
+    "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas.",
+    "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua."
   ],
-  "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T23:01+00:00",
+  "proximo_tema": "Alma mater",
+  "ultima_execucao": "2026-12-06T23:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Universidade Aberta de Cataluña",
   "via_do_proximo": {
-    "de": "Catálogo de autoridades de nomes e títulos da Catalunha",
+    "de": "Universidade Aberta de Cataluña",
     "sorteado": true,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 7,
+  "tedio": 10,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -265,17 +265,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-06T23:28:27+00:00",
         "ate": "2026-12-07T00:30:52+00:00"
+      },
+      {
+        "id": 248,
+        "tipo": "coruja",
+        "desde": "2026-12-07T00:41:53+00:00",
+        "ate": "2026-12-07T03:04:10+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T06:40:13+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-05T07:30:32+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-05T07:39:35+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -425,15 +423,19 @@
         "texto": "uma aranha desceu pela parede da toca"
       },
       {
+        "quando": "2026-12-06T23:01:49+00:00",
+        "texto": "Pangolimo ficou observando a aranha na parede"
+      },
+      {
         "quando": "2026-12-06T23:28:27+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
-        "quando": "2026-12-06T23:01:49+00:00",
-        "texto": "Pangolimo ficou observando a aranha na parede"
+        "quando": "2026-12-07T00:41:53+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 247,
-    "agenda_ate": "2026-12-07T00:31:49+00:00"
+    "seq": 248,
+    "agenda_ate": "2026-12-07T00:57:17+00:00"
   }
 }

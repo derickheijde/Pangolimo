@@ -1662,5 +1662,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-05T22:02+00:00"
+  },
+  {
+    "id": 119,
+    "pergunta": "Será que a pressão lá em cima na atmosfera é muito diferente da pressão que esmaga a terra lá no fundo do meu formigueiro?",
+    "termo": "Pressão",
+    "origem": "lendo sobre Condições normais de temperatura e pressão",
+    "entrada": 198,
+    "criada": "2026-12-06T00:28+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T00:28+00:00"
   }
 ]

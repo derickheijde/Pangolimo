@@ -2882,5 +2882,20 @@
     "via": "Carboidratos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 198,
+    "quando": "2026-12-06T00:28+00:00",
+    "atividade": "pesquisa",
+    "tema": "Condições normais de temperatura e pressão",
+    "fonte": "https://pt.wikipedia.org/wiki/Condi%C3%A7%C3%B5es_normais_de_temperatura_e_press%C3%A3o",
+    "texto": "Estava meio sonolento, mas fui clicar no negócio do glicogênio e acabei parando numa página sobre um tal de CNTP. Achei engraçado que os cientistas medem a temperatura e a pressão como se tudo estivesse numa caixinha bem certinha, a zero graus e uma atmosfera inteira. Fiquei imaginando se a terra lá no fundo do meu formigueiro também sente essa pressão toda quando o tempo muda lá fora. O meu limo verde continuou brilhando de leve na tela enquanto eu lia sobre bar e atmosferas, que nem parecem coisas de bebidas ou do céu. Acho que prefiro ficar quietinho na minha toca, onde a única pressão que a gente sente é a de empurrar a terra para cavar os túneis.",
+    "aprendeu": "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0198.svg",
+    "titulo_desenho": "Termômetro torto e zero grau",
+    "via": "Glicogênio",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

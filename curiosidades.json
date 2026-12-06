@@ -1724,5 +1724,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T03:41+00:00"
+  },
+  {
+    "id": 123,
+    "pergunta": "Será que os bichinhos lá de fora também me acham um objeto estranho e brilhante quando me olham da grama?",
+    "termo": "Subjetivismo",
+    "origem": "lendo sobre Objecto",
+    "entrada": 205,
+    "criada": "2026-12-06T10:10+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T10:10+00:00"
   }
 ]

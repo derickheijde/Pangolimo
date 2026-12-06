@@ -1,95 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 84,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.057
+      "recente": 1.048
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.805
+      "recente": 0.798
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.004
+      "recente": 1.988
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.521
+      "recente": 1.508
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.674
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.641
+      "recente": 1.628
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.629
+      "recente": 1.616
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.575
+      "recente": 1.562
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.527
+      "recente": 1.514
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.507
+      "recente": 1.495
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.47
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.461
+      "recente": 1.449
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.392
+      "recente": 1.381
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.371
-    },
-    {
-      "tema": "Bases de dados",
-      "peso": 2,
-      "recente": 1.26
-    },
-    {
-      "tema": "Biblioteca digital",
-      "peso": 2,
-      "recente": 1.25
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 2,
-      "recente": 1.22
+      "recente": 1.36
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +82,79 @@
       "recente": 0.059
     },
     {
-      "tema": "Wikimedia",
+      "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.25
     },
     {
-      "tema": "Sílaba",
+      "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.125
+      "recente": 1.24
+    },
+    {
+      "tema": "Enciclopédia online",
+      "peso": 2,
+      "recente": 1.21
+    },
+    {
+      "tema": "Wikimedia",
+      "peso": 2,
+      "recente": 1.163
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.833
+      "recente": 0.826
+    },
+    {
+      "tema": "Sílaba",
+      "peso": 2,
+      "recente": 1.116
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.067
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.974
+      "recente": 0.966
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.904
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.592
+      "recente": 0.587
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.197
-    },
-    {
-      "tema": "Selene",
-      "peso": 2,
-      "recente": 0.765
+      "recente": 0.195
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.171
+      "recente": 0.17
+    },
+    {
+      "tema": "Selene",
+      "peso": 2,
+      "recente": 0.759
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.118
+      "recente": 0.117
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.113
+      "recente": 0.112
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
     "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
     "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
@@ -203,18 +202,19 @@
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
     "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
-    "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
+    "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
+    "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos."
   ],
-  "proximo_tema": "Objecto",
-  "ultima_execucao": "2026-12-06T09:36+00:00",
+  "proximo_tema": "Subjetivismo",
+  "ultima_execucao": "2026-12-06T10:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Impermeabilização dos solos",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Objecto",
   "via_do_proximo": {
-    "de": "Impermeabilização dos solos",
-    "sorteado": true,
+    "de": "Objecto",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -275,13 +275,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-06T09:27:57+00:00",
         "ate": "2026-12-06T10:50:17+00:00"
+      },
+      {
+        "id": 235,
+        "tipo": "esquilo",
+        "desde": "2026-12-06T11:20:16+00:00",
+        "ate": "2026-12-06T12:27:29+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T19:04:37+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-04T19:53:07+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -437,9 +439,13 @@
       {
         "quando": "2026-12-06T09:27:57+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-06T11:20:16+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 234,
-    "agenda_ate": "2026-12-06T11:06:55+00:00"
+    "seq": 235,
+    "agenda_ate": "2026-12-06T11:40:17+00:00"
   }
 }

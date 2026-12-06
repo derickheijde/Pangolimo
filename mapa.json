@@ -1774,5 +1774,17 @@
     "origem": "Impermeabilização dos solos",
     "vezes": 0,
     "desde": "2026-12-06T06:11+00:00"
+  },
+  {
+    "tema": "Objecto",
+    "origem": "Impermeabilização dos solos",
+    "vezes": 1,
+    "desde": "2026-12-06T10:10+00:00"
+  },
+  {
+    "tema": "Subjetivismo",
+    "origem": "Objecto",
+    "vezes": 0,
+    "desde": "2026-12-06T10:10+00:00"
   }
 ]

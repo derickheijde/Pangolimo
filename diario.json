@@ -2987,5 +2987,20 @@
     "via": "Água subterrânea",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 205,
+    "quando": "2026-12-06T10:10+00:00",
+    "atividade": "pesquisa",
+    "tema": "Objecto",
+    "fonte": "https://pt.wikipedia.org/wiki/Objecto",
+    "texto": "Acabei clicando num link errado no computador e fui parar num texto sobre o que é um objeto. Fiquei um tempinho piscando os olhos de sono, mas achei curioso isso de um objeto ser algo que fica ali na nossa frente, como a minha caminha ou a parede da toca. Dá um pouco de sono só de pensar em filosofia, mas fico imaginando se eu sou um objeto para os passarinhos quando eles me olham da árvore. Deixei um rastro brilhante de limo verde na mesa enquanto lia meio devagar.",
+    "aprendeu": "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0205.svg",
+    "titulo_desenho": "Eu e a mesa do computador",
+    "via": "Impermeabilização dos solos",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

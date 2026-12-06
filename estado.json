@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 37,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,92 +9,92 @@
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.884
+      "recente": 0.877
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.202
+      "recente": 2.186
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.672
+      "recente": 1.659
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.855
+      "recente": 1.841
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.802
+      "recente": 1.789
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.788
+      "recente": 1.775
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.718
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.666
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.655
+      "recente": 1.643
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.144
+      "recente": 0.143
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.615
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.605
+      "recente": 1.593
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.529
+      "recente": 1.518
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.505
+      "recente": 1.494
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.384
+      "recente": 1.374
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.372
+      "recente": 1.362
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.329
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.278
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.228
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.915
+      "recente": 0.908
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.172
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.069
+      "recente": 1.061
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.994
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.651
+      "recente": 0.646
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.834
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.215
+      "recente": 0.213
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.187
+      "recente": 0.186
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.131
+      "recente": 0.13
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.125
+      "recente": 0.124
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a arte da Grécia Antiga durou do período geométrico até a dominação romana em 146 a.C.",
     "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
     "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
@@ -203,17 +202,18 @@
     "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos.",
     "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
-    "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes."
+    "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
+    "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo."
   ],
-  "proximo_tema": "Água subterrânea",
-  "ultima_execucao": "2026-12-06T03:10+00:00",
+  "proximo_tema": "Impermeabilização dos solos",
+  "ultima_execucao": "2026-12-06T03:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 29,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Bacia de infiltração",
+  "origem_do_proximo": "Água subterrânea",
   "via_do_proximo": {
-    "de": "Bacia de infiltração",
+    "de": "Água subterrânea",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 83,
+  "tedio": 86,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 229,
-    "agenda_ate": "2026-12-06T04:40:00+00:00"
+    "agenda_ate": "2026-12-06T05:11:14+00:00"
   }
 }

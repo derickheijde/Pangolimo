@@ -1748,7 +1748,19 @@
   {
     "tema": "Água subterrânea",
     "origem": "Bacia de infiltração",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-06T03:10+00:00"
+  },
+  {
+    "tema": "Impermeabilização dos solos",
+    "origem": "Água subterrânea",
+    "vezes": 0,
+    "desde": "2026-12-06T03:41+00:00"
+  },
+  {
+    "tema": "Água pesada",
+    "origem": "Água subterrânea",
+    "vezes": 0,
+    "desde": "2026-12-06T03:41+00:00"
   }
 ]

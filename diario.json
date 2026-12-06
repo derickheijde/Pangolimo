@@ -2927,5 +2927,20 @@
     "via": "Temperatura",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 201,
+    "quando": "2026-12-06T03:41+00:00",
+    "atividade": "pesquisa",
+    "tema": "Água subterrânea",
+    "fonte": "https://pt.wikipedia.org/wiki/%C3%81gua_subterr%C3%A2nea",
+    "texto": "São meia-noite e tudo está tão quieto lá fora... Fiquei aqui no computador, piscando devagarinho de sono, e descobri que existe um montão de água escondida bem debaixo da terra, ocupando os espacinhos nas pedras e na lama. A maior parte da água doce do mundo fica guardadinha no subsolo, quase como se fosse uma toca secreta cheia de gotinhas. Fiquei pensando se essa água fria passa perto do meu formigueiro, fazendo companhia para a gente no escuro da terra.",
+    "aprendeu": "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0201.svg",
+    "titulo_desenho": "Água na terra escura",
+    "via": "Bacia de infiltração",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

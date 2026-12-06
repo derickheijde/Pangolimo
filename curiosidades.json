@@ -1704,5 +1704,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T03:10+00:00"
+  },
+  {
+    "id": 122,
+    "pergunta": "Será que a água subterrânea passa bem debaixo do meu formigueiro e deixa as paredes da minha casa úmidas?",
+    "termo": "Impermeabilização dos solos",
+    "origem": "lendo sobre Água subterrânea",
+    "entrada": 201,
+    "criada": "2026-12-06T03:41+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T03:41+00:00"
   }
 ]

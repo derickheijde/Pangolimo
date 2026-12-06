@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 24,
+  "energia": 41,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,67 +9,67 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.902
+      "recente": 0.895
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.685
+      "recente": 0.679
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.709
+      "recente": 1.695
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.927
+      "recente": 1.911
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.767
+      "recente": 1.753
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.294
+      "recente": 1.283
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.437
+      "recente": 1.425
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.4
+      "recente": 1.389
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.388
+      "recente": 1.377
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.343
+      "recente": 1.332
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.288
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.282
+      "recente": 1.272
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.262
+      "recente": 1.252
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.243
+      "recente": 1.233
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.177
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.157
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.074
+      "recente": 1.065
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.056
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.04
+      "recente": 1.032
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.709
+      "recente": 0.703
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.951
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.91
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.822
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.504
+      "recente": 0.5
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.773
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.17
+      "recente": 0.169
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.147
+      "recente": 0.146
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.097
+      "recente": 0.096
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
   "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T20:32+00:00",
+  "ultima_execucao": "2026-12-06T21:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 25,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 2,
+  "tedio": 5,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 245,
-    "agenda_ate": "2026-12-06T22:02:47+00:00"
+    "agenda_ate": "2026-12-06T22:36:03+00:00"
   }
 }

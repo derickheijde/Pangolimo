@@ -3107,5 +3107,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma lagarta"
+  },
+  {
+    "id": 213,
+    "quando": "2026-12-06T17:05+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje lá no quintal eu só queria brincar perto da grama, mas a cobrinha rara apareceu de repente e a gente acabou trombando numa confusão de bichinhos. Fiquei com tanto medo que virei uma bolinha bem apertada de limo verde e corri rapidinho para o meu cantinho seguro. Meu coraçãozinho ainda está batendo devagar e o soninho começou a chegar de mansinho.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0213.svg",
+    "titulo_desenho": "bolinha de limo verde",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "brigando com uma cobra"
   }
 ]

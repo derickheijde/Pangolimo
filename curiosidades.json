@@ -1822,5 +1822,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T16:29+00:00"
+  },
+  {
+    "id": 130,
+    "pergunta": "Será que aquela cobrinha rara que passou no meu quintal só queria brincar de esconde-esconde igual aos outros bichinhos?",
+    "termo": "comportamento de cobras",
+    "origem": "brigando com uma cobra",
+    "entrada": 213,
+    "criada": "2026-12-06T17:05+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T17:05+00:00"
   }
 ]

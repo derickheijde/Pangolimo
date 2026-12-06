@@ -1,80 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 88,
+  "energia": 69,
   "dormindo": false,
-  "acao": "conversando",
+  "acao": "recuperando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.956
+      "recente": 0.948
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.727
+      "recente": 0.721
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.813
+      "recente": 1.797
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.875
+      "recente": 1.859
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.375
+      "recente": 1.363
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.525
+      "recente": 1.512
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.485
+      "recente": 1.472
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.473
+      "recente": 1.46
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.424
+      "recente": 1.412
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.38
+      "recente": 1.368
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.362
+      "recente": 1.35
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.34
+      "recente": 1.328
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.32
-    },
-    {
-      "tema": "Propriedade intelectual",
-      "peso": 2,
-      "recente": 1.259
+      "recente": 1.309
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.057
     },
     {
+      "tema": "Propriedade intelectual",
+      "peso": 2,
+      "recente": 1.248
+    },
+    {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.239
+      "recente": 1.228
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.14
+      "recente": 1.13
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.12
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.103
+      "recente": 1.093
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.06
+      "recente": 1.051
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.752
+      "recente": 0.745
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.018
+      "recente": 1.009
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.973
+      "recente": 0.965
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.872
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.536
+      "recente": 0.531
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.826
+      "recente": 0.819
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.18
+      "recente": 0.178
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.156
+      "recente": 0.155
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.105
+      "recente": 0.104
     },
     {
       "tema": "Metamorfose",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas."
   ],
   "proximo_tema": "José María Arguedas",
-  "ultima_execucao": "2026-12-06T16:29+00:00",
+  "ultima_execucao": "2026-12-06T17:05+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 35,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "recuo",
   "origem_do_proximo": "Antirrealismo",
   "via_do_proximo": {
     "de": "Antirrealismo",
@@ -223,35 +223,43 @@
     "tema": "Antirrealismo",
     "desde": "2026-12-06T12:03+00:00"
   },
-  "tedio": 23,
+  "tedio": 2,
   "cena": {
-    "id": 241,
-    "quando": "2026-12-06T16:29:14+00:00",
-    "tipo": "conversa",
-    "visitante": "lagarta",
+    "id": 242,
+    "quando": "2026-12-06T17:05:13+00:00",
+    "tipo": "briga",
+    "visitante": "cobra",
     "conversa": [
       {
         "q": "v",
-        "e": "🍃"
+        "e": "🐍"
       },
       {
         "q": "p",
-        "e": "😊"
+        "e": "😠"
       },
       {
         "q": "v",
-        "e": "🐛"
+        "e": "💢"
       },
       {
         "q": "p",
-        "e": "🥰"
+        "e": "😡"
+      },
+      {
+        "q": "v",
+        "e": "😤"
+      },
+      {
+        "q": "p",
+        "e": "😣"
       }
     ],
-    "resultado": "amizade",
-    "assunto": "dividiram uma folha",
-    "iniciou": "pangolimo"
+    "resultado": "perdeu",
+    "assunto": null,
+    "iniciou": null
   },
-  "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
+  "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
       {
@@ -274,10 +282,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T23:13:03+00:00",
-        "texto": "Pangolimo ficou observando a aranha na parede"
-      },
       {
         "quando": "2026-12-04T23:30:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -431,15 +435,19 @@
         "texto": "Pangolimo conversou com uma lagarta"
       },
       {
+        "quando": "2026-12-06T16:29:14+00:00",
+        "texto": "Pangolimo conversou com uma lagarta"
+      },
+      {
         "quando": "2026-12-06T16:49:58+00:00",
         "texto": "uma cobra entrou no quintal"
       },
       {
-        "quando": "2026-12-06T16:29:14+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
+        "quando": "2026-12-06T17:05:13+00:00",
+        "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
       }
     ],
-    "seq": 241,
-    "agenda_ate": "2026-12-06T17:59:14+00:00"
+    "seq": 242,
+    "agenda_ate": "2026-12-06T18:35:13+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 71,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,67 +9,67 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.889
+      "recente": 0.882
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.675
+      "recente": 0.67
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.685
+      "recente": 1.671
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.899
+      "recente": 1.884
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.742
+      "recente": 1.728
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.275
+      "recente": 1.265
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.405
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.38
+      "recente": 1.369
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.358
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.324
+      "recente": 1.313
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.28
+      "recente": 1.27
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.264
+      "recente": 1.254
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.244
+      "recente": 1.234
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.225
+      "recente": 1.215
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.17
+      "recente": 1.161
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.15
+      "recente": 1.141
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.058
+      "recente": 1.049
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.049
+      "recente": 1.041
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.018
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.699
+      "recente": 0.693
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.985
+      "recente": 0.977
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.945
+      "recente": 0.937
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.897
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.81
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.497
+      "recente": 0.493
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.762
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.168
+      "recente": 0.167
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.145
+      "recente": 0.144
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.095
+      "recente": 0.094
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
   "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T21:31+00:00",
+  "ultima_execucao": "2026-12-06T22:04+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 29,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 8,
+  "tedio": 11,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -245,13 +245,15 @@
         "tipo": "aranha",
         "desde": "2026-12-06T21:49:32+00:00",
         "ate": "2026-12-06T23:13:47+00:00"
+      },
+      {
+        "id": 246,
+        "tipo": "ratinho",
+        "desde": "2026-12-06T23:28:27+00:00",
+        "ate": "2026-12-07T00:30:52+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T04:01:01+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-05T06:40:13+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-06T21:49:32+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-06T23:28:27+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 245,
-    "agenda_ate": "2026-12-06T23:01:41+00:00"
+    "seq": 246,
+    "agenda_ate": "2026-12-06T23:34:36+00:00"
   }
 }

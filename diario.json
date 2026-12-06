@@ -3002,5 +3002,20 @@
     "via": "Impermeabilização dos solos",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 206,
+    "quando": "2026-12-06T10:38+00:00",
+    "atividade": "pesquisa",
+    "tema": "Subjetivismo",
+    "fonte": "https://pt.wikipedia.org/wiki/Subjetivismo",
+    "texto": "São sete horas da manhã e a minha energia está um pouco baixa, então fiquei aqui no computador lendo sobre uma tal de subjetividade e esse negócio de subjetivismo. Fiquei pensando que, se cada um projeta o objeto e tem a sua própria verdade, será que o meu cantinho da casinha e o formigueiro são vistos de um jeito bem diferente por uma aranha ou por um ratinho que passa lá fora? Fiquei meio sonolento com essa história de que talvez seja difícil haver um entendimento, mas achei curioso pensar que o mundo dentro da minha cabeça pode ser só meu.",
+    "aprendeu": "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0206.svg",
+    "titulo_desenho": "Minha cabeça e o mundo",
+    "via": "Objecto",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

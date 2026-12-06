@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
+  "energia": 68,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,72 +9,72 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.048
+      "recente": 1.041
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.798
+      "recente": 0.792
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.988
+      "recente": 1.974
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.508
+      "recente": 1.498
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.674
+      "recente": 1.662
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.628
+      "recente": 1.617
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.616
+      "recente": 1.605
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.562
+      "recente": 1.551
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.514
+      "recente": 1.503
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.495
+      "recente": 1.485
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.47
+      "recente": 1.46
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.439
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.381
+      "recente": 1.371
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.351
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.241
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.24
+      "recente": 1.231
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.21
+      "recente": 1.202
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.155
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.826
+      "recente": 0.82
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.108
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.067
+      "recente": 1.06
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.959
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.898
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.587
+      "recente": 0.583
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.195
+      "recente": 0.194
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.17
+      "recente": 0.169
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.754
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.117
+      "recente": 0.116
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.112
+      "recente": 0.111
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
     "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
@@ -203,17 +202,18 @@
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
     "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
-    "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos."
+    "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
+    "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto."
   ],
-  "proximo_tema": "Subjetivismo",
-  "ultima_execucao": "2026-12-06T10:10+00:00",
+  "proximo_tema": "Sujeito (filosofia)",
+  "ultima_execucao": "2026-12-06T10:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 35,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Objecto",
+  "origem_do_proximo": "Subjetivismo",
   "via_do_proximo": {
-    "de": "Objecto",
+    "de": "Subjetivismo",
     "sorteado": false,
     "lang": "pt"
   },
@@ -259,16 +259,6 @@
         "tipo": "coruja",
         "desde": "2026-12-06T06:34:23+00:00",
         "ate": "2026-12-06T08:58:53+00:00"
-      },
-      {
-        "id": 233,
-        "tipo": "ratinho",
-        "desde": "2026-12-06T08:27:48+00:00",
-        "ate": "2026-12-06T08:34:50+00:00",
-        "fim": {
-          "quando": "2026-12-06T08:34:44+00:00",
-          "resultado": "fugiu"
-        }
       },
       {
         "id": 234,
@@ -446,6 +436,6 @@
       }
     ],
     "seq": 235,
-    "agenda_ate": "2026-12-06T11:40:17+00:00"
+    "agenda_ate": "2026-12-06T12:08:57+00:00"
   }
 }

@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 28,
-  "dormindo": false,
-  "acao": "brincando_lama",
+  "energia": 24,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.907
+      "recente": 0.902
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.689
+      "recente": 0.685
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.718
+      "recente": 1.709
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.937
+      "recente": 1.927
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.776
+      "recente": 1.767
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.301
+      "recente": 1.294
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.437
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.4
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.395
+      "recente": 1.388
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.343
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.306
+      "recente": 1.299
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.289
+      "recente": 1.282
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.269
+      "recente": 1.262
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.243
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.187
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.167
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.08
+      "recente": 1.074
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.065
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.04
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.713
+      "recente": 0.709
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.004
+      "recente": 0.999
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.959
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.922
+      "recente": 0.917
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.829
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.507
+      "recente": 0.504
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.783
+      "recente": 0.779
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.171
+      "recente": 0.17
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.148
+      "recente": 0.147
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.098
+      "recente": 0.097
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
   "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T20:11+00:00",
+  "ultima_execucao": "2026-12-06T20:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
   "via_do_proximo": {
     "de": "Catálogo de autoridades de nomes e títulos da Catalunha",
@@ -218,28 +218,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Catálogo de autoridades de nomes e títulos da Catalunha",
-    "tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
-    "desde": "2026-12-06T19:14+00:00"
+    "genero": "terror",
+    "descricao": "um filme de terror",
+    "tema": null,
+    "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 0,
+  "tedio": 2,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 237,
-        "tipo": "lagarta",
-        "desde": "2026-12-06T15:42:41+00:00",
-        "ate": "2026-12-06T18:22:07+00:00"
-      },
-      {
-        "id": 238,
-        "tipo": "cobra",
-        "desde": "2026-12-06T16:49:58+00:00",
-        "ate": "2026-12-06T18:17:03+00:00"
-      },
       {
         "id": 243,
         "tipo": "esquilo",
@@ -251,17 +239,15 @@
         "tipo": "borboleta",
         "desde": "2026-12-06T21:33:57+00:00",
         "ate": "2026-12-06T22:45:29+00:00"
+      },
+      {
+        "id": 245,
+        "tipo": "aranha",
+        "desde": "2026-12-06T21:49:32+00:00",
+        "ate": "2026-12-06T23:13:47+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T02:15:56+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-05T02:22:03+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-12-05T04:01:01+00:00",
         "texto": "uma coruja pousou num galho"
@@ -407,6 +393,10 @@
         "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
       },
       {
+        "quando": "2026-12-06T20:11:47+00:00",
+        "texto": "Pangolimo rolou na lama"
+      },
+      {
         "quando": "2026-12-06T20:27:39+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
       },
@@ -415,11 +405,11 @@
         "texto": "uma borboleta chegou voando"
       },
       {
-        "quando": "2026-12-06T20:11:47+00:00",
-        "texto": "Pangolimo rolou na lama"
+        "quando": "2026-12-06T21:49:32+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 244,
-    "agenda_ate": "2026-12-06T21:41:47+00:00"
+    "seq": 245,
+    "agenda_ate": "2026-12-06T22:02:47+00:00"
   }
 }

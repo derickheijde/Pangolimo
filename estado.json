@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.082
+      "recente": 1.064
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.824
+      "recente": 0.81
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.053
+      "recente": 2.018
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.558
+      "recente": 1.531
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.729
+      "recente": 1.699
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.681
+      "recente": 1.652
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.669
+      "recente": 1.64
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.614
+      "recente": 1.586
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.537
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.517
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.518
+      "recente": 1.492
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.497
+      "recente": 1.471
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.401
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.404
+      "recente": 1.38
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.29
+      "recente": 1.268
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.28
+      "recente": 1.258
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.249
+      "recente": 1.228
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.06
+      "recente": 0.059
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.181
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.153
+      "recente": 1.133
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.854
+      "recente": 0.839
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.083
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.981
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.933
+      "recente": 0.917
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.606
+      "recente": 0.596
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.201
+      "recente": 0.198
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.783
+      "recente": 0.77
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.175
+      "recente": 0.172
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.121
+      "recente": 0.119
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.116
+      "recente": 0.114
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
   ],
   "proximo_tema": "Objecto",
-  "ultima_execucao": "2026-12-06T07:58+00:00",
+  "ultima_execucao": "2026-12-06T09:09+00:00",
   "tipo": "Limo / Terra",
-  "fome": 62,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Impermeabilização dos solos",
   "via_do_proximo": {
     "de": "Impermeabilização dos solos",
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 92,
+  "tedio": 99,
   "cena": {
     "id": 230,
     "quando": "2026-12-06T04:18:16+00:00",
@@ -450,6 +450,6 @@
       }
     ],
     "seq": 234,
-    "agenda_ate": "2026-12-06T09:28:39+00:00"
+    "agenda_ate": "2026-12-06T10:39:38+00:00"
   }
 }

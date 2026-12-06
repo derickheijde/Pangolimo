@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 34,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,67 +9,72 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.943
+      "recente": 0.936
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.717
+      "recente": 0.712
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.787
+      "recente": 1.774
+    },
+    {
+      "tema": "Biblioteca Nacional do Chile",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.848
+      "recente": 1.834
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.355
+      "recente": 1.345
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.503
+      "recente": 1.492
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.453
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.452
+      "recente": 1.441
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.404
+      "recente": 1.394
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.35
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.342
+      "recente": 1.332
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.32
+      "recente": 1.31
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.291
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +84,77 @@
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.241
+      "recente": 1.232
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.221
+      "recente": 1.212
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.115
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.106
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.087
+      "recente": 1.079
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.037
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.741
+      "recente": 0.736
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.996
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.952
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.867
+      "recente": 0.861
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.528
+      "recente": 0.524
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.814
+      "recente": 0.808
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.177
+      "recente": 0.176
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.154
+      "recente": 0.153
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.103
-    },
-    {
-      "tema": "José María Arguedas",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.102
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
@@ -203,18 +202,19 @@
     "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
     "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
-    "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua."
+    "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
+    "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor."
   ],
-  "proximo_tema": "Biblioteca Nacional do Chile",
-  "ultima_execucao": "2026-12-06T17:29+00:00",
+  "proximo_tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
+  "ultima_execucao": "2026-12-06T17:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
+  "fome": 44,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "José María Arguedas",
+  "origem_do_proximo": "Biblioteca Nacional do Chile",
   "via_do_proximo": {
-    "de": "José María Arguedas",
-    "sorteado": false,
+    "de": "Biblioteca Nacional do Chile",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Antirrealismo",
     "desde": "2026-12-06T12:03+00:00"
   },
-  "tedio": 4,
+  "tedio": 7,
   "cena": {
     "id": 242,
     "quando": "2026-12-06T17:05:13+00:00",
@@ -262,12 +262,6 @@
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 236,
-        "tipo": "aranha",
-        "desde": "2026-12-06T14:30:07+00:00",
-        "ate": "2026-12-06T15:32:10+00:00"
-      },
       {
         "id": 237,
         "tipo": "lagarta",
@@ -444,6 +438,6 @@
       }
     ],
     "seq": 242,
-    "agenda_ate": "2026-12-06T18:59:00+00:00"
+    "agenda_ate": "2026-12-06T19:29:42+00:00"
   }
 }

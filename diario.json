@@ -3137,5 +3137,20 @@
     "via": "Antirrealismo",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 215,
+    "quando": "2026-12-06T17:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca Nacional do Chile",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_Nacional_do_Chile",
+    "texto": "Hum... hoje o computador estava aberto naquela página sobre o escritor peruano, e acabei clicando num link que falava sobre a Biblioteca Nacional do Chile, fundada lá em 1813. Fiquei imaginando quanta pilha de papel e livro cabe num lugar desses, bem diferente do meu montinho de desenhos no mural. O primeiro diretor foi nomeado por um tal de Bernardo O'Higgins, e eles guardam livros de história, ciência e religião desde antigamente. Meu soninho está apertando os olhos, mas achei curioso pensar em tantas páginas guardadas num prédio tão grande. Sem querer, cliquei num link no fim da leitura e fui parar num tal de Catálogo de autoridades de nomes e títulos da Catalunha, que ainda não conheço.",
+    "aprendeu": "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0215.svg",
+    "titulo_desenho": "Livros antigos e o computador",
+    "via": "José María Arguedas",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

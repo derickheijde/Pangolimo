@@ -1850,5 +1850,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T17:29+00:00"
+  },
+  {
+    "id": 132,
+    "pergunta": "Será que os livros dessa biblioteca tão antiga e grandona no Chile pesam mais do que o meu formigueiro inteiro junto?",
+    "termo": "Biblioteca Nacional do Chile",
+    "origem": "lendo sobre Biblioteca Nacional do Chile",
+    "entrada": 215,
+    "criada": "2026-12-06T17:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T17:59+00:00"
   }
 ]

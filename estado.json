@@ -1,80 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 26,
+  "energia": 31,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.919
+      "recente": 0.914
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.699
+      "recente": 0.695
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.742
+      "recente": 1.732
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.964
+      "recente": 1.953
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.801
+      "recente": 1.791
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.32
+      "recente": 1.312
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.465
+      "recente": 1.457
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.418
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.414
+      "recente": 1.406
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.361
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.325
+      "recente": 1.317
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.3
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.279
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.26
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.21
+      "recente": 1.203
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.183
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.089
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.086
+      "recente": 1.08
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.06
+      "recente": 1.054
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.723
+      "recente": 0.719
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.018
+      "recente": 1.012
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.972
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.935
+      "recente": 0.93
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.84
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.514
+      "recente": 0.511
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.794
+      "recente": 0.789
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.173
+      "recente": 0.172
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.15
+      "recente": 0.149
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.1
+      "recente": 0.099
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
   "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T19:14+00:00",
+  "ultima_execucao": "2026-12-06T19:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 13,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
   "via_do_proximo": {
     "de": "Catálogo de autoridades de nomes e títulos da Catalunha",
@@ -223,7 +223,7 @@
     "tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
     "desde": "2026-12-06T19:14+00:00"
   },
-  "tedio": 15,
+  "tedio": 17,
   "cena": {
     "id": 242,
     "quando": "2026-12-06T17:05:13+00:00",
@@ -444,6 +444,6 @@
       }
     ],
     "seq": 243,
-    "agenda_ate": "2026-12-06T20:44:30+00:00"
+    "agenda_ate": "2026-12-06T21:08:08+00:00"
   }
 }

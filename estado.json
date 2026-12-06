@@ -1,80 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 31,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.936
+      "recente": 0.93
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.712
+      "recente": 0.707
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.774
+      "recente": 1.762
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.987
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.822
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.345
+      "recente": 1.336
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.482
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.453
+      "recente": 1.443
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.441
+      "recente": 1.431
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.385
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.341
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.332
+      "recente": 1.323
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.31
+      "recente": 1.301
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.282
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.224
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.212
+      "recente": 1.204
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.115
+      "recente": 1.108
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.099
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.072
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.037
+      "recente": 1.03
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.736
+      "recente": 0.731
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.989
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.946
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.861
+      "recente": 0.855
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.524
+      "recente": 0.52
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.803
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.176
+      "recente": 0.175
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.153
+      "recente": 0.152
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.102
+      "recente": 0.101
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor."
   ],
   "proximo_tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
-  "ultima_execucao": "2026-12-06T17:59+00:00",
+  "ultima_execucao": "2026-12-06T18:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 49,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Biblioteca Nacional do Chile",
   "via_do_proximo": {
     "de": "Biblioteca Nacional do Chile",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Antirrealismo",
-    "tema": "Antirrealismo",
-    "desde": "2026-12-06T12:03+00:00"
+    "genero": "desenho",
+    "descricao": "um desenho animado",
+    "tema": null,
+    "desde": "2026-12-06T18:26+00:00"
   },
-  "tedio": 7,
+  "tedio": 10,
   "cena": {
     "id": 242,
     "quando": "2026-12-06T17:05:13+00:00",
@@ -438,6 +438,6 @@
       }
     ],
     "seq": 242,
-    "agenda_ate": "2026-12-06T19:29:42+00:00"
+    "agenda_ate": "2026-12-06T19:56:59+00:00"
   }
 }

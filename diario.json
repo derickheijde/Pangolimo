@@ -2972,5 +2972,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 204,
+    "quando": "2026-12-06T06:11+00:00",
+    "atividade": "pesquisa",
+    "tema": "Impermeabilização dos solos",
+    "fonte": "https://pt.wikipedia.org/wiki/Impermeabiliza%C3%A7%C3%A3o",
+    "texto": "São três horas da manhã e a casa está bem quieta. Fiquei curioso com aquela água subterrânea e acabei lendo sobre como deixar as coisas sem passar água, que eles chamam de impermeabilização. Descobri que dá para usar cera de abelha em calçados para a água não entrar, o que achei meio curioso. Meus passos deixam um rastro brilhante de limo verde, então eu nunca precisei me preocupar muito com calçados molhados. Enquanto eu clicava nas letrinhas azuis da tela, acabei apertando sem querer um link que me levou para uma tal de página de Objecto. Meu olho está pesando bastante de sono e acho que vou deitar na minha caminha agora mesmo.",
+    "aprendeu": "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0204.svg",
+    "titulo_desenho": "Bota com cera",
+    "via": "Água subterrânea",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "olhando_lua",
+  "energia": 7,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.134
+      "recente": 1.111
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.863
+      "recente": 0.846
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.151
+      "recente": 2.107
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.633
+      "recente": 1.6
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.812
+      "recente": 1.775
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.761
+      "recente": 1.725
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.712
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.691
+      "recente": 1.657
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.639
+      "recente": 1.606
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.617
+      "recente": 1.584
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.59
+      "recente": 1.558
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.568
+      "recente": 1.536
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.463
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.471
+      "recente": 1.441
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.352
+      "recente": 1.325
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.314
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.282
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.062
+      "recente": 0.061
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.258
+      "recente": 1.233
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.208
+      "recente": 1.184
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.894
+      "recente": 0.876
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.131
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.024
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.958
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.636
-    },
-    {
-      "tema": "Selene",
-      "peso": 2,
-      "recente": 0.821
+      "recente": 0.623
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.21
+      "recente": 0.206
+    },
+    {
+      "tema": "Selene",
+      "peso": 2,
+      "recente": 0.804
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.183
+      "recente": 0.179
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.128
+      "recente": 0.125
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.122
+      "recente": 0.12
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a literatura grega é um conjunto de escritos em língua grega que existe há mais de dois mil e oitocentos anos.",
     "Aprendi que Plutarco foi um historiador e filósofo grego que nasceu em Queroneia e viajou para o Egito e para Roma.",
     "Aprendi que Delfos era uma cidade grega antiga com um famoso oráculo num templo de Apolo que ficava perto do monte Parnaso.",
     "Aprendi que a serpente Píton nasceu do lodo após um grande dilúvio e vivia em Delfos antes de ser morta por Apolo.",
@@ -203,18 +202,19 @@
     "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
-    "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo."
+    "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
+    "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
   ],
-  "proximo_tema": "Impermeabilização dos solos",
-  "ultima_execucao": "2026-12-06T04:47+00:00",
+  "proximo_tema": "Objecto",
+  "ultima_execucao": "2026-12-06T06:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 54,
   "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Água subterrânea",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Impermeabilização dos solos",
   "via_do_proximo": {
-    "de": "Água subterrânea",
-    "sorteado": false,
+    "de": "Impermeabilização dos solos",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 73,
+  "tedio": 81,
   "cena": {
     "id": 230,
     "quando": "2026-12-06T04:18:16+00:00",
@@ -255,12 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 227,
-        "tipo": "cobra",
-        "desde": "2026-12-06T02:04:16+00:00",
-        "ate": "2026-12-06T02:59:17+00:00"
-      },
-      {
         "id": 228,
         "tipo": "ratinho",
         "desde": "2026-12-06T04:15:16+00:00",
@@ -271,21 +265,25 @@
         "tipo": "aranha",
         "desde": "2026-12-06T04:32:43+00:00",
         "ate": "2026-12-06T05:33:31+00:00"
+      },
+      {
+        "id": 231,
+        "tipo": "coruja",
+        "desde": "2026-12-06T06:34:23+00:00",
+        "ate": "2026-12-06T08:58:53+00:00"
+      },
+      {
+        "id": 232,
+        "tipo": "ratinho",
+        "desde": "2026-12-06T07:19:21+00:00",
+        "ate": "2026-12-06T07:23:19+00:00",
+        "fim": {
+          "quando": "2026-12-06T07:23:13+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T13:40:03+00:00",
-        "texto": "Pangolimo ficou observando uma borboleta"
-      },
-      {
-        "quando": "2026-12-04T15:25:08+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-12-04T16:41:00+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-04T17:20:18+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -433,9 +431,21 @@
       {
         "quando": "2026-12-06T04:32:43+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-06T06:34:23+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-06T07:19:21+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-06T07:23:13+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 230,
-    "agenda_ate": "2026-12-06T06:17:07+00:00"
+    "seq": 232,
+    "agenda_ate": "2026-12-06T07:41:57+00:00"
   }
 }

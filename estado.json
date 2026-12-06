@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 34,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,72 +9,72 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.033
+      "recente": 1.026
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.96
+      "recente": 1.947
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.487
+      "recente": 1.477
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.639
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.605
+      "recente": 1.594
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.593
+      "recente": 1.582
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.54
+      "recente": 1.53
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.482
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.474
+      "recente": 1.464
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.439
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.429
+      "recente": 1.419
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.361
+      "recente": 1.352
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.332
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.224
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.222
+      "recente": 1.214
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.185
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.147
+      "recente": 1.139
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.814
+      "recente": 0.809
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.1
+      "recente": 1.093
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.052
+      "recente": 1.045
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.946
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.886
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.579
+      "recente": 0.575
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.193
+      "recente": 0.192
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.168
+      "recente": 0.167
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.744
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.115
+      "recente": 0.114
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.11
+      "recente": 0.109
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Éolo era o guardião dos ventos na mitologia grega e guardava eles num saco de couro para ajudar nas viagens.",
     "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
@@ -203,17 +202,18 @@
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
     "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
-    "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós."
+    "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
+    "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa."
   ],
-  "proximo_tema": "Objeto",
-  "ultima_execucao": "2026-12-06T11:08+00:00",
+  "proximo_tema": "Antirrealismo",
+  "ultima_execucao": "2026-12-06T11:35+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 45,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Sujeito (filosofia)",
+  "origem_do_proximo": "Objeto",
   "via_do_proximo": {
-    "de": "Sujeito (filosofia)",
+    "de": "Objeto",
     "sorteado": true,
     "lang": "pt"
   },
@@ -430,6 +430,6 @@
       }
     ],
     "seq": 235,
-    "agenda_ate": "2026-12-06T12:38:02+00:00"
+    "agenda_ate": "2026-12-06T13:05:43+00:00"
   }
 }

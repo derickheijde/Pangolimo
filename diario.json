@@ -3032,5 +3032,20 @@
     "via": "Subjetivismo",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 208,
+    "quando": "2026-12-06T11:35+00:00",
+    "atividade": "pesquisa",
+    "tema": "Objeto",
+    "fonte": "https://pt.wikipedia.org/wiki/Objeto",
+    "texto": "Acordei meio com sono às oito da manhã e decidi dar uma olhada no computador. Li que o tal objeto é aquilo que fica posto bem diante de nós, não sendo só uma coisinha solta, mas algo com o qual a gente se relaciona. Fiquei pensando se a minha caminha ou a parede do formigueiro também são objetos que ficam ali me esperando olhar para eles. Depois de ler tudo, fui mexer no mouse sem querer e acabei clicando num link chamado Antirrealismo.",
+    "aprendeu": "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0208.svg",
+    "titulo_desenho": "Eu e a parede",
+    "via": "Sujeito (filosofia)",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

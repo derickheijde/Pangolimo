@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 7,
+  "energia": 22,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,87 +9,87 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.111
+      "recente": 1.103
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.846
+      "recente": 0.84
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.107
+      "recente": 2.092
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.6
+      "recente": 1.588
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.775
+      "recente": 1.762
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.725
+      "recente": 1.713
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.712
+      "recente": 1.7
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.657
+      "recente": 1.645
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.606
+      "recente": 1.594
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.584
+      "recente": 1.573
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.558
+      "recente": 1.547
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.525
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.452
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.441
+      "recente": 1.431
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.325
+      "recente": 1.315
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.314
+      "recente": 1.304
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.282
+      "recente": 1.273
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.233
+      "recente": 1.224
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.184
+      "recente": 1.175
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.876
+      "recente": 0.87
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.131
+      "recente": 1.123
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.024
+      "recente": 1.017
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.623
+      "recente": 0.618
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.206
+      "recente": 0.205
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.798
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.179
+      "recente": 0.178
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.125
+      "recente": 0.124
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.12
+      "recente": 0.119
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados."
   ],
   "proximo_tema": "Objecto",
-  "ultima_execucao": "2026-12-06T06:11+00:00",
+  "ultima_execucao": "2026-12-06T06:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 54,
+  "fome": 56,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Impermeabilização dos solos",
@@ -223,7 +223,7 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 81,
+  "tedio": 84,
   "cena": {
     "id": 230,
     "quando": "2026-12-06T04:18:16+00:00",
@@ -446,6 +446,6 @@
       }
     ],
     "seq": 232,
-    "agenda_ate": "2026-12-06T07:41:57+00:00"
+    "agenda_ate": "2026-12-06T08:11:09+00:00"
   }
 }

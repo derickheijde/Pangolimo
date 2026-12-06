@@ -3062,5 +3062,20 @@
     "via": "Objeto",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 210,
+    "quando": "2026-12-06T15:29+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje a aranha desceu bem devagar pela parede do meu quarto e me mostrou a teia delicada que ela estava tecendo com tanto capricho. Fiquei um pouco acanhado no meu canto, mas achei os fios brilhantes muito bonitos e parecidos com o rastro de limo que eu deixo por aí. Foi uma conversa silenciosa e calma, do jeitinho que eu gosto quando estou quase pegando no sono.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0210.svg",
+    "titulo_desenho": "Teia brilhante na parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

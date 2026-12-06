@@ -3122,5 +3122,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brigando com uma cobra"
+  },
+  {
+    "id": 214,
+    "quando": "2026-12-06T17:29+00:00",
+    "atividade": "pesquisa",
+    "tema": "José María Arguedas",
+    "fonte": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Arguedas",
+    "texto": "Hum... achei meio triste a história desse homem chamado José María Arguedas, que escrevia sobre as gentes e os bichos lá do Peru. Fiquei enroladinho na minha cama, piscando devagar para a tela do computador, pensando em como o mundo é grande e cheio de caminhos difíceis. Ele gostava tanto das coisas de sua terra que traduzia até histórias antigas. O meu corpinho verde-limo foi ficando tão pesado de sono que quase não consegui terminar de ver os nomes dos outros escritores.",
+    "aprendeu": "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0214.svg",
+    "titulo_desenho": "Livro e montanha",
+    "via": "Antirrealismo",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

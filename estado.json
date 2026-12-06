@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 54,
   "dormindo": false,
-  "acao": "recuperando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.948
+      "recente": 0.943
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.721
+      "recente": 0.717
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.797
+      "recente": 1.787
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.848
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.363
+      "recente": 1.355
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.512
+      "recente": 1.503
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.464
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.46
+      "recente": 1.452
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.412
+      "recente": 1.404
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.368
+      "recente": 1.36
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.342
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.328
+      "recente": 1.32
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.309
+      "recente": 1.301
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.248
+      "recente": 1.241
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.221
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.123
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.114
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.093
+      "recente": 1.087
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.051
+      "recente": 1.045
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.745
+      "recente": 0.741
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.009
+      "recente": 1.003
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.867
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.531
+      "recente": 0.528
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.819
+      "recente": 0.814
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.178
+      "recente": 0.177
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.155
+      "recente": 0.154
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.104
+      "recente": 0.103
     },
     {
-      "tema": "Metamorfose",
+      "tema": "José María Arguedas",
       "peso": 1,
-      "recente": 0.991
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
@@ -203,18 +202,19 @@
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
     "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
     "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
-    "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas."
+    "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
+    "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua."
   ],
-  "proximo_tema": "José María Arguedas",
-  "ultima_execucao": "2026-12-06T17:05+00:00",
+  "proximo_tema": "Biblioteca Nacional do Chile",
+  "ultima_execucao": "2026-12-06T17:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "recuo",
-  "origem_do_proximo": "Antirrealismo",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "José María Arguedas",
   "via_do_proximo": {
-    "de": "Antirrealismo",
-    "sorteado": true,
+    "de": "José María Arguedas",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Antirrealismo",
     "desde": "2026-12-06T12:03+00:00"
   },
-  "tedio": 2,
+  "tedio": 4,
   "cena": {
     "id": 242,
     "quando": "2026-12-06T17:05:13+00:00",
@@ -282,10 +282,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T23:30:28+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-04T23:34:27+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -448,6 +444,6 @@
       }
     ],
     "seq": 242,
-    "agenda_ate": "2026-12-06T18:35:13+00:00"
+    "agenda_ate": "2026-12-06T18:59:00+00:00"
   }
 }

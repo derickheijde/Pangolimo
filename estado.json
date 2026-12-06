@@ -1,105 +1,105 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 62,
+  "energia": 67,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.904
+      "recente": 0.899
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 2.254
+      "recente": 2.24
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.711
+      "recente": 1.701
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.899
+      "recente": 1.887
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.845
+      "recente": 1.834
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.83
+      "recente": 1.819
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.772
+      "recente": 1.761
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.718
+      "recente": 1.708
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.694
+      "recente": 1.684
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.665
+      "recente": 1.655
     },
     {
       "tema": "animais noturnos",
       "peso": 7,
-      "recente": 0.148
+      "recente": 0.147
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.643
+      "recente": 1.633
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.565
+      "recente": 1.556
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.54
+      "recente": 1.531
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.417
+      "recente": 1.408
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.405
+      "recente": 1.396
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.37
+      "recente": 1.362
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.319
+      "recente": 1.311
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.259
     },
     {
       "tema": "soldados formigas",
@@ -109,52 +109,52 @@
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.937
+      "recente": 0.931
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.209
+      "recente": 1.202
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.088
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.02
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.666
+      "recente": 0.662
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.86
+      "recente": 0.855
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.22
+      "recente": 0.219
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.191
+      "recente": 0.19
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.134
+      "recente": 0.133
     },
     {
       "tema": "Inverno",
       "peso": 4,
-      "recente": 0.128
+      "recente": 0.127
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo."
   ],
   "proximo_tema": "Bacia de infiltração",
-  "ultima_execucao": "2026-12-06T01:33+00:00",
+  "ultima_execucao": "2026-12-06T01:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 12,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Temperatura",
   "via_do_proximo": {
     "de": "Temperatura",
@@ -223,17 +223,11 @@
     "tema": "Reprodução sexuada",
     "desde": "2026-12-05T19:15+00:00"
   },
-  "tedio": 73,
+  "tedio": 76,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 226,
-        "tipo": "coruja",
-        "desde": "2026-12-05T22:01:53+00:00",
-        "ate": "2026-12-05T23:42:21+00:00"
-      },
       {
         "id": 227,
         "tipo": "cobra",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 227,
-    "agenda_ate": "2026-12-06T03:03:37+00:00"
+    "agenda_ate": "2026-12-06T03:28:16+00:00"
   }
 }

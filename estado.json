@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
+  "energia": 41,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.011
+      "recente": 1.0
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.77
+      "recente": 0.762
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.918
+      "recente": 1.898
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.984
+      "recente": 1.963
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.455
+      "recente": 1.44
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.615
+      "recente": 1.598
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.554
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.558
+      "recente": 1.542
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.507
+      "recente": 1.491
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.46
+      "recente": 1.445
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.442
+      "recente": 1.427
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.417
+      "recente": 1.402
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.397
+      "recente": 1.382
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.332
+      "recente": 1.318
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.312
+      "recente": 1.298
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.059
+      "recente": 0.058
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.206
+      "recente": 1.193
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.196
+      "recente": 1.183
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.155
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.11
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.796
+      "recente": 0.788
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.065
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.03
+      "recente": 1.019
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.932
+      "recente": 0.922
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.873
+      "recente": 0.864
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.566
+      "recente": 0.56
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.189
+      "recente": 0.187
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.165
+      "recente": 0.163
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.733
+      "recente": 0.725
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.112
+      "recente": 0.111
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas."
   ],
   "proximo_tema": "José María Arguedas",
-  "ultima_execucao": "2026-12-06T12:37+00:00",
+  "ultima_execucao": "2026-12-06T13:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 59,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Antirrealismo",
@@ -223,33 +223,25 @@
     "tema": "Antirrealismo",
     "desde": "2026-12-06T12:03+00:00"
   },
-  "tedio": 60,
+  "tedio": 64,
   "cena": null,
   "sem_quintal_ate": "2026-12-04T01:27:53+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 234,
-        "tipo": "esquilo",
-        "desde": "2026-12-06T09:27:57+00:00",
-        "ate": "2026-12-06T10:50:17+00:00"
-      },
-      {
         "id": 235,
         "tipo": "esquilo",
         "desde": "2026-12-06T11:20:16+00:00",
         "ate": "2026-12-06T12:27:29+00:00"
+      },
+      {
+        "id": 236,
+        "tipo": "aranha",
+        "desde": "2026-12-06T14:30:07+00:00",
+        "ate": "2026-12-06T15:32:10+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T19:53:07+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-12-04T19:53:59+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-04T20:45:06+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -405,9 +397,13 @@
       {
         "quando": "2026-12-06T12:37:08+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-06T14:30:07+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 235,
-    "agenda_ate": "2026-12-06T14:07:08+00:00"
+    "seq": 236,
+    "agenda_ate": "2026-12-06T14:50:48+00:00"
   }
 }

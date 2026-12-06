@@ -2957,5 +2957,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com um ratinho"
+  },
+  {
+    "id": 203,
+    "quando": "2026-12-06T04:47+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "São uma hora da manhã e a noite está tão calma lá fora que sinto vontade só de enrolar na minha cama verde-limo. Fico aqui na janela olhando a luz da lua brilhar nas folhinhas, pensando em como o mundo fica quietinho quando o sol vai embora. Meus olhos estão pesados de sono e acho que já vou deitar.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0203.svg",
+    "titulo_desenho": "Lua e janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

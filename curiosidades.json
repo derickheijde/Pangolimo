@@ -1406,10 +1406,16 @@
     "criada": "2026-12-04T23:40+00:00",
     "status": "aberta",
     "resposta": "",
-    "notas": [],
+    "notas": [
+      {
+        "quando": "2026-12-06T04:47+00:00",
+        "texto": "Olhando para o brilho dela agora de madrugada, parece que a lua clareia bem de leve as coisas, mas meus olhos de pangolim já são bons no escuro.",
+        "tipo": "consideracao"
+      }
+    ],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-12-04T23:40+00:00"
+    "atualizada": "2026-12-06T04:47+00:00"
   },
   {
     "id": 101,

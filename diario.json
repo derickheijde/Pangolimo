@@ -3152,5 +3152,20 @@
     "via": "José María Arguedas",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 216,
+    "quando": "2026-12-06T19:14+00:00",
+    "atividade": "programa",
+    "tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
+    "fonte": "https://pt.wikipedia.org/wiki/Cat%C3%A1logo_de_autoridades_de_nomes_e_t%C3%ADtulos_da_Catalunha",
+    "texto": "Eu estava no sofá da sala assistindo à televisão e, sem querer, apertei o controle com a patinha e caí num programa sobre o Catantic, que é um catálogo de nomes e títulos da Catalunha. Fiquei sabendo que ele serve para organizar e juntar os nomes dos livros e das coisas de lá num lugar só, para todo mundo achar direitinho. Achei curioso como eles guardam os nomes todos organizados, quase como as folhinhas secas que eu separo no canto da minha toca. Meus olhinhos já estão bem pesados de sono, porque são quatro horas da tarde e eu sou um bichinho noturno. No fim do programa, acabei apertando o botão errado de novo e caí num programa sobre a Universidade Aberta de Cataluña.",
+    "aprendeu": "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0216.svg",
+    "titulo_desenho": "Livros alinhados na estante",
+    "via": "Biblioteca Nacional do Chile",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

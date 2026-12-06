@@ -1864,5 +1864,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T17:59+00:00"
+  },
+  {
+    "id": 133,
+    "pergunta": "Será que nesse catálogo de nomes lá da Catalunha tem o registro de todos os livrinhos que os passarinhos guardam nos ninhos deles?",
+    "termo": "Catálogo de autoridades",
+    "origem": "assistindo a um programa sobre Catálogo de autoridades de nomes e títulos da Catalunha",
+    "entrada": 216,
+    "criada": "2026-12-06T19:14+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T19:14+00:00"
   }
 ]

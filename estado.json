@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
+  "energia": 26,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.93
+      "recente": 0.919
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.707
+      "recente": 0.699
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.762
+      "recente": 1.742
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.987
+      "recente": 1.964
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.801
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.336
+      "recente": 1.32
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.465
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.426
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.414
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.385
+      "recente": 1.369
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.325
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.323
+      "recente": 1.308
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.286
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.282
+      "recente": 1.267
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.057
+      "recente": 0.056
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.224
+      "recente": 1.21
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.204
+      "recente": 1.19
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.108
+      "recente": 1.095
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.086
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.072
-    },
-    {
-      "tema": "Wikimedia",
-      "peso": 2,
-      "recente": 1.03
+      "recente": 1.06
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.731
+      "recente": 0.723
+    },
+    {
+      "tema": "Wikimedia",
+      "peso": 2,
+      "recente": 1.018
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.978
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.946
+      "recente": 0.935
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.845
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.52
+      "recente": 0.514
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.794
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.175
+      "recente": 0.173
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.152
+      "recente": 0.15
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.101
+      "recente": 0.1
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
     "Aprendi que Selene era uma deusa titânide na mitologia grega que representava a própria lua.",
     "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
@@ -203,27 +202,28 @@
     "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
     "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
-    "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor."
+    "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
+    "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
-  "proximo_tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
-  "ultima_execucao": "2026-12-06T18:26+00:00",
+  "proximo_tema": "Universidade Aberta de Cataluña",
+  "ultima_execucao": "2026-12-06T19:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 57,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Biblioteca Nacional do Chile",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
   "via_do_proximo": {
-    "de": "Biblioteca Nacional do Chile",
+    "de": "Catálogo de autoridades de nomes e títulos da Catalunha",
     "sorteado": true,
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "um desenho animado",
-    "tema": null,
-    "desde": "2026-12-06T18:26+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Catálogo de autoridades de nomes e títulos da Catalunha",
+    "tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
+    "desde": "2026-12-06T19:14+00:00"
   },
-  "tedio": 10,
+  "tedio": 15,
   "cena": {
     "id": 242,
     "quando": "2026-12-06T17:05:13+00:00",
@@ -273,13 +273,15 @@
         "tipo": "cobra",
         "desde": "2026-12-06T16:49:58+00:00",
         "ate": "2026-12-06T18:17:03+00:00"
+      },
+      {
+        "id": 243,
+        "tipo": "esquilo",
+        "desde": "2026-12-06T20:27:39+00:00",
+        "ate": "2026-12-06T21:44:27+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-04T23:34:27+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-05T00:52:09+00:00",
         "texto": "uma coruja pousou num galho"
@@ -435,9 +437,13 @@
       {
         "quando": "2026-12-06T17:05:13+00:00",
         "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
+      },
+      {
+        "quando": "2026-12-06T20:27:39+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 242,
-    "agenda_ate": "2026-12-06T19:56:59+00:00"
+    "seq": 243,
+    "agenda_ate": "2026-12-06T20:44:30+00:00"
   }
 }

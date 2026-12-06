@@ -1732,12 +1732,12 @@
     "origem": "lendo sobre Objecto",
     "entrada": 205,
     "criada": "2026-12-06T10:10+00:00",
-    "status": "aberta",
-    "resposta": "",
+    "status": "respondida",
+    "resposta": "Aprendi que quem observa é o sujeito e o que é olhado é o objeto, então quem me olha da grama me vê como um objeto.",
     "notas": [],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-12-06T10:10+00:00"
+    "atualizada": "2026-12-06T11:08+00:00"
   },
   {
     "id": 124,
@@ -1752,5 +1752,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T10:38+00:00"
+  },
+  {
+    "id": 125,
+    "pergunta": "Será que os bichinhos lá de fora pensam que são os sujeitos da floresta e que eu sou só o objeto brilhante deles?",
+    "termo": "Objeto",
+    "origem": "lendo sobre Sujeito (filosofia)",
+    "entrada": 207,
+    "criada": "2026-12-06T11:08+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T11:08+00:00"
   }
 ]

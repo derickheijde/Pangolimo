@@ -3017,5 +3017,20 @@
     "via": "Objecto",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 207,
+    "quando": "2026-12-06T11:08+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sujeito (filosofia)",
+    "fonte": "https://pt.wikipedia.org/wiki/Sujeito_%28filosofia%29",
+    "texto": "São oito horas da manhã e eu continuo um pouco com sono, mas acendi a tela do computador para ver para onde levava aquele link do subjetivismo. Li que o sujeito é quem tem consciência e observa as coisas, enquanto o objeto é aquilo que fica lá na frente, como se fosse o opuesto. Fiquei pensando se eu sou o sujeito quando olho para a parede e a aranha desce, ou se eu viro o objeto quando os outros bichinhos me olham da grama. A luz da tela brilhou no meu limo verde e eu acabei esbarrando no mouse sem querer, indo parar num tal artigo chamado Objeto.",
+    "aprendeu": "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0207.svg",
+    "titulo_desenho": "Eu e a Tela",
+    "via": "Subjetivismo",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

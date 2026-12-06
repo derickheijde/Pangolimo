@@ -1780,5 +1780,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T11:35+00:00"
+  },
+  {
+    "id": 127,
+    "pergunta": "Será que as coisas da minha casinha continuam de verdade ali quando eu fecho os olhos e vou dormir?",
+    "termo": "Antirrealismo",
+    "origem": "assistindo a um programa sobre Antirrealismo",
+    "entrada": 209,
+    "criada": "2026-12-06T12:03+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T12:03+00:00"
   }
 ]

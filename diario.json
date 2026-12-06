@@ -3047,5 +3047,20 @@
     "via": "Sujeito (filosofia)",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 209,
+    "quando": "2026-12-06T12:03+00:00",
+    "atividade": "programa",
+    "tema": "Antirrealismo",
+    "fonte": "https://pt.wikipedia.org/wiki/Antirrealismo",
+    "texto": "São nove horas da manhã e a minha energia está bem baixinha, com trinta e quatro, e eu só consigo pensar em ir dormir logo porque o sono está pesando nos meus olhos. Enquanto eu descansava no sofá, o controle remoto escorregou e eu acabei assistindo a um programa na televisão sobre antirrealismo, que fala que algumas coisas podem não ter uma realidade objetiva ou que a gente não pode saber se existem de verdade. Achei um pouco confuso de entender, mas fiquei pensando se o meu formigueiro e a minha casinha continuam lá de verdade quando eu fecho os olhos para dormir. No fim, o controle caiu de novo e eu mudei sem querer para um programa sobre José María Arguedas.",
+    "aprendeu": "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0209.svg",
+    "titulo_desenho": "Televisão e dúvidas",
+    "via": "Objeto",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

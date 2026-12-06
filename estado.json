@@ -1,80 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 26,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 1.026
+      "recente": 1.019
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.781
+      "recente": 0.776
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.947
+      "recente": 1.934
+    },
+    {
+      "tema": "Antirrealismo",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.477
+      "recente": 1.467
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.639
+      "recente": 1.628
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.594
+      "recente": 1.583
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.571
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.53
+      "recente": 1.519
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.472
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.454
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.439
+      "recente": 1.429
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.419
+      "recente": 1.409
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.352
+      "recente": 1.343
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.332
+      "recente": 1.323
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +89,72 @@
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.224
+      "recente": 1.216
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.214
+      "recente": 1.206
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.185
+      "recente": 1.177
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.139
+      "recente": 1.131
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.809
+      "recente": 0.803
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 1.093
+      "recente": 1.085
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.038
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.946
+      "recente": 0.94
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.886
+      "recente": 0.88
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.575
+      "recente": 0.571
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.192
+      "recente": 0.191
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.167
+      "recente": 0.166
     },
     {
       "tema": "Selene",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.739
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.114
-    },
-    {
-      "tema": "Inverno",
-      "peso": 4,
-      "recente": 0.109
+      "recente": 0.113
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Delos é uma ilha grega muito antiga que, na mitologia, é considerada o local de nascimento dos gêmeos Apolo e Ártemis.",
     "Aprendi que Míconos é uma ilha grega conhecida como a ilha dos ventos por causa das correntes fortes que sopram por lá.",
     "Aprendi que a Eubeia é uma ilha e uma unidade regional da Grécia que também pega um pedaço da Grécia Continental.",
     "Aprendi que a Lua passa por quatro fases principais que mudam a porção visível dela no céu ao longo de um ciclo de quase um mês.",
@@ -203,25 +202,26 @@
     "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
     "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
-    "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa."
+    "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
+    "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas."
   ],
-  "proximo_tema": "Antirrealismo",
-  "ultima_execucao": "2026-12-06T11:35+00:00",
+  "proximo_tema": "José María Arguedas",
+  "ultima_execucao": "2026-12-06T12:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Objeto",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Antirrealismo",
   "via_do_proximo": {
-    "de": "Objeto",
+    "de": "Antirrealismo",
     "sorteado": true,
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "um programa de humor",
-    "tema": null,
-    "desde": "2026-12-06T09:36+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Antirrealismo",
+    "tema": "Antirrealismo",
+    "desde": "2026-12-06T12:03+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -430,6 +430,6 @@
       }
     ],
     "seq": 235,
-    "agenda_ate": "2026-12-06T13:05:43+00:00"
+    "agenda_ate": "2026-12-06T13:33:37+00:00"
   }
 }

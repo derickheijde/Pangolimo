@@ -1,80 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
+  "energia": 28,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.914
+      "recente": 0.907
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.695
+      "recente": 0.689
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.732
+      "recente": 1.718
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.953
+      "recente": 1.937
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.791
+      "recente": 1.776
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.312
+      "recente": 1.301
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.457
+      "recente": 1.445
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.407
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.395
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.361
+      "recente": 1.35
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.317
+      "recente": 1.306
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.3
+      "recente": 1.289
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.279
-    },
-    {
-      "tema": "Formiga-alada",
-      "peso": 2,
-      "recente": 1.26
+      "recente": 1.269
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.056
     },
     {
+      "tema": "Formiga-alada",
+      "peso": 2,
+      "recente": 1.25
+    },
+    {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.193
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.173
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.08
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.08
+      "recente": 1.071
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 1.054
+      "recente": 1.045
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.719
+      "recente": 0.713
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 1.012
+      "recente": 1.004
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.972
+      "recente": 0.964
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.93
+      "recente": 0.922
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.833
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.511
+      "recente": 0.507
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.789
+      "recente": 0.783
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.172
+      "recente": 0.171
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.149
+      "recente": 0.148
     },
     {
       "tema": "Cumulonimbus",
       "peso": 4,
-      "recente": 0.099
+      "recente": 0.098
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas."
   ],
   "proximo_tema": "Universidade Aberta de Cataluña",
-  "ultima_execucao": "2026-12-06T19:38+00:00",
+  "ultima_execucao": "2026-12-06T20:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Catálogo de autoridades de nomes e títulos da Catalunha",
   "via_do_proximo": {
     "de": "Catálogo de autoridades de nomes e títulos da Catalunha",
@@ -223,42 +223,8 @@
     "tema": "Catálogo de autoridades de nomes e títulos da Catalunha",
     "desde": "2026-12-06T19:14+00:00"
   },
-  "tedio": 17,
-  "cena": {
-    "id": 242,
-    "quando": "2026-12-06T17:05:13+00:00",
-    "tipo": "briga",
-    "visitante": "cobra",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🐍"
-      },
-      {
-        "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "v",
-        "e": "💢"
-      },
-      {
-        "q": "p",
-        "e": "😡"
-      },
-      {
-        "q": "v",
-        "e": "😤"
-      },
-      {
-        "q": "p",
-        "e": "😣"
-      }
-    ],
-    "resultado": "perdeu",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 0,
+  "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
@@ -279,13 +245,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-06T20:27:39+00:00",
         "ate": "2026-12-06T21:44:27+00:00"
+      },
+      {
+        "id": 244,
+        "tipo": "borboleta",
+        "desde": "2026-12-06T21:33:57+00:00",
+        "ate": "2026-12-06T22:45:29+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T00:52:09+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-05T02:15:56+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -441,9 +409,17 @@
       {
         "quando": "2026-12-06T20:27:39+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-06T21:33:57+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-06T20:11:47+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 243,
-    "agenda_ate": "2026-12-06T21:08:08+00:00"
+    "seq": 244,
+    "agenda_ate": "2026-12-06T21:41:47+00:00"
   }
 }

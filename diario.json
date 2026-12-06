@@ -3167,5 +3167,20 @@
     "via": "Biblioteca Nacional do Chile",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 217,
+    "quando": "2026-12-06T20:11+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "A tarde já vai caindo e minha energia está bem baixinha, com vinte e oito de cem, então fui rolar um pouco na lama fresca do quintal para passar o tempo. Enquanto eu me sujava todo com meu limo verde, um ratinho curioso apareceu na cerca de madeira para me olhar de longe. Eu fiquei meio tímido e quase me enrolei em bola, mas depois ele foi embora e eu só quis voltar para a minha caminha.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0217.svg",
+    "titulo_desenho": "Lama no quintal",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "rolando na lama"
   }
 ]

@@ -3092,5 +3092,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma lagarta"
+  },
+  {
+    "id": 212,
+    "quando": "2026-12-06T16:29+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje de tarde fiquei quietinho na grama perto do cupinzeiro e acabei dividindo uma folha verdinha com uma lagarta bem calma. A gente não falou nada, só trocou olhinhos e pequenos jeitos, e foi tão bom ficar ali pertinho sem pressa. Deixei um rastro de limo verde bem devagar enquanto ela andava pelo meu focinho. Agradeci por esse tempinho tranquilo e fui me sentindo meio sonolento na grama morna.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0212.svg",
+    "titulo_desenho": "Eu e a lagarta na folha",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma lagarta"
   }
 ]

@@ -1906,5 +1906,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T23:27+00:00"
+  },
+  {
+    "id": 136,
+    "pergunta": "Será que lá nessa universidade antiga na Itália tem tantas formigas nos corredores quanto aqui no meu cantinho?",
+    "termo": "Universidade de Bolonha",
+    "origem": "lendo sobre Alma mater",
+    "entrada": 219,
+    "criada": "2026-12-06T23:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-06T23:59+00:00"
   }
 ]

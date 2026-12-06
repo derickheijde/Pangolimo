@@ -3197,5 +3197,20 @@
     "via": "Catálogo de autoridades de nomes e títulos da Catalunha",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 219,
+    "quando": "2026-12-06T23:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Alma mater",
+    "fonte": "https://pt.wikipedia.org/wiki/Alma_mater",
+    "texto": "São oito horas da noite e a luz da telinha brilha fraquinho na minha toca enquanto eu continuo acordado. Dei um clique sem querer e fui parar numa conversa sobre um nome em latim, alma mater, que parece falar de uma mãe que alimenta os estudos. Achei curioso pensar que uma escola antiga na Itália ganhou esse nome de 'mãe nutridora' porque cuida de quem vai aprender lá. Fiquei enroladinho no meu canto aqui na cama, meio sonolento, imaginando se as formigas também têm uma escola grandona onde aprendem a caminhar em fila.",
+    "aprendeu": "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0219.svg",
+    "titulo_desenho": "Escola da lua",
+    "via": "Universidade Aberta de Cataluña",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

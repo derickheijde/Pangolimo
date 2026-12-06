@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 79,
+  "energia": 63,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,52 +9,52 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.864
+      "recente": 0.857
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.657
+      "recente": 0.652
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.637
+      "recente": 1.624
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.846
+      "recente": 1.832
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.693
+      "recente": 1.68
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.239
+      "recente": 1.229
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.376
+      "recente": 1.365
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.331
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.321
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.277
     },
     {
       "tema": "soldados formigas",
@@ -64,95 +64,95 @@
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.244
+      "recente": 1.234
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.218
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.209
+      "recente": 1.2
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.181
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.138
+      "recente": 1.129
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.109
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.027
+      "recente": 1.019
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.012
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.99
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.68
+      "recente": 0.675
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.911
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.878
+      "recente": 0.871
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.794
+      "recente": 0.788
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.483
+      "recente": 0.479
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.164
+      "recente": 0.163
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.74
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.141
+      "recente": 0.14
     },
     {
-      "tema": "Universidade Aberta de Cataluña",
+      "tema": "Alma mater",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Hécate é uma deusa da mitologia grega associada à lua, a encruzilhadas, a caminhos e à proteção dos lares.",
     "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
     "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
@@ -203,18 +202,19 @@
     "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
     "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas.",
-    "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua."
+    "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua.",
+    "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos."
   ],
-  "proximo_tema": "Alma mater",
-  "ultima_execucao": "2026-12-06T23:27+00:00",
+  "proximo_tema": "Universidade de Bolonha",
+  "ultima_execucao": "2026-12-06T23:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 42,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Universidade Aberta de Cataluña",
+  "origem_do_proximo": "Alma mater",
   "via_do_proximo": {
-    "de": "Universidade Aberta de Cataluña",
-    "sorteado": true,
+    "de": "Alma mater",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 10,
+  "tedio": 13,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -242,12 +242,6 @@
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 243,
-        "tipo": "esquilo",
-        "desde": "2026-12-06T20:27:39+00:00",
-        "ate": "2026-12-06T21:44:27+00:00"
-      },
       {
         "id": 244,
         "tipo": "borboleta",
@@ -436,6 +430,6 @@
       }
     ],
     "seq": 248,
-    "agenda_ate": "2026-12-07T00:57:17+00:00"
+    "agenda_ate": "2026-12-07T01:29:20+00:00"
   }
 }

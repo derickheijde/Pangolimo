@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 15,
+  "energia": 46,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.653
+      "recente": 0.643
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.496
+      "recente": 0.489
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.912
+      "recente": 1.884
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.237
+      "recente": 1.219
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.393
+      "recente": 1.373
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.277
+      "recente": 1.258
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.044
+      "recente": 0.043
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.935
+      "recente": 0.921
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.039
+      "recente": 1.024
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.012
+      "recente": 0.997
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.99
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.956
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.94
+      "recente": 0.926
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.911
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.914
+      "recente": 0.901
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.898
+      "recente": 0.885
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.846
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.843
+      "recente": 0.831
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.514
+      "recente": 0.506
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.763
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.76
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.744
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.712
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.122
+      "recente": 0.12
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.106
+      "recente": 0.104
     },
     {
       "tema": "Floriano Peixoto",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.682
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.366
+      "recente": 0.361
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.663
+      "recente": 0.653
     },
     {
       "tema": "Proclamação da República",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.944
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894."
   ],
   "proximo_tema": "Crise do encilhamento",
-  "ultima_execucao": "2026-12-07T18:44+00:00",
+  "ultima_execucao": "2026-12-07T19:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 59,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 67,
+  "tedio": 73,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 255,
-    "agenda_ate": "2026-12-07T20:14:56+00:00"
+    "agenda_ate": "2026-12-07T21:15:10+00:00"
   }
 }

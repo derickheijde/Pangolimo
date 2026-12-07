@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 37,
+  "energia": 42,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.837
+      "recente": 0.832
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.636
+      "recente": 0.632
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.585
+      "recente": 1.576
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.788
+      "recente": 1.778
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.64
+      "recente": 1.631
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.199
+      "recente": 1.192
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.332
+      "recente": 1.324
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.292
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.289
+      "recente": 1.282
     },
     {
       "tema": "soldados formigas",
@@ -59,102 +59,102 @@
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.246
+      "recente": 1.239
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.204
+      "recente": 1.197
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.188
+      "recente": 1.181
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.164
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.145
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.096
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.082
+      "recente": 1.076
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.995
+      "recente": 0.989
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.988
+      "recente": 0.982
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.96
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.659
+      "recente": 0.655
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.928
+      "recente": 0.923
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.889
+      "recente": 0.884
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.85
+      "recente": 0.845
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.765
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.468
+      "recente": 0.465
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.159
+      "recente": 0.158
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.137
+      "recente": 0.136
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.719
     },
     {
       "tema": "Universidade de Bolonha",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo."
   ],
   "proximo_tema": "Umberto Eco",
-  "ultima_execucao": "2026-12-07T01:40+00:00",
+  "ultima_execucao": "2026-12-07T02:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 12,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-07T04:43+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Universidade de Bolonha",
   "via_do_proximo": {
     "de": "Universidade de Bolonha",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 23,
+  "tedio": 25,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -432,6 +432,6 @@
       }
     ],
     "seq": 249,
-    "agenda_ate": "2026-12-07T03:10:06+00:00"
+    "agenda_ate": "2026-12-07T03:33:50+00:00"
   }
 }

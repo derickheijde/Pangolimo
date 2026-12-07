@@ -1920,5 +1920,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-06T23:59+00:00"
+  },
+  {
+    "id": 137,
+    "pergunta": "Será que a luz da lua brilha tanto assim para iluminar o caminho dos passarinhos noturnos que voam alto?",
+    "termo": "Luz da lua",
+    "origem": "olhando a lua",
+    "entrada": 220,
+    "criada": "2026-12-07T00:29+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-07T00:29+00:00"
   }
 ]

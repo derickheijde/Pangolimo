@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 57,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.857
+      "recente": 0.851
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.652
+      "recente": 0.647
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.624
+      "recente": 1.612
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.832
+      "recente": 1.819
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.68
+      "recente": 1.668
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.229
+      "recente": 1.22
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.355
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.321
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.311
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.277
+      "recente": 1.268
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.234
+      "recente": 1.225
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.218
+      "recente": 1.209
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.2
+      "recente": 1.191
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.172
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.129
+      "recente": 1.121
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.109
+      "recente": 1.101
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.019
+      "recente": 1.012
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.012
+      "recente": 1.005
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.99
+      "recente": 0.983
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.675
+      "recente": 0.67
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.944
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.904
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.871
+      "recente": 0.865
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.782
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.479
+      "recente": 0.476
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.163
-    },
-    {
-      "tema": "Hécate",
-      "peso": 2,
-      "recente": 0.74
+      "recente": 0.162
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.14
+      "recente": 0.139
+    },
+    {
+      "tema": "Hécate",
+      "peso": 2,
+      "recente": 0.735
     },
     {
       "tema": "Alma mater",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos."
   ],
   "proximo_tema": "Universidade de Bolonha",
-  "ultima_execucao": "2026-12-06T23:59+00:00",
+  "ultima_execucao": "2026-12-07T00:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 47,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Alma mater",
   "via_do_proximo": {
     "de": "Alma mater",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 13,
+  "tedio": 16,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -430,6 +430,6 @@
       }
     ],
     "seq": 248,
-    "agenda_ate": "2026-12-07T01:29:20+00:00"
+    "agenda_ate": "2026-12-07T01:59:06+00:00"
   }
 }

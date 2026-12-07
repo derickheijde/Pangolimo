@@ -3212,5 +3212,20 @@
     "via": "Universidade Aberta de Cataluña",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 220,
+    "quando": "2026-12-07T00:29+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei sentado na janela olhando a luz redonda da lua prateada brilhar lá no céu quieto. Minha casinha está tão sossegada agora que sinto meus olhos pesados de sono. Deixei um rastro de limo verde no parapeito enquanto me ajeitava para descansar.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0220.svg",
+    "titulo_desenho": "Lua redonda na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

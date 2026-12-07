@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 75,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.798
+      "recente": 0.791
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.606
+      "recente": 0.601
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.511
+      "recente": 1.497
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.704
+      "recente": 1.689
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.563
+      "recente": 1.549
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.142
+      "recente": 1.132
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.269
+      "recente": 1.258
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.239
+      "recente": 1.228
     },
     {
       "tema": "soldados formigas",
@@ -54,107 +54,107 @@
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.23
+      "recente": 1.219
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.176
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.147
+      "recente": 1.137
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.122
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.106
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.097
+      "recente": 1.087
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.051
+      "recente": 1.042
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.022
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.938
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.934
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.628
+      "recente": 0.622
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.913
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.885
+      "recente": 0.877
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.839
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.803
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.446
+      "recente": 0.442
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.151
+      "recente": 0.15
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.733
+      "recente": 0.726
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.131
+      "recente": 0.13
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.683
     },
     {
       "tema": "Umberto Eco",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.974
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros."
   ],
   "proximo_tema": "Harvard",
-  "ultima_execucao": "2026-12-07T04:57+00:00",
+  "ultima_execucao": "2026-12-07T05:34+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 38,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Umberto Eco",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 43,
+  "tedio": 47,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -243,27 +243,13 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 248,
-        "tipo": "coruja",
-        "desde": "2026-12-07T00:41:53+00:00",
-        "ate": "2026-12-07T03:04:10+00:00"
-      },
-      {
-        "id": 249,
+        "id": 250,
         "tipo": "ratinho",
-        "desde": "2026-12-07T02:58:19+00:00",
-        "ate": "2026-12-07T03:00:26+00:00",
-        "fim": {
-          "quando": "2026-12-07T03:00:20+00:00",
-          "resultado": "fugiu"
-        }
+        "desde": "2026-12-07T06:31:27+00:00",
+        "ate": "2026-12-07T07:30:34+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T08:45:38+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-05T08:47:29+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -419,9 +405,13 @@
       {
         "quando": "2026-12-07T03:00:20+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-07T06:31:27+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 249,
-    "agenda_ate": "2026-12-07T06:27:47+00:00"
+    "seq": 250,
+    "agenda_ate": "2026-12-07T07:04:37+00:00"
   }
 }

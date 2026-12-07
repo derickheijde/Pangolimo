@@ -3272,5 +3272,20 @@
     "via": "Universidade de Bolonha",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 224,
+    "quando": "2026-12-07T06:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Harvard",
+    "fonte": "https://pt.wikipedia.org/wiki/Harvard",
+    "texto": "São três horas da madrugada e meus olhinhos estão pesados, mas fiquei olhando para a tela do computador. Cliquei num lugar sem querer e vi uma tal de universidade de Harvard que foi fundada lá em 1636, muito antes de eu nascer. Fiquei imaginando se lá na terra deles também tem formigas andando pelos corredores de pedra e se os estudantes olham para o chão para ver se encontram rastros verdes como o meu.",
+    "aprendeu": "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0224.svg",
+    "titulo_desenho": "Prédio antigo com formiga",
+    "via": "Umberto Eco",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

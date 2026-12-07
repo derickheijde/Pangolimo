@@ -1962,5 +1962,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-07T03:46+00:00"
+  },
+  {
+    "id": 140,
+    "pergunta": "Será que os alunos dessa faculdade grande de Harvard já tropeçaram em algum formigueiro no meio daqueles prédios antigos?",
+    "termo": "Harvard",
+    "origem": "lendo sobre Harvard",
+    "entrada": 224,
+    "criada": "2026-12-07T06:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-07T06:59+00:00"
   }
 ]

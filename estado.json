@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 87,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.791
+      "recente": 0.775
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.601
+      "recente": 0.589
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.497
+      "recente": 1.466
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.654
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.549
+      "recente": 1.517
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.132
-    },
-    {
-      "tema": "Glicogênio",
-      "peso": 2,
-      "recente": 1.258
-    },
-    {
-      "tema": "Proteína",
-      "peso": 2,
-      "recente": 1.228
+      "recente": 1.109
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.053
+      "recente": 0.052
+    },
+    {
+      "tema": "Glicogênio",
+      "peso": 2,
+      "recente": 1.232
+    },
+    {
+      "tema": "Proteína",
+      "peso": 2,
+      "recente": 1.203
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.219
+      "recente": 1.194
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.176
+      "recente": 1.152
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.114
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.099
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.083
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.087
+      "recente": 1.065
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.042
+      "recente": 1.021
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.022
+      "recente": 1.001
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.938
+      "recente": 0.919
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.915
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.622
+      "recente": 0.609
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.913
+      "recente": 0.894
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.859
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.839
+      "recente": 0.822
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.803
-    },
-    {
-      "tema": "Grécia Antiga",
-      "peso": 3,
-      "recente": 0.442
+      "recente": 0.787
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.15
+      "recente": 0.147
     },
     {
-      "tema": "Poesia",
-      "peso": 2,
-      "recente": 0.726
+      "tema": "Grécia Antiga",
+      "peso": 3,
+      "recente": 0.433
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.13
+      "recente": 0.127
     },
     {
-      "tema": "Hécate",
+      "tema": "Poesia",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.711
     },
     {
-      "tema": "Umberto Eco",
+      "tema": "Harvard",
       "peso": 1,
-      "recente": 0.974
+      "recente": 1.0
+    },
+    {
+      "tema": "Ensino superior",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
     "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
@@ -203,18 +202,19 @@
     "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua.",
     "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos.",
     "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo.",
-    "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros."
+    "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
+    "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos."
   ],
-  "proximo_tema": "Harvard",
-  "ultima_execucao": "2026-12-07T05:34+00:00",
+  "proximo_tema": "Biblioteca Nacional da República Argentina",
+  "ultima_execucao": "2026-12-07T06:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 44,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Umberto Eco",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Harvard",
   "via_do_proximo": {
-    "de": "Umberto Eco",
-    "sorteado": true,
+    "de": "Harvard",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 47,
+  "tedio": 56,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -412,6 +412,6 @@
       }
     ],
     "seq": 250,
-    "agenda_ate": "2026-12-07T07:04:37+00:00"
+    "agenda_ate": "2026-12-07T08:29:45+00:00"
   }
 }

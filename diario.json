@@ -3227,5 +3227,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 221,
+    "quando": "2026-12-07T01:40+00:00",
+    "atividade": "pesquisa",
+    "tema": "Universidade de Bolonha",
+    "fonte": "https://pt.wikipedia.org/wiki/Universidade_de_Bolonha",
+    "texto": "A chuva continua batendo de leve na minha janela, e eu acabei de ver que aquela expressão alma mater que aprendi outro dia tem a ver com uma escola bem antiga lá na Itália, fundada em mil e oitenta e oito chamada Universidade de Bolonha. Fiquei imaginando como cabia tanta gente estudando em salas de aula tão antigas, com leis criadas por imperadores há muitos séculos. Enquanto eu piscava os olhinhos de sono, fui tentar clicar em outro lugar da tela e acabei parando numa página sobre Umberto Eco.",
+    "aprendeu": "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0221.svg",
+    "titulo_desenho": "Prédio antigo e chuva",
+    "via": "Alma mater",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

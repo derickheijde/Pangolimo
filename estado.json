@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
+  "energia": 37,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.851
+      "recente": 0.837
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.647
+      "recente": 0.636
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.612
+      "recente": 1.585
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.788
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.668
+      "recente": 1.64
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.22
+      "recente": 1.199
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.355
+      "recente": 1.332
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.299
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.311
-    },
-    {
-      "tema": "Reprodução sexuada",
-      "peso": 2,
-      "recente": 1.268
+      "recente": 1.289
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.056
+      "recente": 0.055
+    },
+    {
+      "tema": "Reprodução sexuada",
+      "peso": 2,
+      "recente": 1.246
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.225
+      "recente": 1.204
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.209
+      "recente": 1.188
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.171
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.172
+      "recente": 1.152
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.121
+      "recente": 1.102
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.101
+      "recente": 1.082
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 1.012
+      "recente": 0.995
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.988
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.983
+      "recente": 0.966
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.67
+      "recente": 0.659
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.944
+      "recente": 0.928
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.889
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.865
+      "recente": 0.85
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.769
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.476
+      "recente": 0.468
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.162
+      "recente": 0.159
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.139
+      "recente": 0.137
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.723
     },
     {
-      "tema": "Alma mater",
+      "tema": "Universidade de Bolonha",
       "peso": 1,
-      "recente": 0.993
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Hesíodo foi um poeta grego antigo que escreveu sobre religião, agricultura e mitologia.",
     "Aprendi que a poesia é uma expressão literária ligada ao ritmo, à imaginação e ao ato de criar por meio das palavras.",
     "Aprendi que os versos livres são aqueles que não possuem restrição métrica e não exigem um número exato de sílabas ou acentos fixos.",
     "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
@@ -203,18 +202,23 @@
     "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas.",
     "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua.",
-    "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos."
+    "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos.",
+    "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo."
   ],
-  "proximo_tema": "Universidade de Bolonha",
-  "ultima_execucao": "2026-12-07T00:29+00:00",
+  "proximo_tema": "Umberto Eco",
+  "ultima_execucao": "2026-12-07T01:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
-  "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Alma mater",
+  "fome": 59,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-07T04:43+00:00"
+  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Universidade de Bolonha",
   "via_do_proximo": {
-    "de": "Alma mater",
-    "sorteado": false,
+    "de": "Universidade de Bolonha",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 16,
+  "tedio": 23,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -243,18 +247,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 244,
-        "tipo": "borboleta",
-        "desde": "2026-12-06T21:33:57+00:00",
-        "ate": "2026-12-06T22:45:29+00:00"
-      },
-      {
-        "id": 245,
-        "tipo": "aranha",
-        "desde": "2026-12-06T21:49:32+00:00",
-        "ate": "2026-12-06T23:13:47+00:00"
-      },
-      {
         "id": 246,
         "tipo": "ratinho",
         "desde": "2026-12-06T23:28:27+00:00",
@@ -265,17 +257,19 @@
         "tipo": "coruja",
         "desde": "2026-12-07T00:41:53+00:00",
         "ate": "2026-12-07T03:04:10+00:00"
+      },
+      {
+        "id": 249,
+        "tipo": "ratinho",
+        "desde": "2026-12-07T02:58:19+00:00",
+        "ate": "2026-12-07T03:00:26+00:00",
+        "fim": {
+          "quando": "2026-12-07T03:00:20+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T07:39:35+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
-      {
-        "quando": "2026-12-05T08:36:56+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-05T08:45:38+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -427,9 +421,17 @@
       {
         "quando": "2026-12-07T00:41:53+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-07T02:58:19+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-07T03:00:20+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 248,
-    "agenda_ate": "2026-12-07T01:59:06+00:00"
+    "seq": 249,
+    "agenda_ate": "2026-12-07T03:10:06+00:00"
   }
 }

@@ -3287,5 +3287,20 @@
     "via": "Umberto Eco",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 225,
+    "quando": "2026-12-07T07:56+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca Nacional da República Argentina",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_Nacional_da_Rep%C3%BAblica_Argentina",
+    "texto": "São quatro horas da madrugada e o meu corpinho coberto de limo verde deixa um brilho fraquinho no chão enquanto eu ando devagar pela casinha. Fiquei curioso lendo sobre aquela Biblioteca Nacional da Argentina que fica longe, num lugar chamado Buenos Aires, e que começou com doações de livros e pessoas importantes. Fico imaginando quantos livros cabem numa sala grande e se eles guardam cheiros de papel antigo. Como estou meio sonolento, ando um pouco entediado, mas gosto de olhar essas coisas antigas no computador.",
+    "aprendeu": "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0225.svg",
+    "titulo_desenho": "Livros e a noite",
+    "via": "Harvard",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

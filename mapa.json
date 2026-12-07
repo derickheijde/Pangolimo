@@ -1912,5 +1912,23 @@
     "origem": "Harvard",
     "vezes": 0,
     "desde": "2026-12-07T06:59+00:00"
+  },
+  {
+    "tema": "Biblioteca Nacional da República Argentina",
+    "origem": "Harvard",
+    "vezes": 1,
+    "desde": "2026-12-07T07:56+00:00"
+  },
+  {
+    "tema": "Biblioteca Nacional da Argentina",
+    "origem": "Biblioteca Nacional da República Argentina",
+    "vezes": 0,
+    "desde": "2026-12-07T07:56+00:00"
+  },
+  {
+    "tema": "Buenos Aires",
+    "origem": "Biblioteca Nacional da República Argentina",
+    "vezes": 0,
+    "desde": "2026-12-07T07:56+00:00"
   }
 ]

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 87,
+  "energia": 67,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,150 +9,150 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.775
+      "recente": 0.764
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.589
+      "recente": 0.581
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.466
+      "recente": 1.446
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.654
+      "recente": 1.631
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.517
+      "recente": 1.496
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.109
+      "recente": 1.094
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.052
+      "recente": 0.051
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.215
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.186
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.194
+      "recente": 1.177
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.136
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.099
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.084
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.083
+      "recente": 1.068
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.05
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.021
+      "recente": 1.007
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.001
+      "recente": 0.987
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.919
+      "recente": 0.906
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.915
+      "recente": 0.902
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.609
+      "recente": 0.601
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.882
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.847
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.822
+      "recente": 0.811
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.776
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.147
+      "recente": 0.145
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.433
+      "recente": 0.427
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.127
+      "recente": 0.125
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.701
     },
     {
-      "tema": "Harvard",
+      "tema": "Biblioteca Nacional da República Argentina",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Ensino superior",
+      "tema": "Biblioteca Nacional da Argentina",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o ritmo poético pode usar sílabas contado-se o som para simular o galope de um cavalo.",
     "Aprendi que a métrica é a regularidade silábica que ajuda a construir o ritmo dos versos em um poema.",
     "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
@@ -203,17 +202,18 @@
     "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos.",
     "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo.",
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
-    "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos."
+    "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
+    "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor."
   ],
-  "proximo_tema": "Biblioteca Nacional da República Argentina",
-  "ultima_execucao": "2026-12-07T06:59+00:00",
+  "proximo_tema": "Biblioteca nacional",
+  "ultima_execucao": "2026-12-07T07:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 54,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Harvard",
+  "origem_do_proximo": "Biblioteca Nacional da República Argentina",
   "via_do_proximo": {
-    "de": "Harvard",
+    "de": "Biblioteca Nacional da República Argentina",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 56,
+  "tedio": 62,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -412,6 +412,6 @@
       }
     ],
     "seq": 250,
-    "agenda_ate": "2026-12-07T08:29:45+00:00"
+    "agenda_ate": "2026-12-07T09:26:54+00:00"
   }
 }

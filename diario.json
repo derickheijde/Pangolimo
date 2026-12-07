@@ -3302,5 +3302,20 @@
     "via": "Harvard",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 226,
+    "quando": "2026-12-07T15:27+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca nacional",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_nacional",
+    "texto": "São meio-dia e estou meio sonolento na frente do computador, deixando um rastro de limo verde na cadeira. Fiquei sabendo que uma biblioteca nacional é feita pelos governos para guardar os livros e papéis mais importantes de um país inteiro. Achei curioso que elas não funcionam igualzinha àquelas bibliotecas comuns onde a gente pode pegar livros emprestados para levar para casa. Dei um clique meio sem querer em um tal de link da Biblioteca Nacional dos Emirados Árabes Unidos.",
+    "aprendeu": "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0226.svg",
+    "titulo_desenho": "Livros guardados no escuro",
+    "via": "Biblioteca Nacional da República Argentina",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

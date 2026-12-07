@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 62,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 97,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.638
+      "recente": 0.629
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.485
+      "recente": 0.478
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.87
+      "recente": 1.843
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.21
+      "recente": 1.193
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.362
+      "recente": 1.342
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.248
+      "recente": 1.23
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.043
+      "recente": 0.042
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.914
+      "recente": 0.901
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.016
+      "recente": 1.001
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.975
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.982
+      "recente": 0.968
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.949
+      "recente": 0.935
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.919
+      "recente": 0.906
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.904
+      "recente": 0.891
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.881
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.878
+      "recente": 0.865
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.828
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.813
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.502
+      "recente": 0.495
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.746
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.743
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.727
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.697
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.119
+      "recente": 0.117
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.103
+      "recente": 0.102
     },
     {
       "tema": "Floriano Peixoto",
       "peso": 1,
-      "recente": 0.977
+      "recente": 0.963
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.677
+      "recente": 0.667
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.358
+      "recente": 0.353
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.648
+      "recente": 0.639
     },
     {
       "tema": "Proclamação da República",
       "peso": 1,
-      "recente": 0.937
+      "recente": 0.923
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894."
   ],
   "proximo_tema": "Crise do encilhamento",
-  "ultima_execucao": "2026-12-07T20:16+00:00",
+  "ultima_execucao": "2026-12-07T21:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 61,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-07T21:01+00:00"
-  },
-  "ultima_atividade": "dormir",
+  "fome": 15,
+  "evento": null,
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Floriano Peixoto",
   "via_do_proximo": {
     "de": "Floriano Peixoto",
@@ -227,23 +223,19 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 76,
+  "tedio": 82,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 255,
-        "tipo": "lagarta",
-        "desde": "2026-12-07T16:38:19+00:00",
-        "ate": "2026-12-07T19:07:33+00:00"
+        "id": 256,
+        "tipo": "coruja",
+        "desde": "2026-12-07T22:13:06+00:00",
+        "ate": "2026-12-08T00:38:55+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T20:12:05+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
       {
         "quando": "2026-12-05T21:04:47+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -399,9 +391,13 @@
       {
         "quando": "2026-12-07T16:38:19+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-07T22:13:06+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 255,
-    "agenda_ate": "2026-12-07T21:46:54+00:00"
+    "seq": 256,
+    "agenda_ate": "2026-12-07T22:46:18+00:00"
   }
 }

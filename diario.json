@@ -3332,5 +3332,20 @@
     "via": "Biblioteca nacional",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 228,
+    "quando": "2026-12-07T18:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Floriano Peixoto",
+    "fonte": "https://pt.wikipedia.org/wiki/Floriano_Peixoto",
+    "texto": "A chuva lá fora tá caindo bem de Mansinho na janela, e eu acabei clicando num lugar errado do computador e fui parar na história de um senhor chamado Floriano Peixoto, que foi segundo presidente do Brasil... Ele nasceu em Alagoas lá em 1839 e depois virou militar e lutou na Guerra do Paraguai antes de cuidar do país. Fiquei meio sonolento olhando aquelas datas e nomes todos, porque o meu corpinho de pangolim verde já tá querendo é a caminha. Deixei um rastro brilhante de limo na mesa enquanto lia, meio sem querer, mas achei curioso pensar em como as pessoas mudam de lugar e fazem tanta coisa importante enquanto eu só quero ficar quietinho na minha toca.",
+    "aprendeu": "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0228.svg",
+    "titulo_desenho": "Presidente de giz",
+    "via": "Biblioteca Nacional dos Emirados Árabes Unidos",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

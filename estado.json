@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 20,
+  "energia": 56,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.812
+      "recente": 0.798
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.617
+      "recente": 0.606
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.537
+      "recente": 1.511
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.734
+      "recente": 1.704
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.59
+      "recente": 1.563
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.162
+      "recente": 1.142
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.269
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.261
+      "recente": 1.239
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.054
+      "recente": 0.053
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.251
+      "recente": 1.23
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.208
+      "recente": 1.187
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.147
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.132
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 1.135
+      "recente": 1.116
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.097
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 1.069
+      "recente": 1.051
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 1.049
+      "recente": 1.031
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.947
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.942
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.639
+      "recente": 0.628
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.937
+      "recente": 0.921
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.9
+      "recente": 0.885
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.847
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.81
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.454
+      "recente": 0.446
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.154
+      "recente": 0.151
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.733
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.133
+      "recente": 0.131
     },
     {
       "tema": "Hécate",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.689
     },
     {
       "tema": "Umberto Eco",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros."
   ],
   "proximo_tema": "Harvard",
-  "ultima_execucao": "2026-12-07T03:46+00:00",
+  "ultima_execucao": "2026-12-07T04:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-07T04:43+00:00"
-  },
+  "fome": 35,
+  "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Umberto Eco",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-06T20:32+00:00"
   },
-  "tedio": 36,
+  "tedio": 43,
   "cena": {
     "id": 247,
     "quando": "2026-12-06T23:01:49+00:00",
@@ -426,6 +422,6 @@
       }
     ],
     "seq": 249,
-    "agenda_ate": "2026-12-07T05:16:54+00:00"
+    "agenda_ate": "2026-12-07T06:27:47+00:00"
   }
 }

@@ -3347,5 +3347,20 @@
     "via": "Biblioteca Nacional dos Emirados Árabes Unidos",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 229,
+    "quando": "2026-12-07T22:24+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fui rolar na lama fresquinha do quintal para ver se espalhava um pouco deste meu limo verde que brilha no escuro. Enquanto me mexia na terra molhada, um besourinho passou correndo e quase tropeçou no meu rabo, mas a gente só ficou se olhando bem devagarzinho. Deixei um rastro brilhante na lama que agora parece um caminho de estrelas tortas no chão.",
+    "aprendeu": "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0229.svg",
+    "titulo_desenho": "Rastro na lama",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "rolando na lama"
   }
 ]

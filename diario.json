@@ -3377,5 +3377,20 @@
     "via": "Floriano Peixoto",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 231,
+    "quando": "2026-12-07T23:42+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fui dar um oi para a coruja que estava na árvore, mas ela bufou e virou a cara para mim bem rapidinho. Fiquei meio sem jeito e acabei me enrolando um pouco em bola na grama até ela ir embora. Deixei meu rastro verde brilhando ali perto, quietinho no meu canto.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0231.svg",
+    "titulo_desenho": "Coruja brava na árvore",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma coruja"
   }
 ]

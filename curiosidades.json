@@ -2060,5 +2060,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-07T22:45+00:00"
+  },
+  {
+    "id": 147,
+    "pergunta": "Será que as corujas grandes não gostam do brilho verdinho do meu limo na grama escuro?",
+    "termo": "animais noturnos",
+    "origem": "conversando com uma coruja",
+    "entrada": 231,
+    "criada": "2026-12-07T23:42+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-07T23:42+00:00"
   }
 ]

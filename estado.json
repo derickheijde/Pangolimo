@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 76,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.615
+      "recente": 0.607
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.468
+      "recente": 0.462
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.804
+      "recente": 1.779
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.168
+      "recente": 1.152
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.313
+      "recente": 1.295
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.042
+      "recente": 0.041
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.204
+      "recente": 1.188
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.882
+      "recente": 0.87
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.98
+      "recente": 0.967
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.954
+      "recente": 0.941
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.934
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.914
+      "recente": 0.902
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.875
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.86
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.851
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.835
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.799
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.796
+      "recente": 0.785
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.484
+      "recente": 0.477
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.72
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.717
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.114
+      "recente": 0.112
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.711
-    },
-    {
-      "tema": "Crise do encilhamento",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Ciclo do algodão",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.701
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.099
+      "recente": 0.098
+    },
+    {
+      "tema": "Crise do encilhamento",
+      "peso": 1,
+      "recente": 0.986
+    },
+    {
+      "tema": "Ciclo do algodão",
+      "peso": 1,
+      "recente": 0.986
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.673
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.653
+      "recente": 0.644
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.345
+      "recente": 0.34
     },
     {
       "tema": "Floriano Peixoto",
       "peso": 1,
-      "recente": 0.942
+      "recente": 0.929
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-07T22:45+00:00",
+  "ultima_execucao": "2026-12-07T23:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 40,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
     "de": "Crise do encilhamento",
@@ -223,8 +223,34 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 11,
-  "cena": null,
+  "tedio": 0,
+  "cena": {
+    "id": 259,
+    "quando": "2026-12-07T23:42:05+00:00",
+    "tipo": "conversa",
+    "visitante": "coruja",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "😠"
+      },
+      {
+        "q": "p",
+        "e": "😨"
+      },
+      {
+        "q": "v",
+        "e": "💢"
+      },
+      {
+        "q": "p",
+        "e": "😠"
+      }
+    ],
+    "resultado": "tensa",
+    "assunto": "a coruja não gostou de ver o Pangolimo ali",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
     "visitantes": [
@@ -232,7 +258,7 @@
         "id": 256,
         "tipo": "coruja",
         "desde": "2026-12-07T22:13:06+00:00",
-        "ate": "2026-12-08T00:38:55+00:00"
+        "ate": "2026-12-07T23:42:05+00:00"
       },
       {
         "id": 257,
@@ -411,9 +437,13 @@
       {
         "quando": "2026-12-08T00:02:18+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-07T23:42:05+00:00",
+        "texto": "Pangolimo conversou com uma coruja e a conversa azedou"
       }
     ],
-    "seq": 258,
-    "agenda_ate": "2026-12-08T00:15:26+00:00"
+    "seq": 259,
+    "agenda_ate": "2026-12-08T01:12:05+00:00"
   }
 }

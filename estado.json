@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 29,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.682
+      "recente": 0.667
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.517
+      "recente": 0.506
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.995
+      "recente": 1.951
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.29
+      "recente": 1.262
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.454
+      "recente": 1.422
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.333
+      "recente": 1.304
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.976
+      "recente": 0.955
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.046
+      "recente": 0.045
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.06
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.056
+      "recente": 1.033
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.049
+      "recente": 1.026
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.012
+      "recente": 0.99
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.981
+      "recente": 0.96
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.945
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.953
+      "recente": 0.932
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.916
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.877
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.879
+      "recente": 0.86
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.537
+      "recente": 0.525
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.79
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.787
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.77
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.738
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.128
+      "recente": 0.125
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.706
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.111
+      "recente": 0.109
     },
     {
       "tema": "Proclamação da República",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.978
     },
     {
       "tema": "Biblioteca nacional",
       "peso": 1,
-      "recente": 0.995
+      "recente": 0.973
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.677
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.381
+      "recente": 0.373
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968."
   ],
   "proximo_tema": "Floriano Peixoto",
-  "ultima_execucao": "2026-12-07T15:49+00:00",
+  "ultima_execucao": "2026-12-07T17:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
-  "evento": null,
+  "fome": 41,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-07T21:01+00:00"
+  },
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Biblioteca Nacional dos Emirados Árabes Unidos",
   "via_do_proximo": {
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 50,
+  "tedio": 59,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -416,6 +420,6 @@
       }
     ],
     "seq": 255,
-    "agenda_ate": "2026-12-07T17:19:09+00:00"
+    "agenda_ate": "2026-12-07T18:50:55+00:00"
   }
 }

@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 90,
+  "energia": 78,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.618
+      "recente": 0.615
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.47
+      "recente": 0.468
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.813
+      "recente": 1.804
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.174
+      "recente": 1.168
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.32
+      "recente": 1.313
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.21
+      "recente": 1.204
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.887
+      "recente": 0.882
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.985
+      "recente": 0.98
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.954
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.947
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.919
+      "recente": 0.914
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.872
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.867
+      "recente": 0.863
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.847
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.814
+      "recente": 0.81
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.796
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.487
+      "recente": 0.484
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.73
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.731
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 2,
-      "recente": 0.715
+      "recente": 0.727
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.115
+      "recente": 0.114
+    },
+    {
+      "tema": "Enciclopédia online",
+      "peso": 2,
+      "recente": 0.711
+    },
+    {
+      "tema": "Crise do encilhamento",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Ciclo do algodão",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.1
+      "recente": 0.099
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.686
+      "recente": 0.682
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.656
-    },
-    {
-      "tema": "Floriano Peixoto",
-      "peso": 1,
-      "recente": 0.947
+      "recente": 0.653
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.347
+      "recente": 0.345
     },
     {
-      "tema": "Métrica (poesia)",
-      "peso": 2,
-      "recente": 0.628
-    },
-    {
-      "tema": "Proclamação da República",
+      "tema": "Floriano Peixoto",
       "peso": 1,
-      "recente": 0.907
+      "recente": 0.942
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
     "Aprendi que bases de dados são conjuntos de arquivos ou dados relacionados que guardam informações de maneira eletrônica.",
     "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
     "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
@@ -203,18 +202,19 @@
     "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
     "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968.",
     "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894.",
-    "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão."
+    "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
+    "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda."
   ],
-  "proximo_tema": "Crise do encilhamento",
-  "ultima_execucao": "2026-12-07T22:24+00:00",
+  "proximo_tema": "Ciclo do algodão",
+  "ultima_execucao": "2026-12-07T22:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Floriano Peixoto",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
-    "de": "Floriano Peixoto",
-    "sorteado": false,
+    "de": "Crise do encilhamento",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 9,
+  "tedio": 11,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -243,17 +243,15 @@
           "quando": "2026-12-08T00:02:18+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 258,
+        "tipo": "cobra",
+        "desde": "2026-12-07T23:57:36+00:00",
+        "ate": "2026-12-08T00:33:22+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T04:15:16+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-06T04:18:16+00:00",
-        "texto": "Pangolimo conversou com um ratinho"
-      },
       {
         "quando": "2026-12-06T04:32:43+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -399,19 +397,23 @@
         "texto": "uma coruja pousou num galho"
       },
       {
+        "quando": "2026-12-07T22:24:52+00:00",
+        "texto": "Pangolimo rolou na lama"
+      },
+      {
         "quando": "2026-12-07T23:54:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
-        "quando": "2026-12-08T00:02:18+00:00",
-        "texto": "o ratinho escapou da coruja"
+        "quando": "2026-12-07T23:57:36+00:00",
+        "texto": "uma cobra entrou no quintal"
       },
       {
-        "quando": "2026-12-07T22:24:52+00:00",
-        "texto": "Pangolimo rolou na lama"
+        "quando": "2026-12-08T00:02:18+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 257,
-    "agenda_ate": "2026-12-07T23:54:52+00:00"
+    "seq": 258,
+    "agenda_ate": "2026-12-08T00:15:26+00:00"
   }
 }

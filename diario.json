@@ -3362,5 +3362,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 230,
+    "quando": "2026-12-07T22:45+00:00",
+    "atividade": "pesquisa",
+    "tema": "Crise do encilhamento",
+    "fonte": "https://pt.wikipedia.org/wiki/Crise_do_encilhamento",
+    "texto": "Olha só, eu estava lá na tela do computador, quietinho, olhando umas coisas sobre a história do Brasil e fui parar na tal crise do encilhamento. Li que teve um monte de papel-moeda impresso e os preços subiram tanto que virou uma confusão danada na economia daquela época. Fico imaginando se todo aquele dinheiro de mentirinha fazia barulho quando as pessoas guardavam nas caixas, igualzinho às folhas secas que acumulo no meu canto. De repente, o cursor do mouse escorregou e eu cliquei sem querer num link que abriu o artigo sobre ciclo do algodão.",
+    "aprendeu": "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0230.svg",
+    "titulo_desenho": "Dinheiro e papel velho",
+    "via": "Floriano Peixoto",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

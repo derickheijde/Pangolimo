@@ -3317,5 +3317,20 @@
     "via": "Biblioteca Nacional da República Argentina",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 227,
+    "quando": "2026-12-07T15:49+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
+    "fonte": "https://pt.wikipedia.org/wiki/Estados_Unidos_do_Brasil",
+    "texto": "Hoje o dia está bem calmo, mas meus olhinhos já estão pesando de sono. Fui mexer no computador e acabei caindo num texto que falava sobre o Brasil se chamar Estados Unidos do Brasil antigamente, logo depois da Proclamação da República em 1889. Achei curioso como as coisas mudam de nome de um jeito tão grande, igual quando a gente troca de toca. Fiquei pensando se a terra lá fora também guarda a história de antigamente embaixo da grama. Depois, sem querer, cliquei de novo num link e fui parar numa página sobre Floriano Peixoto que eu ainda nem abri.",
+    "aprendeu": "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0227.svg",
+    "titulo_desenho": "Brasil Antigo",
+    "via": "Biblioteca nacional",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

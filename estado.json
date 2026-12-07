@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
+  "energia": 29,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,32 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.686
+      "recente": 0.682
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.52
+      "recente": 0.517
+    },
+    {
+      "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
+      "peso": 2,
+      "recente": 1.995
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.297
+      "recente": 1.29
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.462
+      "recente": 1.454
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.34
+      "recente": 1.333
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.981
+      "recente": 0.976
     },
     {
       "tema": "soldados formigas",
@@ -44,117 +49,112 @@
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.09
+      "recente": 1.084
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.062
+      "recente": 1.056
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.055
+      "recente": 1.049
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.017
+      "recente": 1.012
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.986
+      "recente": 0.981
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.966
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.953
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.936
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.902
+      "recente": 0.897
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.879
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.54
+      "recente": 0.537
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.812
+      "recente": 0.808
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.805
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.787
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.755
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.129
+      "recente": 0.128
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.722
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.112
+      "recente": 0.111
+    },
+    {
+      "tema": "Proclamação da República",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Biblioteca nacional",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.692
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.383
-    },
-    {
-      "tema": "Poesia",
-      "peso": 2,
-      "recente": 0.628
+      "recente": 0.381
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que cada sílaba de uma palavra na língua portuguesa tem apenas uma vogal principal.",
     "Aprendi que a Wikimedia é uma comunidade global de pessoas que colaboram em projetos de conhecimento compartilhados.",
     "Aprendi que uma enciclopédia online é um grande banco de dados de informação útil acessível pela World Wide Web.",
     "Aprendi que uma biblioteca digital é um acervo de documentos digitalizados acessíveis à distância por meios eletrônicos.",
@@ -203,17 +202,18 @@
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
     "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor.",
-    "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los."
+    "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
+    "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968."
   ],
-  "proximo_tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
-  "ultima_execucao": "2026-12-07T15:27+00:00",
+  "proximo_tema": "Floriano Peixoto",
+  "ultima_execucao": "2026-12-07T15:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 26,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Biblioteca nacional",
+  "origem_do_proximo": "Biblioteca Nacional dos Emirados Árabes Unidos",
   "via_do_proximo": {
-    "de": "Biblioteca nacional",
+    "de": "Biblioteca Nacional dos Emirados Árabes Unidos",
     "sorteado": true,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 48,
+  "tedio": 50,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -416,6 +416,6 @@
       }
     ],
     "seq": 255,
-    "agenda_ate": "2026-12-07T16:57:27+00:00"
+    "agenda_ate": "2026-12-07T17:19:09+00:00"
   }
 }

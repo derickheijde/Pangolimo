@@ -3257,5 +3257,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 223,
+    "quando": "2026-12-07T03:46+00:00",
+    "atividade": "pesquisa",
+    "tema": "Umberto Eco",
+    "fonte": "https://pt.wikipedia.org/wiki/Umberto_Eco",
+    "texto": "Meia-noite e a chuva cai lá fora na janela enquanto meus olhinhos pesam de sono. Fiquei sabendo de um senhor chamado Umberto Eco que mexia com livros e ensinava lá na Universidade de Bolonha, aquela mesma de 1088. Ele escrevia sobre muitas coisas e parecia gostar bastante de bibliotecas. Fiquei curioso para saber se ele lia à luz de velas quando a noite estava tão escura quanto esta. Terminei clicando sem querer num link escrito Harvard e fui parar lá.",
+    "aprendeu": "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0223.svg",
+    "titulo_desenho": "Livro e chuva",
+    "via": "Universidade de Bolonha",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

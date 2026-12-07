@@ -3242,5 +3242,20 @@
     "via": "Alma mater",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 222,
+    "quando": "2026-12-07T03:19+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "A chuva cai lá fora molhando a grama e eu fico aqui na janela vendo tudo escuro. O barulho da água batendo na folha da árvore me dá um soninho manso que vai pesando o meu corpo. Deixo um risquinho brilhante no parapeito enquanto me ajeito para ir pra cama.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0222.svg",
+    "titulo_desenho": "Chuva no vidro",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 61,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 8,
-      "recente": 0.703
+      "recente": 0.699
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.533
+      "recente": 0.53
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.33
+      "recente": 1.322
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.499
+      "recente": 1.49
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.375
+      "recente": 1.366
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 1.006
+      "recente": 1.0
     },
     {
       "tema": "soldados formigas",
@@ -44,117 +44,117 @@
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.111
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 1.09
+      "recente": 1.083
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 1.082
+      "recente": 1.075
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 1.044
+      "recente": 1.037
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 1.011
+      "recente": 1.005
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.99
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.919
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.901
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.828
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.825
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.553
+      "recente": 0.55
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.806
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.774
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.74
     },
     {
       "tema": "Métrica (poesia)",
       "peso": 2,
-      "recente": 0.714
+      "recente": 0.709
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.133
+      "recente": 0.132
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.392
+      "recente": 0.39
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.115
+      "recente": 0.114
     },
     {
       "tema": "Poesia",
       "peso": 2,
-      "recente": 0.644
+      "recente": 0.64
     },
     {
       "tema": "Biblioteca Nacional da República Argentina",
       "peso": 1,
-      "recente": 0.919
+      "recente": 0.913
     },
     {
       "tema": "Biblioteca Nacional da Argentina",
       "peso": 1,
-      "recente": 0.919
+      "recente": 0.913
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor."
   ],
   "proximo_tema": "Biblioteca nacional",
-  "ultima_execucao": "2026-12-07T13:42+00:00",
+  "ultima_execucao": "2026-12-07T14:08+00:00",
   "tipo": "Limo / Terra",
-  "fome": 5,
+  "fome": 9,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Biblioteca Nacional da República Argentina",
   "via_do_proximo": {
     "de": "Biblioteca Nacional da República Argentina",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "terror",
-    "descricao": "um filme de terror",
+    "genero": "esporte",
+    "descricao": "um jogo de futebol",
     "tema": null,
-    "desde": "2026-12-06T20:32+00:00"
+    "desde": "2026-12-07T14:08+00:00"
   },
-  "tedio": 37,
+  "tedio": 40,
   "cena": null,
   "sem_quintal_ate": "2026-12-06T19:05:13+00:00",
   "quintal": {
@@ -254,10 +254,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-05T18:50:38+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-05T19:29:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -407,19 +403,19 @@
         "texto": "uma borboleta chegou voando"
       },
       {
+        "quando": "2026-12-07T13:42:25+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-07T14:30:19+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
       },
       {
         "quando": "2026-12-07T15:08:58+00:00",
         "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-07T13:42:25+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
     "seq": 254,
-    "agenda_ate": "2026-12-07T15:12:25+00:00"
+    "agenda_ate": "2026-12-07T15:38:16+00:00"
   }
 }

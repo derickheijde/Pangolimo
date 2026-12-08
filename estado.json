@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 44,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.147
+      "recente": 1.141
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.328
+      "recente": 0.326
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.385
+      "recente": 1.377
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.5
+      "recente": 1.492
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.26
+      "recente": 1.253
     },
     {
       "tema": "soldados formigas",
@@ -39,37 +39,47 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.816
+      "recente": 0.812
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.913
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.835
     },
     {
-      "tema": "Daniel de la Touche",
+      "tema": "Cancale",
       "peso": 1,
-      "recente": 0.983
+      "recente": 1.0
     },
     {
-      "tema": "Luis XIII",
+      "tema": "Bretanha",
       "peso": 1,
-      "recente": 0.983
+      "recente": 1.0
+    },
+    {
+      "tema": "Comuna",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.685
+      "recente": 0.681
     },
     {
-      "tema": "Proteína",
-      "peso": 2,
-      "recente": 0.666
+      "tema": "Daniel de la Touche",
+      "peso": 1,
+      "recente": 0.978
+    },
+    {
+      "tema": "Luis XIII",
+      "peso": 1,
+      "recente": 0.978
     },
     {
       "tema": "Esquilo",
@@ -77,84 +87,74 @@
       "recente": 0.075
     },
     {
-      "tema": "Núcleo celular",
-      "peso": 2,
-      "recente": 0.661
-    },
-    {
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.068
     },
     {
+      "tema": "Proteína",
+      "peso": 2,
+      "recente": 0.662
+    },
+    {
+      "tema": "Núcleo celular",
+      "peso": 2,
+      "recente": 0.657
+    },
+    {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.945
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.945
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 0.95
-    },
-    {
-      "tema": "Reprodução sexuada",
-      "peso": 2,
-      "recente": 0.639
+      "recente": 0.945
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.34
+      "recente": 0.338
+    },
+    {
+      "tema": "Reprodução sexuada",
+      "peso": 2,
+      "recente": 0.636
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.62
+      "recente": 0.617
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.609
+      "recente": 0.606
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.605
+      "recente": 0.602
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.591
+      "recente": 0.588
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.883
+      "recente": 0.878
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.883
-    },
-    {
-      "tema": "Propriedade intelectual",
-      "peso": 2,
-      "recente": 0.564
-    },
-    {
-      "tema": "Arquivamento da web",
-      "peso": 2,
-      "recente": 0.555
-    },
-    {
-      "tema": "Grécia Antiga",
-      "peso": 3,
-      "recente": 0.239
+      "recente": 0.878
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
     "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
     "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
     "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
@@ -203,21 +202,22 @@
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
     "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
-    "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão."
+    "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
+    "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial."
   ],
-  "proximo_tema": "Cancale",
-  "ultima_execucao": "2026-12-08T23:20+00:00",
+  "proximo_tema": "Bretanha",
+  "ultima_execucao": "2026-12-08T23:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 15,
+  "fome": 19,
   "evento": {
     "nome": "clima",
     "tipo": "raios",
     "ate": "2026-12-09T00:47+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Daniel de la Touche",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Cancale",
   "via_do_proximo": {
-    "de": "Daniel de la Touche",
+    "de": "Cancale",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,17 +227,11 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 63,
+  "tedio": 65,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 270,
-        "tipo": "esquilo",
-        "desde": "2026-12-08T20:13:32+00:00",
-        "ate": "2026-12-08T21:33:31+00:00"
-      },
       {
         "id": 272,
         "tipo": "coruja",
@@ -408,6 +402,6 @@
       }
     ],
     "seq": 272,
-    "agenda_ate": "2026-12-09T00:50:18+00:00"
+    "agenda_ate": "2026-12-09T01:12:46+00:00"
   }
 }

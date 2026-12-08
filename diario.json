@@ -3527,5 +3527,20 @@
     "via": "França Equinocial",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 241,
+    "quando": "2026-12-08T23:42+00:00",
+    "atividade": "pesquisa",
+    "tema": "Cancale",
+    "fonte": "https://pt.wikipedia.org/wiki/Cancale",
+    "texto": "Com a luz dos raios piscando lá fora e o barulho forte do trovão sacudindo a janela, fiquei enroladinho na minha cama, meio assustado, olhando a tela do computador. Descobri que Daniel de la Touche saiu de um lugar chamado Cancale, na Bretanha, com três navios chamados La Regente, La Charlotte e La Sainte Anne. Fico imaginando como cabia tanta gente e tanta coisa naquelas embarcações grandes que cruzavam o mar.",
+    "aprendeu": "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
+    "humor": "assustado",
+    "desenho": "desenhos/0241.svg",
+    "titulo_desenho": "Navios na tempestade",
+    "via": "Daniel de la Touche",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

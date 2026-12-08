@@ -2026,5 +2026,23 @@
     "origem": "Daniel de la Touche",
     "vezes": 0,
     "desde": "2026-12-08T22:13+00:00"
+  },
+  {
+    "tema": "Cancale",
+    "origem": "Daniel de la Touche",
+    "vezes": 1,
+    "desde": "2026-12-08T23:42+00:00"
+  },
+  {
+    "tema": "Bretanha",
+    "origem": "Cancale",
+    "vezes": 0,
+    "desde": "2026-12-08T23:42+00:00"
+  },
+  {
+    "tema": "Comuna",
+    "origem": "Cancale",
+    "vezes": 0,
+    "desde": "2026-12-08T23:42+00:00"
   }
 ]

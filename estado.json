@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "assistindo_programa",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.261
+      "recente": 1.25
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.36
+      "recente": 0.357
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.524
+      "recente": 1.51
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.652
+      "recente": 1.637
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.387
+      "recente": 1.374
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.898
+      "recente": 0.89
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.01
+      "recente": 1.001
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.917
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.748
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.727
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.728
+      "recente": 0.721
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.697
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.681
+      "recente": 0.675
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.963
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.963
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.67
+      "recente": 0.664
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.085
+      "recente": 0.084
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.658
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.372
+      "recente": 0.369
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.074
+      "recente": 0.073
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.644
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.621
+      "recente": 0.615
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.904
+      "recente": 0.896
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.904
+      "recente": 0.896
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.611
+      "recente": 0.605
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.561
+      "recente": 0.556
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.553
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.264
+      "recente": 0.262
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.547
+      "recente": 0.542
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
   ],
   "proximo_tema": "França Equinocial",
-  "ultima_execucao": "2026-12-08T16:47+00:00",
+  "ultima_execucao": "2026-12-08T17:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 58,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Capitania do Maranhão",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma novela",
-    "tema": null,
-    "desde": "2026-12-08T09:30+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre França Equinocial",
+    "tema": "França Equinocial",
+    "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 72,
+  "tedio": 76,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 268,
-    "agenda_ate": "2026-12-08T18:17:44+00:00"
+    "agenda_ate": "2026-12-08T18:55:01+00:00"
   }
 }

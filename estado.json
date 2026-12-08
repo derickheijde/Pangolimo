@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 51,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.166
+      "recente": 1.158
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.333
+      "recente": 0.331
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.407
+      "recente": 1.398
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.525
+      "recente": 1.515
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.281
+      "recente": 1.272
     },
     {
       "tema": "soldados formigas",
@@ -39,47 +39,47 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.83
+      "recente": 0.824
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.933
+      "recente": 0.927
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.854
+      "recente": 0.848
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.692
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.677
+      "recente": 0.672
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.077
+      "recente": 0.076
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.671
+      "recente": 0.667
     },
     {
       "tema": "Molusco",
@@ -89,72 +89,72 @@
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.649
+      "recente": 0.645
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.345
+      "recente": 0.343
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.63
+      "recente": 0.626
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.619
+      "recente": 0.615
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.615
+      "recente": 0.611
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.601
+      "recente": 0.597
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.892
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.892
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.573
+      "recente": 0.569
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.564
+      "recente": 0.56
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.243
+      "recente": 0.241
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão."
   ],
   "proximo_tema": "Cancale",
-  "ultima_execucao": "2026-12-08T22:13+00:00",
+  "ultima_execucao": "2026-12-08T22:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 55,
   "evento": {
     "nome": "clima",
     "tipo": "raios",
     "ate": "2026-12-09T00:47+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Daniel de la Touche",
   "via_do_proximo": {
     "de": "Daniel de la Touche",
@@ -222,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre França Equinocial",
-    "tema": "França Equinocial",
-    "desde": "2026-12-08T17:25+00:00"
+    "genero": "novela",
+    "descricao": "uma novela",
+    "tema": null,
+    "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 56,
+  "tedio": 59,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 272,
-    "agenda_ate": "2026-12-08T23:43:48+00:00"
+    "agenda_ate": "2026-12-09T00:10:56+00:00"
   }
 }

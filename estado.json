@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 55,
   "dormindo": false,
-  "acao": "recuperando",
+  "acao": "assistindo_tv",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.603
+      "recente": 1.593
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.459
+      "recente": 0.456
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.766
+      "recente": 1.755
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.144
+      "recente": 1.137
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.278
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.179
+      "recente": 1.171
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.864
+      "recente": 0.858
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.96
+      "recente": 0.954
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.928
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.921
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.895
+      "recente": 0.889
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.863
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.854
+      "recente": 0.849
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.84
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.824
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.788
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.774
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.474
+      "recente": 0.471
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.715
+      "recente": 0.71
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.712
+      "recente": 0.707
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.111
+      "recente": 0.11
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.097
+      "recente": 0.096
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.692
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.664
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.639
+      "recente": 0.635
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.338
+      "recente": 0.336
     },
     {
       "tema": "Floriano Peixoto",
       "peso": 1,
-      "recente": 0.922
+      "recente": 0.916
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T00:12+00:00",
+  "ultima_execucao": "2026-12-08T00:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 49,
   "evento": null,
-  "ultima_atividade": "recuo",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
     "de": "Crise do encilhamento",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "esporte",
-    "descricao": "um jogo de futebol",
+    "genero": "comedia",
+    "descricao": "uma sitcom",
     "tema": null,
-    "desde": "2026-12-07T14:08+00:00"
+    "desde": "2026-12-08T00:38+00:00"
   },
-  "tedio": 0,
+  "tedio": 3,
   "cena": {
     "id": 260,
     "quando": "2026-12-08T00:12:11+00:00",
@@ -286,10 +286,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T06:34:23+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-06T07:19:21+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -452,6 +448,6 @@
       }
     ],
     "seq": 260,
-    "agenda_ate": "2026-12-08T01:42:11+00:00"
+    "agenda_ate": "2026-12-08T02:08:32+00:00"
   }
 }

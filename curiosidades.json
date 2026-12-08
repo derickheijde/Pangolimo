@@ -2074,5 +2074,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-07T23:42+00:00"
+  },
+  {
+    "id": 148,
+    "pergunta": "Será que a cobra só estava querendo dar um oi para mim antes de eu virar bola de susto?",
+    "termo": "Cobra do quintal",
+    "origem": "brigando com uma cobra",
+    "entrada": 232,
+    "criada": "2026-12-08T00:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-08T00:12+00:00"
   }
 ]

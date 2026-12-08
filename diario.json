@@ -3392,5 +3392,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma coruja"
+  },
+  {
+    "id": 232,
+    "quando": "2026-12-08T00:12+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje levei um susto enorme no quintal quando aquela cobrinha apareceu de repente perto do cupinzeiro. Fiquei com tanto medo que virei uma bolinha verde de limo bem rapidinho e corri para dentro da toca. Meu coração ainda está batendo meio devagarzinho debaixo das minhas escamas.",
+    "aprendeu": "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
+    "humor": "assustado",
+    "desenho": "desenhos/0232.svg",
+    "titulo_desenho": "Bolinha de limo na toca",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "brigando com uma cobra"
   }
 ]

@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
+  "energia": 30,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.402
+      "recente": 1.394
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.694
+      "recente": 1.685
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.399
+      "recente": 0.397
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.836
+      "recente": 1.826
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.541
+      "recente": 1.533
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.999
+      "recente": 0.994
     },
     {
       "tema": "soldados formigas",
@@ -44,72 +44,77 @@
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.124
+      "recente": 1.118
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.029
+      "recente": 1.023
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.839
+      "recente": 0.834
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.815
+      "recente": 0.811
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.804
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.778
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.753
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.741
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.739
+      "recente": 0.735
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.72
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.413
+      "recente": 0.411
     },
     {
-      "tema": "Propriedade intelectual",
-      "peso": 2,
-      "recente": 0.691
+      "tema": "Estado do Grão-Pará e Maranhão",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Capital",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.095
+      "recente": 0.094
     },
     {
-      "tema": "Arquivamento da web",
+      "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.68
+      "recente": 0.687
     },
     {
       "tema": "Molusco",
@@ -117,44 +122,39 @@
       "recente": 0.083
     },
     {
-      "tema": "Bases de dados",
+      "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.676
     },
     {
-      "tema": "Biblioteca digital",
+      "tema": "Bases de dados",
       "peso": 2,
       "recente": 0.621
     },
     {
-      "tema": "Enciclopédia online",
+      "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.608
+      "recente": 0.618
     },
     {
-      "tema": "Luz da lua",
-      "peso": 1,
-      "recente": 0.891
+      "tema": "Enciclopédia online",
+      "peso": 2,
+      "recente": 0.605
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.295
+      "recente": 0.293
+    },
+    {
+      "tema": "Luz da lua",
+      "peso": 1,
+      "recente": 0.886
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.584
-    },
-    {
-      "tema": "Crise do encilhamento",
-      "peso": 1,
-      "recente": 0.855
-    },
-    {
-      "tema": "Sílaba",
-      "peso": 2,
-      "recente": 0.557
+      "recente": 0.581
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
     "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
@@ -203,17 +202,18 @@
     "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
-    "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX."
+    "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
+    "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial."
   ],
-  "proximo_tema": "Estado do Grão-Pará e Maranhão",
-  "ultima_execucao": "2026-12-08T09:30+00:00",
+  "proximo_tema": "Capitania do Maranhão",
+  "ultima_execucao": "2026-12-08T09:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 48,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Ciclo do algodão",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Estado do Grão-Pará e Maranhão",
   "via_do_proximo": {
-    "de": "Ciclo do algodão",
+    "de": "Estado do Grão-Pará e Maranhão",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 28,
+  "tedio": 30,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 266,
-    "agenda_ate": "2026-12-08T11:00:37+00:00"
+    "agenda_ate": "2026-12-08T11:22:36+00:00"
   }
 }

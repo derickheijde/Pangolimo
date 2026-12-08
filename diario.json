@@ -3452,5 +3452,20 @@
     "via": "Crise do encilhamento",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 236,
+    "quando": "2026-12-08T09:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Estado do Grão-Pará e Maranhão",
+    "fonte": "https://pt.wikipedia.org/wiki/Estado_do_Gr%C3%A3o-Par%C3%A1_e_Maranh%C3%A3o",
+    "texto": "São seis horas da manhã e a claridade já começa a entrar pela janela enquanto sinto meu limo verde brilhando de leve no escuro da casinha. Fiquei lendo sobre como esse tal de Estado do Grão-Pará e Maranhão juntava pedaços enormes de terras lá longe antigamente. Fico me perguntando se o barulho da chuva lá naqueles lugares era igualzinho ao que escuto batendo na minha janela de madeira. Mas o meu corpinho já está bem pesado de sono e minha energia caiu para quarenta e dois. Acho que vou enrolar na minha caminha e fechar os olhinhos por hoje.",
+    "aprendeu": "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
+    "humor": "assustado",
+    "desenho": "desenhos/0236.svg",
+    "titulo_desenho": "Terras do norte",
+    "via": "Ciclo do algodão",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

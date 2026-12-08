@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 80,
   "dormindo": false,
-  "acao": "observando_visita",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.215
+      "recente": 1.207
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.347
+      "recente": 0.345
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.468
+      "recente": 1.458
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.591
+      "recente": 1.58
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.335
+      "recente": 1.326
     },
     {
       "tema": "soldados formigas",
@@ -39,72 +39,57 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.865
+      "recente": 0.859
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.973
+      "recente": 0.966
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.891
+      "recente": 0.885
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.722
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.701
+    },
+    {
+      "tema": "França Equinocial",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Colonização",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Século XVII",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.7
-    },
-    {
-      "tema": "Reprodução sexuada",
-      "peso": 2,
-      "recente": 0.678
-    },
-    {
-      "tema": "Princípio de Fisher",
-      "peso": 2,
-      "recente": 0.656
-    },
-    {
-      "tema": "Capitania do Maranhão",
-      "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "Capitanias hereditárias",
-      "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 0.645
+      "recente": 0.695
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.082
+      "recente": 0.081
     },
     {
-      "tema": "Voo nupcial",
+      "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.64
-    },
-    {
-      "tema": "Míconos",
-      "peso": 3,
-      "recente": 0.359
+      "recente": 0.673
     },
     {
       "tema": "Molusco",
@@ -112,49 +97,64 @@
       "recente": 0.071
     },
     {
+      "tema": "Míconos",
+      "peso": 3,
+      "recente": 0.357
+    },
+    {
+      "tema": "Princípio de Fisher",
+      "peso": 2,
+      "recente": 0.652
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 0.641
+    },
+    {
+      "tema": "Voo nupcial",
+      "peso": 2,
+      "recente": 0.636
+    },
+    {
+      "tema": "Capitania do Maranhão",
+      "peso": 1,
+      "recente": 0.93
+    },
+    {
+      "tema": "Capitanias hereditárias",
+      "peso": 1,
+      "recente": 0.93
+    },
+    {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.626
+      "recente": 0.622
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.597
-    },
-    {
-      "tema": "Estado do Grão-Pará e Maranhão",
-      "peso": 1,
-      "recente": 0.871
-    },
-    {
-      "tema": "Capital",
-      "peso": 1,
-      "recente": 0.871
+      "recente": 0.593
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.588
+      "recente": 0.584
     },
     {
-      "tema": "Bases de dados",
-      "peso": 2,
-      "recente": 0.54
+      "tema": "Estado do Grão-Pará e Maranhão",
+      "peso": 1,
+      "recente": 0.865
     },
     {
-      "tema": "Biblioteca digital",
-      "peso": 2,
-      "recente": 0.537
+      "tema": "Capital",
+      "peso": 1,
+      "recente": 0.865
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.254
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 2,
-      "recente": 0.527
+      "recente": 0.252
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
     "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
@@ -203,17 +202,18 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
-    "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
+    "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
+    "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão."
   ],
-  "proximo_tema": "França Equinocial",
-  "ultima_execucao": "2026-12-08T19:23+00:00",
+  "proximo_tema": "Daniel de la Touche",
+  "ultima_execucao": "2026-12-08T19:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
+  "fome": 26,
   "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Capitania do Maranhão",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "França Equinocial",
   "via_do_proximo": {
-    "de": "Capitania do Maranhão",
+    "de": "França Equinocial",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "França Equinocial",
     "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 78,
+  "tedio": 81,
   "cena": {
     "id": 271,
     "quando": "2026-12-08T19:23:02+00:00",
@@ -256,10 +256,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T17:05:13+00:00",
-        "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
-      },
       {
         "quando": "2026-12-06T20:11:47+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -413,15 +409,15 @@
         "texto": "um passarinho pousou na árvore"
       },
       {
-        "quando": "2026-12-08T20:13:32+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
         "quando": "2026-12-08T19:23:02+00:00",
         "texto": "Pangolimo ficou observando um passarinho"
+      },
+      {
+        "quando": "2026-12-08T20:13:32+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
     "seq": 271,
-    "agenda_ate": "2026-12-08T20:53:02+00:00"
+    "agenda_ate": "2026-12-08T21:20:55+00:00"
   }
 }

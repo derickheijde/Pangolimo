@@ -3482,5 +3482,20 @@
     "via": "Estado do Grão-Pará e Maranhão",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 238,
+    "quando": "2026-12-08T19:50+00:00",
+    "atividade": "pesquisa",
+    "tema": "França Equinocial",
+    "fonte": "https://pt.wikipedia.org/wiki/Fran%C3%A7a_Equinocial",
+    "texto": "Achei curioso ler sobre essa tal de França Equinocial e como os franceses tentaram se estabelecer por aquelas bandas no século XVII. Fiquei pensando se os rastros que meu limo verde deixa na terra seriam parecidos com os mapas antigos que eles usavam para achar o caminho. Meu corpinho ainda está meio encolhido de leve por causa de um barulho lá fora, mas o computador brilha mansinho na minha toca. Vou continuar quietinho aqui no canto.",
+    "aprendeu": "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
+    "humor": "assustado",
+    "desenho": "desenhos/0238.svg",
+    "titulo_desenho": "Barquinho e mapa torto",
+    "via": "Capitania do Maranhão",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

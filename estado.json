@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 47,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "observando_clima",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.5
+      "recente": 1.488
+    },
+    {
+      "tema": "Verso livre",
+      "peso": 4,
+      "recente": 1.799
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.428
+      "recente": 0.424
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.651
+      "recente": 1.637
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.07
-    },
-    {
-      "tema": "Biblioteca Nacional do Chile",
-      "peso": 2,
-      "recente": 1.203
+      "recente": 1.061
     },
     {
       "tema": "soldados formigas",
@@ -37,124 +37,124 @@
       "recente": 0.038
     },
     {
-      "tema": "Antirrealismo",
+      "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.101
+      "recente": 1.193
     },
     {
-      "tema": "Verso livre",
-      "peso": 3,
-      "recente": 0.806
+      "tema": "Antirrealismo",
+      "peso": 2,
+      "recente": 1.092
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.898
+      "recente": 0.891
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.873
+      "recente": 0.866
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.866
+      "recente": 0.859
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.83
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.804
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.791
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.785
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.775
-    },
-    {
-      "tema": "Propriedade intelectual",
-      "peso": 2,
-      "recente": 0.74
+      "recente": 0.769
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.443
+      "recente": 0.439
+    },
+    {
+      "tema": "Propriedade intelectual",
+      "peso": 2,
+      "recente": 0.734
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.729
+      "recente": 0.723
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.102
-    },
-    {
-      "tema": "Luz da lua",
-      "peso": 1,
-      "recente": 0.955
-    },
-    {
-      "tema": "Bases de dados",
-      "peso": 2,
-      "recente": 0.668
-    },
-    {
-      "tema": "Biblioteca digital",
-      "peso": 2,
-      "recente": 0.665
+      "recente": 0.101
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.09
+      "recente": 0.089
+    },
+    {
+      "tema": "Bases de dados",
+      "peso": 2,
+      "recente": 0.663
+    },
+    {
+      "tema": "Biblioteca digital",
+      "peso": 2,
+      "recente": 0.66
+    },
+    {
+      "tema": "Luz da lua",
+      "peso": 1,
+      "recente": 0.947
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.651
-    },
-    {
-      "tema": "Crise do encilhamento",
-      "peso": 1,
-      "recente": 0.915
-    },
-    {
-      "tema": "Ciclo do algodão",
-      "peso": 1,
-      "recente": 0.915
+      "recente": 0.646
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.625
+      "recente": 0.62
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.316
+      "recente": 0.313
+    },
+    {
+      "tema": "Crise do encilhamento",
+      "peso": 1,
+      "recente": 0.908
+    },
+    {
+      "tema": "Ciclo do algodão",
+      "peso": 1,
+      "recente": 0.908
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.597
+      "recente": 0.592
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T04:49+00:00",
+  "ultima_execucao": "2026-12-08T05:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 52,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
     "ate": "2026-12-08T06:56+00:00"
   },
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "clima",
   "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
     "de": "Crise do encilhamento",
@@ -227,21 +227,11 @@
     "tema": null,
     "desde": "2026-12-08T00:38+00:00"
   },
-  "tedio": 0,
+  "tedio": 3,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 261,
-        "tipo": "ratinho",
-        "desde": "2026-12-08T02:33:13+00:00",
-        "ate": "2026-12-08T03:00:38+00:00",
-        "fim": {
-          "quando": "2026-12-08T03:00:32+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 262,
         "tipo": "coruja",
@@ -256,10 +246,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T09:27:57+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-06T11:20:16+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -413,15 +399,15 @@
         "texto": "a coruja pegou o ratinho"
       },
       {
-        "quando": "2026-12-08T05:45:07+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
         "quando": "2026-12-08T04:49:30+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-08T05:45:07+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
     "seq": 263,
-    "agenda_ate": "2026-12-08T06:19:30+00:00"
+    "agenda_ate": "2026-12-08T06:53:11+00:00"
   }
 }

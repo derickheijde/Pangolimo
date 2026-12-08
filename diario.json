@@ -3422,5 +3422,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 234,
+    "quando": "2026-12-08T05:23+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "O vento forte lá fora sacode a janela da minha casinha e faz um barulho assustador que me deixa com vontade de me enrolar em bola. Fiquei sentado bem quieto no parapeito, olhando as folhas e a poeira voando longe no escuro da noite. Esse vendaval todo me faz pensar no ritmo das coisas invisíveis que se movem pelo ar.",
+    "aprendeu": "",
+    "humor": "assustado",
+    "desenho": "desenhos/0234.svg",
+    "titulo_desenho": "Janela e vento torto",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

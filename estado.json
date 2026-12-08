@@ -3,33 +3,33 @@
   "especie": "pangolim",
   "energia": 57,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "pesquisando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.533
+      "recente": 1.524
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.438
+      "recente": 0.435
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.678
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.094
+      "recente": 1.087
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.229
+      "recente": 1.222
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.126
+      "recente": 1.119
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.824
+      "recente": 0.819
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.912
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.885
+      "recente": 0.88
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.85
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.824
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.811
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.804
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.788
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.752
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.453
+      "recente": 0.45
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.741
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.105
+      "recente": 0.104
     },
     {
       "tema": "Luz da lua",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.97
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.679
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.68
+      "recente": 0.676
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.092
+      "recente": 0.091
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.666
+      "recente": 0.662
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.639
+      "recente": 0.635
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.323
+      "recente": 0.321
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.611
+      "recente": 0.607
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T03:19+00:00",
+  "ultima_execucao": "2026-12-08T03:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 35,
   "evento": {
     "nome": "clima",
     "tipo": "raios",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-08T00:38+00:00"
   },
-  "tedio": 19,
+  "tedio": 21,
   "cena": {
     "id": 260,
     "quando": "2026-12-08T00:12:11+00:00",
@@ -446,6 +446,6 @@
       }
     ],
     "seq": 262,
-    "agenda_ate": "2026-12-08T04:49:25+00:00"
+    "agenda_ate": "2026-12-08T05:13:59+00:00"
   }
 }

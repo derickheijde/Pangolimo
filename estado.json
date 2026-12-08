@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
+  "energia": 51,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "brincando_lama",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.524
+      "recente": 1.5
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.435
+      "recente": 0.428
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.678
+      "recente": 1.651
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.087
+      "recente": 1.07
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.222
+      "recente": 1.203
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.039
+      "recente": 0.038
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.119
+      "recente": 1.101
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.819
+      "recente": 0.806
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.898
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.873
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.866
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.85
+      "recente": 0.837
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.811
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.798
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.791
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.775
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.752
+      "recente": 0.74
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.45
+      "recente": 0.443
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.729
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.104
+      "recente": 0.102
     },
     {
       "tema": "Luz da lua",
       "peso": 1,
-      "recente": 0.97
+      "recente": 0.955
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.668
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.665
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.091
+      "recente": 0.09
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.651
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.915
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.915
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.635
+      "recente": 0.625
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.321
+      "recente": 0.316
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.607
+      "recente": 0.597
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T03:43+00:00",
+  "ultima_execucao": "2026-12-08T04:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 46,
   "evento": {
     "nome": "clima",
-    "tipo": "raios",
-    "ate": "2026-12-08T04:04+00:00"
+    "tipo": "vendaval",
+    "ate": "2026-12-08T06:56+00:00"
   },
-  "ultima_atividade": "comida",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
     "de": "Crise do encilhamento",
@@ -227,42 +227,8 @@
     "tema": null,
     "desde": "2026-12-08T00:38+00:00"
   },
-  "tedio": 21,
-  "cena": {
-    "id": 260,
-    "quando": "2026-12-08T00:12:11+00:00",
-    "tipo": "briga",
-    "visitante": "cobra",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🐍"
-      },
-      {
-        "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "v",
-        "e": "💢"
-      },
-      {
-        "q": "p",
-        "e": "😡"
-      },
-      {
-        "q": "v",
-        "e": "😤"
-      },
-      {
-        "q": "p",
-        "e": "😣"
-      }
-    ],
-    "resultado": "perdeu",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 0,
+  "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
@@ -281,13 +247,15 @@
         "tipo": "coruja",
         "desde": "2026-12-08T02:51:00+00:00",
         "ate": "2026-12-08T05:46:58+00:00"
+      },
+      {
+        "id": 263,
+        "tipo": "ratinho",
+        "desde": "2026-12-08T05:45:07+00:00",
+        "ate": "2026-12-08T06:53:31+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T08:34:44+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-12-06T09:27:57+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -443,9 +411,17 @@
       {
         "quando": "2026-12-08T03:00:32+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-08T05:45:07+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-08T04:49:30+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 262,
-    "agenda_ate": "2026-12-08T05:13:59+00:00"
+    "seq": 263,
+    "agenda_ate": "2026-12-08T06:19:30+00:00"
   }
 }

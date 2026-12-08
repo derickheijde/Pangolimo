@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
+  "energia": 71,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "observando_clima",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.184
+      "recente": 1.176
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.338
+      "recente": 0.336
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.43
+      "recente": 1.42
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.55
+      "recente": 1.539
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.292
     },
     {
       "tema": "soldados formigas",
@@ -39,57 +39,52 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.843
+      "recente": 0.837
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.868
+      "recente": 0.862
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.708
+      "recente": 0.703
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.688
-    },
-    {
-      "tema": "França Equinocial",
-      "peso": 1,
-      "recente": 0.981
-    },
-    {
-      "tema": "Colonização",
-      "peso": 1,
-      "recente": 0.981
-    },
-    {
-      "tema": "Século XVII",
-      "peso": 1,
-      "recente": 0.981
-    },
-    {
-      "tema": "Núcleo celular",
-      "peso": 2,
-      "recente": 0.682
+      "recente": 0.683
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.079
+      "recente": 0.078
     },
     {
-      "tema": "Reprodução sexuada",
+      "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.66
+      "recente": 0.677
+    },
+    {
+      "tema": "França Equinocial",
+      "peso": 1,
+      "recente": 0.974
+    },
+    {
+      "tema": "Colonização",
+      "peso": 1,
+      "recente": 0.974
+    },
+    {
+      "tema": "Século XVII",
+      "peso": 1,
+      "recente": 0.974
     },
     {
       "tema": "Molusco",
@@ -97,64 +92,69 @@
       "recente": 0.07
     },
     {
+      "tema": "Reprodução sexuada",
+      "peso": 2,
+      "recente": 0.655
+    },
+    {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.35
+      "recente": 0.348
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.64
+      "recente": 0.636
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.629
+      "recente": 0.625
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.62
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.912
+      "recente": 0.906
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.912
+      "recente": 0.906
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.61
+      "recente": 0.606
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.582
+      "recente": 0.578
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.573
-    },
-    {
-      "tema": "Estado do Grão-Pará e Maranhão",
-      "peso": 1,
-      "recente": 0.849
-    },
-    {
-      "tema": "Capital",
-      "peso": 1,
-      "recente": 0.849
+      "recente": 0.569
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.247
+      "recente": 0.245
+    },
+    {
+      "tema": "Estado do Grão-Pará e Maranhão",
+      "peso": 1,
+      "recente": 0.843
+    },
+    {
+      "tema": "Capital",
+      "peso": 1,
+      "recente": 0.843
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão."
   ],
   "proximo_tema": "Daniel de la Touche",
-  "ultima_execucao": "2026-12-08T21:09+00:00",
+  "ultima_execucao": "2026-12-08T21:37+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
-  "evento": null,
-  "ultima_atividade": "quintal",
+  "fome": 44,
+  "evento": {
+    "nome": "clima",
+    "tipo": "raios",
+    "ate": "2026-12-09T00:47+00:00"
+  },
+  "ultima_atividade": "clima",
   "origem_do_proximo": "França Equinocial",
   "via_do_proximo": {
     "de": "França Equinocial",
@@ -223,7 +227,7 @@
     "tema": "França Equinocial",
     "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 49,
+  "tedio": 52,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -248,10 +252,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T20:27:39+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-06T21:33:57+00:00",
         "texto": "uma borboleta chegou voando"
@@ -405,15 +405,15 @@
         "texto": "um esquilo veio ao buraco da árvore"
       },
       {
-        "quando": "2026-12-08T22:30:35+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
         "quando": "2026-12-08T21:09:35+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-08T22:30:35+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
     "seq": 272,
-    "agenda_ate": "2026-12-08T22:39:35+00:00"
+    "agenda_ate": "2026-12-08T23:07:53+00:00"
   }
 }

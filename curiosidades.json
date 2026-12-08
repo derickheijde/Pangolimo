@@ -2172,5 +2172,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-08T19:50+00:00"
+  },
+  {
+    "id": 155,
+    "pergunta": "Será que os relâmpagos grandes lá do céu conseguem assustar os bichinhos que moram bem fundo debaixo da terra?",
+    "termo": "Relâmpago",
+    "origem": "observando o tempo pela janela",
+    "entrada": 239,
+    "criada": "2026-12-08T21:37+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-08T21:37+00:00"
   }
 ]

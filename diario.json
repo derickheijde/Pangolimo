@@ -3497,5 +3497,20 @@
     "via": "Capitania do Maranhão",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 239,
+    "quando": "2026-12-08T21:37+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "Estou aqui no parapeito da janela olhando os raios cortarem o céu escuro lá fora, e cada estrondo forte me faz querer enrolar bem apertadinho na cama. O meu limo verde brilha fraquinho no escuro do quarto, enquanto a tempestade sacode as folhas da árvore do quintal. Dá um pouquinho de medo de ver o clarão tão forte, mas fico curioso para saber o que faz esse barulho enorme no alto.",
+    "aprendeu": "",
+    "humor": "assustado",
+    "desenho": "desenhos/0239.svg",
+    "titulo_desenho": "Raio torto na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

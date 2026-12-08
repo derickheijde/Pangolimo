@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 46,
+  "energia": 42,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "assistindo_tv",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.428
+      "recente": 1.402
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.726
+      "recente": 1.694
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.407
+      "recente": 0.399
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.836
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.541
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.018
+      "recente": 0.999
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.145
+      "recente": 1.124
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.048
+      "recente": 1.029
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.839
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.815
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.823
+      "recente": 0.808
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.782
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.757
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.745
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.739
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.724
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.421
+      "recente": 0.413
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.691
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.097
+      "recente": 0.095
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.68
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.085
+      "recente": 0.083
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.636
+      "recente": 0.624
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.633
+      "recente": 0.621
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.619
+      "recente": 0.608
     },
     {
       "tema": "Luz da lua",
       "peso": 1,
-      "recente": 0.908
+      "recente": 0.891
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.301
+      "recente": 0.295
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.595
+      "recente": 0.584
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.871
+      "recente": 0.855
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.567
+      "recente": 0.557
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX."
   ],
   "proximo_tema": "Estado do Grão-Pará e Maranhão",
-  "ultima_execucao": "2026-12-08T08:13+00:00",
+  "ultima_execucao": "2026-12-08T09:30+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
-  "evento": {
-    "nome": "clima",
-    "tipo": "tempestade",
-    "ate": "2026-12-08T09:05+00:00"
-  },
-  "ultima_atividade": "programa",
+  "fome": 44,
+  "evento": null,
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Ciclo do algodão",
   "via_do_proximo": {
     "de": "Ciclo do algodão",
@@ -222,22 +218,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Ciclo do algodão",
-    "tema": "Ciclo do algodão",
-    "desde": "2026-12-08T08:13+00:00"
+    "genero": "novela",
+    "descricao": "uma novela",
+    "tema": null,
+    "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 20,
+  "tedio": 28,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 263,
-        "tipo": "ratinho",
-        "desde": "2026-12-08T05:45:07+00:00",
-        "ate": "2026-12-08T06:53:31+00:00"
-      },
       {
         "id": 264,
         "tipo": "ratinho",
@@ -424,6 +414,6 @@
       }
     ],
     "seq": 266,
-    "agenda_ate": "2026-12-08T09:43:57+00:00"
+    "agenda_ate": "2026-12-08T11:00:37+00:00"
   }
 }

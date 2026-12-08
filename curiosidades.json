@@ -2088,5 +2088,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-08T00:12+00:00"
+  },
+  {
+    "id": 149,
+    "pergunta": "Será que a luz da lua clarinha desse jeito consegue acordar as rainhas das formigas que dormem lá embaixo da terra?",
+    "termo": "rainhas das formigas",
+    "origem": "olhando a lua",
+    "entrada": 233,
+    "criada": "2026-12-08T01:39+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-08T01:39+00:00"
   }
 ]

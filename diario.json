@@ -3407,5 +3407,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brigando com uma cobra"
+  },
+  {
+    "id": 233,
+    "quando": "2026-12-08T01:39+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei sentado na janela olhando a lua redonda e branquinha brilhar lá no alto do céu calmo. O meu limo verde deixou uma marquinha brilhante na madeira do parapeito enquanto eu pensava se a luz dela também chega lá no fundo escuro do formigueiro. Fiquei meio assustado com o tamanho do céu lá fora e acabei me encolhendo um pouquinho só por precaução.",
+    "aprendeu": "",
+    "humor": "assustado",
+    "desenho": "desenhos/0233.svg",
+    "titulo_desenho": "Lua redonda na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

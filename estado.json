@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 55,
+  "energia": 52,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "olhando_lua",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.593
+      "recente": 1.57
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.456
+      "recente": 0.449
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.755
+      "recente": 1.729
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.137
+      "recente": 1.12
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.278
+      "recente": 1.259
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.041
+      "recente": 0.04
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.154
     },
     {
       "tema": "Verso livre",
       "peso": 3,
-      "recente": 0.858
+      "recente": 0.845
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.954
+      "recente": 0.94
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.928
+      "recente": 0.914
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.907
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.889
+      "recente": 0.876
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.85
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.837
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.828
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.812
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.788
-    },
-    {
-      "tema": "Arquivamento da web",
-      "peso": 2,
-      "recente": 0.774
+      "recente": 0.776
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.471
+      "recente": 0.464
     },
     {
-      "tema": "Bases de dados",
+      "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.71
-    },
-    {
-      "tema": "Biblioteca digital",
-      "peso": 2,
-      "recente": 0.707
+      "recente": 0.763
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.11
+      "recente": 0.108
+    },
+    {
+      "tema": "Luz da lua",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Bases de dados",
+      "peso": 2,
+      "recente": 0.7
+    },
+    {
+      "tema": "Biblioteca digital",
+      "peso": 2,
+      "recente": 0.697
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.096
+      "recente": 0.095
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.682
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.959
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.959
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.664
-    },
-    {
-      "tema": "Sílaba",
-      "peso": 2,
-      "recente": 0.635
+      "recente": 0.654
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.336
+      "recente": 0.331
     },
     {
-      "tema": "Floriano Peixoto",
-      "peso": 1,
-      "recente": 0.916
+      "tema": "Sílaba",
+      "peso": 2,
+      "recente": 0.626
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
   ],
   "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T00:38+00:00",
+  "ultima_execucao": "2026-12-08T01:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 59,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Crise do encilhamento",
   "via_do_proximo": {
     "de": "Crise do encilhamento",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T00:38+00:00"
   },
-  "tedio": 3,
+  "tedio": 9,
   "cena": {
     "id": 260,
     "quando": "2026-12-08T00:12:11+00:00",
@@ -283,21 +283,25 @@
         "tipo": "cobra",
         "desde": "2026-12-07T23:57:36+00:00",
         "ate": "2026-12-08T00:33:22+00:00"
+      },
+      {
+        "id": 261,
+        "tipo": "ratinho",
+        "desde": "2026-12-08T02:33:13+00:00",
+        "ate": "2026-12-08T03:00:38+00:00",
+        "fim": {
+          "quando": "2026-12-08T03:00:32+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 262,
+        "tipo": "coruja",
+        "desde": "2026-12-08T02:51:00+00:00",
+        "ate": "2026-12-08T05:46:58+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T07:19:21+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-06T07:23:13+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
-      {
-        "quando": "2026-12-06T08:27:48+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-06T08:34:44+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -445,9 +449,21 @@
       {
         "quando": "2026-12-08T00:12:11+00:00",
         "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
+      },
+      {
+        "quando": "2026-12-08T02:33:13+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-08T02:51:00+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-08T03:00:32+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 260,
-    "agenda_ate": "2026-12-08T02:08:32+00:00"
+    "seq": 262,
+    "agenda_ate": "2026-12-08T03:09:36+00:00"
   }
 }

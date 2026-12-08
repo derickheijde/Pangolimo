@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 35,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "pesquisando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.366
+      "recente": 1.32
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.651
+      "recente": 1.596
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.389
+      "recente": 0.376
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.789
+      "recente": 1.729
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.452
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.974
+      "recente": 0.941
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.034
+      "recente": 0.033
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.058
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.968
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.79
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.795
+      "recente": 0.768
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.762
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.736
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.713
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.702
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.696
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.681
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.403
+      "recente": 0.39
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.947
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.947
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.092
+      "recente": 0.089
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.65
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.081
+      "recente": 0.078
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.64
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.608
+      "recente": 0.588
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.605
+      "recente": 0.585
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.593
+      "recente": 0.573
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.287
+      "recente": 0.277
     },
     {
       "tema": "Luz da lua",
       "peso": 1,
-      "recente": 0.868
+      "recente": 0.839
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.569
+      "recente": 0.55
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial."
   ],
   "proximo_tema": "Capitania do Maranhão",
-  "ultima_execucao": "2026-12-08T11:17+00:00",
+  "ultima_execucao": "2026-12-08T13:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 35,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Estado do Grão-Pará e Maranhão",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 39,
+  "tedio": 53,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -233,12 +233,6 @@
         "tipo": "coruja",
         "desde": "2026-12-08T08:58:00+00:00",
         "ate": "2026-12-08T11:48:29+00:00"
-      },
-      {
-        "id": 266,
-        "tipo": "passarinho",
-        "desde": "2026-12-08T09:32:02+00:00",
-        "ate": "2026-12-08T10:57:05+00:00"
       },
       {
         "id": 267,
@@ -410,6 +404,6 @@
       }
     ],
     "seq": 267,
-    "agenda_ate": "2026-12-08T12:47:12+00:00"
+    "agenda_ate": "2026-12-08T15:08:27+00:00"
   }
 }

@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 30,
+  "energia": 35,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.394
+      "recente": 1.366
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.685
+      "recente": 1.651
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.397
+      "recente": 0.389
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.826
+      "recente": 1.789
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.533
+      "recente": 1.502
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.994
+      "recente": 0.974
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.035
+      "recente": 0.034
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.095
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.002
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.834
+      "recente": 0.817
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.795
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.788
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.778
+      "recente": 0.762
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.738
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.726
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.72
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.705
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.411
+      "recente": 0.403
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.094
+      "recente": 0.092
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.687
+      "recente": 0.673
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.083
+      "recente": 0.081
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.662
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.621
+      "recente": 0.608
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.618
+      "recente": 0.605
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.605
+      "recente": 0.593
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.293
+      "recente": 0.287
     },
     {
       "tema": "Luz da lua",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.868
     },
     {
       "tema": "Wikimedia",
       "peso": 2,
-      "recente": 0.581
+      "recente": 0.569
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial."
   ],
   "proximo_tema": "Capitania do Maranhão",
-  "ultima_execucao": "2026-12-08T09:52+00:00",
+  "ultima_execucao": "2026-12-08T11:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Estado do Grão-Pará e Maranhão",
   "via_do_proximo": {
     "de": "Estado do Grão-Pará e Maranhão",
@@ -223,21 +223,11 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 30,
+  "tedio": 39,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 264,
-        "tipo": "ratinho",
-        "desde": "2026-12-08T08:14:44+00:00",
-        "ate": "2026-12-08T09:02:40+00:00",
-        "fim": {
-          "quando": "2026-12-08T09:02:34+00:00",
-          "resultado": "fugiu"
-        }
-      },
       {
         "id": 265,
         "tipo": "coruja",
@@ -249,13 +239,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-08T09:32:02+00:00",
         "ate": "2026-12-08T10:57:05+00:00"
+      },
+      {
+        "id": 267,
+        "tipo": "lagarta",
+        "desde": "2026-12-08T11:22:39+00:00",
+        "ate": "2026-12-08T13:53:31+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T15:42:41+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-06T16:03:12+00:00",
         "texto": "Pangolimo conversou com uma lagarta"
@@ -411,9 +403,13 @@
       {
         "quando": "2026-12-08T09:32:02+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-08T11:22:39+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 266,
-    "agenda_ate": "2026-12-08T11:22:36+00:00"
+    "seq": 267,
+    "agenda_ate": "2026-12-08T12:47:12+00:00"
   }
 }

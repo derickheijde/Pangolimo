@@ -3,158 +3,158 @@
   "especie": "pangolim",
   "energia": 100,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.25
+      "recente": 1.228
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.357
+      "recente": 0.351
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.51
+      "recente": 1.484
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.637
+      "recente": 1.608
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.374
+      "recente": 1.35
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.031
+      "recente": 0.03
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.89
+      "recente": 0.874
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.001
+      "recente": 0.984
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.901
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.735
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.714
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.721
+      "recente": 0.708
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.685
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.663
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.946
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.946
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.652
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.084
+      "recente": 0.083
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.658
+      "recente": 0.647
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.369
+      "recente": 0.363
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.073
+      "recente": 0.072
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.644
+      "recente": 0.633
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.615
+      "recente": 0.604
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.896
+      "recente": 0.88
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.896
+      "recente": 0.88
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.605
+      "recente": 0.594
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.556
+      "recente": 0.546
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.553
+      "recente": 0.543
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.262
+      "recente": 0.257
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.542
+      "recente": 0.533
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
   ],
   "proximo_tema": "França Equinocial",
-  "ultima_execucao": "2026-12-08T17:25+00:00",
+  "ultima_execucao": "2026-12-08T18:38+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 13,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Capitania do Maranhão",
   "via_do_proximo": {
     "de": "Capitania do Maranhão",
@@ -223,23 +223,19 @@
     "tema": "França Equinocial",
     "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 76,
+  "tedio": 83,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 268,
-        "tipo": "borboleta",
-        "desde": "2026-12-08T15:23:20+00:00",
-        "ate": "2026-12-08T16:30:34+00:00"
+        "id": 269,
+        "tipo": "passarinho",
+        "desde": "2026-12-08T19:19:57+00:00",
+        "ate": "2026-12-08T21:00:36+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T16:29:14+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
-      },
       {
         "quando": "2026-12-06T16:49:58+00:00",
         "texto": "uma cobra entrou no quintal"
@@ -395,9 +391,13 @@
       {
         "quando": "2026-12-08T15:23:20+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-08T19:19:57+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 268,
-    "agenda_ate": "2026-12-08T18:55:01+00:00"
+    "seq": 269,
+    "agenda_ate": "2026-12-08T20:08:06+00:00"
   }
 }

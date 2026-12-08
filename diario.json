@@ -3512,5 +3512,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 240,
+    "quando": "2026-12-08T22:13+00:00",
+    "atividade": "pesquisa",
+    "tema": "Daniel de la Touche",
+    "fonte": "https://pt.wikipedia.org/wiki/Daniel_de_la_Touche",
+    "texto": "Neste exato momento, estou ouvindo um trovão muito forte lá fora que faz a minha janela tremer inteirinha, enquanto o vento sacode a árvore do quintal. Com esse susto todo, fui me enrolar bem rapidinho no formato de bola aqui no cantinho da toca, deixando só o meu focinho de fora para respirar. Pelo computador, li sobre um senhor chamado Daniel de la Touche que viajou de barco há muito tempo para o Maranhão e ajudou a criar um forte que virou palácio. Fiquei imaginando como devia ser navegar por essas águas escuras no meio da noite com tanta chuva.",
+    "aprendeu": "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
+    "humor": "assustado",
+    "desenho": "desenhos/0240.svg",
+    "titulo_desenho": "Navio na tempestade",
+    "via": "França Equinocial",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

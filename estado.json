@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 54,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.176
+      "recente": 1.166
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.336
+      "recente": 0.333
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.42
+      "recente": 1.407
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.539
+      "recente": 1.525
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.292
+      "recente": 1.281
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.837
+      "recente": 0.83
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.933
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.854
+    },
+    {
+      "tema": "Daniel de la Touche",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Luis XIII",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.697
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.677
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.078
+      "recente": 0.077
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.677
-    },
-    {
-      "tema": "França Equinocial",
-      "peso": 1,
-      "recente": 0.974
-    },
-    {
-      "tema": "Colonização",
-      "peso": 1,
-      "recente": 0.974
-    },
-    {
-      "tema": "Século XVII",
-      "peso": 1,
-      "recente": 0.974
+      "recente": 0.671
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.07
+      "recente": 0.069
+    },
+    {
+      "tema": "França Equinocial",
+      "peso": 1,
+      "recente": 0.965
+    },
+    {
+      "tema": "Colonização",
+      "peso": 1,
+      "recente": 0.965
+    },
+    {
+      "tema": "Século XVII",
+      "peso": 1,
+      "recente": 0.965
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.655
+      "recente": 0.649
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.348
+      "recente": 0.345
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.636
+      "recente": 0.63
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.625
+      "recente": 0.619
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.62
-    },
-    {
-      "tema": "Capitania do Maranhão",
-      "peso": 1,
-      "recente": 0.906
-    },
-    {
-      "tema": "Capitanias hereditárias",
-      "peso": 1,
-      "recente": 0.906
+      "recente": 0.615
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.606
+      "recente": 0.601
+    },
+    {
+      "tema": "Capitania do Maranhão",
+      "peso": 1,
+      "recente": 0.898
+    },
+    {
+      "tema": "Capitanias hereditárias",
+      "peso": 1,
+      "recente": 0.898
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.578
+      "recente": 0.573
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.569
+      "recente": 0.564
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.245
-    },
-    {
-      "tema": "Estado do Grão-Pará e Maranhão",
-      "peso": 1,
-      "recente": 0.843
-    },
-    {
-      "tema": "Capital",
-      "peso": 1,
-      "recente": 0.843
+      "recente": 0.243
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
     "Aprendi que as formigas-aladas machos ajudam na reprodução com a rainha no voo nupcial e morrem logo depois.",
     "Aprendi que as saúvas cultivam um fungo exclusivo dentro do formigueiro usando pedaços de folhas que cortam e carregam.",
@@ -203,21 +202,22 @@
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
-    "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão."
+    "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
+    "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão."
   ],
-  "proximo_tema": "Daniel de la Touche",
-  "ultima_execucao": "2026-12-08T21:37+00:00",
+  "proximo_tema": "Cancale",
+  "ultima_execucao": "2026-12-08T22:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 50,
   "evento": {
     "nome": "clima",
     "tipo": "raios",
     "ate": "2026-12-09T00:47+00:00"
   },
-  "ultima_atividade": "clima",
-  "origem_do_proximo": "França Equinocial",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Daniel de la Touche",
   "via_do_proximo": {
-    "de": "França Equinocial",
+    "de": "Daniel de la Touche",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": "França Equinocial",
     "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 52,
+  "tedio": 56,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 272,
-    "agenda_ate": "2026-12-08T23:07:53+00:00"
+    "agenda_ate": "2026-12-08T23:43:48+00:00"
   }
 }

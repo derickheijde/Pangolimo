@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 35,
-  "dormindo": false,
-  "acao": "pesquisando",
+  "energia": 23,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.32
-    },
-    {
-      "tema": "Verso livre",
-      "peso": 4,
-      "recente": 1.596
+      "recente": 1.298
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.376
+      "recente": 0.37
+    },
+    {
+      "tema": "Verso livre",
+      "peso": 4,
+      "recente": 1.569
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.729
+      "recente": 1.7
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.452
-    },
-    {
-      "tema": "Disco rígido",
-      "peso": 3,
-      "recente": 0.941
+      "recente": 1.428
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.033
+      "recente": 0.032
+    },
+    {
+      "tema": "Disco rígido",
+      "peso": 3,
+      "recente": 0.925
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.058
+      "recente": 1.04
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.968
+      "recente": 0.952
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.777
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.755
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.749
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.724
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.701
+    },
+    {
+      "tema": "Capitania do Maranhão",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Capitanias hereditárias",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.702
-    },
-    {
-      "tema": "Voo nupcial",
-      "peso": 2,
-      "recente": 0.696
-    },
-    {
-      "tema": "Formiga-alada",
-      "peso": 2,
-      "recente": 0.681
-    },
-    {
-      "tema": "Míconos",
-      "peso": 3,
-      "recente": 0.39
-    },
-    {
-      "tema": "Estado do Grão-Pará e Maranhão",
-      "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Capital",
-      "peso": 1,
-      "recente": 0.947
+      "recente": 0.69
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.089
+      "recente": 0.088
     },
     {
-      "tema": "Propriedade intelectual",
+      "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.684
+    },
+    {
+      "tema": "Míconos",
+      "peso": 3,
+      "recente": 0.383
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.078
+      "recente": 0.077
+    },
+    {
+      "tema": "Formiga-alada",
+      "peso": 2,
+      "recente": 0.67
+    },
+    {
+      "tema": "Propriedade intelectual",
+      "peso": 2,
+      "recente": 0.639
+    },
+    {
+      "tema": "Estado do Grão-Pará e Maranhão",
+      "peso": 1,
+      "recente": 0.931
+    },
+    {
+      "tema": "Capital",
+      "peso": 1,
+      "recente": 0.931
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.64
+      "recente": 0.629
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.588
+      "recente": 0.578
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.585
-    },
-    {
-      "tema": "Enciclopédia online",
-      "peso": 2,
-      "recente": 0.573
+      "recente": 0.575
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.277
+      "recente": 0.272
     },
     {
-      "tema": "Luz da lua",
-      "peso": 1,
-      "recente": 0.839
-    },
-    {
-      "tema": "Wikimedia",
+      "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.55
+      "recente": 0.563
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
     "Aprendi que a propriedade intelectual é a proteção legal dada às criações da mente, como invenções, obras de arte e marcas.",
     "Aprendi que a formiga-rainha tem três olhos no topo da cabeça usados especificamente no voo nupcial.",
@@ -203,17 +202,18 @@
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
-    "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial."
+    "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
+    "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
   ],
-  "proximo_tema": "Capitania do Maranhão",
-  "ultima_execucao": "2026-12-08T13:38+00:00",
+  "proximo_tema": "França Equinocial",
+  "ultima_execucao": "2026-12-08T14:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 47,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Estado do Grão-Pará e Maranhão",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Capitania do Maranhão",
   "via_do_proximo": {
-    "de": "Estado do Grão-Pará e Maranhão",
+    "de": "Capitania do Maranhão",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,29 +223,25 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 53,
+  "tedio": 60,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 265,
-        "tipo": "coruja",
-        "desde": "2026-12-08T08:58:00+00:00",
-        "ate": "2026-12-08T11:48:29+00:00"
-      },
-      {
         "id": 267,
         "tipo": "lagarta",
         "desde": "2026-12-08T11:22:39+00:00",
         "ate": "2026-12-08T13:53:31+00:00"
+      },
+      {
+        "id": 268,
+        "tipo": "borboleta",
+        "desde": "2026-12-08T15:23:20+00:00",
+        "ate": "2026-12-08T16:30:34+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T16:03:12+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
-      },
       {
         "quando": "2026-12-06T16:29:14+00:00",
         "texto": "Pangolimo conversou com uma lagarta"
@@ -401,9 +397,13 @@
       {
         "quando": "2026-12-08T11:22:39+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-08T15:23:20+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 267,
-    "agenda_ate": "2026-12-08T15:08:27+00:00"
+    "seq": 268,
+    "agenda_ate": "2026-12-08T16:18:18+00:00"
   }
 }

@@ -3467,5 +3467,20 @@
     "via": "Ciclo do algodão",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 237,
+    "quando": "2026-12-08T14:48+00:00",
+    "atividade": "pesquisa",
+    "tema": "Capitania do Maranhão",
+    "fonte": "https://pt.wikipedia.org/wiki/Capitania_do_Maranh%C3%A3o",
+    "texto": "Eu li um pouco sobre essa Capitania do Maranhão que começou lá longe, em 1534, quando o rei de Portugal deu pedaços de terra para as pessoas cuidarem. Achei meio estranho pensar em donatários tendo que povoar tudo aquilo, parecem formigas rainhas fundando um formigueiro novo, mas com mapas gigantes. Fiquei meio assustado com tanta terra e o sono está pesando bastante nos meus olhinhos agora. Deixei um risco de limo verde brilhante no chão da casinha enquanto andava devagar até a cama. Acho que vou dormir um pouquinho e sonhar com terras distantes.",
+    "aprendeu": "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
+    "humor": "assustado",
+    "desenho": "desenhos/0237.svg",
+    "titulo_desenho": "Terra do Maranhão",
+    "via": "Estado do Grão-Pará e Maranhão",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

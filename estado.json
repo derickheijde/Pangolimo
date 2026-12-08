@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 83,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.287
+      "recente": 1.261
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.367
+      "recente": 0.36
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.556
+      "recente": 1.524
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.652
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.387
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.032
+      "recente": 0.031
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.917
+      "recente": 0.898
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.01
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.944
+      "recente": 0.925
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.755
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.734
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.743
+      "recente": 0.728
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.718
+      "recente": 0.703
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.695
+      "recente": 0.681
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.972
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.972
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.684
+      "recente": 0.67
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.087
+      "recente": 0.085
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.664
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.38
+      "recente": 0.372
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.076
+      "recente": 0.074
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.65
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.634
+      "recente": 0.621
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.904
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.904
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.611
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.573
+      "recente": 0.561
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.57
+      "recente": 0.558
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.27
+      "recente": 0.264
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.547
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
   ],
   "proximo_tema": "França Equinocial",
-  "ultima_execucao": "2026-12-08T15:22+00:00",
+  "ultima_execucao": "2026-12-08T16:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 55,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Capitania do Maranhão",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 63,
+  "tedio": 72,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 267,
-        "tipo": "lagarta",
-        "desde": "2026-12-08T11:22:39+00:00",
-        "ate": "2026-12-08T13:53:31+00:00"
-      },
       {
         "id": 268,
         "tipo": "borboleta",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 268,
-    "agenda_ate": "2026-12-08T16:52:49+00:00"
+    "agenda_ate": "2026-12-08T18:17:44+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 23,
+  "energia": 40,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,27 +9,27 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.298
+      "recente": 1.287
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.37
+      "recente": 0.367
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.569
+      "recente": 1.556
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.7
+      "recente": 1.686
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.428
+      "recente": 1.416
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.925
+      "recente": 0.917
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.04
+      "recente": 1.031
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.944
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.777
+      "recente": 0.771
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.749
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.743
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.718
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.695
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.69
+      "recente": 0.684
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.088
+      "recente": 0.087
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.684
+      "recente": 0.678
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.383
+      "recente": 0.38
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.077
+      "recente": 0.076
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.67
+      "recente": 0.664
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.639
+      "recente": 0.634
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.931
+      "recente": 0.923
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.931
+      "recente": 0.923
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.629
+      "recente": 0.624
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.578
+      "recente": 0.573
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.575
+      "recente": 0.57
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.272
+      "recente": 0.27
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.563
+      "recente": 0.558
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica."
   ],
   "proximo_tema": "França Equinocial",
-  "ultima_execucao": "2026-12-08T14:48+00:00",
+  "ultima_execucao": "2026-12-08T15:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 49,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Capitania do Maranhão",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T09:30+00:00"
   },
-  "tedio": 60,
+  "tedio": 63,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 268,
-    "agenda_ate": "2026-12-08T16:18:18+00:00"
+    "agenda_ate": "2026-12-08T16:52:49+00:00"
   }
 }

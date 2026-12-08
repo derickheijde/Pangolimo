@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 80,
+  "energia": 76,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.207
+      "recente": 1.184
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.345
+      "recente": 0.338
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.458
+      "recente": 1.43
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.58
+      "recente": 1.55
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.326
+      "recente": 1.301
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.03
+      "recente": 0.029
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.859
+      "recente": 0.843
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.948
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.885
+      "recente": 0.868
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.708
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.688
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.981
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.981
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.981
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.695
+      "recente": 0.682
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.081
+      "recente": 0.079
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.66
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.071
+      "recente": 0.07
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.357
+      "recente": 0.35
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.652
+      "recente": 0.64
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.629
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.636
+      "recente": 0.624
     },
     {
       "tema": "Capitania do Maranhão",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.912
     },
     {
       "tema": "Capitanias hereditárias",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.912
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.622
+      "recente": 0.61
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.593
+      "recente": 0.582
     },
     {
       "tema": "Arquivamento da web",
       "peso": 2,
-      "recente": 0.584
+      "recente": 0.573
     },
     {
       "tema": "Estado do Grão-Pará e Maranhão",
       "peso": 1,
-      "recente": 0.865
+      "recente": 0.849
     },
     {
       "tema": "Capital",
       "peso": 1,
-      "recente": 0.865
+      "recente": 0.849
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.252
+      "recente": 0.247
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão."
   ],
   "proximo_tema": "Daniel de la Touche",
-  "ultima_execucao": "2026-12-08T19:50+00:00",
+  "ultima_execucao": "2026-12-08T21:09+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "França Equinocial",
   "via_do_proximo": {
     "de": "França Equinocial",
@@ -223,22 +223,8 @@
     "tema": "França Equinocial",
     "desde": "2026-12-08T17:25+00:00"
   },
-  "tedio": 81,
-  "cena": {
-    "id": 271,
-    "quando": "2026-12-08T19:23:02+00:00",
-    "tipo": "observa",
-    "visitante": "passarinho",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "🤔"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 49,
+  "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
@@ -253,13 +239,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-08T20:13:32+00:00",
         "ate": "2026-12-08T21:33:31+00:00"
+      },
+      {
+        "id": 272,
+        "tipo": "coruja",
+        "desde": "2026-12-08T22:30:35+00:00",
+        "ate": "2026-12-08T23:56:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T20:11:47+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-06T20:27:39+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -415,9 +403,17 @@
       {
         "quando": "2026-12-08T20:13:32+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-08T22:30:35+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-08T21:09:35+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 271,
-    "agenda_ate": "2026-12-08T21:20:55+00:00"
+    "seq": 272,
+    "agenda_ate": "2026-12-08T22:39:35+00:00"
   }
 }

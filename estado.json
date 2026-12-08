@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 46,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.439
+      "recente": 1.428
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.74
+      "recente": 1.726
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.41
+      "recente": 0.407
+    },
+    {
+      "tema": "Ciclo do algodão",
+      "peso": 2,
+      "recente": 1.871
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.583
+      "recente": 1.57
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 1.026
+      "recente": 1.018
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +44,117 @@
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.145
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 1.056
+      "recente": 1.048
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.855
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.83
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.823
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.797
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.777
+      "recente": 0.771
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.759
     },
     {
       "tema": "Voo nupcial",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.753
     },
     {
       "tema": "Formiga-alada",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.738
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.424
+      "recente": 0.421
     },
     {
       "tema": "Propriedade intelectual",
       "peso": 2,
-      "recente": 0.71
-    },
-    {
-      "tema": "Arquivamento da web",
-      "peso": 2,
-      "recente": 0.699
+      "recente": 0.704
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.098
+      "recente": 0.097
+    },
+    {
+      "tema": "Arquivamento da web",
+      "peso": 2,
+      "recente": 0.693
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.086
+      "recente": 0.085
     },
     {
       "tema": "Bases de dados",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.636
     },
     {
       "tema": "Biblioteca digital",
       "peso": 2,
-      "recente": 0.638
-    },
-    {
-      "tema": "Luz da lua",
-      "peso": 1,
-      "recente": 0.915
+      "recente": 0.633
     },
     {
       "tema": "Enciclopédia online",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.619
     },
     {
-      "tema": "Wikimedia",
-      "peso": 2,
-      "recente": 0.6
+      "tema": "Luz da lua",
+      "peso": 1,
+      "recente": 0.908
     },
     {
       "tema": "Grécia Antiga",
       "peso": 3,
-      "recente": 0.303
+      "recente": 0.301
+    },
+    {
+      "tema": "Wikimedia",
+      "peso": 2,
+      "recente": 0.595
     },
     {
       "tema": "Crise do encilhamento",
       "peso": 1,
-      "recente": 0.878
-    },
-    {
-      "tema": "Ciclo do algodão",
-      "peso": 1,
-      "recente": 0.878
+      "recente": 0.871
     },
     {
       "tema": "Sílaba",
       "peso": 2,
-      "recente": 0.572
+      "recente": 0.567
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o RAID junta vários discos para guardar informações com mais segurança e cópias idênticas.",
     "Aprendi que o disco rígido é um aparelho que guarda dados usando pratos magnéticos que giram e retém as informações mesmo desligado.",
     "Aprendi que a Wayback Machine é um banco de dados digital do Internet Archive que guarda versões antigas de páginas da web.",
     "Aprendi que o arquivamento da web serve para coletar e preservar páginas antigas que acabariam sumindo com o tempo.",
@@ -203,41 +202,36 @@
     "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894.",
     "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
-    "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca."
+    "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
+    "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX."
   ],
-  "proximo_tema": "Ciclo do algodão",
-  "ultima_execucao": "2026-12-08T07:41+00:00",
+  "proximo_tema": "Estado do Grão-Pará e Maranhão",
+  "ultima_execucao": "2026-12-08T08:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 31,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
     "ate": "2026-12-08T09:05+00:00"
   },
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Crise do encilhamento",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Ciclo do algodão",
   "via_do_proximo": {
-    "de": "Crise do encilhamento",
-    "sorteado": true,
+    "de": "Ciclo do algodão",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma série de drama",
-    "tema": null,
-    "desde": "2026-12-08T07:41+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Ciclo do algodão",
+    "tema": "Ciclo do algodão",
+    "desde": "2026-12-08T08:13+00:00"
   },
-  "tedio": 17,
+  "tedio": 20,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 262,
-        "tipo": "coruja",
-        "desde": "2026-12-08T02:51:00+00:00",
-        "ate": "2026-12-08T05:46:58+00:00"
-      },
       {
         "id": 263,
         "tipo": "ratinho",
@@ -259,13 +253,15 @@
         "tipo": "coruja",
         "desde": "2026-12-08T08:58:00+00:00",
         "ate": "2026-12-08T11:48:29+00:00"
+      },
+      {
+        "id": 266,
+        "tipo": "passarinho",
+        "desde": "2026-12-08T09:32:02+00:00",
+        "ate": "2026-12-08T10:57:05+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T15:29:24+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
       {
         "quando": "2026-12-06T15:42:41+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -421,9 +417,13 @@
       {
         "quando": "2026-12-08T09:02:34+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-08T09:32:02+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 265,
-    "agenda_ate": "2026-12-08T09:11:53+00:00"
+    "seq": 266,
+    "agenda_ate": "2026-12-08T09:43:57+00:00"
   }
 }

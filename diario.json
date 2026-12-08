@@ -3437,5 +3437,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 235,
+    "quando": "2026-12-08T08:13+00:00",
+    "atividade": "programa",
+    "tema": "Ciclo do algodão",
+    "fonte": "https://pt.wikipedia.org/wiki/Ciclo_do_algod%C3%A3o",
+    "texto": "Com o susto da tempestade lá fora, acabei esbarrando no controle e a televisão foi parar num programa sobre o tal ciclo do algodão. Vi que essa plantação branca e fofinha teve muita importância lá no Maranhão e ajudou a economia a crescer quando o ouro minguou. Fiquei pensando se essas plantações macias faziam cócegas no focinho dos bichinhos que passavam por lá. Fiquei encolhido no sofá, ouvindo o vento sacudir a janela.",
+    "aprendeu": "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
+    "humor": "assustado",
+    "desenho": "desenhos/0235.svg",
+    "titulo_desenho": "Algodão na chuva",
+    "via": "Crise do encilhamento",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

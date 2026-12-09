@@ -3,48 +3,48 @@
   "especie": "pangolim",
   "energia": 72,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.008
+      "recente": 0.999
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.288
+      "recente": 0.285
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.967
+      "recente": 1.949
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.877
+      "recente": 1.86
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.218
+      "recente": 1.207
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.806
+      "recente": 1.789
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.781
+      "recente": 1.765
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.319
+      "recente": 1.307
     },
     {
       "tema": "soldados formigas",
@@ -54,107 +54,107 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.096
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.717
+      "recente": 0.71
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.807
+      "recente": 0.8
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.731
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Fuso horário",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.067
+      "recente": 0.066
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.061
+      "recente": 0.06
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.91
+      "recente": 0.902
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.603
+      "recente": 0.597
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.298
+      "recente": 0.295
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.896
+      "recente": 0.888
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.584
+      "recente": 0.579
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.883
+      "recente": 0.875
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.883
+      "recente": 0.875
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.58
+      "recente": 0.575
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.856
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.856
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.562
+      "recente": 0.557
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.545
+      "recente": 0.54
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.835
+      "recente": 0.827
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins."
   ],
   "proximo_tema": "Fuso horário",
-  "ultima_execucao": "2026-12-09T08:12+00:00",
+  "ultima_execucao": "2026-12-09T08:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 31,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Terra Adélia",
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 278,
-    "agenda_ate": "2026-12-09T09:42:20+00:00"
+    "agenda_ate": "2026-12-09T10:20:34+00:00"
   }
 }

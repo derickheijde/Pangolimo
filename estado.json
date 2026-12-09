@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 82,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.077
+      "recente": 1.071
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.308
+      "recente": 0.306
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.93
+      "recente": 1.918
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.903
+      "recente": 1.892
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.301
+      "recente": 1.293
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.409
+      "recente": 1.401
     },
     {
       "tema": "soldados formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.176
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.767
+      "recente": 0.762
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.857
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.789
+      "recente": 0.784
     },
     {
       "tema": "Geografia da França",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.966
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.966
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.952
     },
     {
       "tema": "Esquilo",
@@ -84,12 +84,12 @@
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.938
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.938
     },
     {
       "tema": "Molusco",
@@ -99,62 +99,62 @@
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.644
+      "recente": 0.64
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.924
+      "recente": 0.918
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 0.924
+      "recente": 0.918
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.625
+      "recente": 0.621
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.62
+      "recente": 0.616
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.319
+      "recente": 0.317
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.601
+      "recente": 0.597
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.583
+      "recente": 0.58
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.572
+      "recente": 0.569
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble."
   ],
   "proximo_tema": "Geografia da França",
-  "ultima_execucao": "2026-12-09T03:38+00:00",
+  "ultima_execucao": "2026-12-09T04:02+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 48,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Delfinado",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 89,
+  "tedio": 91,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 275,
-    "agenda_ate": "2026-12-09T05:08:45+00:00"
+    "agenda_ate": "2026-12-09T05:32:52+00:00"
   }
 }

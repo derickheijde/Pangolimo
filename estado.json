@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 86,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.042
+      "recente": 1.035
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.298
+      "recente": 0.296
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.94
+      "recente": 1.927
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.866
+      "recente": 1.854
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.258
+      "recente": 1.25
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.841
+      "recente": 1.829
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.363
+      "recente": 1.354
     },
     {
       "tema": "soldados formigas",
@@ -49,27 +49,27 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.136
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.741
+      "recente": 0.736
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.834
+      "recente": 0.829
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.758
     },
     {
       "tema": "Terra Adélia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Esquilo",
@@ -84,77 +84,77 @@
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.94
+      "recente": 0.934
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.926
+      "recente": 0.92
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.619
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.913
+      "recente": 0.907
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.913
+      "recente": 0.907
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.308
+      "recente": 0.306
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.604
+      "recente": 0.6
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.595
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.893
+      "recente": 0.887
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 0.893
+      "recente": 0.887
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.581
+      "recente": 0.577
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.564
+      "recente": 0.56
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.863
+      "recente": 0.857
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 0.863
+      "recente": 0.857
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 0.863
+      "recente": 0.857
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa."
   ],
   "proximo_tema": "Terra Adélia",
-  "ultima_execucao": "2026-12-09T05:56+00:00",
+  "ultima_execucao": "2026-12-09T06:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 7,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Geografia da França",
   "via_do_proximo": {
     "de": "Geografia da França",
@@ -251,17 +251,19 @@
         "tipo": "coruja",
         "desde": "2026-12-09T07:14:33+00:00",
         "ate": "2026-12-09T09:33:31+00:00"
+      },
+      {
+        "id": 277,
+        "tipo": "ratinho",
+        "desde": "2026-12-09T07:34:08+00:00",
+        "ate": "2026-12-09T07:41:28+00:00",
+        "fim": {
+          "quando": "2026-12-09T07:41:22+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-07T00:41:53+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-07T02:58:19+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-07T03:00:20+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -413,9 +415,17 @@
       {
         "quando": "2026-12-09T07:14:33+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-09T07:34:08+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-09T07:41:22+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 276,
-    "agenda_ate": "2026-12-09T07:26:00+00:00"
+    "seq": 277,
+    "agenda_ate": "2026-12-09T07:53:20+00:00"
   }
 }

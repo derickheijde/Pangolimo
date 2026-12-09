@@ -2312,5 +2312,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-09T13:07+00:00"
+  },
+  {
+    "id": 165,
+    "pergunta": "Será que a luzinha da lua consegue descer tudinho pelo buraquinho da terra e iluminar o meu formigueiro?",
+    "termo": "luz da lua",
+    "origem": "olhando a lua",
+    "entrada": 249,
+    "criada": "2026-12-09T23:26+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-09T23:26+00:00"
   }
 ]

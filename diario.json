@@ -3647,5 +3647,20 @@
     "via": "Fuso horário",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 249,
+    "quando": "2026-12-09T23:26+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "São oito horas da noite e fiquei aqui sentado na janela, olhando a lua brilhando lá no alto do céu calmo. O meu limo verde deixa um rastro brilhante no parapeito enquanto me ajeito, meio enrolado e com um pouquinho de medo de tudo que é grande lá fora. Fico pensando se esse clarão redondinho consegue iluminar também o fundo escurinho do meu formigueiro.",
+    "aprendeu": "",
+    "humor": "assustado",
+    "desenho": "desenhos/0249.svg",
+    "titulo_desenho": "A lua redondinha na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
+  "energia": 36,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.939
+      "recente": 0.926
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.267
+      "recente": 0.263
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.976
+      "recente": 1.95
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.883
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.832
+      "recente": 1.808
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.724
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.135
+      "recente": 1.12
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.681
+      "recente": 1.659
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.659
+      "recente": 1.637
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.212
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.017
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.666
+      "recente": 0.657
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.743
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.987
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.687
+      "recente": 0.678
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.063
+      "recente": 0.062
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.945
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.945
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.057
+      "recente": 0.056
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.932
+      "recente": 0.92
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.277
+      "recente": 0.273
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.56
+      "recente": 0.553
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.848
+      "recente": 0.837
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.544
+      "recente": 0.537
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.541
+      "recente": 0.534
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.834
+      "recente": 0.823
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.823
+      "recente": 0.812
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.823
+      "recente": 0.812
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.523
+      "recente": 0.516
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-09T13:07+00:00",
+  "ultima_execucao": "2026-12-09T14:02+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Mapa-múndi",
   "via_do_proximo": {
     "de": "Mapa-múndi",
@@ -223,32 +223,32 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 98,
+  "tedio": 80,
   "cena": {
-    "id": 279,
-    "quando": "2026-12-09T10:11:07+00:00",
+    "id": 285,
+    "quando": "2026-12-09T14:02:43+00:00",
     "tipo": "conversa",
-    "visitante": "aranha",
+    "visitante": "passarinho",
     "conversa": [
       {
         "q": "v",
-        "e": "🕷️"
+        "e": "🎶"
       },
       {
         "q": "p",
-        "e": "😱"
+        "e": "😊"
       },
       {
         "q": "v",
-        "e": "😠"
+        "e": "🎵"
       },
       {
         "q": "p",
-        "e": "😳"
+        "e": "🥰"
       }
     ],
-    "resultado": "tensa",
-    "assunto": "o Pangolimo se assustou com a aranha",
+    "resultado": "amizade",
+    "assunto": "cantaram juntos",
     "iniciou": "visitante"
   },
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
@@ -445,9 +445,13 @@
       {
         "quando": "2026-12-09T14:24:45+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-09T14:02:43+00:00",
+        "texto": "Pangolimo conversou com um passarinho"
       }
     ],
-    "seq": 284,
-    "agenda_ate": "2026-12-09T14:37:12+00:00"
+    "seq": 285,
+    "agenda_ate": "2026-12-09T15:32:43+00:00"
   }
 }

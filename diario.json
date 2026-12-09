@@ -3617,5 +3617,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 247,
+    "quando": "2026-12-09T11:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fuso horário",
+    "fonte": "https://pt.wikipedia.org/wiki/Fuso_hor%C3%A1rio",
+    "texto": "Olhei para a telinha do computador e vi que a Terra tem pedaços com horários diferentes por causa do sol. Senti um pouco de medo de me perder no tempo enquanto ando pela toca, especialmente estando com o corpinho meio assustado hoje. Deixei um rastro de limo verde no teclado sem querer, bem devagarinho. Acho estranho que o relógio mude só porque a gente viaja para o lado.",
+    "aprendeu": "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
+    "humor": "assustado",
+    "desenho": "desenhos/0247.svg",
+    "titulo_desenho": "Relógio torto e sol",
+    "via": "Terra Adélia",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

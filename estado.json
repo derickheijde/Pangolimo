@@ -1,50 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 52,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.98
+      "recente": 0.962
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.279
+      "recente": 0.274
+    },
+    {
+      "tema": "Fuso horário",
+      "peso": 2,
+      "recente": 1.955
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.911
+      "recente": 1.877
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.791
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.184
+      "recente": 1.163
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.754
+      "recente": 1.722
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.7
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.282
+      "recente": 1.259
     },
     {
       "tema": "soldados formigas",
@@ -54,107 +59,102 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.075
+      "recente": 1.056
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.696
+      "recente": 0.683
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.771
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.704
+    },
+    {
+      "tema": "Mapa-múndi",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.982
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Pinguins",
-      "peso": 1,
-      "recente": 0.972
-    },
-    {
-      "tema": "Fuso horário",
-      "peso": 1,
-      "recente": 0.972
+      "recente": 0.982
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.065
+      "recente": 0.064
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.059
+      "recente": 0.058
+    },
+    {
+      "tema": "Pinguins",
+      "peso": 1,
+      "recente": 0.955
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.289
-    },
-    {
-      "tema": "Provença",
-      "peso": 1,
-      "recente": 0.885
+      "recente": 0.284
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.585
+      "recente": 0.574
     },
     {
-      "tema": "Nações celtas",
+      "tema": "Provença",
       "peso": 1,
-      "recente": 0.871
+      "recente": 0.869
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.568
+      "recente": 0.558
+    },
+    {
+      "tema": "Nações celtas",
+      "peso": 1,
+      "recente": 0.855
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.564
+      "recente": 0.554
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.858
+      "recente": 0.843
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.858
+      "recente": 0.843
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.546
+      "recente": 0.536
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.839
-    },
-    {
-      "tema": "Luis XIII",
-      "peso": 1,
-      "recente": 0.839
+      "recente": 0.824
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
     "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula.",
     "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares.",
     "Aprendi que os carboidratos fornecem energia, guardam reservas como o glicogênio nos animais e ajudam nas estruturas das células.",
@@ -203,18 +202,19 @@
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
-    "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins."
+    "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
+    "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo."
   ],
-  "proximo_tema": "Fuso horário",
-  "ultima_execucao": "2026-12-09T10:11+00:00",
+  "proximo_tema": "Mapa-múndi",
+  "ultima_execucao": "2026-12-09T11:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 58,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Terra Adélia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Fuso horário",
   "via_do_proximo": {
-    "de": "Terra Adélia",
-    "sorteado": true,
+    "de": "Fuso horário",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 80,
+  "tedio": 88,
   "cena": {
     "id": 279,
     "quando": "2026-12-09T10:11:07+00:00",
@@ -265,21 +265,21 @@
         "tipo": "aranha",
         "desde": "2026-12-09T09:40:30+00:00",
         "ate": "2026-12-09T10:11:07+00:00"
+      },
+      {
+        "id": 280,
+        "tipo": "passarinho",
+        "desde": "2026-12-09T12:01:55+00:00",
+        "ate": "2026-12-09T13:11:33+00:00"
+      },
+      {
+        "id": 281,
+        "tipo": "esquilo",
+        "desde": "2026-12-09T12:47:45+00:00",
+        "ate": "2026-12-09T13:58:49+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-07T06:31:27+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-07T09:43:33+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-07T11:23:47+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-07T11:37:52+00:00",
         "texto": "uma borboleta chegou voando"
@@ -431,9 +431,17 @@
       {
         "quando": "2026-12-09T10:11:07+00:00",
         "texto": "Pangolimo conversou com uma aranha e a conversa azedou"
+      },
+      {
+        "quando": "2026-12-09T12:01:55+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-09T12:47:45+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 279,
-    "agenda_ate": "2026-12-09T11:41:07+00:00"
+    "seq": 281,
+    "agenda_ate": "2026-12-09T12:56:26+00:00"
   }
 }

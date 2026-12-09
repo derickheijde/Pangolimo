@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
+  "energia": 68,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "conversando_toca",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.999
+      "recente": 0.98
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.285
+      "recente": 0.279
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.949
+      "recente": 1.911
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.824
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.207
+      "recente": 1.184
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.789
+      "recente": 1.754
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.765
+      "recente": 1.731
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.307
+      "recente": 1.282
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.026
+      "recente": 0.025
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.096
+      "recente": 1.075
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.71
+      "recente": 0.696
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.785
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.717
+    },
+    {
+      "tema": "Aranhas saltadoras",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Teias de seda",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.972
     },
     {
       "tema": "Fuso horário",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.972
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.066
+      "recente": 0.065
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.06
-    },
-    {
-      "tema": "Provença",
-      "peso": 1,
-      "recente": 0.902
-    },
-    {
-      "tema": "Glicogênio",
-      "peso": 2,
-      "recente": 0.597
+      "recente": 0.059
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.295
+      "recente": 0.289
+    },
+    {
+      "tema": "Provença",
+      "peso": 1,
+      "recente": 0.885
+    },
+    {
+      "tema": "Glicogênio",
+      "peso": 2,
+      "recente": 0.585
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.871
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.579
-    },
-    {
-      "tema": "Cancale",
-      "peso": 1,
-      "recente": 0.875
-    },
-    {
-      "tema": "Comuna",
-      "peso": 1,
-      "recente": 0.875
+      "recente": 0.568
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.575
+      "recente": 0.564
     },
     {
-      "tema": "Daniel de la Touche",
+      "tema": "Cancale",
       "peso": 1,
-      "recente": 0.856
+      "recente": 0.858
     },
     {
-      "tema": "Luis XIII",
+      "tema": "Comuna",
       "peso": 1,
-      "recente": 0.856
+      "recente": 0.858
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.557
+      "recente": 0.546
     },
     {
-      "tema": "Princípio de Fisher",
-      "peso": 2,
-      "recente": 0.54
-    },
-    {
-      "tema": "França Equinocial",
+      "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.827
+      "recente": 0.839
+    },
+    {
+      "tema": "Luis XIII",
+      "peso": 1,
+      "recente": 0.839
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins."
   ],
   "proximo_tema": "Fuso horário",
-  "ultima_execucao": "2026-12-09T08:50+00:00",
+  "ultima_execucao": "2026-12-09T10:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 45,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Terra Adélia",
   "via_do_proximo": {
     "de": "Terra Adélia",
@@ -223,8 +223,34 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 100,
-  "cena": null,
+  "tedio": 80,
+  "cena": {
+    "id": 279,
+    "quando": "2026-12-09T10:11:07+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "😱"
+      },
+      {
+        "q": "v",
+        "e": "😠"
+      },
+      {
+        "q": "p",
+        "e": "😳"
+      }
+    ],
+    "resultado": "tensa",
+    "assunto": "o Pangolimo se assustou com a aranha",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
@@ -235,20 +261,10 @@
         "ate": "2026-12-09T09:33:31+00:00"
       },
       {
-        "id": 277,
-        "tipo": "ratinho",
-        "desde": "2026-12-09T07:34:08+00:00",
-        "ate": "2026-12-09T07:41:28+00:00",
-        "fim": {
-          "quando": "2026-12-09T07:41:22+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 278,
         "tipo": "aranha",
         "desde": "2026-12-09T09:40:30+00:00",
-        "ate": "2026-12-09T11:03:34+00:00"
+        "ate": "2026-12-09T10:11:07+00:00"
       }
     ],
     "log": [
@@ -411,9 +427,13 @@
       {
         "quando": "2026-12-09T09:40:30+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-09T10:11:07+00:00",
+        "texto": "Pangolimo conversou com uma aranha e a conversa azedou"
       }
     ],
-    "seq": 278,
-    "agenda_ate": "2026-12-09T10:20:34+00:00"
+    "seq": 279,
+    "agenda_ate": "2026-12-09T11:41:07+00:00"
   }
 }

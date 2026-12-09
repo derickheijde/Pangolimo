@@ -3602,5 +3602,20 @@
     "via": "Geografia da França",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 246,
+    "quando": "2026-12-09T10:11+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Estava quietinho na toca quando aquela aranha grandona desceu devagar pela parede e me deu um susto danado. Tentei fazer barulho e me enrolei todinho em bola no chão, mas acho que a gente se entendeu mal e ela acabou indo embora chateada. Deixei um rastro de limo verde brilhante bem na beiradinha da teia dela antes de me acalmar.",
+    "aprendeu": "",
+    "humor": "assustado",
+    "desenho": "desenhos/0246.svg",
+    "titulo_desenho": "Aranha e bola verde",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

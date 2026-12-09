@@ -2270,5 +2270,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-09T08:12+00:00"
+  },
+  {
+    "id": 162,
+    "pergunta": "Será que essa aranha que desceu pela parede da minha toca consegue ouvir os passos pequenininhos dos meus amigos ratinhos no escuro?",
+    "termo": "Audição das aranhas",
+    "origem": "conversando com uma aranha",
+    "entrada": 246,
+    "criada": "2026-12-09T10:11+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-09T10:11+00:00"
   }
 ]

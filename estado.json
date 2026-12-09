@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 57,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.962
+      "recente": 0.955
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.274
+      "recente": 0.272
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.955
+      "recente": 1.941
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.877
+      "recente": 1.864
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.791
+      "recente": 1.778
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.163
+      "recente": 1.155
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.722
+      "recente": 1.71
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.7
+      "recente": 1.688
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.25
     },
     {
       "tema": "soldados formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.056
+      "recente": 1.049
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.683
+      "recente": 0.678
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.766
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.699
     },
     {
       "tema": "Mapa-múndi",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.975
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.975
     },
     {
       "tema": "Esquilo",
@@ -104,57 +104,57 @@
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.948
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.284
+      "recente": 0.282
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.574
+      "recente": 0.57
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.869
+      "recente": 0.863
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.554
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.855
+      "recente": 0.849
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.554
+      "recente": 0.55
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.837
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.837
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.536
+      "recente": 0.532
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.824
+      "recente": 0.818
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo."
   ],
   "proximo_tema": "Mapa-múndi",
-  "ultima_execucao": "2026-12-09T11:26+00:00",
+  "ultima_execucao": "2026-12-09T11:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 9,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Fuso horário",
   "via_do_proximo": {
     "de": "Fuso horário",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 88,
+  "tedio": 91,
   "cena": {
     "id": 279,
     "quando": "2026-12-09T10:11:07+00:00",
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 276,
-        "tipo": "coruja",
-        "desde": "2026-12-09T07:14:33+00:00",
-        "ate": "2026-12-09T09:33:31+00:00"
-      },
       {
         "id": 278,
         "tipo": "aranha",
@@ -442,6 +436,6 @@
       }
     ],
     "seq": 281,
-    "agenda_ate": "2026-12-09T12:56:26+00:00"
+    "agenda_ate": "2026-12-09T13:25:31+00:00"
   }
 }

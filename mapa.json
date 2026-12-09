@@ -2036,7 +2036,7 @@
   {
     "tema": "Bretanha",
     "origem": "Cancale",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-08T23:42+00:00"
   },
   {
@@ -2044,5 +2044,17 @@
     "origem": "Cancale",
     "vezes": 0,
     "desde": "2026-12-08T23:42+00:00"
+  },
+  {
+    "tema": "Delfinado",
+    "origem": "Bretanha",
+    "vezes": 0,
+    "desde": "2026-12-09T00:44+00:00"
+  },
+  {
+    "tema": "Nações celtas",
+    "origem": "Bretanha",
+    "vezes": 0,
+    "desde": "2026-12-09T00:44+00:00"
   }
 ]

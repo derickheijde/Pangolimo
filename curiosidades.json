@@ -2214,5 +2214,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-08T23:42+00:00"
+  },
+  {
+    "id": 158,
+    "pergunta": "Será que o vento lá na Bretanha sopra tão forte nas árvores como o vento dessa tempestade que está balançando o meu quintal?",
+    "termo": "Bretanha",
+    "origem": "lendo sobre Bretanha",
+    "entrada": 242,
+    "criada": "2026-12-09T00:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-09T00:44+00:00"
   }
 ]

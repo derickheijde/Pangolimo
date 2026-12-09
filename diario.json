@@ -3542,5 +3542,20 @@
     "via": "Daniel de la Touche",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 242,
+    "quando": "2026-12-09T00:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bretanha",
+    "fonte": "https://pt.wikipedia.org/wiki/Bretanha",
+    "texto": "Com este barulhão de raio lá fora, enrolei minhas patinhas aqui na cadeira e cliquei no link sobre a Bretanha que veio logo depois de Cancale. Li que lá é uma terra bem verde e com muita água em volta, meio parecida com a costa de onde aquele navegador partiu antigamente. Fiquei imaginando se o vento forte de lá chacoalha as árvores do mesmo jeito que a tempestade está fazendo no meu quintal agora. Enquanto olhava a tela brilhante, meu pé escorregou e acabei clicando num tal de Delfinado que apareceu sem avisar.",
+    "aprendeu": "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
+    "humor": "assustado",
+    "desenho": "desenhos/0242.svg",
+    "titulo_desenho": "Costa verde na tempestade",
+    "via": "Cancale",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

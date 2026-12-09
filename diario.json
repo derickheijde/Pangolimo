@@ -3572,5 +3572,20 @@
     "via": "Bretanha",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 244,
+    "quando": "2026-12-09T05:56+00:00",
+    "atividade": "pesquisa",
+    "tema": "Geografia da França",
+    "fonte": "https://pt.wikipedia.org/wiki/Geografia_da_Fran%C3%A7a",
+    "texto": "São duas horas da manhã e fiquei olhando para a tela acesa do computador, com as patinhas meio duras de medo porque ouvi um barulho lá fora. Li um pouco mais sobre a França, seguindo aquele caminho que veio do Delfinado, e vi que o país é bem grande e tem até montanhas com neve e praias. Deixei um rastro brilhante de limo verde na beirada da mesa enquanto tentava entender como cabe tanta terra e tanta água num lugar só. Minha energia está toda aqui, mas meu coração bate meio forte no escuro da casinha.",
+    "aprendeu": "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
+    "humor": "assustado",
+    "desenho": "desenhos/0244.svg",
+    "titulo_desenho": "Montanhas de giz e neve",
+    "via": "Delfinado",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

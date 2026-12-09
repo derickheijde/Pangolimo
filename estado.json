@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 82,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 81,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.071
+      "recente": 1.042
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.306
+      "recente": 0.298
+    },
+    {
+      "tema": "Geografia da França",
+      "peso": 2,
+      "recente": 1.94
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.918
-    },
-    {
-      "tema": "Bretanha",
-      "peso": 2,
-      "recente": 1.892
+      "recente": 1.866
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.293
+      "recente": 1.258
+    },
+    {
+      "tema": "Bretanha",
+      "peso": 2,
+      "recente": 1.841
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.401
+      "recente": 1.363
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.028
+      "recente": 0.027
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.176
+      "recente": 1.144
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.762
+      "recente": 0.741
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.834
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.784
+      "recente": 0.763
     },
     {
-      "tema": "Geografia da França",
+      "tema": "Terra Adélia",
       "peso": 1,
-      "recente": 0.966
-    },
-    {
-      "tema": "Provença",
-      "peso": 1,
-      "recente": 0.966
-    },
-    {
-      "tema": "Nações celtas",
-      "peso": 1,
-      "recente": 0.952
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.071
-    },
-    {
-      "tema": "Cancale",
-      "peso": 1,
-      "recente": 0.938
-    },
-    {
-      "tema": "Comuna",
-      "peso": 1,
-      "recente": 0.938
+      "recente": 0.069
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.065
+      "recente": 0.063
+    },
+    {
+      "tema": "Provença",
+      "peso": 1,
+      "recente": 0.94
+    },
+    {
+      "tema": "Nações celtas",
+      "peso": 1,
+      "recente": 0.926
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.64
+      "recente": 0.623
     },
     {
-      "tema": "Daniel de la Touche",
+      "tema": "Cancale",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.913
     },
     {
-      "tema": "Luis XIII",
+      "tema": "Comuna",
       "peso": 1,
-      "recente": 0.918
-    },
-    {
-      "tema": "Proteína",
-      "peso": 2,
-      "recente": 0.621
-    },
-    {
-      "tema": "Núcleo celular",
-      "peso": 2,
-      "recente": 0.616
+      "recente": 0.913
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.317
+      "recente": 0.308
     },
     {
-      "tema": "França Equinocial",
-      "peso": 1,
-      "recente": 0.887
+      "tema": "Proteína",
+      "peso": 2,
+      "recente": 0.604
     },
     {
-      "tema": "Colonização",
-      "peso": 1,
-      "recente": 0.887
+      "tema": "Núcleo celular",
+      "peso": 2,
+      "recente": 0.599
     },
     {
-      "tema": "Século XVII",
+      "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.887
+      "recente": 0.893
+    },
+    {
+      "tema": "Luis XIII",
+      "peso": 1,
+      "recente": 0.893
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.597
+      "recente": 0.581
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.58
+      "recente": 0.564
     },
     {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 0.569
+      "tema": "França Equinocial",
+      "peso": 1,
+      "recente": 0.863
+    },
+    {
+      "tema": "Colonização",
+      "peso": 1,
+      "recente": 0.863
+    },
+    {
+      "tema": "Século XVII",
+      "peso": 1,
+      "recente": 0.863
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que espécie é um agrupamento de indivíduos semelhantes que conseguem se reproduzir e gerar descendentes férteis.",
     "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
     "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
     "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula.",
@@ -203,17 +202,18 @@
     "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
     "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
-    "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble."
+    "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
+    "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa."
   ],
-  "proximo_tema": "Geografia da França",
-  "ultima_execucao": "2026-12-09T04:02+00:00",
+  "proximo_tema": "Terra Adélia",
+  "ultima_execucao": "2026-12-09T05:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 56,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Delfinado",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Geografia da França",
   "via_do_proximo": {
-    "de": "Delfinado",
+    "de": "Geografia da França",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 91,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -245,13 +245,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-09T05:01:38+00:00",
         "ate": "2026-12-09T05:58:00+00:00"
+      },
+      {
+        "id": 276,
+        "tipo": "coruja",
+        "desde": "2026-12-09T07:14:33+00:00",
+        "ate": "2026-12-09T09:33:31+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T23:28:27+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-07T00:41:53+00:00",
         "texto": "uma coruja pousou num galho"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-09T05:01:38+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-09T07:14:33+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 275,
-    "agenda_ate": "2026-12-09T05:32:52+00:00"
+    "seq": 276,
+    "agenda_ate": "2026-12-09T07:26:00+00:00"
   }
 }

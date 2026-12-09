@@ -2060,7 +2060,7 @@
   {
     "tema": "Geografia da França",
     "origem": "Delfinado",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-09T01:40+00:00"
   },
   {
@@ -2068,5 +2068,11 @@
     "origem": "Delfinado",
     "vezes": 0,
     "desde": "2026-12-09T01:40+00:00"
+  },
+  {
+    "tema": "Terra Adélia",
+    "origem": "Geografia da França",
+    "vezes": 0,
+    "desde": "2026-12-09T05:56+00:00"
   }
 ]

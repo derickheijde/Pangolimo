@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 36,
+  "energia": 82,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.85
+      "recente": 0.832
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.241
+      "recente": 0.236
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.791
+      "recente": 1.752
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.728
+      "recente": 1.69
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.659
+      "recente": 1.623
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.548
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.028
+      "recente": 1.006
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.523
+      "recente": 1.49
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.469
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.088
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.914
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.604
+      "recente": 0.591
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.667
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 0.906
+      "recente": 0.886
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.609
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.058
+      "recente": 0.057
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.868
+      "recente": 0.849
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.868
+      "recente": 0.849
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.052
+      "recente": 0.051
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.844
+      "recente": 0.826
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.251
+      "recente": 0.246
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.509
+      "recente": 0.498
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.769
+      "recente": 0.752
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.493
+      "recente": 0.482
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.49
+      "recente": 0.479
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.757
+      "recente": 0.741
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.746
+      "recente": 0.73
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.746
+      "recente": 0.73
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.474
+      "recente": 0.464
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-09T19:55+00:00",
+  "ultima_execucao": "2026-12-09T21:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 34,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Mapa-múndi",
@@ -255,12 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 286,
-        "tipo": "passarinho",
-        "desde": "2026-12-09T17:29:58+00:00",
-        "ate": "2026-12-09T18:54:46+00:00"
-      },
-      {
         "id": 287,
         "tipo": "lagarta",
         "desde": "2026-12-09T17:38:12+00:00",
@@ -271,13 +265,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-09T19:04:19+00:00",
         "ate": "2026-12-09T19:57:47+00:00"
+      },
+      {
+        "id": 289,
+        "tipo": "ratinho",
+        "desde": "2026-12-09T22:32:36+00:00",
+        "ate": "2026-12-09T23:27:45+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-07T22:13:06+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-07T22:24:52+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -433,9 +429,13 @@
       {
         "quando": "2026-12-09T19:04:19+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-09T22:32:36+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 288,
-    "agenda_ate": "2026-12-09T21:25:17+00:00"
+    "seq": 289,
+    "agenda_ate": "2026-12-09T22:56:13+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 22,
+  "energia": 36,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,52 +9,52 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.856
+      "recente": 0.85
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.243
+      "recente": 0.241
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.791
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.74
+      "recente": 1.728
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.659
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.593
+      "recente": 1.582
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.035
+      "recente": 1.028
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.533
+      "recente": 1.523
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.512
+      "recente": 1.502
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.112
     },
     {
       "tema": "soldados formigas",
@@ -64,27 +64,27 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.94
+      "recente": 0.934
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.608
+      "recente": 0.604
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.687
+      "recente": 0.682
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 0.912
+      "recente": 0.906
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.627
+      "recente": 0.623
     },
     {
       "tema": "Esquilo",
@@ -94,12 +94,12 @@
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.874
+      "recente": 0.868
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.874
+      "recente": 0.868
     },
     {
       "tema": "Molusco",
@@ -109,52 +109,52 @@
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.85
+      "recente": 0.844
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.253
+      "recente": 0.251
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.512
+      "recente": 0.509
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.774
+      "recente": 0.769
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.496
+      "recente": 0.493
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.493
+      "recente": 0.49
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.762
+      "recente": 0.757
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.751
+      "recente": 0.746
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.751
+      "recente": 0.746
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.477
+      "recente": 0.474
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-09T19:27+00:00",
+  "ultima_execucao": "2026-12-09T19:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 28,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Mapa-múndi",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 288,
-    "agenda_ate": "2026-12-09T20:57:12+00:00"
+    "agenda_ate": "2026-12-09T21:25:17+00:00"
   }
 }

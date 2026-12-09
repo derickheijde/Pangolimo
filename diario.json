@@ -3557,5 +3557,20 @@
     "via": "Cancale",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 243,
+    "quando": "2026-12-09T01:40+00:00",
+    "atividade": "pesquisa",
+    "tema": "Delfinado",
+    "fonte": "https://pt.wikipedia.org/wiki/Delfinado",
+    "texto": "Eu cliquei sem querer num lugar chamado Delfinado enquanto olhava a Bretanha e achei curioso que aquilo era uma província antiga com uma cidade chamada Grenoble. Meu corpinho verde-limo está tão cansado com essa energia baixa que mal consigo segurar o mouse direito. Fiquei me perguntando se as pedras de lá são parecidas com as do meu quintal calmo. Deixei um brilho de limo na tecla do computador e agora acho que vou deitar na minha caminha para dormir um pouco.",
+    "aprendeu": "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
+    "humor": "assustado",
+    "desenho": "desenhos/0243.svg",
+    "titulo_desenho": "Província torta de giz",
+    "via": "Bretanha",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

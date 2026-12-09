@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 11,
+  "energia": 25,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "assustado",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.109
+      "recente": 1.101
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.317
+      "recente": 0.315
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.986
+      "recente": 1.973
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.958
+      "recente": 1.945
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.339
+      "recente": 1.33
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.45
+      "recente": 1.44
     },
     {
       "tema": "soldados formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.217
+      "recente": 1.209
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.789
+      "recente": 0.784
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.881
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.812
+      "recente": 0.806
     },
     {
       "tema": "Geografia da França",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.979
     },
     {
       "tema": "Esquilo",
@@ -84,12 +84,12 @@
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.965
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.965
     },
     {
       "tema": "Molusco",
@@ -99,62 +99,62 @@
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.658
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.944
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.944
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.643
+      "recente": 0.639
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.638
+      "recente": 0.634
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.328
+      "recente": 0.326
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.912
     },
     {
       "tema": "Colonização",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.912
     },
     {
       "tema": "Século XVII",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.912
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.618
+      "recente": 0.614
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.6
+      "recente": 0.596
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.589
+      "recente": 0.585
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble."
   ],
   "proximo_tema": "Geografia da França",
-  "ultima_execucao": "2026-12-09T01:40+00:00",
+  "ultima_execucao": "2026-12-09T02:08+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 40,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Delfinado",
@@ -223,29 +223,25 @@
     "tema": null,
     "desde": "2026-12-08T22:40+00:00"
   },
-  "tedio": 77,
+  "tedio": 80,
   "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 272,
-        "tipo": "coruja",
-        "desde": "2026-12-08T22:30:35+00:00",
-        "ate": "2026-12-08T23:56:59+00:00"
-      },
-      {
         "id": 273,
         "tipo": "cobra",
         "desde": "2026-12-09T02:57:01+00:00",
         "ate": "2026-12-09T04:23:50+00:00"
+      },
+      {
+        "id": 274,
+        "tipo": "coruja",
+        "desde": "2026-12-09T03:17:33+00:00",
+        "ate": "2026-12-09T04:51:07+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-06T21:49:32+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-06T23:01:49+00:00",
         "texto": "Pangolimo ficou observando a aranha na parede"
@@ -401,9 +397,13 @@
       {
         "quando": "2026-12-09T02:57:01+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-09T03:17:33+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 273,
-    "agenda_ate": "2026-12-09T03:10:52+00:00"
+    "seq": 274,
+    "agenda_ate": "2026-12-09T03:38:17+00:00"
   }
 }

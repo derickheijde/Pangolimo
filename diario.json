@@ -3632,5 +3632,20 @@
     "via": "Terra Adélia",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 248,
+    "quando": "2026-12-09T13:07+00:00",
+    "atividade": "pesquisa",
+    "tema": "Mapa-múndi",
+    "fonte": "https://pt.wikipedia.org/wiki/Mapa-m%C3%BAndi",
+    "texto": "São dez horas da manhã e eu estou aqui na minha mesinha, com um pouco de medo porque o dia está tão calmo que qualquer barulhinho lá fora me faz querer virar uma bola. Eu estava olhando a tela do computador sobre o mapa-múndi e achei curioso que desenhar o mundo inteiro numa folha plana é bem difícil, porque a Terra é redonda e tudo fica meio esticado. Fiquei pensando se os meus desenhos de giz de cera também deixam o mundo parecer menor do que ele é. De repente, o meu pé escorregou e eu acabei clicando num link que me mandou direto para uma tal de projeção quincuncial de Peirce.",
+    "aprendeu": "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
+    "humor": "assustado",
+    "desenho": "desenhos/0248.svg",
+    "titulo_desenho": "O mapa redondo meio esticado",
+    "via": "Fuso horário",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

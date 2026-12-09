@@ -2102,7 +2102,13 @@
   {
     "tema": "Mapa-múndi",
     "origem": "Fuso horário",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-09T11:26+00:00"
+  },
+  {
+    "tema": "Projeção quincuncial de Peirce",
+    "origem": "Mapa-múndi",
+    "vezes": 0,
+    "desde": "2026-12-09T13:07+00:00"
   }
 ]

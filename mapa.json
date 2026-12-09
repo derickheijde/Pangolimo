@@ -2072,7 +2072,19 @@
   {
     "tema": "Terra Adélia",
     "origem": "Geografia da França",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-09T05:56+00:00"
+  },
+  {
+    "tema": "Pinguins",
+    "origem": "Terra Adélia",
+    "vezes": 0,
+    "desde": "2026-12-09T08:12+00:00"
+  },
+  {
+    "tema": "Fuso horário",
+    "origem": "Terra Adélia",
+    "vezes": 0,
+    "desde": "2026-12-09T08:12+00:00"
   }
 ]

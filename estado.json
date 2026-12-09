@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 72,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 1.035
+      "recente": 1.008
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.296
+      "recente": 0.288
+    },
+    {
+      "tema": "Terra Adélia",
+      "peso": 2,
+      "recente": 1.967
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.927
-    },
-    {
-      "tema": "Delfinado",
-      "peso": 2,
-      "recente": 1.854
+      "recente": 1.877
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.25
+      "recente": 1.218
+    },
+    {
+      "tema": "Delfinado",
+      "peso": 2,
+      "recente": 1.806
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.829
+      "recente": 1.781
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.354
+      "recente": 1.319
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.027
+      "recente": 0.026
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 1.136
+      "recente": 1.106
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.736
+      "recente": 0.717
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.807
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.738
     },
     {
-      "tema": "Terra Adélia",
+      "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.993
+      "recente": 1.0
+    },
+    {
+      "tema": "Fuso horário",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.069
+      "recente": 0.067
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.063
+      "recente": 0.061
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.934
-    },
-    {
-      "tema": "Nações celtas",
-      "peso": 1,
-      "recente": 0.92
+      "recente": 0.91
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.619
-    },
-    {
-      "tema": "Cancale",
-      "peso": 1,
-      "recente": 0.907
-    },
-    {
-      "tema": "Comuna",
-      "peso": 1,
-      "recente": 0.907
+      "recente": 0.603
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.306
+      "recente": 0.298
+    },
+    {
+      "tema": "Nações celtas",
+      "peso": 1,
+      "recente": 0.896
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.6
+      "recente": 0.584
+    },
+    {
+      "tema": "Cancale",
+      "peso": 1,
+      "recente": 0.883
+    },
+    {
+      "tema": "Comuna",
+      "peso": 1,
+      "recente": 0.883
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.595
+      "recente": 0.58
     },
     {
       "tema": "Daniel de la Touche",
       "peso": 1,
-      "recente": 0.887
+      "recente": 0.864
     },
     {
       "tema": "Luis XIII",
       "peso": 1,
-      "recente": 0.887
+      "recente": 0.864
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.577
+      "recente": 0.562
     },
     {
       "tema": "Princípio de Fisher",
       "peso": 2,
-      "recente": 0.56
+      "recente": 0.545
     },
     {
       "tema": "França Equinocial",
       "peso": 1,
-      "recente": 0.857
-    },
-    {
-      "tema": "Colonização",
-      "peso": 1,
-      "recente": 0.857
-    },
-    {
-      "tema": "Século XVII",
-      "peso": 1,
-      "recente": 0.857
+      "recente": 0.835
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o princípio de Fisher explica por que a proporção entre machos e fêmeas costuma ser igual nas espécies.",
     "Aprendi que a reprodução sexuada junta gâmetas com um conjunto de cromossomas para formar um zigoto com dois conjuntos.",
     "Aprendi que o núcleo celular guarda o DNA e controla as reações químicas da célula.",
     "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares.",
@@ -203,18 +202,19 @@
     "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
-    "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa."
+    "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
+    "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins."
   ],
-  "proximo_tema": "Terra Adélia",
-  "ultima_execucao": "2026-12-09T06:23+00:00",
+  "proximo_tema": "Fuso horário",
+  "ultima_execucao": "2026-12-09T08:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 7,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Geografia da França",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Terra Adélia",
   "via_do_proximo": {
-    "de": "Geografia da França",
-    "sorteado": false,
+    "de": "Terra Adélia",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -228,24 +228,6 @@
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 273,
-        "tipo": "cobra",
-        "desde": "2026-12-09T02:57:01+00:00",
-        "ate": "2026-12-09T04:23:50+00:00"
-      },
-      {
-        "id": 274,
-        "tipo": "coruja",
-        "desde": "2026-12-09T03:17:33+00:00",
-        "ate": "2026-12-09T04:51:07+00:00"
-      },
-      {
-        "id": 275,
-        "tipo": "ratinho",
-        "desde": "2026-12-09T05:01:38+00:00",
-        "ate": "2026-12-09T05:58:00+00:00"
-      },
       {
         "id": 276,
         "tipo": "coruja",
@@ -261,13 +243,15 @@
           "quando": "2026-12-09T07:41:22+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 278,
+        "tipo": "aranha",
+        "desde": "2026-12-09T09:40:30+00:00",
+        "ate": "2026-12-09T11:03:34+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-07T03:00:20+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-12-07T06:31:27+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -423,9 +407,13 @@
       {
         "quando": "2026-12-09T07:41:22+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-09T09:40:30+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 277,
-    "agenda_ate": "2026-12-09T07:53:20+00:00"
+    "seq": 278,
+    "agenda_ate": "2026-12-09T09:42:20+00:00"
   }
 }

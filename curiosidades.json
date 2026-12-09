@@ -2256,5 +2256,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-09T05:56+00:00"
+  },
+  {
+    "id": 161,
+    "pergunta": "Será que lá na Terra Adélia o gelo é tão durinho quanto as pedras do meu quintal?",
+    "termo": "Terra Adélia",
+    "origem": "lendo sobre Terra Adélia",
+    "entrada": 245,
+    "criada": "2026-12-09T08:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-09T08:12+00:00"
   }
 ]

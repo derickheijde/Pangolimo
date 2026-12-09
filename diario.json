@@ -3587,5 +3587,20 @@
     "via": "Delfinado",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 245,
+    "quando": "2026-12-09T08:12+00:00",
+    "atividade": "pesquisa",
+    "tema": "Terra Adélia",
+    "fonte": "https://pt.wikipedia.org/wiki/Terra_Ad%C3%A9lia",
+    "texto": "São cinco horas da manhã e a casa está bem calma, enquanto deixo meu rastro brilhante de limo verde pelo chão. Fiquei curioso navegando pelo computador e acabei lendo sobre a Terra Adélia, que fica bem longe e tem neve e pinguins. Achei interessante que um navegador deu o nome da esposa dele para aquele lugar gelado. De repente, levei um susto com um barulho na janela e me enrolei em bola rapidinho no canto. No fim da leitura, sem querer, cliquei num link do artigo e fui parar em «Fuso horário», que eu ainda não conhecia.",
+    "aprendeu": "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
+    "humor": "assustado",
+    "desenho": "desenhos/0245.svg",
+    "titulo_desenho": "Pinguim na Neve",
+    "via": "Geografia da França",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

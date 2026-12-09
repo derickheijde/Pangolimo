@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 82,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 91,
+  "dormindo": false,
+  "acao": "assistindo_tv",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.832
+      "recente": 0.827
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.236
+      "recente": 0.235
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.752
+      "recente": 1.742
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.69
+      "recente": 1.68
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.623
+      "recente": 1.614
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.548
+      "recente": 1.539
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.006
+      "recente": 1.0
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.482
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.469
+      "recente": 1.461
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.082
     },
     {
       "tema": "soldados formigas",
@@ -64,27 +64,27 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.914
+      "recente": 0.909
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.591
+      "recente": 0.588
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.663
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.881
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.609
+      "recente": 0.606
     },
     {
       "tema": "Esquilo",
@@ -94,12 +94,12 @@
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Molusco",
@@ -109,52 +109,52 @@
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.826
+      "recente": 0.821
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.246
+      "recente": 0.245
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.498
+      "recente": 0.495
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.752
+      "recente": 0.748
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.482
+      "recente": 0.479
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.479
+      "recente": 0.476
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.741
+      "recente": 0.737
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.73
+      "recente": 0.726
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.73
+      "recente": 0.726
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.464
+      "recente": 0.461
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-09T21:26+00:00",
+  "ultima_execucao": "2026-12-09T21:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 36,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Mapa-múndi",
   "via_do_proximo": {
     "de": "Mapa-múndi",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um documentário de natureza",
+    "genero": "jornal",
+    "descricao": "um programa de entrevistas",
     "tema": null,
-    "desde": "2026-12-09T18:43+00:00"
+    "desde": "2026-12-09T21:49+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -270,18 +270,20 @@
         "id": 289,
         "tipo": "ratinho",
         "desde": "2026-12-09T22:32:36+00:00",
-        "ate": "2026-12-09T23:27:45+00:00"
+        "ate": "2026-12-09T23:24:33+00:00",
+        "fim": {
+          "quando": "2026-12-09T23:24:27+00:00",
+          "resultado": "fugiu"
+        }
+      },
+      {
+        "id": 290,
+        "tipo": "coruja",
+        "desde": "2026-12-09T23:17:58+00:00",
+        "ate": "2026-12-10T01:51:49+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-07T22:24:52+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-07T23:42:05+00:00",
-        "texto": "Pangolimo conversou com uma coruja e a conversa azedou"
-      },
       {
         "quando": "2026-12-07T23:54:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -433,9 +435,17 @@
       {
         "quando": "2026-12-09T22:32:36+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-09T23:17:58+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-09T23:24:27+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 289,
-    "agenda_ate": "2026-12-09T22:56:13+00:00"
+    "seq": 290,
+    "agenda_ate": "2026-12-09T23:19:39+00:00"
   }
 }

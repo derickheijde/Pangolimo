@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "assistindo_tv",
+  "energia": 22,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "assustado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.865
+      "recente": 0.856
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.246
+      "recente": 0.243
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.803
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.759
+      "recente": 1.74
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.67
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.593
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 1.046
+      "recente": 1.035
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.549
+      "recente": 1.533
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.528
+      "recente": 1.512
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.12
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.95
+      "recente": 0.94
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.614
+      "recente": 0.608
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.694
+      "recente": 0.687
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 0.922
+      "recente": 0.912
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.634
+      "recente": 0.627
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.059
+      "recente": 0.058
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.883
+      "recente": 0.874
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.883
+      "recente": 0.874
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.053
+      "recente": 0.052
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.859
+      "recente": 0.85
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.256
+      "recente": 0.253
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.517
+      "recente": 0.512
     },
     {
       "tema": "Provença",
       "peso": 1,
-      "recente": 0.782
+      "recente": 0.774
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.501
+      "recente": 0.496
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.498
+      "recente": 0.493
     },
     {
       "tema": "Nações celtas",
       "peso": 1,
-      "recente": 0.77
+      "recente": 0.762
     },
     {
       "tema": "Cancale",
       "peso": 1,
-      "recente": 0.759
+      "recente": 0.751
     },
     {
       "tema": "Comuna",
       "peso": 1,
-      "recente": 0.759
+      "recente": 0.751
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.482
+      "recente": 0.477
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-09T18:43+00:00",
+  "ultima_execucao": "2026-12-09T19:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 26,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Mapa-múndi",
   "via_do_proximo": {
     "de": "Mapa-múndi",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 288,
-    "agenda_ate": "2026-12-09T20:13:51+00:00"
+    "agenda_ate": "2026-12-09T20:57:12+00:00"
   }
 }

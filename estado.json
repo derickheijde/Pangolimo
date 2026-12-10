@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 40,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "aliviado",
@@ -9,52 +9,47 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.993
+      "recente": 2.928
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.61
+      "recente": 0.597
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.264
+      "recente": 2.215
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.175
+      "recente": 0.171
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.904
+      "recente": 1.863
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.79
+      "recente": 1.751
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.726
+      "recente": 1.689
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.738
+      "recente": 0.722
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.285
-    },
-    {
-      "tema": "Fuso horário",
-      "peso": 2,
-      "recente": 1.238
+      "recente": 1.257
     },
     {
       "tema": "soldados formigas",
@@ -62,99 +57,104 @@
       "recente": 0.022
     },
     {
+      "tema": "Fuso horário",
+      "peso": 2,
+      "recente": 1.211
+    },
+    {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.188
+      "recente": 1.162
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.135
+      "recente": 1.111
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.094
+      "recente": 1.07
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.077
+      "recente": 1.054
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.781
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.433
+      "recente": 0.424
+    },
+    {
+      "tema": "Copenhaga",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Dinamarca",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Ilhas Féroe",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 0.993
-    },
-    {
-      "tema": "arquitetura de cupinzeiros",
-      "peso": 1,
-      "recente": 0.974
+      "recente": 0.972
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.669
+      "recente": 0.655
+    },
+    {
+      "tema": "arquitetura de cupinzeiros",
+      "peso": 1,
+      "recente": 0.953
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.044
+      "recente": 0.043
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.038
+      "recente": 0.037
     },
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.911
+      "recente": 0.891
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.847
+      "recente": 0.829
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.847
+      "recente": 0.829
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.824
+      "recente": 0.806
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.824
-    },
-    {
-      "tema": "Biblioteca Nacional do Chile",
-      "peso": 2,
-      "recente": 0.491
-    },
-    {
-      "tema": "escamas",
-      "peso": 1,
-      "recente": 0.784
-    },
-    {
-      "tema": "serpentes",
-      "peso": 1,
-      "recente": 0.784
+      "recente": 0.806
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
     "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
     "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
@@ -203,17 +202,18 @@
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
-    "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico."
+    "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
+    "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa."
   ],
-  "proximo_tema": "Copenhaga",
-  "ultima_execucao": "2026-12-10T18:42+00:00",
+  "proximo_tema": "Dinamarca",
+  "ultima_execucao": "2026-12-10T20:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 40,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Groenlândia",
+  "origem_do_proximo": "Copenhaga",
   "via_do_proximo": {
-    "de": "Groenlândia",
+    "de": "Copenhaga",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 34,
+  "tedio": 43,
   "cena": {
     "id": 310,
     "quando": "2026-12-10T16:21:47+00:00",
@@ -243,23 +243,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 309,
-        "tipo": "borboleta",
-        "desde": "2026-12-10T16:18:35+00:00",
-        "ate": "2026-12-10T18:05:54+00:00"
-      },
-      {
         "id": 311,
         "tipo": "passarinho",
         "desde": "2026-12-10T19:11:20+00:00",
         "ate": "2026-12-10T20:55:23+00:00"
+      },
+      {
+        "id": 312,
+        "tipo": "borboleta",
+        "desde": "2026-12-10T20:18:56+00:00",
+        "ate": "2026-12-10T21:32:19+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T12:47:45+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-09T13:31:04+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -415,9 +411,13 @@
       {
         "quando": "2026-12-10T19:11:20+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-10T20:18:56+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 311,
-    "agenda_ate": "2026-12-10T20:12:45+00:00"
+    "seq": 312,
+    "agenda_ate": "2026-12-10T21:42:33+00:00"
   }
 }

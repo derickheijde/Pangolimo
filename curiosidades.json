@@ -2452,5 +2452,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-10T18:42+00:00"
+  },
+  {
+    "id": 175,
+    "pergunta": "Será que as ilhas onde fica Copenhaga balançam de leve quando passa muita gente na rua?",
+    "termo": "Dinamarca",
+    "origem": "lendo sobre Copenhaga",
+    "entrada": 259,
+    "criada": "2026-12-10T20:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T20:12+00:00"
   }
 ]

@@ -3797,5 +3797,20 @@
     "via": "Círculo Polar Ártico",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 259,
+    "quando": "2026-12-10T20:12+00:00",
+    "atividade": "pesquisa",
+    "tema": "Copenhaga",
+    "fonte": "https://pt.wikipedia.org/wiki/Copenhaga",
+    "texto": "Saindo daquela folha gelada da Groenlândia, fui parar num lugar chamado Copenhaga que fica numa ilha. Achei curioso que tem uma parte da cidade que fica numa ilha e outra numa ilha vizinha, ligadas pela água. Fiquei imaginando se os peixinhos de lá conversam com os barquinhos dos mercadores antigos que deram nome ao porto. Deixei um rastro de limo verdinho bem de leve perto da mesa enquanto lia isso.",
+    "aprendeu": "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0259.svg",
+    "titulo_desenho": "Ilhas de Copenhaga",
+    "via": "Groenlândia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

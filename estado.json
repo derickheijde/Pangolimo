@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 57,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "comendo",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.747
+      "recente": 2.725
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.741
+      "recente": 0.735
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.21
+      "recente": 0.208
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.558
+      "recente": 1.545
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.503
+      "recente": 1.491
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.896
+      "recente": 0.889
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.431
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.377
+      "recente": 1.366
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.328
+      "recente": 1.317
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.297
     },
     {
       "tema": "soldados formigas",
@@ -64,27 +64,27 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.968
+      "recente": 0.96
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.527
+      "recente": 0.523
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.813
+      "recente": 0.806
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Esquilo",
@@ -94,12 +94,12 @@
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.951
+      "recente": 0.943
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.951
+      "recente": 0.943
     },
     {
       "tema": "Molusco",
@@ -109,52 +109,52 @@
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.916
+      "recente": 0.909
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.916
+      "recente": 0.909
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.594
+      "recente": 0.589
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.542
+      "recente": 0.538
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.218
+      "recente": 0.216
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.755
+      "recente": 0.749
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.755
+      "recente": 0.749
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.442
+      "recente": 0.438
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.735
+      "recente": 0.729
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.428
+      "recente": 0.425
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio."
   ],
   "proximo_tema": "Projeção de Eckert IV",
-  "ultima_execucao": "2026-12-10T05:27+00:00",
+  "ultima_execucao": "2026-12-10T06:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 12,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-10T07:57+00:00"
   },
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Projeção quincuncial de Peirce",
   "via_do_proximo": {
     "de": "Projeção quincuncial de Peirce",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-09T21:49+00:00"
   },
-  "tedio": 49,
+  "tedio": 52,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -289,17 +289,15 @@
           "quando": "2026-12-10T05:05:05+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 303,
+        "tipo": "ratinho",
+        "desde": "2026-12-10T07:01:50+00:00",
+        "ate": "2026-12-10T07:53:56+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-08T20:13:32+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-08T21:09:35+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-08T22:30:35+00:00",
         "texto": "uma coruja pousou num galho"
@@ -455,9 +453,13 @@
       {
         "quando": "2026-12-10T05:27:04+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-10T07:01:50+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 302,
-    "agenda_ate": "2026-12-10T06:57:04+00:00"
+    "seq": 303,
+    "agenda_ate": "2026-12-10T07:30:40+00:00"
   }
 }

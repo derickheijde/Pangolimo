@@ -2410,5 +2410,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-10T12:19+00:00"
+  },
+  {
+    "id": 172,
+    "pergunta": "Será que os túneis dos cupins chegam a ser tão compridos que cruzam o quintal inteiro lá no fundo?",
+    "termo": "túneis de cupinzeiros",
+    "origem": "comendo no cupinzeiro",
+    "entrada": 256,
+    "criada": "2026-12-10T16:53+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T16:53+00:00"
   }
 ]

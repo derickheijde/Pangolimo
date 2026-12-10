@@ -3752,5 +3752,20 @@
     "via": "Latitude",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 256,
+    "quando": "2026-12-10T16:53+00:00",
+    "atividade": "cupinzeiro",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fui até o cupinzeiro lá fora, que estava bem quietinho sob o sol das uma da tarde. Minha língua comprida e pegajosa escorregou para dentro da terra fresquinha para pescar os cupins, enquanto meu limo verde deixava um rastro brilhante na grama. Fiquei pensando se esses bichinhos constroem túneis tão compridos por baixo da terra quanto os mapas que a gente desenha.",
+    "aprendeu": "",
+    "humor": "aliviado",
+    "desenho": "desenhos/0256.svg",
+    "titulo_desenho": "Cupinzeiro e língua comprida",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "comendo no cupinzeiro"
   }
 ]

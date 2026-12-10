@@ -1,60 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 83,
   "dormindo": false,
-  "acao": "observando_visita",
+  "acao": "comendo_cupinzeiro",
   "humor": "aliviado",
   "interesses": [
     {
-      "tema": "Projeção quincuncial de Peirce",
-      "peso": 3,
-      "recente": 2.343
-    },
-    {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.631
+      "recente": 0.626
+    },
+    {
+      "tema": "Projeção quincuncial de Peirce",
+      "peso": 3,
+      "recente": 2.325
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.18
+      "recente": 0.179
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.852
+      "recente": 1.837
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.786
+      "recente": 1.772
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.764
+      "recente": 0.758
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.319
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.282
-    },
-    {
-      "tema": "Terra Adélia",
-      "peso": 2,
-      "recente": 1.23
-    },
-    {
-      "tema": "Geografia da França",
-      "peso": 2,
-      "recente": 1.175
+      "recente": 1.272
     },
     {
       "tema": "soldados formigas",
@@ -62,39 +52,44 @@
       "recente": 0.022
     },
     {
+      "tema": "Terra Adélia",
+      "peso": 2,
+      "recente": 1.22
+    },
+    {
+      "tema": "Geografia da França",
+      "peso": 2,
+      "recente": 1.166
+    },
+    {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.133
+      "recente": 1.124
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.105
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.826
+      "recente": 0.82
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.449
+      "recente": 0.445
+    },
+    {
+      "tema": "arquitetura de cupinzeiros",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.692
-    },
-    {
-      "tema": "Trópico de Capricórnio",
-      "peso": 1,
-      "recente": 0.942
-    },
-    {
-      "tema": "Círculo Polar Ártico",
-      "peso": 1,
-      "recente": 0.942
+      "recente": 0.687
     },
     {
       "tema": "Esquilo",
@@ -107,54 +102,59 @@
       "recente": 0.039
     },
     {
+      "tema": "Trópico de Capricórnio",
+      "peso": 1,
+      "recente": 0.935
+    },
+    {
+      "tema": "Círculo Polar Ártico",
+      "peso": 1,
+      "recente": 0.935
+    },
+    {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.877
+      "recente": 0.87
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.877
+      "recente": 0.87
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.853
+      "recente": 0.846
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.853
+      "recente": 0.846
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.811
+      "recente": 0.805
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.811
+      "recente": 0.805
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.508
-    },
-    {
-      "tema": "fases da lua",
-      "peso": 1,
-      "recente": 0.781
-    },
-    {
-      "tema": "céu noturno",
-      "peso": 1,
-      "recente": 0.781
+      "recente": 0.504
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.188
+      "recente": 0.187
+    },
+    {
+      "tema": "fases da lua",
+      "peso": 1,
+      "recente": 0.775
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra."
   ],
   "proximo_tema": "Círculo Polar Ártico",
-  "ultima_execucao": "2026-12-10T16:21+00:00",
+  "ultima_execucao": "2026-12-10T16:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Trópicos",
   "via_do_proximo": {
     "de": "Trópicos",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 20,
+  "tedio": 23,
   "cena": {
     "id": 310,
     "quando": "2026-12-10T16:21:47+00:00",
@@ -243,12 +243,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 306,
-        "tipo": "lagarta",
-        "desde": "2026-12-10T12:34:45+00:00",
-        "ate": "2026-12-10T14:38:51+00:00"
-      },
-      {
         "id": 308,
         "tipo": "aranha",
         "desde": "2026-12-10T15:02:11+00:00",
@@ -262,10 +256,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T10:11:07+00:00",
-        "texto": "Pangolimo conversou com uma aranha e a conversa azedou"
-      },
       {
         "quando": "2026-12-09T12:01:55+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -428,6 +418,6 @@
       }
     ],
     "seq": 310,
-    "agenda_ate": "2026-12-10T17:51:47+00:00"
+    "agenda_ate": "2026-12-10T18:23:49+00:00"
   }
 }

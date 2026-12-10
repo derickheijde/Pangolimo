@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 84,
+  "dormindo": false,
+  "acao": "brincando_lama",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.466
+      "recente": 2.4
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.665
+      "recente": 0.647
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.189
+      "recente": 0.184
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.949
+      "recente": 1.897
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.88
+      "recente": 1.83
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.805
+      "recente": 0.783
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.398
+      "recente": 1.361
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.314
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.295
+      "recente": 1.26
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.204
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.023
+      "recente": 0.022
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.161
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.142
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.846
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.473
+      "recente": 0.46
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.728
+      "recente": 0.709
     },
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.965
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.965
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.047
+      "recente": 0.046
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.041
+      "recente": 0.04
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.898
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.898
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.874
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.874
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.854
+      "recente": 0.831
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.854
+      "recente": 0.831
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.534
+      "recente": 0.52
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.822
+      "recente": 0.8
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.822
+      "recente": 0.8
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.197
+      "recente": 0.192
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra."
   ],
   "proximo_tema": "Círculo Polar Ártico",
-  "ultima_execucao": "2026-12-10T12:50+00:00",
+  "ultima_execucao": "2026-12-10T14:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 40,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Trópicos",
   "via_do_proximo": {
     "de": "Trópicos",
@@ -223,43 +223,11 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 92,
-  "cena": {
-    "id": 302,
-    "quando": "2026-12-10T05:27:04+00:00",
-    "tipo": "conversa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "👀"
-      },
-      {
-        "q": "p",
-        "e": "🙂"
-      },
-      {
-        "q": "v",
-        "e": "🕷️"
-      },
-      {
-        "q": "p",
-        "e": "😊"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "a aranha desceu para espiar o que ele fazia",
-    "iniciou": "visitante"
-  },
+  "tedio": 60,
+  "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 304,
-        "tipo": "borboleta",
-        "desde": "2026-12-10T10:01:15+00:00",
-        "ate": "2026-12-10T11:18:05+00:00"
-      },
       {
         "id": 305,
         "tipo": "aranha",
@@ -277,13 +245,15 @@
         "tipo": "cobra",
         "desde": "2026-12-10T12:41:52+00:00",
         "ate": "2026-12-10T13:26:04+00:00"
+      },
+      {
+        "id": 308,
+        "tipo": "aranha",
+        "desde": "2026-12-10T15:02:11+00:00",
+        "ate": "2026-12-10T16:09:29+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T07:14:33+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-09T07:34:08+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -439,9 +409,17 @@
       {
         "quando": "2026-12-10T12:41:52+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-10T15:02:11+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-10T14:42:45+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 307,
-    "agenda_ate": "2026-12-10T14:20:27+00:00"
+    "seq": 308,
+    "agenda_ate": "2026-12-10T16:12:45+00:00"
   }
 }

@@ -2156,7 +2156,19 @@
   {
     "tema": "Trópicos",
     "origem": "Latitude",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-10T09:47+00:00"
+  },
+  {
+    "tema": "Trópico de Capricórnio",
+    "origem": "Trópicos",
+    "vezes": 0,
+    "desde": "2026-12-10T12:19+00:00"
+  },
+  {
+    "tema": "Círculo Polar Ártico",
+    "origem": "Trópicos",
+    "vezes": 0,
+    "desde": "2026-12-10T12:19+00:00"
   }
 ]

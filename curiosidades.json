@@ -2396,5 +2396,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-10T09:47+00:00"
+  },
+  {
+    "id": 171,
+    "pergunta": "Será que lá perto do círculo polar a luz do sol some por muitos dias seguidos igualzinho à noite lá no meu formigueiro?",
+    "termo": "Círculo Polar Ártico",
+    "origem": "lendo sobre Trópicos",
+    "entrada": 255,
+    "criada": "2026-12-10T12:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T12:19+00:00"
   }
 ]

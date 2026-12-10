@@ -1,65 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
-  "dormindo": false,
-  "acao": "comendo",
+  "energia": 18,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.535
+      "recente": 2.485
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.683
+      "recente": 0.67
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.194
+      "recente": 0.19
+    },
+    {
+      "tema": "Trópicos",
+      "peso": 2,
+      "recente": 1.964
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.932
-    },
-    {
-      "tema": "Mapa-múndi",
-      "peso": 2,
-      "recente": 1.437
+      "recente": 1.894
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.827
+      "recente": 0.811
+    },
+    {
+      "tema": "Mapa-múndi",
+      "peso": 2,
+      "recente": 1.409
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.387
+      "recente": 1.36
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.305
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.271
-    },
-    {
-      "tema": "Delfinado",
-      "peso": 2,
-      "recente": 1.226
-    },
-    {
-      "tema": "Bretanha",
-      "peso": 2,
-      "recente": 1.206
+      "recente": 1.246
     },
     {
       "tema": "soldados formigas",
@@ -67,94 +62,99 @@
       "recente": 0.023
     },
     {
+      "tema": "Delfinado",
+      "peso": 2,
+      "recente": 1.202
+    },
+    {
+      "tema": "Bretanha",
+      "peso": 2,
+      "recente": 1.182
+    },
+    {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.876
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.487
+      "recente": 0.477
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.734
     },
     {
-      "tema": "Trópicos",
+      "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.983
+      "recente": 1.0
     },
     {
-      "tema": "Projeção de Eckert IV",
+      "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 0.949
-    },
-    {
-      "tema": "Projeção cilíndrica",
-      "peso": 1,
-      "recente": 0.949
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.048
+      "recente": 0.047
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.042
+      "recente": 0.041
+    },
+    {
+      "tema": "Projeção de Eckert IV",
+      "peso": 1,
+      "recente": 0.93
+    },
+    {
+      "tema": "Projeção cilíndrica",
+      "peso": 1,
+      "recente": 0.93
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.905
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.905
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.877
+      "recente": 0.86
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.877
-    },
-    {
-      "tema": "fases da lua",
-      "peso": 1,
-      "recente": 0.845
-    },
-    {
-      "tema": "céu noturno",
-      "peso": 1,
-      "recente": 0.845
+      "recente": 0.86
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.549
+      "recente": 0.538
     },
     {
-      "tema": "Antirrealismo",
-      "peso": 2,
-      "recente": 0.5
+      "tema": "fases da lua",
+      "peso": 1,
+      "recente": 0.828
+    },
+    {
+      "tema": "céu noturno",
+      "peso": 1,
+      "recente": 0.828
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.202
-    },
-    {
-      "tema": "Aranhas saltadoras",
-      "peso": 1,
-      "recente": 0.697
+      "recente": 0.198
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
     "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
     "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
@@ -203,17 +202,18 @@
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
-    "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta."
+    "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
+    "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra."
   ],
-  "proximo_tema": "Trópicos",
-  "ultima_execucao": "2026-12-10T10:58+00:00",
+  "proximo_tema": "Círculo Polar Ártico",
+  "ultima_execucao": "2026-12-10T12:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 16,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Latitude",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Trópicos",
   "via_do_proximo": {
-    "de": "Latitude",
+    "de": "Trópicos",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 81,
+  "tedio": 89,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -265,17 +265,21 @@
         "tipo": "aranha",
         "desde": "2026-12-10T12:00:04+00:00",
         "ate": "2026-12-10T12:51:13+00:00"
+      },
+      {
+        "id": 306,
+        "tipo": "lagarta",
+        "desde": "2026-12-10T12:34:45+00:00",
+        "ate": "2026-12-10T14:38:51+00:00"
+      },
+      {
+        "id": 307,
+        "tipo": "cobra",
+        "desde": "2026-12-10T12:41:52+00:00",
+        "ate": "2026-12-10T13:26:04+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T03:17:33+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-09T05:01:38+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-09T07:14:33+00:00",
         "texto": "uma coruja pousou num galho"
@@ -427,9 +431,17 @@
       {
         "quando": "2026-12-10T12:00:04+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-10T12:34:45+00:00",
+        "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-10T12:41:52+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 305,
-    "agenda_ate": "2026-12-10T12:28:06+00:00"
+    "seq": 307,
+    "agenda_ate": "2026-12-10T13:49:58+00:00"
   }
 }

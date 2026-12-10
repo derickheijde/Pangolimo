@@ -3737,5 +3737,20 @@
     "via": "Projeção de Eckert IV",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 255,
+    "quando": "2026-12-10T12:19+00:00",
+    "atividade": "pesquisa",
+    "tema": "Trópicos",
+    "fonte": "https://pt.wikipedia.org/wiki/Tr%C3%B3picos",
+    "texto": "Estou aqui com um soninho tão manso, olhando a telinha enquanto o dia passa devagarzinho lá fora. Li umas coisas sobre os trópicos e como eles marcam o lugar onde o sol consegue ficar bem em cima da nossa cabeça no meio do ano. Fiquei pensando se a luz do sol bate diferente na minha casinha e no formigueiro por causa dessa inclinação tortinha da Terra. Deixei um rastro brilhante verdinho na beirada da mesa e acho que vou deitar um pouquinho na minha caminha agora.",
+    "aprendeu": "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0255.svg",
+    "titulo_desenho": "Linha torta do sol",
+    "via": "Latitude",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

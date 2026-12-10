@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 35,
-  "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "energia": 19,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.829
+      "recente": 2.776
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.577
+      "recente": 0.566
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.14
+      "recente": 2.1
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.166
+      "recente": 0.163
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.801
+      "recente": 1.767
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.691
+      "recente": 1.659
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.632
+      "recente": 1.601
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.698
+      "recente": 0.685
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.215
+      "recente": 1.192
     },
     {
       "tema": "soldados formigas",
@@ -59,102 +59,102 @@
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.17
+      "recente": 1.148
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.101
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.073
+      "recente": 1.053
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.033
+      "recente": 1.014
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.018
+      "recente": 0.999
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.741
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.409
+      "recente": 0.401
     },
     {
       "tema": "Copenhaga",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.948
     },
     {
       "tema": "Dinamarca",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.948
     },
     {
       "tema": "Ilhas Féroe",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.948
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.921
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.633
+      "recente": 0.621
     },
     {
       "tema": "arquitetura de cupinzeiros",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.903
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.042
+      "recente": 0.041
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.862
+      "recente": 0.846
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.801
+      "recente": 0.786
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.801
+      "recente": 0.786
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.778
+      "recente": 0.763
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.778
+      "recente": 0.763
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa."
   ],
   "proximo_tema": "Dinamarca",
-  "ultima_execucao": "2026-12-10T22:34+00:00",
+  "ultima_execucao": "2026-12-10T23:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-10T23:49+00:00"
-  },
-  "ultima_atividade": "cupinzeiro",
+  "fome": 19,
+  "evento": null,
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Copenhaga",
   "via_do_proximo": {
     "de": "Copenhaga",
@@ -227,23 +223,45 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 4,
-  "cena": null,
-  "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
+  "tedio": 0,
+  "cena": {
+    "id": 316,
+    "quando": "2026-12-10T23:52:52+00:00",
+    "tipo": "briga",
+    "visitante": "coruja",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "😠"
+      },
+      {
+        "q": "p",
+        "e": "😨"
+      },
+      {
+        "q": "v",
+        "e": "💢"
+      },
+      {
+        "q": "p",
+        "e": "😠"
+      },
+      {
+        "q": "v",
+        "e": "😤"
+      },
+      {
+        "q": "p",
+        "e": "😣"
+      }
+    ],
+    "resultado": "perdeu",
+    "assunto": null,
+    "iniciou": null
+  },
+  "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 311,
-        "tipo": "passarinho",
-        "desde": "2026-12-10T19:11:20+00:00",
-        "ate": "2026-12-10T20:55:23+00:00"
-      },
-      {
-        "id": 312,
-        "tipo": "borboleta",
-        "desde": "2026-12-10T20:18:56+00:00",
-        "ate": "2026-12-10T21:32:19+00:00"
-      },
       {
         "id": 314,
         "tipo": "coruja",
@@ -262,10 +280,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T17:38:12+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-09T19:04:19+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -415,6 +429,10 @@
         "texto": "uma coruja pousou num galho"
       },
       {
+        "quando": "2026-12-10T22:34:36+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-10T23:27:17+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -423,11 +441,11 @@
         "texto": "a coruja pegou o ratinho"
       },
       {
-        "quando": "2026-12-10T22:34:36+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
+        "quando": "2026-12-10T23:52:52+00:00",
+        "texto": "Pangolimo brigou com uma coruja, perdeu e voltou para a toca"
       }
     ],
-    "seq": 315,
-    "agenda_ate": "2026-12-11T00:04:36+00:00"
+    "seq": 316,
+    "agenda_ate": "2026-12-11T01:22:52+00:00"
   }
 }

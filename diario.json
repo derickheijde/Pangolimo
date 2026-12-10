@@ -3662,5 +3662,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 250,
+    "quando": "2026-12-10T02:03+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Uma cobra comprida apareceu perto do cupinzeiro e veio deslizando rápido na minha direção. Eu fiquei com tanto susto que me enrolei logo numa bolinha bem firme na grama, soltando um pouquinho de limo verde. Ela deu um esbarrão nas minhas escamas, achou escorregadio demais e foi embora sem olhar para trás.",
+    "aprendeu": "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0250.svg",
+    "titulo_desenho": "bolinha e fita laranja",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "brigando com uma cobra"
   }
 ]

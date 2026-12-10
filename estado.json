@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 90,
+  "energia": 76,
   "dormindo": false,
-  "acao": "comendo",
-  "humor": "assustado",
+  "acao": "brigando",
+  "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.791
+      "recente": 0.778
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.225
+      "recente": 0.221
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.665
+      "recente": 1.637
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.606
+      "recente": 1.579
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.957
+      "recente": 0.941
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.542
+      "recente": 1.516
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.471
+      "recente": 1.447
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.395
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.397
+      "recente": 1.374
     },
     {
       "tema": "soldados formigas",
@@ -59,102 +59,102 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.034
+      "recente": 1.017
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.855
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.562
+      "recente": 0.553
+    },
+    {
+      "tema": "escamas",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "serpentes",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.963
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.963
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.055
+      "recente": 0.054
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.049
+      "recente": 0.048
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.634
+      "recente": 0.624
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.579
-    },
-    {
-      "tema": "Projeção quincuncial de Peirce",
-      "peso": 1,
-      "recente": 0.843
+      "recente": 0.569
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.234
+      "recente": 0.23
+    },
+    {
+      "tema": "Projeção quincuncial de Peirce",
+      "peso": 1,
+      "recente": 0.829
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.793
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.793
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.785
+      "recente": 0.772
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.473
+      "recente": 0.465
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.458
+      "recente": 0.45
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.455
+      "recente": 0.447
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.44
-    },
-    {
-      "tema": "Provença",
-      "peso": 1,
-      "recente": 0.716
-    },
-    {
-      "tema": "Nações celtas",
-      "peso": 1,
-      "recente": 0.705
+      "recente": 0.433
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as proteínas são macromoléculas formadas por cadeias de aminoácidos que participam de quase todos os processos celulares.",
     "Aprendi que os carboidratos fornecem energia, guardam reservas como o glicogênio nos animais e ajudam nas estruturas das células.",
     "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos.",
     "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
@@ -203,14 +202,15 @@
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
-    "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda."
+    "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
+    "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-10T00:54+00:00",
+  "ultima_execucao": "2026-12-10T02:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Mapa-múndi",
   "via_do_proximo": {
     "de": "Mapa-múndi",
@@ -223,47 +223,41 @@
     "tema": null,
     "desde": "2026-12-09T21:49+00:00"
   },
-  "tedio": 87,
+  "tedio": 69,
   "cena": {
-    "id": 295,
-    "quando": "2026-12-09T23:44:01+00:00",
-    "tipo": "conversa",
-    "visitante": "aranha",
+    "id": 297,
+    "quando": "2026-12-10T02:03:18+00:00",
+    "tipo": "briga",
+    "visitante": "cobra",
     "conversa": [
       {
         "q": "v",
-        "e": "👀"
+        "e": "🐍"
       },
       {
         "q": "p",
-        "e": "🙂"
+        "e": "😠"
       },
       {
         "q": "v",
-        "e": "🕷️"
+        "e": "💢"
       },
       {
         "q": "p",
-        "e": "😊"
+        "e": "😡"
+      },
+      {
+        "q": "p",
+        "e": "😎"
       }
     ],
-    "resultado": "amizade",
-    "assunto": "a aranha desceu para espiar o que ele fazia",
-    "iniciou": "visitante"
+    "resultado": "venceu",
+    "assunto": null,
+    "iniciou": null
   },
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 289,
-        "tipo": "ratinho",
-        "desde": "2026-12-09T22:32:36+00:00",
-        "ate": "2026-12-09T23:24:33+00:00",
-        "fim": {
-          "quando": "2026-12-09T23:24:27+00:00",
-          "resultado": "fugiu"
-        }
-      },
       {
         "id": 290,
         "tipo": "coruja",
@@ -310,7 +304,7 @@
         "id": 296,
         "tipo": "cobra",
         "desde": "2026-12-10T01:50:44+00:00",
-        "ate": "2026-12-10T03:04:59+00:00"
+        "ate": "2026-12-10T02:03:18+00:00"
       }
     ],
     "log": [
@@ -473,9 +467,13 @@
       {
         "quando": "2026-12-10T01:50:44+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-10T02:03:18+00:00",
+        "texto": "Pangolimo brigou com uma cobra e ganhou: o visitante foi embora"
       }
     ],
-    "seq": 296,
-    "agenda_ate": "2026-12-10T02:24:54+00:00"
+    "seq": 297,
+    "agenda_ate": "2026-12-10T03:33:18+00:00"
   }
 }

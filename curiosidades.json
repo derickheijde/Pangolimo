@@ -2326,5 +2326,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-09T23:26+00:00"
+  },
+  {
+    "id": 166,
+    "pergunta": "Será que as cobras também conseguem se enrolar todinhas feito uma bola quando levam um susto no mato?",
+    "termo": "comportamento de defesa de serpentes",
+    "origem": "brigando com uma cobra",
+    "entrada": 250,
+    "criada": "2026-12-10T02:03+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T02:03+00:00"
   }
 ]

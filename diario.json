@@ -3677,5 +3677,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brigando com uma cobra"
+  },
+  {
+    "id": 251,
+    "quando": "2026-12-10T03:58+00:00",
+    "atividade": "pesquisa",
+    "tema": "Projeção quincuncial de Peirce",
+    "fonte": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_quincuncial_de_Peirce",
+    "texto": "Achei meio confuso esse negócio de projeção quincuncial de Peirce que apareceu na tela do computador. Era sobre abrir um mapa redondo num quadrado, colocando o polo norte bem no meio e os pedaços do polo sul nos quatro cantos, parecendo os pontinhos de um dado. Fiquei um tempinho olhando para as linhas tortas da tela, pensando em como os humanos gostam de esticar e amassar o nosso mundo. De repente, fui dar uma espiada em outro lugar e cliquei sem querer num link escrito Projeção de Eckert IV.",
+    "aprendeu": "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0251.svg",
+    "titulo_desenho": "Mapa quadrado do dado",
+    "via": "Mapa-múndi",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

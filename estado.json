@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 38,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.671
+      "recente": 2.632
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.72
+      "recente": 0.709
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.204
+      "recente": 0.201
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.514
+      "recente": 1.492
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.871
+      "recente": 0.858
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.461
+      "recente": 1.44
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.382
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.319
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.272
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.271
+      "recente": 1.252
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.927
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.513
+      "recente": 0.505
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.778
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Latitude",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.958
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.958
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.051
+      "recente": 0.05
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.045
+      "recente": 0.044
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.924
+      "recente": 0.91
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.924
+      "recente": 0.91
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.891
+      "recente": 0.878
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.891
+      "recente": 0.878
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.577
+      "recente": 0.569
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.527
+      "recente": 0.519
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.212
+      "recente": 0.209
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.734
+      "recente": 0.723
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.734
+      "recente": 0.723
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas."
   ],
   "proximo_tema": "Latitude",
-  "ultima_execucao": "2026-12-10T07:23+00:00",
+  "ultima_execucao": "2026-12-10T08:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-10T07:57+00:00"
-  },
-  "ultima_atividade": "pesquisa",
+  "fome": 36,
+  "evento": null,
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Projeção de Eckert IV",
   "via_do_proximo": {
     "de": "Projeção de Eckert IV",
@@ -222,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "jornal",
-    "descricao": "um programa de entrevistas",
+    "genero": "novela",
+    "descricao": "uma novela",
     "tema": null,
-    "desde": "2026-12-09T21:49+00:00"
+    "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 60,
+  "tedio": 66,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -258,18 +254,6 @@
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 299,
-        "tipo": "coruja",
-        "desde": "2026-12-10T04:14:40+00:00",
-        "ate": "2026-12-10T05:45:42+00:00"
-      },
-      {
-        "id": 300,
-        "tipo": "aranha",
-        "desde": "2026-12-10T04:30:11+00:00",
-        "ate": "2026-12-10T06:00:05+00:00"
-      },
       {
         "id": 303,
         "tipo": "ratinho",
@@ -440,6 +424,6 @@
       }
     ],
     "seq": 303,
-    "agenda_ate": "2026-12-10T08:53:33+00:00"
+    "agenda_ate": "2026-12-10T09:54:18+00:00"
   }
 }

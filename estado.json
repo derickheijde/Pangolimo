@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
+  "energia": 71,
   "dormindo": false,
-  "acao": "brigando",
+  "acao": "brincando_grama",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.778
+      "recente": 0.763
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.221
+      "recente": 0.217
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.637
+      "recente": 1.605
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.579
+      "recente": 1.548
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.941
+      "recente": 0.922
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.516
+      "recente": 1.486
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.418
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.395
+      "recente": 1.368
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.374
+      "recente": 1.347
     },
     {
       "tema": "soldados formigas",
@@ -59,102 +59,102 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 1.017
+      "recente": 0.997
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.838
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.553
+      "recente": 0.542
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.944
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.944
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.054
+      "recente": 0.053
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.048
+      "recente": 0.047
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.612
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.569
+      "recente": 0.558
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.23
+      "recente": 0.225
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 1,
-      "recente": 0.829
+      "recente": 0.813
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.793
+      "recente": 0.777
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.793
+      "recente": 0.777
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.772
+      "recente": 0.757
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.465
+      "recente": 0.456
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.45
+      "recente": 0.441
     },
     {
       "tema": "Núcleo celular",
       "peso": 2,
-      "recente": 0.447
+      "recente": 0.438
     },
     {
       "tema": "Reprodução sexuada",
       "peso": 2,
-      "recente": 0.433
+      "recente": 0.424
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar."
   ],
   "proximo_tema": "Projeção quincuncial de Peirce",
-  "ultima_execucao": "2026-12-10T02:03+00:00",
+  "ultima_execucao": "2026-12-10T03:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 37,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Mapa-múndi",
@@ -223,38 +223,8 @@
     "tema": null,
     "desde": "2026-12-09T21:49+00:00"
   },
-  "tedio": 69,
-  "cena": {
-    "id": 297,
-    "quando": "2026-12-10T02:03:18+00:00",
-    "tipo": "briga",
-    "visitante": "cobra",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🐍"
-      },
-      {
-        "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "v",
-        "e": "💢"
-      },
-      {
-        "q": "p",
-        "e": "😡"
-      },
-      {
-        "q": "p",
-        "e": "😎"
-      }
-    ],
-    "resultado": "venceu",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 57,
+  "cena": null,
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
@@ -265,69 +235,35 @@
         "ate": "2026-12-10T01:51:49+00:00"
       },
       {
-        "id": 291,
-        "tipo": "aranha",
-        "desde": "2026-12-09T23:40:11+00:00",
-        "ate": "2026-12-10T00:15:08+00:00"
-      },
-      {
-        "id": 292,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T00:04:30+00:00",
-        "ate": "2026-12-10T00:07:01+00:00",
-        "fim": {
-          "quando": "2026-12-10T00:06:55+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
-        "id": 293,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T00:43:31+00:00",
-        "ate": "2026-12-10T00:46:50+00:00",
-        "fim": {
-          "quando": "2026-12-10T00:46:44+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
-        "id": 294,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T01:01:05+00:00",
-        "ate": "2026-12-10T01:10:36+00:00",
-        "fim": {
-          "quando": "2026-12-10T01:10:30+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
         "id": 296,
         "tipo": "cobra",
         "desde": "2026-12-10T01:50:44+00:00",
         "ate": "2026-12-10T02:03:18+00:00"
+      },
+      {
+        "id": 298,
+        "tipo": "ratinho",
+        "desde": "2026-12-10T03:37:22+00:00",
+        "ate": "2026-12-10T04:24:32+00:00",
+        "fim": {
+          "quando": "2026-12-10T04:24:26+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 299,
+        "tipo": "coruja",
+        "desde": "2026-12-10T04:14:40+00:00",
+        "ate": "2026-12-10T05:45:42+00:00"
+      },
+      {
+        "id": 300,
+        "tipo": "aranha",
+        "desde": "2026-12-10T04:30:11+00:00",
+        "ate": "2026-12-10T06:00:05+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-08T08:14:44+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-08T08:58:00+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-08T09:02:34+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
-      {
-        "quando": "2026-12-08T09:32:02+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-08T11:22:39+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-08T15:23:20+00:00",
         "texto": "uma borboleta chegou voando"
@@ -471,9 +407,29 @@
       {
         "quando": "2026-12-10T02:03:18+00:00",
         "texto": "Pangolimo brigou com uma cobra e ganhou: o visitante foi embora"
+      },
+      {
+        "quando": "2026-12-10T03:37:22+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-10T04:14:40+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-10T04:24:26+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-10T04:30:11+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-10T03:25:39+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
-    "seq": 297,
-    "agenda_ate": "2026-12-10T03:33:18+00:00"
+    "seq": 300,
+    "agenda_ate": "2026-12-10T04:55:39+00:00"
   }
 }

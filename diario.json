@@ -3782,5 +3782,20 @@
     "via": "Trópicos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 258,
+    "quando": "2026-12-10T18:42+00:00",
+    "atividade": "pesquisa",
+    "tema": "Groenlândia",
+    "fonte": "https://pt.wikipedia.org/wiki/Groenl%C3%A2ndia",
+    "texto": "Olhei para a tela do computador e vi que a Groenlândia é uma ilha grandona, considerada a maior do mundo, que fica bem perto daquele Círculo Polar Ártico que descobri antes. Fiquei imaginando se o meu limo verde ia brilhar forte no meio de tanto gelo branco. Deixei um rastro brilhante enquanto andava devagar até o mural para pendurar mais um desenho tortinho.",
+    "aprendeu": "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0258.svg",
+    "titulo_desenho": "Ilha de gelo e meu rastro",
+    "via": "Círculo Polar Ártico",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

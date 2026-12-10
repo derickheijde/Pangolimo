@@ -1,55 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 56,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
+      "tema": "Groenlândia",
+      "peso": 3,
+      "recente": 2.993
+    },
+    {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.614
+      "recente": 0.61
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.28
+      "recente": 2.264
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.176
+      "recente": 0.175
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.917
+      "recente": 1.904
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.802
+      "recente": 1.79
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.738
+      "recente": 1.726
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.743
+      "recente": 0.738
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.285
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.247
+      "recente": 1.238
     },
     {
       "tema": "soldados formigas",
@@ -59,52 +64,47 @@
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.196
+      "recente": 1.188
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.143
+      "recente": 1.135
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.094
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.077
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.798
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.436
+      "recente": 0.433
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Groenlândia",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "arquitetura de cupinzeiros",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.674
+      "recente": 0.669
     },
     {
       "tema": "Esquilo",
@@ -119,42 +119,42 @@
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.917
+      "recente": 0.911
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.853
+      "recente": 0.847
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.853
+      "recente": 0.847
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.83
+      "recente": 0.824
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.83
+      "recente": 0.824
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.494
+      "recente": 0.491
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.789
+      "recente": 0.784
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.789
+      "recente": 0.784
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
     "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
     "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
@@ -203,17 +202,18 @@
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
-    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe."
+    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
+    "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico."
   ],
-  "proximo_tema": "Groenlândia",
-  "ultima_execucao": "2026-12-10T18:14+00:00",
+  "proximo_tema": "Copenhaga",
+  "ultima_execucao": "2026-12-10T18:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 20,
+  "fome": 25,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Círculo Polar Ártico",
+  "origem_do_proximo": "Groenlândia",
   "via_do_proximo": {
-    "de": "Círculo Polar Ártico",
+    "de": "Groenlândia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 31,
+  "tedio": 34,
   "cena": {
     "id": 310,
     "quando": "2026-12-10T16:21:47+00:00",
@@ -418,6 +418,6 @@
       }
     ],
     "seq": 311,
-    "agenda_ate": "2026-12-10T19:44:02+00:00"
+    "agenda_ate": "2026-12-10T20:12:45+00:00"
   }
 }

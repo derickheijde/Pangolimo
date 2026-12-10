@@ -1,50 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
+  "energia": 68,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.626
+      "recente": 0.614
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.325
+      "recente": 2.28
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.179
+      "recente": 0.176
+    },
+    {
+      "tema": "Círculo Polar Ártico",
+      "peso": 2,
+      "recente": 1.917
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.837
+      "recente": 1.802
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.772
+      "recente": 1.738
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.758
+      "recente": 0.743
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.319
+      "recente": 1.294
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.247
     },
     {
       "tema": "soldados formigas",
@@ -54,107 +59,102 @@
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.22
+      "recente": 1.196
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.166
+      "recente": 1.143
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.124
+      "recente": 1.102
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.105
+      "recente": 1.084
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.804
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.445
+      "recente": 0.436
     },
     {
-      "tema": "arquitetura de cupinzeiros",
+      "tema": "Territórios Árticos Britânicos",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Groenlândia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "arquitetura de cupinzeiros",
+      "peso": 1,
+      "recente": 0.981
+    },
+    {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.687
+      "recente": 0.674
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.045
+      "recente": 0.044
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.039
+      "recente": 0.038
     },
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.935
-    },
-    {
-      "tema": "Círculo Polar Ártico",
-      "peso": 1,
-      "recente": 0.935
+      "recente": 0.917
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.87
+      "recente": 0.853
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.87
+      "recente": 0.853
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.846
+      "recente": 0.83
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.846
-    },
-    {
-      "tema": "escamas",
-      "peso": 1,
-      "recente": 0.805
-    },
-    {
-      "tema": "serpentes",
-      "peso": 1,
-      "recente": 0.805
+      "recente": 0.83
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.504
+      "recente": 0.494
     },
     {
-      "tema": "Míconos",
-      "peso": 3,
-      "recente": 0.187
-    },
-    {
-      "tema": "fases da lua",
+      "tema": "escamas",
       "peso": 1,
-      "recente": 0.775
+      "recente": 0.789
+    },
+    {
+      "tema": "serpentes",
+      "peso": 1,
+      "recente": 0.789
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
     "Aprendi que um objeto é aquilo que está posto diante de nós, não sendo apenas uma coisa qualquer, mas algo com o qual nos relacionamos.",
     "Aprendi que o subjetivismo é a ideia de que a verdade depende de cada sujeito e que a mente pode projetar o objeto.",
@@ -203,17 +202,18 @@
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
-    "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra."
+    "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
+    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe."
   ],
-  "proximo_tema": "Círculo Polar Ártico",
-  "ultima_execucao": "2026-12-10T16:53+00:00",
+  "proximo_tema": "Groenlândia",
+  "ultima_execucao": "2026-12-10T18:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 20,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
-  "origem_do_proximo": "Trópicos",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Círculo Polar Ártico",
   "via_do_proximo": {
-    "de": "Trópicos",
+    "de": "Círculo Polar Ártico",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 23,
+  "tedio": 31,
   "cena": {
     "id": 310,
     "quando": "2026-12-10T16:21:47+00:00",
@@ -243,23 +243,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 308,
-        "tipo": "aranha",
-        "desde": "2026-12-10T15:02:11+00:00",
-        "ate": "2026-12-10T16:09:29+00:00"
-      },
-      {
         "id": 309,
         "tipo": "borboleta",
         "desde": "2026-12-10T16:18:35+00:00",
         "ate": "2026-12-10T18:05:54+00:00"
+      },
+      {
+        "id": 311,
+        "tipo": "passarinho",
+        "desde": "2026-12-10T19:11:20+00:00",
+        "ate": "2026-12-10T20:55:23+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T12:01:55+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-09T12:47:45+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -415,9 +411,13 @@
       {
         "quando": "2026-12-10T16:21:47+00:00",
         "texto": "Pangolimo ficou observando uma borboleta"
+      },
+      {
+        "quando": "2026-12-10T19:11:20+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 310,
-    "agenda_ate": "2026-12-10T18:23:49+00:00"
+    "seq": 311,
+    "agenda_ate": "2026-12-10T19:44:02+00:00"
   }
 }

@@ -3767,5 +3767,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "comendo no cupinzeiro"
+  },
+  {
+    "id": 257,
+    "quando": "2026-12-10T18:14+00:00",
+    "atividade": "pesquisa",
+    "tema": "Círculo Polar Ártico",
+    "fonte": "https://pt.wikipedia.org/wiki/C%C3%ADrculo_Polar_%C3%81rtico",
+    "texto": "Hoje continuei olhando as linhas que cobrem o mapa e cheguei no Círculo Polar Ártico, vindo lá dos trópicos. É um lugar onde o sol tira folga em alguns dias do ano e não aparece para dar bom-dia, ficando tudo escuro. Fiquei imaginando se lá em cima, bem longe da minha toca e da minha graminha, o meu rastro verde-limo ia brilhar no gelo escuro. Parece um lugar tão frio e quieto que até a terra deve dormir por semanas inteiras.",
+    "aprendeu": "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0257.svg",
+    "titulo_desenho": "Sol e Gelo",
+    "via": "Trópicos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

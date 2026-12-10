@@ -2168,7 +2168,7 @@
   {
     "tema": "Círculo Polar Ártico",
     "origem": "Trópicos",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-10T12:19+00:00"
   },
   {
@@ -2176,5 +2176,17 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-10T16:53+00:00"
+  },
+  {
+    "tema": "Territórios Árticos Britânicos",
+    "origem": "Círculo Polar Ártico",
+    "vezes": 0,
+    "desde": "2026-12-10T18:14+00:00"
+  },
+  {
+    "tema": "Groenlândia",
+    "origem": "Círculo Polar Ártico",
+    "vezes": 0,
+    "desde": "2026-12-10T18:14+00:00"
   }
 ]

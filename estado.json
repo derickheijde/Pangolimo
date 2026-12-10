@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 18,
+  "energia": 34,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "aliviado",
@@ -9,52 +9,52 @@
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.485
+      "recente": 2.466
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.67
+      "recente": 0.665
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.19
+      "recente": 0.189
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.964
+      "recente": 1.949
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.894
+      "recente": 1.88
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.811
+      "recente": 0.805
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.409
+      "recente": 1.398
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.35
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.305
+      "recente": 1.295
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.246
+      "recente": 1.237
     },
     {
       "tema": "soldados formigas",
@@ -64,37 +64,37 @@
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.193
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.182
+      "recente": 1.173
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.869
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.477
+      "recente": 0.473
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.728
     },
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Esquilo",
@@ -109,52 +109,52 @@
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.923
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.923
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.898
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.898
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.86
+      "recente": 0.854
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.86
+      "recente": 0.854
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.538
+      "recente": 0.534
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.828
+      "recente": 0.822
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.828
+      "recente": 0.822
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.198
+      "recente": 0.197
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra."
   ],
   "proximo_tema": "Círculo Polar Ártico",
-  "ultima_execucao": "2026-12-10T12:19+00:00",
+  "ultima_execucao": "2026-12-10T12:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 32,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Trópicos",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 89,
+  "tedio": 92,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -442,6 +442,6 @@
       }
     ],
     "seq": 307,
-    "agenda_ate": "2026-12-10T13:49:58+00:00"
+    "agenda_ate": "2026-12-10T14:20:27+00:00"
   }
 }

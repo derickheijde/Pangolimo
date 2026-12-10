@@ -3812,5 +3812,20 @@
     "via": "Groenlândia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 260,
+    "quando": "2026-12-10T20:41+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje brinquei de seguir uma borboleta colorida por cima da grama do quintal, fazendo voltas suaves e silenciosas. Foi tão gostoso imitar o jeito leve dela voar que meu limo verde até brilhava devagar na luz da tarde.",
+    "aprendeu": "",
+    "humor": "aliviado",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma borboleta"
   }
 ]

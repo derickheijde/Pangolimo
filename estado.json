@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 35,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.928
+      "recente": 2.907
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.597
+      "recente": 0.593
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.215
+      "recente": 2.199
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.171
+      "recente": 0.17
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.863
+      "recente": 1.85
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.751
+      "recente": 1.738
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.677
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.722
+      "recente": 0.717
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.248
     },
     {
       "tema": "soldados formigas",
@@ -59,67 +59,67 @@
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.202
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.162
+      "recente": 1.154
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.111
+      "recente": 1.103
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.07
+      "recente": 1.062
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.054
+      "recente": 1.046
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.775
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.424
+      "recente": 0.421
     },
     {
       "tema": "Copenhaga",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Dinamarca",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Ilhas Féroe",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.965
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.655
+      "recente": 0.65
     },
     {
       "tema": "arquitetura de cupinzeiros",
       "peso": 1,
-      "recente": 0.953
+      "recente": 0.946
     },
     {
       "tema": "Esquilo",
@@ -134,27 +134,27 @@
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.891
+      "recente": 0.885
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.829
+      "recente": 0.823
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.829
+      "recente": 0.823
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.8
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.8
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa."
   ],
   "proximo_tema": "Dinamarca",
-  "ultima_execucao": "2026-12-10T20:12+00:00",
+  "ultima_execucao": "2026-12-10T20:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 45,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Copenhaga",
   "via_do_proximo": {
     "de": "Copenhaga",
@@ -223,21 +223,33 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 43,
+  "tedio": 26,
   "cena": {
-    "id": 310,
-    "quando": "2026-12-10T16:21:47+00:00",
-    "tipo": "observa",
+    "id": 313,
+    "quando": "2026-12-10T20:41:55+00:00",
+    "tipo": "conversa",
     "visitante": "borboleta",
     "conversa": [
       {
+        "q": "v",
+        "e": "🌼"
+      },
+      {
         "q": "p",
-        "e": "👀"
+        "e": "🤔"
+      },
+      {
+        "q": "v",
+        "e": "🦋"
+      },
+      {
+        "q": "p",
+        "e": "😄"
       }
     ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
+    "resultado": "amizade",
+    "assunto": "brincaram de seguir flores",
+    "iniciou": "pangolimo"
   },
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
@@ -415,9 +427,13 @@
       {
         "quando": "2026-12-10T20:18:56+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-10T20:41:55+00:00",
+        "texto": "Pangolimo conversou com uma borboleta"
       }
     ],
-    "seq": 312,
-    "agenda_ate": "2026-12-10T21:42:33+00:00"
+    "seq": 313,
+    "agenda_ate": "2026-12-10T22:11:55+00:00"
   }
 }

@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 57,
+  "energia": 40,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.725
+      "recente": 2.671
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.735
+      "recente": 0.72
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.208
+      "recente": 0.204
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.545
-    },
-    {
-      "tema": "Fuso horário",
-      "peso": 2,
-      "recente": 1.491
+      "recente": 1.514
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.889
+      "recente": 0.871
+    },
+    {
+      "tema": "Fuso horário",
+      "peso": 2,
+      "recente": 1.461
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.403
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.366
+      "recente": 1.339
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.317
+      "recente": 1.291
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.297
+      "recente": 1.271
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.96
+      "recente": 0.941
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.523
+      "recente": 0.513
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.79
+    },
+    {
+      "tema": "Projeção de Eckert IV",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Projeção cilíndrica",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Latitude",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.972
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.972
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.052
-    },
-    {
-      "tema": "escamas",
-      "peso": 1,
-      "recente": 0.943
-    },
-    {
-      "tema": "serpentes",
-      "peso": 1,
-      "recente": 0.943
+      "recente": 0.051
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.046
+      "recente": 0.045
+    },
+    {
+      "tema": "escamas",
+      "peso": 1,
+      "recente": 0.924
+    },
+    {
+      "tema": "serpentes",
+      "peso": 1,
+      "recente": 0.924
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.909
+      "recente": 0.891
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.909
+      "recente": 0.891
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.589
+      "recente": 0.577
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.538
+      "recente": 0.527
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.216
+      "recente": 0.212
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.749
+      "recente": 0.734
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.749
-    },
-    {
-      "tema": "Glicogênio",
-      "peso": 2,
-      "recente": 0.438
-    },
-    {
-      "tema": "Pinguins",
-      "peso": 1,
-      "recente": 0.729
-    },
-    {
-      "tema": "Proteína",
-      "peso": 2,
-      "recente": 0.425
+      "recente": 0.734
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
     "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
@@ -203,22 +202,23 @@
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
-    "Aprendi que aranha da parede sabe conversar com patinhas e silêncio."
+    "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
+    "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas."
   ],
-  "proximo_tema": "Projeção de Eckert IV",
-  "ultima_execucao": "2026-12-10T06:00+00:00",
+  "proximo_tema": "Latitude",
+  "ultima_execucao": "2026-12-10T07:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 12,
+  "fome": 26,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-10T07:57+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Projeção quincuncial de Peirce",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Projeção de Eckert IV",
   "via_do_proximo": {
-    "de": "Projeção quincuncial de Peirce",
-    "sorteado": true,
+    "de": "Projeção de Eckert IV",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-09T21:49+00:00"
   },
-  "tedio": 52,
+  "tedio": 60,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -259,16 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 298,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T03:37:22+00:00",
-        "ate": "2026-12-10T04:24:32+00:00",
-        "fim": {
-          "quando": "2026-12-10T04:24:26+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
         "id": 299,
         "tipo": "coruja",
         "desde": "2026-12-10T04:14:40+00:00",
@@ -279,16 +269,6 @@
         "tipo": "aranha",
         "desde": "2026-12-10T04:30:11+00:00",
         "ate": "2026-12-10T06:00:05+00:00"
-      },
-      {
-        "id": 301,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T04:58:29+00:00",
-        "ate": "2026-12-10T05:05:11+00:00",
-        "fim": {
-          "quando": "2026-12-10T05:05:05+00:00",
-          "resultado": "fugiu"
-        }
       },
       {
         "id": 303,
@@ -460,6 +440,6 @@
       }
     ],
     "seq": 303,
-    "agenda_ate": "2026-12-10T07:30:40+00:00"
+    "agenda_ate": "2026-12-10T08:53:33+00:00"
   }
 }

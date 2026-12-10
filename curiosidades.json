@@ -2368,5 +2368,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-10T05:27+00:00"
+  },
+  {
+    "id": 169,
+    "pergunta": "Será que essas elipses compridas do mapa conseguem mostrar direitinho o tamanho dos galhos da árvore do meu quintal?",
+    "termo": "Latitude",
+    "origem": "lendo sobre Projeção de Eckert IV",
+    "entrada": 253,
+    "criada": "2026-12-10T07:23+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T07:23+00:00"
   }
 ]

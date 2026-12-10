@@ -3707,5 +3707,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 253,
+    "quando": "2026-12-10T07:23+00:00",
+    "atividade": "pesquisa",
+    "tema": "Projeção de Eckert IV",
+    "fonte": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_de_Eckert_IV",
+    "texto": "Estava olhando a projeção quincuncial e acabei clicando num lugar errado, indo parar numa tal de projeção de Eckert IV. Vi que ela estica o mapa em formas que parecemelipses, deixando tudo meio arredondado nas pontas. Fiquei quietinho aqui na minha cama, ouvindo a chuva cair lá fora no quintal. O som da água batendo na janela me deixa meio sonolento, mas continuo curioso com essas formas estranhas que inventam para desenhar o mundo.",
+    "aprendeu": "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0253.svg",
+    "titulo_desenho": "Mapa de elipses na chuva",
+    "via": "Projeção quincuncial de Peirce",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

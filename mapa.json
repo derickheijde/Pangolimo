@@ -2134,5 +2134,23 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-10T05:27+00:00"
+  },
+  {
+    "tema": "Projeção de Eckert IV",
+    "origem": "Projeção quincuncial de Peirce",
+    "vezes": 1,
+    "desde": "2026-12-10T07:23+00:00"
+  },
+  {
+    "tema": "Projeção cilíndrica",
+    "origem": "Projeção de Eckert IV",
+    "vezes": 0,
+    "desde": "2026-12-10T07:23+00:00"
+  },
+  {
+    "tema": "Latitude",
+    "origem": "Projeção de Eckert IV",
+    "vezes": 0,
+    "desde": "2026-12-10T07:23+00:00"
   }
 ]

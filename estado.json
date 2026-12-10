@@ -1,65 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 26,
+  "energia": 31,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.579
+      "recente": 2.535
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.695
+      "recente": 0.683
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.197
+      "recente": 0.194
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.965
+      "recente": 1.932
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.462
+      "recente": 1.437
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.841
+      "recente": 0.827
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.411
+      "recente": 1.387
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.354
+      "recente": 1.331
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.293
+      "recente": 1.271
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.247
+      "recente": 1.226
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.227
+      "recente": 1.206
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.893
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.495
+      "recente": 0.487
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.749
     },
     {
       "tema": "Trópicos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.949
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.965
+      "recente": 0.949
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.049
+      "recente": 0.048
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.043
+      "recente": 0.042
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.923
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.923
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.877
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.877
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.86
+      "recente": 0.845
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.86
+      "recente": 0.845
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.558
+      "recente": 0.549
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.509
+      "recente": 0.5
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.205
+      "recente": 0.202
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.709
+      "recente": 0.697
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta."
   ],
   "proximo_tema": "Trópicos",
-  "ultima_execucao": "2026-12-10T09:47+00:00",
+  "ultima_execucao": "2026-12-10T10:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 16,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Latitude",
   "via_do_proximo": {
     "de": "Latitude",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 74,
+  "tedio": 81,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -255,23 +255,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 303,
-        "tipo": "ratinho",
-        "desde": "2026-12-10T07:01:50+00:00",
-        "ate": "2026-12-10T07:53:56+00:00"
-      },
-      {
         "id": 304,
         "tipo": "borboleta",
         "desde": "2026-12-10T10:01:15+00:00",
         "ate": "2026-12-10T11:18:05+00:00"
+      },
+      {
+        "id": 305,
+        "tipo": "aranha",
+        "desde": "2026-12-10T12:00:04+00:00",
+        "ate": "2026-12-10T12:51:13+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T02:57:01+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-09T03:17:33+00:00",
         "texto": "uma coruja pousou num galho"
@@ -427,9 +423,13 @@
       {
         "quando": "2026-12-10T10:01:15+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-10T12:00:04+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 304,
-    "agenda_ate": "2026-12-10T11:17:55+00:00"
+    "seq": 305,
+    "agenda_ate": "2026-12-10T12:28:06+00:00"
   }
 }

@@ -1,60 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
+  "energia": 26,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.632
+      "recente": 2.579
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.709
+      "recente": 0.695
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.201
+      "recente": 0.197
+    },
+    {
+      "tema": "Latitude",
+      "peso": 2,
+      "recente": 1.965
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.462
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.858
+      "recente": 0.841
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.44
+      "recente": 1.411
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.382
+      "recente": 1.354
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.319
+      "recente": 1.293
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.247
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.252
+      "recente": 1.227
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +69,92 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.908
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.505
+      "recente": 0.495
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.778
+      "recente": 0.762
+    },
+    {
+      "tema": "Trópicos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.965
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.985
-    },
-    {
-      "tema": "Latitude",
-      "peso": 1,
-      "recente": 0.985
-    },
-    {
-      "tema": "comportamento de aranhas",
-      "peso": 1,
-      "recente": 0.958
-    },
-    {
-      "tema": "comunicação silenciosa",
-      "peso": 1,
-      "recente": 0.958
+      "recente": 0.965
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.05
+      "recente": 0.049
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.044
+      "recente": 0.043
+    },
+    {
+      "tema": "comportamento de aranhas",
+      "peso": 1,
+      "recente": 0.939
+    },
+    {
+      "tema": "comunicação silenciosa",
+      "peso": 1,
+      "recente": 0.939
     },
     {
       "tema": "escamas",
       "peso": 1,
-      "recente": 0.91
+      "recente": 0.892
     },
     {
       "tema": "serpentes",
       "peso": 1,
-      "recente": 0.91
+      "recente": 0.892
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.878
+      "recente": 0.86
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.878
+      "recente": 0.86
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.569
+      "recente": 0.558
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.519
+      "recente": 0.509
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.209
+      "recente": 0.205
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.723
-    },
-    {
-      "tema": "Teias de seda",
-      "peso": 1,
-      "recente": 0.723
+      "recente": 0.709
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
     "Aprendi que a água subterrânea é aquela que preenche os espaços vazios e fraturas das formações geológicas no subsolo.",
     "Aprendi que a impermeabilização impede que fluidos e bactérias atravessem materiais, podendo usar cera de abelha para proteger calçados.",
@@ -203,17 +202,18 @@
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
-    "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas."
+    "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
+    "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta."
   ],
-  "proximo_tema": "Latitude",
-  "ultima_execucao": "2026-12-10T08:24+00:00",
+  "proximo_tema": "Trópicos",
+  "ultima_execucao": "2026-12-10T09:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Projeção de Eckert IV",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Latitude",
   "via_do_proximo": {
-    "de": "Projeção de Eckert IV",
+    "de": "Latitude",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 66,
+  "tedio": 74,
   "cena": {
     "id": 302,
     "quando": "2026-12-10T05:27:04+00:00",
@@ -259,13 +259,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-10T07:01:50+00:00",
         "ate": "2026-12-10T07:53:56+00:00"
+      },
+      {
+        "id": 304,
+        "tipo": "borboleta",
+        "desde": "2026-12-10T10:01:15+00:00",
+        "ate": "2026-12-10T11:18:05+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-08T22:30:35+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-09T02:57:01+00:00",
         "texto": "uma cobra entrou no quintal"
@@ -421,9 +423,13 @@
       {
         "quando": "2026-12-10T07:01:50+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-10T10:01:15+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 303,
-    "agenda_ate": "2026-12-10T09:54:18+00:00"
+    "seq": 304,
+    "agenda_ate": "2026-12-10T11:17:55+00:00"
   }
 }

@@ -3722,5 +3722,20 @@
     "via": "Projeção quincuncial de Peirce",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 254,
+    "quando": "2026-12-10T09:47+00:00",
+    "atividade": "pesquisa",
+    "tema": "Latitude",
+    "fonte": "https://pt.wikipedia.org/wiki/Latitude",
+    "texto": "Olhei mais um pedaço daquele mapa quadrado e fui parar nuns tais de paralelos. Fiquei pensando que a Terra tem essas linhas invisíveis que cortam tudo deitado, de leste a oeste, parecendo os risquinhos que faço no chão com a patinha. O computador disse que começa no zero lá no meio e vai subindo até noventa graus. Deixei um rastro de limo verde no teclado, mas acho que ele não ligou.",
+    "aprendeu": "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0254.svg",
+    "titulo_desenho": "Linhas deitada no mapa",
+    "via": "Projeção de Eckert IV",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

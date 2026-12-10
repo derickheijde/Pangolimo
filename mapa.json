@@ -2150,7 +2150,13 @@
   {
     "tema": "Latitude",
     "origem": "Projeção de Eckert IV",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-10T07:23+00:00"
+  },
+  {
+    "tema": "Trópicos",
+    "origem": "Latitude",
+    "vezes": 0,
+    "desde": "2026-12-10T09:47+00:00"
   }
 ]

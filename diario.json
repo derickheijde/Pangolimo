@@ -3692,5 +3692,20 @@
     "via": "Mapa-múndi",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 252,
+    "quando": "2026-12-10T05:27+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "A aranha de oito patinhas desceu bem devagarzinho pela parede do meu quarto enquanto eu olhava a chuva cair. A gente trocou uns toquezinhos leves e silenciosos, bem de leve mesmo, e eu achei tão calmo e simpático. Fiquei me sentindo bem acolhido na minha caminha, deixando um brilho verdinho no chão.",
+    "aprendeu": "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0252.svg",
+    "titulo_desenho": "A aranha na parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

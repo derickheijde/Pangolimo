@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 52,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando_toca",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.807
+      "recente": 2.747
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.757
+      "recente": 0.741
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.215
+      "recente": 0.21
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.558
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.503
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.915
+      "recente": 0.896
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.474
+      "recente": 1.443
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.377
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.357
+      "recente": 1.328
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 1.336
+      "recente": 1.308
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.968
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.538
+      "recente": 0.527
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.831
+      "recente": 0.813
     },
     {
-      "tema": "escamas",
+      "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.972
+      "recente": 1.0
     },
     {
-      "tema": "serpentes",
+      "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.972
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.053
+      "recente": 0.052
+    },
+    {
+      "tema": "escamas",
+      "peso": 1,
+      "recente": 0.951
+    },
+    {
+      "tema": "serpentes",
+      "peso": 1,
+      "recente": 0.951
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.047
+      "recente": 0.046
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.916
     },
     {
       "tema": "céu noturno",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.916
     },
     {
       "tema": "Biblioteca Nacional do Chile",
       "peso": 2,
-      "recente": 0.607
+      "recente": 0.594
     },
     {
       "tema": "Antirrealismo",
       "peso": 2,
-      "recente": 0.554
+      "recente": 0.542
     },
     {
       "tema": "Míconos",
       "peso": 3,
-      "recente": 0.223
+      "recente": 0.218
     },
     {
       "tema": "Aranhas saltadoras",
       "peso": 1,
-      "recente": 0.771
+      "recente": 0.755
     },
     {
       "tema": "Teias de seda",
       "peso": 1,
-      "recente": 0.771
+      "recente": 0.755
     },
     {
       "tema": "Glicogênio",
       "peso": 2,
-      "recente": 0.452
+      "recente": 0.442
     },
     {
       "tema": "Pinguins",
       "peso": 1,
-      "recente": 0.751
+      "recente": 0.735
     },
     {
       "tema": "Proteína",
       "peso": 2,
-      "recente": 0.437
-    },
-    {
-      "tema": "Núcleo celular",
-      "peso": 2,
-      "recente": 0.435
-    },
-    {
-      "tema": "Reprodução sexuada",
-      "peso": 2,
-      "recente": 0.421
+      "recente": 0.428
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o glicogênio é o polissacarídeo que serve como principal reserva de energia nas células animais e fungos.",
     "Aprendi que as condições normais de temperatura e pressão usam zero grau Celsius e uma atmosfera para medir os gases.",
     "Aprendi que a temperatura mede o estado térmico e que o zero absoluto é o limite mais frio onde os estados de temperatura positiva tendem ao mínimo.",
     "Aprendi que bacias de retenção são lagoas artificiais feitas para segurar água da chuva e proteger contra enchentes.",
@@ -203,14 +202,19 @@
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
-    "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos."
+    "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
+    "Aprendi que aranha da parede sabe conversar com patinhas e silêncio."
   ],
   "proximo_tema": "Projeção de Eckert IV",
-  "ultima_execucao": "2026-12-10T03:58+00:00",
+  "ultima_execucao": "2026-12-10T05:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 43,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 58,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-10T07:57+00:00"
+  },
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Projeção quincuncial de Peirce",
   "via_do_proximo": {
     "de": "Projeção quincuncial de Peirce",
@@ -223,17 +227,37 @@
     "tema": null,
     "desde": "2026-12-09T21:49+00:00"
   },
-  "tedio": 60,
-  "cena": null,
+  "tedio": 49,
+  "cena": {
+    "id": 302,
+    "quando": "2026-12-10T05:27:04+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "👀"
+      },
+      {
+        "q": "p",
+        "e": "🙂"
+      },
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "😊"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a aranha desceu para espiar o que ele fazia",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-12-08T02:12:11+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 296,
-        "tipo": "cobra",
-        "desde": "2026-12-10T01:50:44+00:00",
-        "ate": "2026-12-10T02:03:18+00:00"
-      },
       {
         "id": 298,
         "tipo": "ratinho",
@@ -427,9 +451,13 @@
       {
         "quando": "2026-12-10T05:05:05+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-10T05:27:04+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 301,
-    "agenda_ate": "2026-12-10T05:28:09+00:00"
+    "seq": 302,
+    "agenda_ate": "2026-12-10T06:57:04+00:00"
   }
 }

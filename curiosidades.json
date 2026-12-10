@@ -1334,12 +1334,12 @@
     "origem": "assistindo a um programa sobre Verso livre",
     "entrada": 172,
     "criada": "2026-12-04T11:43+00:00",
-    "status": "aberta",
-    "resposta": "",
+    "status": "respondida",
+    "resposta": "O barulho da chuva forte batendo na janela parece um verso sem rima, bem solto e cheio de ritmo.",
     "notas": [],
     "tentativas": 0,
     "ultimo_foco": null,
-    "atualizada": "2026-12-04T11:43+00:00"
+    "atualizada": "2026-12-10T05:27+00:00"
   },
   {
     "id": 96,
@@ -2354,5 +2354,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-10T03:58+00:00"
+  },
+  {
+    "id": 168,
+    "pergunta": "Será que as aranhas que descem na minha parede conseguem ouvir o som da chuva batendo na janela?",
+    "termo": "audição de aranhas",
+    "origem": "conversando com uma aranha",
+    "entrada": 252,
+    "criada": "2026-12-10T05:27+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-10T05:27+00:00"
   }
 ]

@@ -3917,5 +3917,20 @@
     "via": "Benjamin Franklin",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 267,
+    "quando": "2026-12-11T14:58+00:00",
+    "atividade": "pesquisa",
+    "tema": "Revolução Americana",
+    "fonte": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
+    "texto": "Eu li que a Revolução Americana durou muitos anos e começou com colônias que não queriam mais ser mandadas de longe. Eles formaram um exército e escolheram um comandante chamado George Washington. Parecia tudo muito barulhento e difícil, mas no fim eles conseguiram fazer um tratado de paz e organizar um país novo. Fiquei imaginando se quando as formigas mudam de formigueiro elas também precisam conversar tanto antes de decidir quem manda.",
+    "aprendeu": "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0267.svg",
+    "titulo_desenho": "um chapéu e uma bandeirinha",
+    "via": "Declaração de Independência dos Estados Unidos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

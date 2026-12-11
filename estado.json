@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 43,
+  "energia": 48,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "comendo",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.408
+      "recente": 0.4
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.999
+      "recente": 1.96
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.949
+      "recente": 1.911
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.118
+      "recente": 0.116
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.512
+      "recente": 1.483
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.743
+      "recente": 1.709
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.643
+      "recente": 1.611
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.636
+      "recente": 1.604
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.451
+      "recente": 1.423
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.247
     },
     {
       "tema": "soldados formigas",
@@ -64,72 +64,72 @@
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.17
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.13
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.491
+      "recente": 0.481
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.841
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.809
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.777
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.743
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.729
+      "recente": 0.715
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.705
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.981
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.948
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.948
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.948
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.03
+      "recente": 0.029
     },
     {
       "tema": "Molusco",
@@ -139,22 +139,22 @@
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.881
     },
     {
       "tema": "Guerra Franco-Indígena",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.881
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.288
+      "recente": 0.282
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.846
+      "recente": 0.83
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos."
   ],
   "proximo_tema": "Biblioteca Nacional de Israel",
-  "ultima_execucao": "2026-12-11T22:25+00:00",
+  "ultima_execucao": "2026-12-11T23:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "lua",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Museu Nacional da História Americana",
   "via_do_proximo": {
     "de": "Museu Nacional da História Americana",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-11T21:47+00:00"
   },
-  "tedio": 79,
+  "tedio": 87,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -233,13 +233,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-11T23:35:43+00:00",
         "ate": "2026-12-12T00:55:29+00:00"
+      },
+      {
+        "id": 327,
+        "tipo": "ratinho",
+        "desde": "2026-12-12T01:05:28+00:00",
+        "ate": "2026-12-12T02:29:24+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T04:24:26+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-10T04:30:11+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -395,9 +397,13 @@
       {
         "quando": "2026-12-11T23:35:43+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-12T01:05:28+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 326,
-    "agenda_ate": "2026-12-11T23:55:50+00:00"
+    "seq": 327,
+    "agenda_ate": "2026-12-12T01:16:11+00:00"
   }
 }

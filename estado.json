@@ -1,65 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 73,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.442
+      "recente": 0.434
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.169
+      "recente": 2.128
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.641
+      "recente": 1.61
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.891
+      "recente": 1.855
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.128
+      "recente": 0.126
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.783
+      "recente": 1.749
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.776
+      "recente": 1.742
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.544
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.353
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.269
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.226
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.533
+      "recente": 0.523
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.932
+      "recente": 0.914
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.895
+      "recente": 0.878
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.842
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.822
+      "recente": 0.806
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.776
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.766
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.955
     },
     {
       "tema": "Guerra Franco-Indígena",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.955
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.901
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.033
+      "recente": 0.032
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.027
+      "recente": 0.026
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.313
+      "recente": 0.307
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.578
+      "recente": 0.567
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.848
     },
     {
       "tema": "Fiordes",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.848
     },
     {
       "tema": "Península Escandinava",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.848
     },
     {
       "tema": "Estónia",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.824
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington."
   ],
   "proximo_tema": "George Washington (Greenough)",
-  "ultima_execucao": "2026-12-11T16:50+00:00",
+  "ultima_execucao": "2026-12-11T18:09+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
+  "fome": 10,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Revolução Americana",
   "via_do_proximo": {
     "de": "Revolução Americana",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-11T16:14+00:00"
   },
-  "tedio": 45,
+  "tedio": 53,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 325,
-    "agenda_ate": "2026-12-11T18:20:23+00:00"
+    "agenda_ate": "2026-12-11T19:39:32+00:00"
   }
 }

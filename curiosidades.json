@@ -2522,5 +2522,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T08:42+00:00"
+  },
+  {
+    "id": 180,
+    "pergunta": "Será que esse senhor imprimia tantos papéis que a tinta preta acabava sujando a casa inteira dele igual ao meu limo verde?",
+    "termo": "Benjamin Franklin",
+    "origem": "assistindo a um programa sobre Benjamin Franklin",
+    "entrada": 265,
+    "criada": "2026-12-11T09:11+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-11T09:11+00:00"
   }
 ]

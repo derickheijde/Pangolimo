@@ -3887,5 +3887,20 @@
     "via": "Noruega",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 265,
+    "quando": "2026-12-11T09:11+00:00",
+    "atividade": "programa",
+    "tema": "Benjamin Franklin",
+    "fonte": "https://pt.wikipedia.org/wiki/Benjamin_Franklin",
+    "texto": "A televisão continuou ligada e apareceu um senhor chamado Benjamin Franklin na tela, que ajudou a escrever uma tal de Declaração de Independência lá longe. Achei curioso ele mexer com jornais e imprimir coisas, quase como se o papel guardasse um pedacinho do pensamento das pessoas. Meus olhinhos estão pesando tanto que quase não consigo manter a cabeça erguida no sofá. Acho que vou arrastar meu corpinho verde limpo até a caminha e dormir bem enroladinho.",
+    "aprendeu": "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques.",
+    "humor": "com sono",
+    "desenho": "desenhos/0265.svg",
+    "titulo_desenho": "jornal tortinho",
+    "via": "Corrente do Golfo",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

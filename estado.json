@@ -1,65 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 49,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "assistindo_tv",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.419
+      "recente": 0.412
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.052
+      "recente": 2.018
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.967
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.121
+      "recente": 0.119
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.552
+      "recente": 1.526
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.788
+      "recente": 1.759
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.658
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.651
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.465
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.305
+      "recente": 1.284
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.224
+      "recente": 1.204
     },
     {
       "tema": "soldados formigas",
@@ -69,62 +69,62 @@
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.182
+      "recente": 1.163
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.504
+      "recente": 0.496
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.866
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.833
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.812
+      "recente": 0.799
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.778
+      "recente": 0.765
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.736
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.726
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.976
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.976
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.976
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.031
+      "recente": 0.03
     },
     {
       "tema": "Molusco",
@@ -134,27 +134,27 @@
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.921
+      "recente": 0.906
     },
     {
       "tema": "Guerra Franco-Indígena",
       "peso": 1,
-      "recente": 0.921
+      "recente": 0.906
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.296
+      "recente": 0.291
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.868
+      "recente": 0.854
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.547
+      "recente": 0.538
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos."
   ],
   "proximo_tema": "Biblioteca Nacional de Israel",
-  "ultima_execucao": "2026-12-11T20:39+00:00",
+  "ultima_execucao": "2026-12-11T21:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 46,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Museu Nacional da História Americana",
   "via_do_proximo": {
     "de": "Museu Nacional da História Americana",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Museu Nacional da História Americana",
-    "tema": "Museu Nacional da História Americana",
-    "desde": "2026-12-11T20:39+00:00"
+    "genero": "musical",
+    "descricao": "um musical",
+    "tema": null,
+    "desde": "2026-12-11T21:47+00:00"
   },
-  "tedio": 68,
+  "tedio": 75,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -391,6 +391,6 @@
       }
     ],
     "seq": 325,
-    "agenda_ate": "2026-12-11T22:09:34+00:00"
+    "agenda_ate": "2026-12-11T23:17:59+00:00"
   }
 }

@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
+  "energia": 36,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "com sono",
   "interesses": [
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.424
+      "recente": 2.381
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.494
+      "recente": 0.485
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.834
+      "recente": 1.802
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.993
+      "recente": 1.958
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.986
+      "recente": 1.951
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.143
+      "recente": 0.14
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.76
+      "recente": 1.729
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.542
+      "recente": 1.515
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.421
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.398
+      "recente": 1.373
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.598
+      "recente": 0.587
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.041
+      "recente": 1.023
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.984
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.944
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.919
+      "recente": 0.903
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.886
+      "recente": 0.87
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.873
+      "recente": 0.858
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.95
     },
     {
       "tema": "Fiordes",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.95
     },
     {
       "tema": "Península Escandinava",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.95
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.351
+      "recente": 0.345
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.647
+      "recente": 0.636
     },
     {
       "tema": "Estónia",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.922
     },
     {
       "tema": "Finlândia",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.922
     },
     {
       "tema": "Europa Setentrional",
       "peso": 1,
-      "recente": 0.939
+      "recente": 0.922
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.037
+      "recente": 0.036
     },
     {
       "tema": "Escandinávia",
       "peso": 1,
-      "recente": 0.931
+      "recente": 0.915
     },
     {
       "tema": "Ilhas",
       "peso": 1,
-      "recente": 0.931
+      "recente": 0.915
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.031
+      "recente": 0.03
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques."
   ],
   "proximo_tema": "Declaração de Independência dos Estados Unidos",
-  "ultima_execucao": "2026-12-11T09:11+00:00",
+  "ultima_execucao": "2026-12-11T10:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 10,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Benjamin Franklin",
   "via_do_proximo": {
     "de": "Benjamin Franklin",
@@ -223,29 +223,25 @@
     "tema": "Benjamin Franklin",
     "desde": "2026-12-11T09:11+00:00"
   },
-  "tedio": 38,
+  "tedio": 45,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 322,
-        "tipo": "coruja",
-        "desde": "2026-12-11T06:35:16+00:00",
-        "ate": "2026-12-11T08:07:22+00:00"
-      },
-      {
         "id": 323,
         "tipo": "passarinho",
         "desde": "2026-12-11T10:39:02+00:00",
         "ate": "2026-12-11T11:47:27+00:00"
+      },
+      {
+        "id": 324,
+        "tipo": "borboleta",
+        "desde": "2026-12-11T11:14:14+00:00",
+        "ate": "2026-12-11T13:09:26+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T02:03:18+00:00",
-        "texto": "Pangolimo brigou com uma cobra e ganhou: o visitante foi embora"
-      },
       {
         "quando": "2026-12-10T03:25:39+00:00",
         "texto": "Pangolimo brincou na grama"
@@ -401,9 +397,13 @@
       {
         "quando": "2026-12-11T10:39:02+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-11T11:14:14+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 323,
-    "agenda_ate": "2026-12-11T10:41:24+00:00"
+    "seq": 324,
+    "agenda_ate": "2026-12-11T11:54:55+00:00"
   }
 }

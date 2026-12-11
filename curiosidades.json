@@ -2480,5 +2480,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T04:20+00:00"
+  },
+  {
+    "id": 177,
+    "pergunta": "Será que o mar Báltico que banha a Estónia é tão gelado que faz a água congelar inteirinha igual a um tapete de gelo no inverno?",
+    "termo": "Mar Báltico",
+    "origem": "lendo sobre Estónia",
+    "entrada": 262,
+    "criada": "2026-12-11T04:56+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-11T04:56+00:00"
   }
 ]

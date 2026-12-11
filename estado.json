@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
+  "energia": 64,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "aliviado",
@@ -9,47 +9,47 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.602
+      "recente": 2.579
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.531
+      "recente": 0.526
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.968
+      "recente": 1.951
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.153
+      "recente": 0.152
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.889
+      "recente": 1.872
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.641
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.554
+      "recente": 1.54
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.501
+      "recente": 1.488
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.642
+      "recente": 0.636
     },
     {
       "tema": "soldados formigas",
@@ -59,52 +59,67 @@
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.108
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.066
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.032
+      "recente": 1.023
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.988
+      "recente": 0.979
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.95
+      "recente": 0.942
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.928
+    },
+    {
+      "tema": "Estónia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Finlândia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Europa Setentrional",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Escandinávia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Ilhas",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.694
+      "recente": 0.688
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.376
+      "recente": 0.373
     },
     {
       "tema": "Esquilo",
@@ -119,42 +134,27 @@
     {
       "tema": "Copenhaga",
       "peso": 1,
-      "recente": 0.889
+      "recente": 0.881
     },
     {
       "tema": "Ilhas Féroe",
       "peso": 1,
-      "recente": 0.889
+      "recente": 0.881
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.583
+      "recente": 0.578
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 0.864
+      "recente": 0.856
     },
     {
       "tema": "arquitetura de cupinzeiros",
       "peso": 1,
-      "recente": 0.846
-    },
-    {
-      "tema": "Trópico de Capricórnio",
-      "peso": 1,
-      "recente": 0.792
-    },
-    {
-      "tema": "Projeção de Eckert IV",
-      "peso": 1,
-      "recente": 0.737
-    },
-    {
-      "tema": "Projeção cilíndrica",
-      "peso": 1,
-      "recente": 0.737
+      "recente": 0.839
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o sujeito é quem observa e pensa, e o objeto é aquilo que é observado e está fora de nós.",
     "Aprendi que objeto é aquilo que está posto diante de alguém, mantendo uma relação com quem observa.",
     "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
     "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
@@ -203,17 +202,18 @@
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
     "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
-    "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas."
+    "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
+    "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês."
   ],
-  "proximo_tema": "Estónia",
-  "ultima_execucao": "2026-12-11T04:20+00:00",
+  "proximo_tema": "Noruega",
+  "ultima_execucao": "2026-12-11T04:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 53,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Dinamarca",
+  "origem_do_proximo": "Estónia",
   "via_do_proximo": {
-    "de": "Dinamarca",
+    "de": "Estónia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 8,
+  "tedio": 12,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -259,13 +259,15 @@
         "tipo": "aranha",
         "desde": "2026-12-11T04:57:27+00:00",
         "ate": "2026-12-11T05:41:31+00:00"
+      },
+      {
+        "id": 321,
+        "tipo": "ratinho",
+        "desde": "2026-12-11T06:19:10+00:00",
+        "ate": "2026-12-11T07:17:40+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T00:46:44+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-10T01:01:05+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -421,9 +423,13 @@
       {
         "quando": "2026-12-11T04:57:27+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-11T06:19:10+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 320,
-    "agenda_ate": "2026-12-11T05:50:49+00:00"
+    "seq": 321,
+    "agenda_ate": "2026-12-11T06:26:57+00:00"
   }
 }

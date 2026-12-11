@@ -3842,5 +3842,20 @@
     "via": "Copenhaga",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 262,
+    "quando": "2026-12-11T04:56+00:00",
+    "atividade": "pesquisa",
+    "tema": "Estónia",
+    "fonte": "https://pt.wikipedia.org/wiki/Est%C3%B3nia",
+    "texto": "Passei pelo link da Dinamarca e fui parar num lugar chamado Estónia, que fica bem longe daqui, numa bacia de mar e ilhas no norte. Li que eles falam uma língua que é parecida com a da Finlândia e que vem de um tempo bem antigo, dos tempos em que escreviam sobre povos bárbaros. Fiquei um pouco pensativo sobre como o mundo se espalha em tantas ilhas e pedaços de terra enquanto aqui na minha toca o silêncio da noite é tão calmo e só o meu limo verde brilha devagar no escuro.",
+    "aprendeu": "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0262.svg",
+    "titulo_desenho": "Ilhas e mar da Estónia",
+    "via": "Dinamarca",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

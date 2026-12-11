@@ -3932,5 +3932,20 @@
     "via": "Declaração de Independência dos Estados Unidos",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 268,
+    "quando": "2026-12-11T20:08+00:00",
+    "atividade": "pesquisa",
+    "tema": "George Washington (Greenough)",
+    "fonte": "https://pt.wikipedia.org/wiki/George_Washington_%28Greenough%29",
+    "texto": "Hoje o computador me levou a ler sobre uma estátua enorme daquele senhor George Washington, aquele general da Revolução Americana sobre quem aprendi antes. Mas achei muito esquisito que o escultor fez ele sentado numa cadeira enorme sem camisa, parecendo um rei antigo dos gregos. As pessoas na época acharam aquilo meio cômico e ofensivo, o que me faz pensar como deve ser difícil agradar todo mundo quando a gente tenta fazer arte. Meu corpinho verde deixou um rastro brilhante enquanto eu andava devagar pelo quarto, meio pensativo.",
+    "aprendeu": "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0268.svg",
+    "titulo_desenho": "Estatua sem camisa",
+    "via": "Revolução Americana",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,65 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 73,
+  "energia": 54,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "desenhando",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.431
+      "recente": 0.422
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.114
-    },
-    {
-      "tema": "Projeção quincuncial de Peirce",
-      "peso": 3,
-      "recente": 1.599
-    },
-    {
-      "tema": "Revolução Americana",
-      "peso": 2,
-      "recente": 1.842
+      "recente": 2.068
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.125
+      "recente": 0.122
+    },
+    {
+      "tema": "Projeção quincuncial de Peirce",
+      "peso": 3,
+      "recente": 1.564
+    },
+    {
+      "tema": "Revolução Americana",
+      "peso": 2,
+      "recente": 1.802
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.737
+      "recente": 1.699
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.73
+      "recente": 1.692
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.501
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.344
+      "recente": 1.315
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.26
-    },
-    {
-      "tema": "Latitude",
-      "peso": 2,
-      "recente": 1.218
+      "recente": 1.233
     },
     {
       "tema": "soldados formigas",
@@ -67,94 +62,99 @@
       "recente": 0.019
     },
     {
+      "tema": "Latitude",
+      "peso": 2,
+      "recente": 1.191
+    },
+    {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.519
+      "recente": 0.508
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.888
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.853
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.818
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.801
+      "recente": 0.784
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.754
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.761
+      "recente": 0.744
     },
     {
-      "tema": "George Washington",
+      "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.949
+      "recente": 1.0
     },
     {
-      "tema": "Guerra Franco-Indígena",
+      "tema": "esculturas",
       "peso": 1,
-      "recente": 0.949
+      "recente": 1.0
     },
     {
-      "tema": "Declaração de Independência dos Estados Unidos",
+      "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.895
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.032
+      "recente": 0.031
+    },
+    {
+      "tema": "George Washington",
+      "peso": 1,
+      "recente": 0.928
+    },
+    {
+      "tema": "Guerra Franco-Indígena",
+      "peso": 1,
+      "recente": 0.928
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.026
+      "recente": 0.025
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.305
+      "recente": 0.298
+    },
+    {
+      "tema": "Declaração de Independência dos Estados Unidos",
+      "peso": 1,
+      "recente": 0.875
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.563
+      "recente": 0.551
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 0.842
-    },
-    {
-      "tema": "Fiordes",
-      "peso": 1,
-      "recente": 0.842
-    },
-    {
-      "tema": "Península Escandinava",
-      "peso": 1,
-      "recente": 0.842
-    },
-    {
-      "tema": "Estónia",
-      "peso": 1,
-      "recente": 0.818
+      "recente": 0.824
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Aina Moll Marquès foi uma filóloga que colaborou em dicionários e recebeu títulos importantes por seu trabalho com a língua.",
     "Aprendi que a expressão alma mater é usada para falar de uma escola onde a pessoa estudou e significa mãe nutridora dos estudos.",
     "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo.",
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
@@ -203,17 +202,18 @@
     "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa.",
     "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques.",
     "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin.",
-    "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington."
+    "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
+    "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica."
   ],
-  "proximo_tema": "George Washington (Greenough)",
-  "ultima_execucao": "2026-12-11T18:37+00:00",
+  "proximo_tema": "Museu Nacional da História Americana",
+  "ultima_execucao": "2026-12-11T20:08+00:00",
   "tipo": "Limo / Terra",
-  "fome": 15,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Revolução Americana",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "George Washington (Greenough)",
   "via_do_proximo": {
-    "de": "Revolução Americana",
+    "de": "George Washington (Greenough)",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,18 +223,11 @@
     "tema": null,
     "desde": "2026-12-11T16:14+00:00"
   },
-  "tedio": 56,
+  "tedio": 65,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 325,
-        "tipo": "borboleta",
-        "desde": "2026-12-11T15:40:37+00:00",
-        "ate": "2026-12-11T17:38:53+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-10T04:14:40+00:00",
@@ -398,6 +391,6 @@
       }
     ],
     "seq": 325,
-    "agenda_ate": "2026-12-11T20:07:08+00:00"
+    "agenda_ate": "2026-12-11T21:38:34+00:00"
   }
 }

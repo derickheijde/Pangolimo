@@ -2578,5 +2578,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T20:08+00:00"
+  },
+  {
+    "id": 184,
+    "pergunta": "Será que os guardas daquele museu grandão notariam o brilho do meu limo verde se eu andasse de noite pelas salas de exposições?",
+    "termo": "museu",
+    "origem": "assistindo a um programa sobre Museu Nacional da História Americana",
+    "entrada": 269,
+    "criada": "2026-12-11T20:39+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-11T20:39+00:00"
   }
 ]

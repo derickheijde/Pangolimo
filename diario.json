@@ -3947,5 +3947,20 @@
     "via": "Revolução Americana",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 269,
+    "quando": "2026-12-11T20:39+00:00",
+    "atividade": "programa",
+    "tema": "Museu Nacional da História Americana",
+    "fonte": "https://pt.wikipedia.org/wiki/Museu_Nacional_da_Hist%C3%B3ria_Americana",
+    "texto": "Fiquei deitado no sofá da sala, olhando para a televisão enquanto passava um programa sobre um museu grandão lá em Washington D.C. Ele guarda milhões de coisas antigas, fotos e documentos desde o tempo colonial dos Estados Unidos, e até fechou para uma reforma em 2006. Fiquei imaginando se o meu rastro verde-limo deixaria marcas brilhantes nas prateleiras compridas daquele lugar. Era tudo tão grande que me deu uma leve vontade de me enrolar em bolinha por um instante.",
+    "aprendeu": "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0269.svg",
+    "titulo_desenho": "Museu com telhado torto",
+    "via": "George Washington (Greenough)",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

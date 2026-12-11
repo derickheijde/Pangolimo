@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 95,
+  "dormindo": false,
+  "acao": "brincando_lama",
   "humor": "com sono",
   "interesses": [
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.302
+      "recente": 2.243
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.469
+      "recente": 0.457
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.742
+      "recente": 1.697
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.893
+      "recente": 1.844
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.136
+      "recente": 0.132
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.886
+      "recente": 1.837
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.628
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.465
+      "recente": 1.427
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.338
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.327
+      "recente": 1.293
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.02
+      "recente": 0.019
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.567
+      "recente": 0.552
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.963
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.926
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.888
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.873
+      "recente": 0.85
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.819
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.808
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.949
     },
     {
       "tema": "Revolução Americana",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.949
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.894
     },
     {
       "tema": "Fiordes",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.894
     },
     {
       "tema": "Península Escandinava",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.894
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.333
+      "recente": 0.324
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.035
+      "recente": 0.034
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.614
+      "recente": 0.598
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.029
+      "recente": 0.028
     },
     {
       "tema": "Estónia",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.869
     },
     {
       "tema": "Finlândia",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.869
     },
     {
       "tema": "Europa Setentrional",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.869
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin."
   ],
   "proximo_tema": "Revolução Americana",
-  "ultima_execucao": "2026-12-11T12:43+00:00",
+  "ultima_execucao": "2026-12-11T14:31+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 31,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Declaração de Independência dos Estados Unidos",
   "via_do_proximo": {
     "de": "Declaração de Independência dos Estados Unidos",
@@ -223,29 +223,25 @@
     "tema": "Benjamin Franklin",
     "desde": "2026-12-11T09:11+00:00"
   },
-  "tedio": 59,
+  "tedio": 30,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 323,
-        "tipo": "passarinho",
-        "desde": "2026-12-11T10:39:02+00:00",
-        "ate": "2026-12-11T11:47:27+00:00"
-      },
-      {
         "id": 324,
         "tipo": "borboleta",
         "desde": "2026-12-11T11:14:14+00:00",
         "ate": "2026-12-11T13:09:26+00:00"
+      },
+      {
+        "id": 325,
+        "tipo": "borboleta",
+        "desde": "2026-12-11T15:40:37+00:00",
+        "ate": "2026-12-11T17:38:53+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T03:25:39+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-10T03:37:22+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -401,9 +397,17 @@
       {
         "quando": "2026-12-11T11:14:14+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-11T15:40:37+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-11T14:31:48+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 324,
-    "agenda_ate": "2026-12-11T14:13:39+00:00"
+    "seq": 325,
+    "agenda_ate": "2026-12-11T16:01:48+00:00"
   }
 }

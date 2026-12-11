@@ -3962,5 +3962,20 @@
     "via": "George Washington (Greenough)",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 270,
+    "quando": "2026-12-11T22:25+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei ali na janela quietinho, só olhando a lua brilhando lá no alto do céu limpo. Deixei um rasto de limo verde no parapeito enquanto me ajeitava para ver melhor a noite. Sinto uma paz esquisita quando tudo fica escuro assim.",
+    "aprendeu": "",
+    "humor": "pensativo",
+    "desenho": "desenhos/0270.svg",
+    "titulo_desenho": "Lua Verde na Janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

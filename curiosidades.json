@@ -2592,5 +2592,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T20:39+00:00"
+  },
+  {
+    "id": 185,
+    "pergunta": "Será que a lua também brilha lá no fundo escuro do meu formigueiro?",
+    "termo": "luz da lua na terra",
+    "origem": "olhando a lua",
+    "entrada": 270,
+    "criada": "2026-12-11T22:25+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-11T22:25+00:00"
   }
 ]

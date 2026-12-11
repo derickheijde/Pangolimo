@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
+  "energia": 35,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "aliviado",
@@ -9,47 +9,47 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.776
+      "recente": 2.755
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.566
+      "recente": 0.562
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 2.1
+      "recente": 2.084
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.163
+      "recente": 0.162
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.767
+      "recente": 1.753
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.659
+      "recente": 1.646
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.601
+      "recente": 1.589
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.685
+      "recente": 0.68
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.192
+      "recente": 1.183
     },
     {
       "tema": "soldados formigas",
@@ -59,67 +59,67 @@
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.148
+      "recente": 1.139
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 1.101
+      "recente": 1.093
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 1.053
+      "recente": 1.045
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 1.014
+      "recente": 1.006
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.735
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.401
+      "recente": 0.398
     },
     {
       "tema": "Copenhaga",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Dinamarca",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Ilhas Féroe",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Territórios Árticos Britânicos",
       "peso": 1,
-      "recente": 0.921
+      "recente": 0.914
     },
     {
       "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
       "peso": 2,
-      "recente": 0.621
+      "recente": 0.616
     },
     {
       "tema": "arquitetura de cupinzeiros",
       "peso": 1,
-      "recente": 0.903
+      "recente": 0.896
     },
     {
       "tema": "Esquilo",
@@ -134,27 +134,27 @@
     {
       "tema": "Trópico de Capricórnio",
       "peso": 1,
-      "recente": 0.846
+      "recente": 0.839
     },
     {
       "tema": "Projeção de Eckert IV",
       "peso": 1,
-      "recente": 0.786
+      "recente": 0.78
     },
     {
       "tema": "Projeção cilíndrica",
       "peso": 1,
-      "recente": 0.786
+      "recente": 0.78
     },
     {
       "tema": "comportamento de aranhas",
       "peso": 1,
-      "recente": 0.763
+      "recente": 0.757
     },
     {
       "tema": "comunicação silenciosa",
       "peso": 1,
-      "recente": 0.763
+      "recente": 0.757
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa."
   ],
   "proximo_tema": "Dinamarca",
-  "ultima_execucao": "2026-12-10T23:52+00:00",
+  "ultima_execucao": "2026-12-11T00:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 21,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Copenhaga",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 0,
+  "tedio": 3,
   "cena": {
     "id": 316,
     "quando": "2026-12-10T23:52:52+00:00",
@@ -280,10 +280,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-09T19:04:19+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-09T22:32:36+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -446,6 +442,6 @@
       }
     ],
     "seq": 316,
-    "agenda_ate": "2026-12-11T01:22:52+00:00"
+    "agenda_ate": "2026-12-11T01:54:04+00:00"
   }
 }

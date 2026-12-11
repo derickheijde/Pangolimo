@@ -3857,5 +3857,20 @@
     "via": "Dinamarca",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 263,
+    "quando": "2026-12-11T06:54+00:00",
+    "atividade": "pesquisa",
+    "tema": "Noruega",
+    "fonte": "https://pt.wikipedia.org/wiki/Noruega",
+    "texto": "Sabe que eu vim parar nesta tal de Noruega clicando num link da Estónia, bem de madrugada. Li que lá tem uns fiordes compridos e que fica perto daquela Groenlândia gelada que eu ando pesquisando. Me deu um soninho leve enquanto olhava o mapa brilhando no computador, pensando em como o mundo é cheio de pedacinhos de terra cercados por água. Minha patinha verde deixou um brilho fraquinho na tecla. Fiquei quietinho na minha cama, enrolado quase como uma bolinha, imaginando se a terra treme quando os barulhos dos aviões passam por lá em cima.",
+    "aprendeu": "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0263.svg",
+    "titulo_desenho": "Terra dos fiordes e montanhas",
+    "via": "Estónia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

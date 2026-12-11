@@ -2254,5 +2254,17 @@
     "origem": "Noruega",
     "vezes": 0,
     "desde": "2026-12-11T06:54+00:00"
+  },
+  {
+    "tema": "Corrente do Golfo",
+    "origem": "Noruega",
+    "vezes": 1,
+    "desde": "2026-12-11T08:42+00:00"
+  },
+  {
+    "tema": "Benjamin Franklin",
+    "origem": "Corrente do Golfo",
+    "vezes": 0,
+    "desde": "2026-12-11T08:42+00:00"
   }
 ]

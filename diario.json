@@ -3872,5 +3872,20 @@
     "via": "Estónia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 264,
+    "quando": "2026-12-11T08:42+00:00",
+    "atividade": "pesquisa",
+    "tema": "Corrente do Golfo",
+    "fonte": "https://pt.wikipedia.org/wiki/Corrente_do_Golfo",
+    "texto": "Achei curioso que existe uma espécie de rio de água bem quente dentro do oceano que vai até lá perto da Europa. O tal do Benjamin Franklin foi estudar isso muito antigamente. Fiquei imaginando se essa água morna faz cócegas nos peixinhos que passam por lá no escuro. Deixei um rastro brilhante no chão da toca enquanto lia sobre isso.",
+    "aprendeu": "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0264.svg",
+    "titulo_desenho": "Rio de agua quente no mar",
+    "via": "Noruega",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

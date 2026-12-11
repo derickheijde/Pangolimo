@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 36,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "aliviado",
@@ -9,152 +9,152 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.506
+      "recente": 2.441
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.511
+      "recente": 0.498
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.896
+      "recente": 1.847
+    },
+    {
+      "tema": "Corrente do Golfo",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.148
+      "recente": 0.144
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.772
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.594
+      "recente": 1.553
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.496
+      "recente": 1.457
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.408
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.021
+      "recente": 0.02
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.618
+      "recente": 0.602
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.048
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 1.036
+      "recente": 1.009
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.994
+      "recente": 0.968
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.926
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.916
+      "recente": 0.892
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.902
+      "recente": 0.879
+    },
+    {
+      "tema": "Benjamin Franklin",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.974
     },
     {
       "tema": "Fiordes",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.974
     },
     {
       "tema": "Península Escandinava",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Estónia",
-      "peso": 1,
-      "recente": 0.971
-    },
-    {
-      "tema": "Finlândia",
-      "peso": 1,
-      "recente": 0.971
-    },
-    {
-      "tema": "Europa Setentrional",
-      "peso": 1,
-      "recente": 0.971
-    },
-    {
-      "tema": "Ciclo do algodão",
-      "peso": 2,
-      "recente": 0.669
-    },
-    {
-      "tema": "Escandinávia",
-      "peso": 1,
-      "recente": 0.963
-    },
-    {
-      "tema": "Ilhas",
-      "peso": 1,
-      "recente": 0.963
+      "recente": 0.974
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.362
+      "recente": 0.353
+    },
+    {
+      "tema": "Ciclo do algodão",
+      "peso": 2,
+      "recente": 0.652
+    },
+    {
+      "tema": "Estónia",
+      "peso": 1,
+      "recente": 0.946
+    },
+    {
+      "tema": "Finlândia",
+      "peso": 1,
+      "recente": 0.946
+    },
+    {
+      "tema": "Europa Setentrional",
+      "peso": 1,
+      "recente": 0.946
+    },
+    {
+      "tema": "Escandinávia",
+      "peso": 1,
+      "recente": 0.938
+    },
+    {
+      "tema": "Ilhas",
+      "peso": 1,
+      "recente": 0.938
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.038
+      "recente": 0.037
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.032
-    },
-    {
-      "tema": "Biblioteca Nacional dos Emirados Árabes Unidos",
-      "peso": 2,
-      "recente": 0.562
-    },
-    {
-      "tema": "Copenhaga",
-      "peso": 1,
-      "recente": 0.856
+      "recente": 0.031
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o antirrealismo é uma posição filosófica que nega a realidade objetiva de certas entidades ou sugere que devemos ser agnósticos sobre elas.",
     "Aprendi que José María Arguedas foi um escritor e antropólogo peruano que traduzia literatura quíchua.",
     "Aprendi que a Biblioteca Nacional do Chile foi fundada em 1813 e teve Manuel de Salas como seu primeiro diretor.",
     "Aprendi que o Catantic é um catálogo que organiza e normaliza os nomes e títulos de bibliotecas da Catalunha para ajudar nas buscas.",
@@ -203,17 +202,18 @@
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
     "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
     "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
-    "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes."
+    "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
+    "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa."
   ],
-  "proximo_tema": "Corrente do Golfo",
-  "ultima_execucao": "2026-12-11T06:54+00:00",
+  "proximo_tema": "Benjamin Franklin",
+  "ultima_execucao": "2026-12-11T08:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 44,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Noruega",
+  "origem_do_proximo": "Corrente do Golfo",
   "via_do_proximo": {
-    "de": "Noruega",
+    "de": "Corrente do Golfo",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,33 +223,11 @@
     "tema": null,
     "desde": "2026-12-10T08:24+00:00"
   },
-  "tedio": 24,
+  "tedio": 35,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 318,
-        "tipo": "coruja",
-        "desde": "2026-12-11T03:42:08+00:00",
-        "ate": "2026-12-11T06:04:59+00:00"
-      },
-      {
-        "id": 320,
-        "tipo": "aranha",
-        "desde": "2026-12-11T04:57:27+00:00",
-        "ate": "2026-12-11T05:41:31+00:00"
-      },
-      {
-        "id": 321,
-        "tipo": "ratinho",
-        "desde": "2026-12-11T06:19:10+00:00",
-        "ate": "2026-12-11T06:38:10+00:00",
-        "fim": {
-          "quando": "2026-12-11T06:38:04+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 322,
         "tipo": "coruja",
@@ -420,6 +398,6 @@
       }
     ],
     "seq": 322,
-    "agenda_ate": "2026-12-11T08:24:56+00:00"
+    "agenda_ate": "2026-12-11T10:12:43+00:00"
   }
 }

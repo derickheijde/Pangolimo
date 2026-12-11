@@ -2508,5 +2508,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T06:54+00:00"
+  },
+  {
+    "id": 179,
+    "pergunta": "Será que os peixinhos que nadam nessa corrente quente sentem a água morninha igual quando a gente fica no sol?",
+    "termo": "Corrente do Golfo",
+    "origem": "lendo sobre Corrente do Golfo",
+    "entrada": 264,
+    "criada": "2026-12-11T08:42+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-11T08:42+00:00"
   }
 ]

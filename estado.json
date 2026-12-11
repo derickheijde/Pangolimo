@@ -1,65 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 72,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.454
+      "recente": 0.446
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 2.228
+      "recente": 2.188
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.686
+      "recente": 1.655
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.943
+      "recente": 1.908
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.131
+      "recente": 0.129
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.832
+      "recente": 1.799
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.825
+      "recente": 1.792
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.617
+      "recente": 1.588
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.417
+      "recente": 1.391
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.305
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.284
+      "recente": 1.261
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.548
+      "recente": 0.538
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.957
+      "recente": 0.94
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.92
+      "recente": 0.903
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.882
+      "recente": 0.866
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.844
+      "recente": 0.829
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.813
+      "recente": 0.798
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.788
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.982
     },
     {
       "tema": "Guerra Franco-Indígena",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.982
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.926
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.034
+      "recente": 0.033
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.028
+      "recente": 0.027
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.322
+      "recente": 0.316
     },
     {
       "tema": "Ciclo do algodão",
       "peso": 2,
-      "recente": 0.594
+      "recente": 0.583
     },
     {
       "tema": "Noruega",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.872
     },
     {
       "tema": "Fiordes",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.872
     },
     {
       "tema": "Península Escandinava",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.872
     },
     {
       "tema": "Estónia",
       "peso": 1,
-      "recente": 0.863
+      "recente": 0.847
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington."
   ],
   "proximo_tema": "George Washington (Greenough)",
-  "ultima_execucao": "2026-12-11T14:58+00:00",
+  "ultima_execucao": "2026-12-11T16:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 49,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Revolução Americana",
   "via_do_proximo": {
     "de": "Revolução Americana",
@@ -218,22 +218,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Benjamin Franklin",
-    "tema": "Benjamin Franklin",
-    "desde": "2026-12-11T09:11+00:00"
+    "genero": "comedia",
+    "descricao": "um programa de humor",
+    "tema": null,
+    "desde": "2026-12-11T16:14+00:00"
   },
-  "tedio": 33,
+  "tedio": 41,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 324,
-        "tipo": "borboleta",
-        "desde": "2026-12-11T11:14:14+00:00",
-        "ate": "2026-12-11T13:09:26+00:00"
-      },
       {
         "id": 325,
         "tipo": "borboleta",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 325,
-    "agenda_ate": "2026-12-11T16:28:59+00:00"
+    "agenda_ate": "2026-12-11T17:44:08+00:00"
   }
 }

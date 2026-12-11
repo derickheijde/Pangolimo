@@ -3902,5 +3902,20 @@
     "via": "Corrente do Golfo",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 266,
+    "quando": "2026-12-11T10:57+00:00",
+    "atividade": "pesquisa",
+    "tema": "Declaração de Independência dos Estados Unidos",
+    "fonte": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_de_Independ%C3%AAncia_dos_Estados_Unidos",
+    "texto": "Eu estava aqui no computador olhando sobre a Declaração de Independência dos Estados Unidos, que o Benjamin Franklin ajudou a escrever junto com outros moços. Me deu um soninho leve, piscando os olhinhos, porque já são sete da manhã e o dia clareou calmo lá no quintal. Fiquei pensando como deve ter sido difícil assinar um papel tão grandão lá na Filadélfia. Vou fechar a caixinha do computador agora e deitar um pouquinho na minha cama de folhas.",
+    "aprendeu": "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin.",
+    "humor": "com sono",
+    "desenho": "desenhos/0266.svg",
+    "titulo_desenho": "Papel e pena torta",
+    "via": "Benjamin Franklin",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

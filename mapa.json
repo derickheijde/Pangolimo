@@ -2198,7 +2198,7 @@
   {
     "tema": "Dinamarca",
     "origem": "Copenhaga",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-10T20:12+00:00"
   },
   {
@@ -2206,5 +2206,17 @@
     "origem": "Copenhaga",
     "vezes": 0,
     "desde": "2026-12-10T20:12+00:00"
+  },
+  {
+    "tema": "Escandinávia",
+    "origem": "Dinamarca",
+    "vezes": 0,
+    "desde": "2026-12-11T04:20+00:00"
+  },
+  {
+    "tema": "Ilhas",
+    "origem": "Dinamarca",
+    "vezes": 0,
+    "desde": "2026-12-11T04:20+00:00"
   }
 ]

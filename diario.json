@@ -3827,5 +3827,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma borboleta"
+  },
+  {
+    "id": 261,
+    "quando": "2026-12-11T04:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Dinamarca",
+    "fonte": "https://pt.wikipedia.org/wiki/Dinamarca",
+    "texto": "Agora estou aqui olhando a tela do computador, quietinho na minha cama, e vi que a Dinamarca tem um monte de ilhas espalhadas e até cuida daquela Groenlândia que eu já tinha visto antes. Fiquei pensando se todas essas ilhas conversam umas com as outras por pontes ou se os barquinhos levam as coisas de um lado para o outro no escuro da noite. Deixei um rastro verde brilhante no chão do quarto quando fui até a janela ver a lua. Meu corpinho está bem calmo, só enroladinho no canto com minhas patinhas.",
+    "aprendeu": "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0261.svg",
+    "titulo_desenho": "Ilhas e mar",
+    "via": "Copenhaga",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,25 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 54,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.342
+      "recente": 0.341
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.976
+      "recente": 1.971
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.672
+      "recente": 1.668
     },
     {
       "tema": "rainhas das formigas",
@@ -29,32 +29,32 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.789
+      "recente": 1.784
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.63
+      "recente": 1.626
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.266
+      "recente": 1.263
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.458
+      "recente": 1.454
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.376
+      "recente": 1.372
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.365
     },
     {
       "tema": "soldados formigas",
@@ -64,57 +64,57 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.213
+      "recente": 1.21
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.062
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.408
+      "recente": 0.407
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.995
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.963
+      "recente": 0.96
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.718
+      "recente": 0.716
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.997
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.691
+      "recente": 0.689
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.973
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.66
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.634
+      "recente": 0.632
     },
     {
       "tema": "Esquilo",
@@ -129,32 +129,32 @@
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.611
+      "recente": 0.609
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.603
+      "recente": 0.601
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.893
+      "recente": 0.891
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.241
+      "recente": 0.24
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.839
+      "recente": 0.837
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.81
+      "recente": 0.808
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove."
   ],
   "proximo_tema": "Johan Christian Dahl",
-  "ultima_execucao": "2026-12-12T10:36+00:00",
+  "ultima_execucao": "2026-12-12T10:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 14,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-12T12:37+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "manuscritos antigos",
   "via_do_proximo": {
     "de": "manuscritos antigos",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 53,
+  "tedio": 54,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 335,
-    "agenda_ate": "2026-12-12T12:06:12+00:00"
+    "agenda_ate": "2026-12-12T12:16:49+00:00"
   }
 }

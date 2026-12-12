@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 76,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,57 +9,57 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.317
+      "recente": 0.314
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.922
+      "recente": 1.902
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.092
+      "recente": 0.091
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.553
+      "recente": 1.536
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.833
+      "recente": 1.813
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.661
+      "recente": 1.643
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.514
+      "recente": 1.498
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.175
+      "recente": 1.162
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.353
+      "recente": 1.339
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.278
+      "recente": 1.264
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.271
+      "recente": 1.257
     },
     {
       "tema": "soldados formigas",
@@ -69,67 +69,67 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.126
+      "recente": 1.114
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.987
+      "recente": 0.976
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.379
+      "recente": 0.375
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.926
+      "recente": 0.916
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.884
     },
     {
       "tema": "Santo Olavo",
       "peso": 1,
-      "recente": 0.977
+      "recente": 0.967
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.66
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.934
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.934
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.634
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.928
+      "recente": 0.918
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.614
+      "recente": 0.607
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.906
+      "recente": 0.896
     },
     {
       "tema": "Esquilo",
@@ -144,17 +144,17 @@
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.588
+      "recente": 0.582
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.565
+      "recente": 0.559
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.559
+      "recente": 0.553
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval."
   ],
   "proximo_tema": "Santo Olavo",
-  "ultima_execucao": "2026-12-12T15:42+00:00",
+  "ultima_execucao": "2026-12-12T16:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 59,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": "Catedral de Nidaros",
     "desde": "2026-12-12T14:06+00:00"
   },
-  "tedio": 43,
+  "tedio": 47,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -237,13 +237,15 @@
         "tipo": "lagarta",
         "desde": "2026-12-12T16:45:04+00:00",
         "ate": "2026-12-12T19:04:02+00:00"
+      },
+      {
+        "id": 338,
+        "tipo": "esquilo",
+        "desde": "2026-12-12T17:44:22+00:00",
+        "ate": "2026-12-12T18:45:13+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T16:21:47+00:00",
-        "texto": "Pangolimo ficou observando uma borboleta"
-      },
       {
         "quando": "2026-12-10T19:11:20+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -399,9 +401,13 @@
       {
         "quando": "2026-12-12T16:45:04+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-12T17:44:22+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 337,
-    "agenda_ate": "2026-12-12T17:12:52+00:00"
+    "seq": 338,
+    "agenda_ate": "2026-12-12T17:56:27+00:00"
   }
 }

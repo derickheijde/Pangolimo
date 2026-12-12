@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
+  "energia": 65,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.36
+      "recente": 0.35
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.762
+      "recente": 1.714
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.104
+      "recente": 0.101
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.884
+      "recente": 1.833
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.718
+      "recente": 1.671
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.334
+      "recente": 1.298
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.494
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.41
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.442
+      "recente": 1.403
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.279
+      "recente": 1.244
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +64,97 @@
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.091
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.052
+      "recente": 1.023
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.43
+      "recente": 0.418
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.015
+      "recente": 0.987
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.736
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.728
+      "recente": 0.708
+    },
+    {
+      "tema": "Biblioteca Apostólica Vaticana",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "manuscritos antigos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.698
+      "recente": 0.679
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.65
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.644
-    },
-    {
-      "tema": "manuscritos",
-      "peso": 1,
-      "recente": 0.942
-    },
-    {
-      "tema": "Bretanha",
-      "peso": 2,
-      "recente": 0.635
+      "recente": 0.626
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.026
+      "recente": 0.025
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.022
+      "recente": 0.021
+    },
+    {
+      "tema": "Bretanha",
+      "peso": 2,
+      "recente": 0.618
+    },
+    {
+      "tema": "manuscritos",
+      "peso": 1,
+      "recente": 0.916
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.883
-    },
-    {
-      "tema": "George Washington (Greenough)",
-      "peso": 1,
-      "recente": 0.853
-    },
-    {
-      "tema": "esculturas",
-      "peso": 1,
-      "recente": 0.853
-    },
-    {
-      "tema": "arte antiga",
-      "peso": 1,
-      "recente": 0.853
+      "recente": 0.859
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.254
+      "recente": 0.247
     },
     {
-      "tema": "George Washington",
+      "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.791
+      "recente": 0.83
+    },
+    {
+      "tema": "esculturas",
+      "peso": 1,
+      "recente": 0.83
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
     "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor.",
     "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
@@ -203,61 +202,58 @@
     "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
     "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
-    "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros."
+    "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
+    "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa."
   ],
-  "proximo_tema": "Biblioteca Apostólica Vaticana",
-  "ultima_execucao": "2026-12-12T07:01+00:00",
+  "proximo_tema": "manuscritos antigos",
+  "ultima_execucao": "2026-12-12T08:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
-  "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Biblioteca Nacional de Israel",
-  "via_do_proximo": {
-    "de": "Biblioteca Nacional de Israel",
-    "sorteado": true,
-    "lang": "pt"
+  "fome": 42,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-12T12:37+00:00"
   },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Biblioteca Apostólica Vaticana",
+  "via_do_proximo": null,
   "tv": {
     "genero": "novela",
     "descricao": "uma novela",
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 52,
+  "tedio": 63,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 330,
-        "tipo": "ratinho",
-        "desde": "2026-12-12T05:46:53+00:00",
-        "ate": "2026-12-12T06:40:54+00:00"
-      },
-      {
         "id": 331,
         "tipo": "aranha",
         "desde": "2026-12-12T05:56:10+00:00",
         "ate": "2026-12-12T07:21:12+00:00"
+      },
+      {
+        "id": 333,
+        "tipo": "passarinho",
+        "desde": "2026-12-12T09:24:27+00:00",
+        "ate": "2026-12-12T11:21:16+00:00"
+      },
+      {
+        "id": 334,
+        "tipo": "lagarta",
+        "desde": "2026-12-12T09:38:09+00:00",
+        "ate": "2026-12-12T11:51:55+00:00"
+      },
+      {
+        "id": 335,
+        "tipo": "esquilo",
+        "desde": "2026-12-12T10:18:44+00:00",
+        "ate": "2026-12-12T11:43:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T10:01:15+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-10T12:00:04+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-10T12:34:45+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-12-10T12:41:52+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-10T14:42:45+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -405,9 +401,21 @@
       {
         "quando": "2026-12-12T07:01:52+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-12T09:24:27+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-12T09:38:09+00:00",
+        "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-12T10:18:44+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 332,
-    "agenda_ate": "2026-12-12T08:31:52+00:00"
+    "seq": 335,
+    "agenda_ate": "2026-12-12T10:25:41+00:00"
   }
 }

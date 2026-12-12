@@ -4022,5 +4022,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "observando uma aranha que desceu pela parede"
+  },
+  {
+    "id": 274,
+    "quando": "2026-12-12T08:55+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca Apostólica Vaticana",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_Apost%C3%B3lica_Vaticana",
+    "texto": "São cinco horas da manhã e a garoa bate de leve na janela da minha casinha. Meu corpo verde-limo deixa um rastro brilhante enquanto ando devagar até o computador, sentindo um pouco de sono. Acabei clicando sem querer numa tal de Biblioteca Apostólica Vaticana, que guarda manuscritos muito antigos desde o ano de mil quatrocentos e cinquenta. Fiquei pensando em quantas coisas antigas cabem guardadas dentro de um lugar tão cheio de histórias.",
+    "aprendeu": "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0274.svg",
+    "titulo_desenho": "Livro antigo na madrugada",
+    "via": "Biblioteca Nacional de Israel",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

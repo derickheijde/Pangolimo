@@ -1,25 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 79,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 91,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.372
+      "recente": 0.371
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.82
+      "recente": 1.813
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.946
+      "recente": 1.939
     },
     {
       "tema": "rainhas das formigas",
@@ -29,32 +29,32 @@
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.774
+      "recente": 1.768
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.378
+      "recente": 1.373
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.587
+      "recente": 1.581
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.497
+      "recente": 1.492
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.485
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.316
     },
     {
       "tema": "soldados formigas",
@@ -64,62 +64,62 @@
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.159
+      "recente": 1.155
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.087
+      "recente": 1.083
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.049
+      "recente": 1.045
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.445
+      "recente": 0.443
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.779
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.752
+      "recente": 0.749
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.721
+      "recente": 0.718
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.687
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.969
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.663
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.656
+      "recente": 0.654
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.912
+      "recente": 0.909
     },
     {
       "tema": "Esquilo",
@@ -134,27 +134,27 @@
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.881
+      "recente": 0.878
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.881
+      "recente": 0.878
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.881
+      "recente": 0.878
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.262
+      "recente": 0.261
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.817
+      "recente": 0.814
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros."
   ],
   "proximo_tema": "Biblioteca Apostólica Vaticana",
-  "ultima_execucao": "2026-12-12T04:49+00:00",
+  "ultima_execucao": "2026-12-12T05:03+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 3,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
     "ate": "2026-12-12T05:12+00:00"
   },
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Biblioteca Nacional de Israel",
   "via_do_proximo": {
     "de": "Biblioteca Nacional de Israel",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 97,
+  "tedio": 98,
   "cena": {
     "id": 328,
     "quando": "2026-12-12T00:48:53+00:00",
@@ -440,6 +440,6 @@
       }
     ],
     "seq": 331,
-    "agenda_ate": "2026-12-12T06:19:30+00:00"
+    "agenda_ate": "2026-12-12T06:33:59+00:00"
   }
 }

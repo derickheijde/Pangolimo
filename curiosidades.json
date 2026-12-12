@@ -2606,5 +2606,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-11T22:25+00:00"
+  },
+  {
+    "id": 186,
+    "pergunta": "Será que as aranhas que andam na parede da minha toca também conseguem enxergar o brilho do meu limo no escuro?",
+    "termo": "visao das aranhas",
+    "origem": "observando uma aranha que desceu pela parede",
+    "entrada": 273,
+    "criada": "2026-12-12T06:43+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-12T06:43+00:00"
   }
 ]

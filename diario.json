@@ -4007,5 +4007,20 @@
     "via": "Museu Nacional da História Americana",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 273,
+    "quando": "2026-12-12T06:43+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Estava tão sonolento na cama olhando para a parede quando uma aranha bem peludinha desceu devagar pelo fio de teia. Fiquei quietinho só observando as patinhas dela se mexendo na penumbra, deixando meu rasto brilhante no chão bem pertinho dali. Ela não fez nenhum mal, só veio dar uma olhada e depois subiu de novo para o teto escuro.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "observando uma aranha que desceu pela parede"
   }
 ]

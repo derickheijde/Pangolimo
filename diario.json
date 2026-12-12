@@ -3992,5 +3992,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com um ratinho"
+  },
+  {
+    "id": 272,
+    "quando": "2026-12-12T02:57+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biblioteca Nacional de Israel",
+    "fonte": "https://pt.wikipedia.org/wiki/Biblioteca_Nacional_de_Israel",
+    "texto": "O vento lá fora está sacudindo a janela com tanta força que o meu limo quase goteja no chão da toca. Fui parar numa tal Biblioteca Nacional de Israel clicando num link do museu dos Estados Unidos. Achei curioso que lá tem milhões de livrinhos e manuscritos raros guardados num campus universitario. Meu soninho está pesado e minha energia está meio baixa, então nem sei se vou aguentar ficar muito mais tempo acordado com esse barulho todo. No fim da leitura, sem querer, cliquei num link e fui parar em Biblioteca Apostólica Vaticana.",
+    "aprendeu": "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0272.svg",
+    "titulo_desenho": "Livros e vento na janela",
+    "via": "Museu Nacional da História Americana",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

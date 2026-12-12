@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
-  "dormindo": false,
-  "acao": "conversando",
+  "energia": 23,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.394
+      "recente": 0.382
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.93
+      "recente": 1.871
+    },
+    {
+      "tema": "Biblioteca Nacional de Israel",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.114
+      "recente": 0.11
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.882
+      "recente": 1.824
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.461
+      "recente": 1.416
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.683
+      "recente": 1.631
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.587
+      "recente": 1.538
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.58
+      "recente": 1.531
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.401
-    },
-    {
-      "tema": "Círculo Polar Ártico",
-      "peso": 2,
-      "recente": 1.229
+      "recente": 1.358
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.019
+      "recente": 0.018
+    },
+    {
+      "tema": "Círculo Polar Ártico",
+      "peso": 2,
+      "recente": 1.191
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.117
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.078
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.473
+      "recente": 0.458
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.804
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.773
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.741
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.709
+    },
+    {
+      "tema": "manuscritos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.683
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.695
+      "recente": 0.674
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.967
-    },
-    {
-      "tema": "George Washington (Greenough)",
-      "peso": 1,
-      "recente": 0.934
-    },
-    {
-      "tema": "esculturas",
-      "peso": 1,
-      "recente": 0.934
-    },
-    {
-      "tema": "arte antiga",
-      "peso": 1,
-      "recente": 0.934
+      "recente": 0.937
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.029
+      "recente": 0.028
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.025
+      "recente": 0.024
+    },
+    {
+      "tema": "George Washington (Greenough)",
+      "peso": 1,
+      "recente": 0.905
+    },
+    {
+      "tema": "esculturas",
+      "peso": 1,
+      "recente": 0.905
+    },
+    {
+      "tema": "arte antiga",
+      "peso": 1,
+      "recente": 0.905
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.278
+      "recente": 0.269
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.867
-    },
-    {
-      "tema": "Guerra Franco-Indígena",
-      "peso": 1,
-      "recente": 0.867
-    },
-    {
-      "tema": "Declaração de Independência dos Estados Unidos",
-      "peso": 1,
-      "recente": 0.818
+      "recente": 0.84
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Universidade de Bolonha foi fundada em 1088 e é considerada uma das mais antigas do mundo.",
     "Aprendi que Umberto Eco foi um escritor e professor italiano ligado à Universidade de Bolonha que escreveu muitos livros.",
     "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor.",
@@ -203,22 +202,23 @@
     "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin.",
     "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
     "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
-    "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos."
+    "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
+    "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros."
   ],
-  "proximo_tema": "Biblioteca Nacional de Israel",
-  "ultima_execucao": "2026-12-12T00:48+00:00",
+  "proximo_tema": "Biblioteca Apostólica Vaticana",
+  "ultima_execucao": "2026-12-12T02:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 51,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
-    "ate": "2026-12-12T02:57+00:00"
+    "ate": "2026-12-12T05:12+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Museu Nacional da História Americana",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Biblioteca Nacional de Israel",
   "via_do_proximo": {
-    "de": "Museu Nacional da História Americana",
-    "sorteado": false,
+    "de": "Biblioteca Nacional de Israel",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 73,
+  "tedio": 86,
   "cena": {
     "id": 328,
     "quando": "2026-12-12T00:48:53+00:00",
@@ -259,27 +259,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 326,
-        "tipo": "ratinho",
-        "desde": "2026-12-11T23:35:43+00:00",
-        "ate": "2026-12-12T00:55:29+00:00"
-      },
-      {
         "id": 327,
         "tipo": "ratinho",
         "desde": "2026-12-12T01:05:28+00:00",
         "ate": "2026-12-12T02:29:24+00:00"
+      },
+      {
+        "id": 329,
+        "tipo": "coruja",
+        "desde": "2026-12-12T03:30:35+00:00",
+        "ate": "2026-12-12T04:52:36+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T04:30:11+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-10T04:58:29+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-10T05:05:05+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -429,15 +421,19 @@
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
+        "quando": "2026-12-12T00:48:53+00:00",
+        "texto": "Pangolimo conversou com um ratinho"
+      },
+      {
         "quando": "2026-12-12T01:05:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
-        "quando": "2026-12-12T00:48:53+00:00",
-        "texto": "Pangolimo conversou com um ratinho"
+        "quando": "2026-12-12T03:30:35+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 328,
-    "agenda_ate": "2026-12-12T02:18:53+00:00"
+    "seq": 329,
+    "agenda_ate": "2026-12-12T04:27:38+00:00"
   }
 }

@@ -1,20 +1,20 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 91,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.314
+      "recente": 0.312
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.902
+      "recente": 1.893
     },
     {
       "tema": "rainhas das formigas",
@@ -24,42 +24,42 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.536
+      "recente": 1.528
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.813
+      "recente": 1.804
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.643
+      "recente": 1.635
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.498
+      "recente": 1.491
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.162
+      "recente": 1.156
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.332
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.264
+      "recente": 1.258
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.251
     },
     {
       "tema": "soldados formigas",
@@ -69,67 +69,67 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.109
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.976
+      "recente": 0.971
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.375
+      "recente": 0.373
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.916
+      "recente": 0.911
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.88
     },
     {
       "tema": "Santo Olavo",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.962
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.66
+      "recente": 0.657
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.934
+      "recente": 0.929
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.934
+      "recente": 0.929
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.634
+      "recente": 0.631
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.913
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.607
+      "recente": 0.604
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.896
+      "recente": 0.892
     },
     {
       "tema": "Esquilo",
@@ -144,17 +144,17 @@
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.582
+      "recente": 0.579
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.559
+      "recente": 0.556
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.553
+      "recente": 0.55
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval."
   ],
   "proximo_tema": "Santo Olavo",
-  "ultima_execucao": "2026-12-12T16:26+00:00",
+  "ultima_execucao": "2026-12-12T16:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 6,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-12T18:57+00:00"
   },
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Catedral de Nidaros",
   "via_do_proximo": {
     "de": "Catedral de Nidaros",
@@ -227,7 +227,7 @@
     "tema": "Catedral de Nidaros",
     "desde": "2026-12-12T14:06+00:00"
   },
-  "tedio": 47,
+  "tedio": 49,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -408,6 +408,6 @@
       }
     ],
     "seq": 338,
-    "agenda_ate": "2026-12-12T17:56:27+00:00"
+    "agenda_ate": "2026-12-12T18:16:29+00:00"
   }
 }

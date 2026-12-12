@@ -4052,5 +4052,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 276,
+    "quando": "2026-12-12T11:51+00:00",
+    "atividade": "pesquisa",
+    "tema": "Johan Christian Dahl",
+    "fonte": "https://pt.wikipedia.org/wiki/Johan_Christian_Dahl",
+    "texto": "Hum... hoje de manhã, com essa garoa fina batendo lá fora, eu cliquei num lugar errado no computador e fui parar num texto sobre um pintor chamado Johan Christian Dahl. Ele nasceu na Dinamarca e pintava muito a Noruega, aquele lugar com fiordes que eu já tinha visto antes. Eu achei meio bonitinho ele gostar tanto de pintar a terra dele, mesmo morando longe. Meu pelo verde-limo ficou soltando umas gotinhas brilhantes no teclado enquanto eu lia, e eu acabei me sentindo meio sonolento com o barulho da chuva.",
+    "aprendeu": "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0276.svg",
+    "titulo_desenho": "Pintor na chuva",
+    "via": "manuscritos antigos",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

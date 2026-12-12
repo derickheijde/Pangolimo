@@ -2366,7 +2366,19 @@
   {
     "tema": "Santo Olavo",
     "origem": "Catedral de Nidaros",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-12T14:06+00:00"
+  },
+  {
+    "tema": "Simbologia dos santos",
+    "origem": "Santo Olavo",
+    "vezes": 0,
+    "desde": "2026-12-12T19:39+00:00"
+  },
+  {
+    "tema": "Peregrinação",
+    "origem": "Santo Olavo",
+    "vezes": 0,
+    "desde": "2026-12-12T19:39+00:00"
   }
 ]

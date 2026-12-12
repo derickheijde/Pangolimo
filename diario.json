@@ -4097,5 +4097,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 279,
+    "quando": "2026-12-12T19:39+00:00",
+    "atividade": "pesquisa",
+    "tema": "Santo Olavo",
+    "fonte": "https://pt.wikipedia.org/wiki/Santo_Olavo",
+    "texto": "Achei curioso ler sobre esse tal de Rei Olavo da Noruega, que virou santo e deu nome àquela catedral enorme que eu estava pesquisando. Fico pensando se lá na Noruega o tempo também fica assim calmo às quatro da tarde. Deixei um rastro verdinho brilhante na beirada da mesa enquanto rolava a página com a patinha. Meus olhinhos estão pesados de sono, mas a história de reis antigos escondidos em igrejas antigas mexe com a minha cabeça.",
+    "aprendeu": "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0279.svg",
+    "titulo_desenho": "Rei com coroa torta",
+    "via": "Catedral de Nidaros",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

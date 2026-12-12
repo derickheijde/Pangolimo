@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 22,
+  "energia": 54,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,57 +9,57 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.322
+      "recente": 0.317
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.952
+      "recente": 1.922
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.093
+      "recente": 0.092
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.577
+      "recente": 1.553
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.862
+      "recente": 1.833
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.687
+      "recente": 1.661
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.538
+      "recente": 1.514
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.194
+      "recente": 1.175
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.374
+      "recente": 1.353
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.298
+      "recente": 1.278
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.271
     },
     {
       "tema": "soldados formigas",
@@ -69,67 +69,67 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.126
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.987
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.385
+      "recente": 0.379
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.926
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.894
     },
     {
       "tema": "Santo Olavo",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.977
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.667
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.944
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.944
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.651
+      "recente": 0.641
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.928
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.614
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.906
     },
     {
       "tema": "Esquilo",
@@ -144,17 +144,17 @@
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.597
+      "recente": 0.588
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.574
+      "recente": 0.565
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.568
+      "recente": 0.559
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval."
   ],
   "proximo_tema": "Santo Olavo",
-  "ultima_execucao": "2026-12-12T14:38+00:00",
+  "ultima_execucao": "2026-12-12T15:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
-  "evento": null,
+  "fome": 56,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-12T18:57+00:00"
+  },
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Catedral de Nidaros",
   "via_do_proximo": {
@@ -223,23 +227,19 @@
     "tema": "Catedral de Nidaros",
     "desde": "2026-12-12T14:06+00:00"
   },
-  "tedio": 37,
+  "tedio": 43,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 336,
-        "tipo": "cobra",
-        "desde": "2026-12-12T12:42:59+00:00",
-        "ate": "2026-12-12T13:25:40+00:00"
+        "id": 337,
+        "tipo": "lagarta",
+        "desde": "2026-12-12T16:45:04+00:00",
+        "ate": "2026-12-12T19:04:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T16:18:35+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-10T16:21:47+00:00",
         "texto": "Pangolimo ficou observando uma borboleta"
@@ -395,9 +395,13 @@
       {
         "quando": "2026-12-12T12:42:59+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-12T16:45:04+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 336,
-    "agenda_ate": "2026-12-12T16:08:43+00:00"
+    "seq": 337,
+    "agenda_ate": "2026-12-12T17:12:52+00:00"
   }
 }

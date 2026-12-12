@@ -1,20 +1,20 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 89,
+  "energia": 83,
   "dormindo": false,
-  "acao": "observando_aranha",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.362
+      "recente": 0.36
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.77
+      "recente": 1.762
     },
     {
       "tema": "rainhas das formigas",
@@ -24,37 +24,37 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.893
+      "recente": 1.884
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.726
+      "recente": 1.718
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.34
+      "recente": 1.334
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.536
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.456
+      "recente": 1.449
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.442
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.285
+      "recente": 1.279
     },
     {
       "tema": "soldados formigas",
@@ -64,57 +64,57 @@
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.122
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.057
+      "recente": 1.052
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.432
+      "recente": 0.43
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.015
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.757
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.728
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.698
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.671
+      "recente": 0.668
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.647
+      "recente": 0.644
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.946
+      "recente": 0.942
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.638
+      "recente": 0.635
     },
     {
       "tema": "Esquilo",
@@ -129,32 +129,32 @@
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.887
+      "recente": 0.883
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.857
+      "recente": 0.853
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.857
+      "recente": 0.853
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.857
+      "recente": 0.853
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.255
+      "recente": 0.254
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.795
+      "recente": 0.791
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros."
   ],
   "proximo_tema": "Biblioteca Apostólica Vaticana",
-  "ultima_execucao": "2026-12-12T06:43+00:00",
+  "ultima_execucao": "2026-12-12T07:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 20,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "aranha",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Biblioteca Nacional de Israel",
   "via_do_proximo": {
     "de": "Biblioteca Nacional de Israel",
@@ -223,31 +223,11 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 90,
-  "cena": {
-    "id": 332,
-    "quando": "2026-12-12T06:43:39+00:00",
-    "tipo": "observa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "😮"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 52,
+  "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 329,
-        "tipo": "coruja",
-        "desde": "2026-12-12T03:30:35+00:00",
-        "ate": "2026-12-12T04:52:36+00:00"
-      },
       {
         "id": 330,
         "tipo": "ratinho",
@@ -262,10 +242,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T07:01:50+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-10T10:01:15+00:00",
         "texto": "uma borboleta chegou voando"
@@ -425,9 +401,13 @@
       {
         "quando": "2026-12-12T06:43:39+00:00",
         "texto": "Pangolimo ficou observando a aranha na parede"
+      },
+      {
+        "quando": "2026-12-12T07:01:52+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 332,
-    "agenda_ate": "2026-12-12T08:13:39+00:00"
+    "agenda_ate": "2026-12-12T08:31:52+00:00"
   }
 }

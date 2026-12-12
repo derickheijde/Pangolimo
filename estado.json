@@ -1,20 +1,20 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 61,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_grama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.35
+      "recente": 0.349
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.714
+      "recente": 1.709
     },
     {
       "tema": "rainhas das formigas",
@@ -24,37 +24,37 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.833
+      "recente": 1.828
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.666
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.298
+      "recente": 1.294
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.494
+      "recente": 1.49
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.41
+      "recente": 1.406
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.399
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.244
+      "recente": 1.24
     },
     {
       "tema": "soldados formigas",
@@ -64,57 +64,57 @@
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.091
+      "recente": 1.088
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.02
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.418
+      "recente": 0.417
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.987
+      "recente": 0.984
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.734
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.708
+      "recente": 0.706
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.997
     },
     {
       "tema": "manuscritos antigos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.997
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.677
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.648
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.626
+      "recente": 0.624
     },
     {
       "tema": "Esquilo",
@@ -129,32 +129,32 @@
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.618
+      "recente": 0.616
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.916
+      "recente": 0.913
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.859
+      "recente": 0.857
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.247
+      "recente": 0.246
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.83
+      "recente": 0.828
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.83
+      "recente": 0.828
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa."
   ],
   "proximo_tema": "manuscritos antigos",
-  "ultima_execucao": "2026-12-12T08:55+00:00",
+  "ultima_execucao": "2026-12-12T09:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 44,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-12T12:37+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Biblioteca Apostólica Vaticana",
   "via_do_proximo": null,
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 63,
+  "tedio": 44,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -413,9 +413,13 @@
       {
         "quando": "2026-12-12T10:18:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-12T09:06:50+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
     "seq": 335,
-    "agenda_ate": "2026-12-12T10:25:41+00:00"
+    "agenda_ate": "2026-12-12T10:36:50+00:00"
   }
 }

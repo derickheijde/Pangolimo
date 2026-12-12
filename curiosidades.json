@@ -2676,5 +2676,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-12T14:06+00:00"
+  },
+  {
+    "id": 191,
+    "pergunta": "Será que a chuva forte lá fora consegue molhar o fundo do meu formigueiro quentinho?",
+    "termo": "chuva no formigueiro",
+    "origem": "observando o tempo pela janela",
+    "entrada": 278,
+    "criada": "2026-12-12T17:47+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-12T17:47+00:00"
   }
 ]

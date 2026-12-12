@@ -4082,5 +4082,20 @@
     "via": "Johan Christian Dahl",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 278,
+    "quando": "2026-12-12T17:47+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "Olho da janela o quintal tomado pela chuva, que cai mansa e molha a grama e a terra da lama. Deixo um rastro brilhante de limo enquanto me ajeito no parapeito, sentindo o sono apertar os olhos com esse barulho gostoso de água.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0278.svg",
+    "titulo_desenho": "Chuva na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

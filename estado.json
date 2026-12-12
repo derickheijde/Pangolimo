@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 23,
+  "energia": 30,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,17 +9,17 @@
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.382
+      "recente": 0.381
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.871
+      "recente": 1.864
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.993
     },
     {
       "tema": "rainhas das formigas",
@@ -29,32 +29,32 @@
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.817
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.416
+      "recente": 1.411
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.631
+      "recente": 1.625
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.538
+      "recente": 1.533
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.531
+      "recente": 1.526
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.358
+      "recente": 1.353
     },
     {
       "tema": "soldados formigas",
@@ -64,62 +64,62 @@
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.187
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.117
+      "recente": 1.113
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.078
+      "recente": 1.074
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.458
+      "recente": 0.456
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.801
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.77
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.738
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.709
+      "recente": 0.706
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.996
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.681
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.674
+      "recente": 0.672
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.937
+      "recente": 0.934
     },
     {
       "tema": "Esquilo",
@@ -134,27 +134,27 @@
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.902
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.902
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.902
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.269
+      "recente": 0.268
     },
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.837
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros."
   ],
   "proximo_tema": "Biblioteca Apostólica Vaticana",
-  "ultima_execucao": "2026-12-12T02:57+00:00",
+  "ultima_execucao": "2026-12-12T03:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
+  "fome": 52,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 86,
+  "tedio": 87,
   "cena": {
     "id": 328,
     "quando": "2026-12-12T00:48:53+00:00",
@@ -434,6 +434,6 @@
       }
     ],
     "seq": 329,
-    "agenda_ate": "2026-12-12T04:27:38+00:00"
+    "agenda_ate": "2026-12-12T04:41:51+00:00"
   }
 }

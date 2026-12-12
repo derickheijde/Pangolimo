@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 49,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.349
+      "recente": 0.342
+    },
+    {
+      "tema": "manuscritos antigos",
+      "peso": 2,
+      "recente": 1.976
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.709
+      "recente": 1.672
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.101
+      "recente": 0.099
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.828
+      "recente": 1.789
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.63
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.294
+      "recente": 1.266
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.458
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.376
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.399
-    },
-    {
-      "tema": "Dinamarca",
-      "peso": 2,
-      "recente": 1.24
+      "recente": 1.369
     },
     {
       "tema": "soldados formigas",
@@ -62,64 +62,64 @@
       "recente": 0.018
     },
     {
-      "tema": "Círculo Polar Ártico",
+      "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.213
     },
     {
-      "tema": "Trópicos",
+      "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.065
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.417
+      "recente": 0.408
+    },
+    {
+      "tema": "Trópicos",
+      "peso": 2,
+      "recente": 0.998
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.984
+      "recente": 0.963
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.718
+    },
+    {
+      "tema": "romances de época",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.691
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.997
-    },
-    {
-      "tema": "manuscritos antigos",
-      "peso": 1,
-      "recente": 0.997
+      "recente": 0.976
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.677
+      "recente": 0.662
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.648
-    },
-    {
-      "tema": "Delfinado",
-      "peso": 2,
-      "recente": 0.624
+      "recente": 0.634
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Molusco",
@@ -127,34 +127,34 @@
       "recente": 0.021
     },
     {
+      "tema": "Delfinado",
+      "peso": 2,
+      "recente": 0.611
+    },
+    {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.616
+      "recente": 0.603
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.913
-    },
-    {
-      "tema": "fases da lua",
-      "peso": 1,
-      "recente": 0.857
+      "recente": 0.893
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.246
+      "recente": 0.241
+    },
+    {
+      "tema": "fases da lua",
+      "peso": 1,
+      "recente": 0.839
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.828
-    },
-    {
-      "tema": "esculturas",
-      "peso": 1,
-      "recente": 0.828
+      "recente": 0.81
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Universidade de Harvard foi fundada em 1636 e é a instituição de ensino superior mais antiga dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional da Argentina foi criada em 1810 e teve Mariano Moreno como seu primeiro protetor.",
     "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
     "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968.",
@@ -203,37 +202,36 @@
     "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
-    "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa."
+    "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa.",
+    "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove."
   ],
-  "proximo_tema": "manuscritos antigos",
-  "ultima_execucao": "2026-12-12T09:06+00:00",
+  "proximo_tema": "Johan Christian Dahl",
+  "ultima_execucao": "2026-12-12T10:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 59,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-12T12:37+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Biblioteca Apostólica Vaticana",
-  "via_do_proximo": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "manuscritos antigos",
+  "via_do_proximo": {
+    "de": "manuscritos antigos",
+    "sorteado": true,
+    "lang": "pt"
+  },
   "tv": {
     "genero": "novela",
     "descricao": "uma novela",
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 44,
+  "tedio": 53,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 331,
-        "tipo": "aranha",
-        "desde": "2026-12-12T05:56:10+00:00",
-        "ate": "2026-12-12T07:21:12+00:00"
-      },
       {
         "id": 333,
         "tipo": "passarinho",
@@ -254,10 +252,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T14:42:45+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-10T15:02:11+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -403,6 +397,10 @@
         "texto": "Pangolimo rolou na lama"
       },
       {
+        "quando": "2026-12-12T09:06:50+00:00",
+        "texto": "Pangolimo brincou na grama"
+      },
+      {
         "quando": "2026-12-12T09:24:27+00:00",
         "texto": "um passarinho pousou na árvore"
       },
@@ -413,13 +411,9 @@
       {
         "quando": "2026-12-12T10:18:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-12T09:06:50+00:00",
-        "texto": "Pangolimo brincou na grama"
       }
     ],
     "seq": 335,
-    "agenda_ate": "2026-12-12T10:36:50+00:00"
+    "agenda_ate": "2026-12-12T12:06:12+00:00"
   }
 }

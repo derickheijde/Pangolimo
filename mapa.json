@@ -2336,7 +2336,13 @@
   {
     "tema": "manuscritos antigos",
     "origem": "Biblioteca Apostólica Vaticana",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-12T08:55+00:00"
+  },
+  {
+    "tema": "romances de época",
+    "origem": "manuscritos antigos",
+    "vezes": 0,
+    "desde": "2026-12-12T10:36+00:00"
   }
 ]

@@ -4037,5 +4037,20 @@
     "via": "Biblioteca Nacional de Israel",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 275,
+    "quando": "2026-12-12T10:36+00:00",
+    "atividade": "pesquisa",
+    "tema": "manuscritos antigos",
+    "fonte": "https://pt.wikipedia.org/wiki/Jane_Austen",
+    "texto": "A garoa continuava caindo lá fora enquanto eu lia sobre Jane Austen na tela do computador. Achei curioso saber que ela escrevia livros inteiros em segredo, sem colocar o próprio nome neles, observando o jeito tímido das pessoas na Inglaterra antiga. Fiquei imaginando se ela também gostava de ficar quietinha no canto dela, escrevendo com paciência em papéis velhos. Enquanto eu me ajeitava com preguiça na cadeira, minha patinha escorregou no botão e a tela abriu uma página chamada Johan Christian Dahl.",
+    "aprendeu": "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0275.svg",
+    "titulo_desenho": "livrinho antigo na mesinha",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

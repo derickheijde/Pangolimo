@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 46,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.4
+      "recente": 0.397
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.96
+      "recente": 1.945
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.911
+      "recente": 1.897
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.116
+      "recente": 0.115
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.483
+      "recente": 1.472
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.709
+      "recente": 1.696
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.611
+      "recente": 1.599
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.592
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.423
+      "recente": 1.412
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.247
+      "recente": 1.238
     },
     {
       "tema": "soldados formigas",
@@ -64,67 +64,67 @@
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 1.17
+      "recente": 1.161
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.121
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.481
+      "recente": 0.477
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.835
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.803
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.777
+      "recente": 0.771
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.743
+      "recente": 0.737
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.715
+      "recente": 0.71
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.7
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "George Washington (Greenough)",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "esculturas",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "arte antiga",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Esquilo",
@@ -139,22 +139,22 @@
     {
       "tema": "George Washington",
       "peso": 1,
-      "recente": 0.881
+      "recente": 0.874
     },
     {
       "tema": "Guerra Franco-Indígena",
       "peso": 1,
-      "recente": 0.881
+      "recente": 0.874
     },
     {
       "tema": "Disco rígido",
       "peso": 3,
-      "recente": 0.282
+      "recente": 0.28
     },
     {
       "tema": "Declaração de Independência dos Estados Unidos",
       "peso": 1,
-      "recente": 0.83
+      "recente": 0.824
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos."
   ],
   "proximo_tema": "Biblioteca Nacional de Israel",
-  "ultima_execucao": "2026-12-11T23:46+00:00",
+  "ultima_execucao": "2026-12-12T00:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 24,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Museu Nacional da História Americana",
   "via_do_proximo": {
     "de": "Museu Nacional da História Americana",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um musical",
+    "genero": "novela",
+    "descricao": "uma novela",
     "tema": null,
-    "desde": "2026-12-11T21:47+00:00"
+    "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 87,
+  "tedio": 90,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 327,
-    "agenda_ate": "2026-12-12T01:16:11+00:00"
+    "agenda_ate": "2026-12-12T01:47:29+00:00"
   }
 }

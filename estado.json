@@ -1,60 +1,60 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 30,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.336
+      "recente": 0.333
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.642
+      "recente": 1.629
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.94
+      "recente": 1.925
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.097
+      "recente": 0.096
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.756
+      "recente": 1.743
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.601
+      "recente": 1.589
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.243
+      "recente": 1.234
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.42
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.351
+      "recente": 1.341
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.344
+      "recente": 1.334
     },
     {
       "tema": "soldados formigas",
@@ -64,67 +64,67 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.182
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.037
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.401
+      "recente": 0.398
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.979
+      "recente": 0.972
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.945
+      "recente": 0.938
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.7
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.673
     },
     {
       "tema": "Biblioteca Apostólica Vaticana",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.645
     },
     {
       "tema": "Esquilo",
@@ -134,7 +134,7 @@
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.622
+      "recente": 0.617
     },
     {
       "tema": "Molusco",
@@ -144,17 +144,17 @@
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.594
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.592
+      "recente": 0.587
     },
     {
       "tema": "manuscritos",
       "peso": 1,
-      "recente": 0.877
+      "recente": 0.87
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa."
   ],
   "proximo_tema": "Catedral de Nidaros",
-  "ultima_execucao": "2026-12-12T11:51+00:00",
+  "ultima_execucao": "2026-12-12T12:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 30,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-12T12:37+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Johan Christian Dahl",
   "via_do_proximo": {
     "de": "Johan Christian Dahl",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-12T00:17+00:00"
   },
-  "tedio": 61,
+  "tedio": 24,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -417,9 +417,13 @@
       {
         "quando": "2026-12-12T12:42:59+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-12T12:22:51+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 336,
-    "agenda_ate": "2026-12-12T13:21:36+00:00"
+    "agenda_ate": "2026-12-12T13:52:51+00:00"
   }
 }

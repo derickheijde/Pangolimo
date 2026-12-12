@@ -1,60 +1,65 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 30,
+  "energia": 26,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.333
+      "recente": 0.325
     },
     {
-      "tema": "Groenlândia",
-      "peso": 3,
-      "recente": 1.629
-    },
-    {
-      "tema": "manuscritos antigos",
+      "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.925
+      "recente": 1.967
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.096
+      "recente": 0.094
+    },
+    {
+      "tema": "Groenlândia",
+      "peso": 3,
+      "recente": 1.589
+    },
+    {
+      "tema": "manuscritos antigos",
+      "peso": 2,
+      "recente": 1.877
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.743
+      "recente": 1.7
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.589
+      "recente": 1.55
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.234
+      "recente": 1.203
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.385
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.308
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.334
+      "recente": 1.301
     },
     {
       "tema": "soldados formigas",
@@ -64,97 +69,92 @@
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.182
+      "recente": 1.153
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 1.037
+      "recente": 1.011
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.398
+      "recente": 0.388
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.972
+      "recente": 0.948
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.938
+      "recente": 0.915
+    },
+    {
+      "tema": "Santo Olavo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.7
+      "recente": 0.683
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "Catedral de Nidaros",
-      "peso": 1,
-      "recente": 0.992
+      "recente": 0.967
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "romances de época",
-      "peso": 1,
-      "recente": 0.974
+      "recente": 0.967
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.656
     },
     {
-      "tema": "Biblioteca Apostólica Vaticana",
+      "tema": "romances de época",
       "peso": 1,
-      "recente": 0.951
+      "recente": 0.95
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.645
+      "recente": 0.629
+    },
+    {
+      "tema": "Biblioteca Apostólica Vaticana",
+      "peso": 1,
+      "recente": 0.927
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.024
-    },
-    {
-      "tema": "Geografia da França",
-      "peso": 2,
-      "recente": 0.617
+      "recente": 0.023
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.021
+      "recente": 0.02
+    },
+    {
+      "tema": "Geografia da França",
+      "peso": 2,
+      "recente": 0.602
     },
     {
       "tema": "Delfinado",
       "peso": 2,
-      "recente": 0.594
+      "recente": 0.579
     },
     {
       "tema": "Bretanha",
       "peso": 2,
-      "recente": 0.587
-    },
-    {
-      "tema": "manuscritos",
-      "peso": 1,
-      "recente": 0.87
+      "recente": 0.572
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que uma biblioteca nacional serve para guardar e cuidar de todo o patrimônio de livros de um país, mas não costuma emprestá-los.",
     "Aprendi que o Brasil já teve o nome oficial de Estados Unidos do Brasil entre 1889 e 1968.",
     "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894.",
     "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
@@ -203,53 +202,32 @@
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
     "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa.",
     "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove.",
-    "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa."
+    "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
+    "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval."
   ],
-  "proximo_tema": "Catedral de Nidaros",
-  "ultima_execucao": "2026-12-12T12:22+00:00",
+  "proximo_tema": "Santo Olavo",
+  "ultima_execucao": "2026-12-12T14:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-12T12:37+00:00"
-  },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Johan Christian Dahl",
+  "fome": 47,
+  "evento": null,
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Catedral de Nidaros",
   "via_do_proximo": {
-    "de": "Johan Christian Dahl",
+    "de": "Catedral de Nidaros",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma novela",
-    "tema": null,
-    "desde": "2026-12-12T00:17+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Catedral de Nidaros",
+    "tema": "Catedral de Nidaros",
+    "desde": "2026-12-12T14:06+00:00"
   },
-  "tedio": 24,
+  "tedio": 34,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 333,
-        "tipo": "passarinho",
-        "desde": "2026-12-12T09:24:27+00:00",
-        "ate": "2026-12-12T11:21:16+00:00"
-      },
-      {
-        "id": 334,
-        "tipo": "lagarta",
-        "desde": "2026-12-12T09:38:09+00:00",
-        "ate": "2026-12-12T11:51:55+00:00"
-      },
-      {
-        "id": 335,
-        "tipo": "esquilo",
-        "desde": "2026-12-12T10:18:44+00:00",
-        "ate": "2026-12-12T11:43:02+00:00"
-      },
       {
         "id": 336,
         "tipo": "cobra",
@@ -258,10 +236,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T15:06:47+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-10T16:18:35+00:00",
         "texto": "uma borboleta chegou voando"
@@ -415,15 +389,15 @@
         "texto": "um esquilo veio ao buraco da árvore"
       },
       {
-        "quando": "2026-12-12T12:42:59+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
-      {
         "quando": "2026-12-12T12:22:51+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-12T12:42:59+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
     "seq": 336,
-    "agenda_ate": "2026-12-12T13:52:51+00:00"
+    "agenda_ate": "2026-12-12T15:36:29+00:00"
   }
 }

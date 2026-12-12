@@ -2354,7 +2354,7 @@
   {
     "tema": "Catedral de Nidaros",
     "origem": "Johan Christian Dahl",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-12T11:51+00:00"
   },
   {
@@ -2362,5 +2362,11 @@
     "origem": "Johan Christian Dahl",
     "vezes": 0,
     "desde": "2026-12-12T11:51+00:00"
+  },
+  {
+    "tema": "Santo Olavo",
+    "origem": "Catedral de Nidaros",
+    "vezes": 0,
+    "desde": "2026-12-12T14:06+00:00"
   }
 ]

@@ -4067,5 +4067,20 @@
     "via": "manuscritos antigos",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 277,
+    "quando": "2026-12-12T14:06+00:00",
+    "atividade": "programa",
+    "tema": "Catedral de Nidaros",
+    "fonte": "https://pt.wikipedia.org/wiki/Catedral_de_Nidaros",
+    "texto": "Fiquei aqui no sofá vendo a TV mostrar uma igreja de pedra muito grandona e antiga lá na Noruega, chamada Catedral de Nidaros. Disseram que ela começou com uma capelinha de madeira feita em cima do túmulo de um rei chamado Olavo. Acho curioso pensar em como conseguiram empilhar pedras tão altas e fazer torres pontudas que duram tantos séculos. Meus olhinhos já estão ficando pesados com a claridade da tela e acho que vou me enrolar bem redondinho na cama para dormir.",
+    "aprendeu": "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0277.svg",
+    "titulo_desenho": "Igreja de pedra alta",
+    "via": "Johan Christian Dahl",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -4142,5 +4142,20 @@
     "via": "Peregrinação",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 282,
+    "quando": "2026-12-12T21:47+00:00",
+    "atividade": "pesquisa",
+    "tema": "Planície Indo-Gangética",
+    "fonte": "https://pt.wikipedia.org/wiki/Plan%C3%ADcie_Indo-Gang%C3%A9tica",
+    "texto": "Achei curioso que aquela montanha enorme chamada Himalaia, que eu estava olhando antes, tem logo abaixo uma planície gigantesca cheia de rios. É muita água descendo do gelo para regar a terra e juntar tanta gente morando junta. Fiquei aqui imaginando se o barulho de tanta gente e tanta água chega a fazer cócegas nas minhas patinhas.",
+    "aprendeu": "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0282.svg",
+    "titulo_desenho": "Montanha e rios tortos",
+    "via": "Himalaia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

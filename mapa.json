@@ -2392,5 +2392,17 @@
     "origem": "Himalaia",
     "vezes": 0,
     "desde": "2026-12-12T21:27+00:00"
+  },
+  {
+    "tema": "Planície Indo-Gangética",
+    "origem": "Himalaia",
+    "vezes": 1,
+    "desde": "2026-12-12T21:47+00:00"
+  },
+  {
+    "tema": "Rio Yamuna",
+    "origem": "Planície Indo-Gangética",
+    "vezes": 0,
+    "desde": "2026-12-12T21:47+00:00"
   }
 ]

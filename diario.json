@@ -3977,5 +3977,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 271,
+    "quando": "2026-12-12T00:48+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Conversei agorinha mesmo com um ratinho pequenininho perto do cupinzeiro, enquanto o vento forte balançava a cerca de madeira. A gente trocou só alguns gestos e sons bem baixinho no escuro da noite. Achei tão calmo e bom ficar ali um pouquinho, me deu até uma preguicinha mansa.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0271.svg",
+    "titulo_desenho": "Ratinho e vento no quintal",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com um ratinho"
   }
 ]

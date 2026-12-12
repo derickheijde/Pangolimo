@@ -2718,5 +2718,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-12T20:00+00:00"
+  },
+  {
+    "id": 194,
+    "pergunta": "Será que a neve pesada do Himalaia consegue cobrir todas as entradas das formigas de lá igualzinho faz no meu quintal?",
+    "termo": "Monte Everest",
+    "origem": "lendo sobre Himalaia",
+    "entrada": 281,
+    "criada": "2026-12-12T21:27+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-12T21:27+00:00"
   }
 ]

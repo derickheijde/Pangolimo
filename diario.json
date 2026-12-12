@@ -4127,5 +4127,20 @@
     "via": "Santo Olavo",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 281,
+    "quando": "2026-12-12T21:27+00:00",
+    "atividade": "pesquisa",
+    "tema": "Himalaia",
+    "fonte": "https://pt.wikipedia.org/wiki/Himalaia",
+    "texto": "Achei meio estranho... quer dizer, eu estava seguindo as minhas trilhas de peregrinação e de repente fui parar bem no alto do mundo, numa montanha chamada Himalaia onde dizem que é a morada da neve. É uma cordilheira enorme, cheia de picos muito mais altos do que a árvore do meu quintal, e o nome significa que lá em cima é branquinho de gelo. Fiquei enroladinho na minha cama pensando em como seria tão frio lá em cima, logo eu que gosto tanto do meu limo quentinho. Será que até os bichinhos de lá andam devagar por causa da neve pesada?",
+    "aprendeu": "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0281.svg",
+    "titulo_desenho": "Montanha de Neve",
+    "via": "Peregrinação",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

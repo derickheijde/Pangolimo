@@ -1,65 +1,70 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 55,
+  "energia": 39,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "pensativo",
   "interesses": [
     {
+      "tema": "Himalaia",
+      "peso": 3,
+      "recente": 2.979
+    },
+    {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.995
+      "recente": 2.932
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.297
-    },
-    {
-      "tema": "Santo Olavo",
-      "peso": 2,
-      "recente": 1.913
+      "recente": 0.291
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.087
+      "recente": 0.085
+    },
+    {
+      "tema": "Santo Olavo",
+      "peso": 2,
+      "recente": 1.873
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.806
+      "recente": 1.768
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.458
+      "recente": 1.428
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.721
+      "recente": 1.685
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.56
+      "recente": 1.527
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.423
+      "recente": 1.393
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.102
+      "recente": 1.079
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.271
+      "recente": 1.244
     },
     {
       "tema": "soldados formigas",
@@ -69,52 +74,47 @@
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.176
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.194
+      "recente": 1.169
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.037
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.356
+      "recente": 0.349
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.926
+      "recente": 0.907
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.87
+      "recente": 0.852
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.822
     },
     {
-      "tema": "Himalaia",
+      "tema": "Monte Everest",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Simbologia dos santos",
       "peso": 1,
-      "recente": 0.995
-    },
-    {
-      "tema": "Mapa-múndi",
-      "peso": 2,
-      "recente": 0.627
+      "recente": 0.974
     },
     {
       "tema": "Esquilo",
@@ -127,34 +127,34 @@
       "recente": 0.02
     },
     {
+      "tema": "Mapa-múndi",
+      "peso": 2,
+      "recente": 0.614
+    },
+    {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.603
+      "recente": 0.59
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.867
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.867
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.576
+      "recente": 0.564
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.871
-    },
-    {
-      "tema": "Geografia da França",
-      "peso": 2,
-      "recente": 0.553
+      "recente": 0.853
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
@@ -203,17 +202,18 @@
     "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
     "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
-    "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação."
+    "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
+    "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest."
   ],
-  "proximo_tema": "Himalaia",
-  "ultima_execucao": "2026-12-12T20:00+00:00",
+  "proximo_tema": "Planície Indo-Gangética",
+  "ultima_execucao": "2026-12-12T21:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
+  "fome": 54,
   "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Peregrinação",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Himalaia",
   "via_do_proximo": {
-    "de": "Peregrinação",
+    "de": "Himalaia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,39 +223,31 @@
     "tema": "Peregrinação",
     "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 68,
+  "tedio": 77,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 337,
-        "tipo": "lagarta",
-        "desde": "2026-12-12T16:45:04+00:00",
-        "ate": "2026-12-12T19:04:02+00:00"
-      },
-      {
-        "id": 338,
-        "tipo": "esquilo",
-        "desde": "2026-12-12T17:44:22+00:00",
-        "ate": "2026-12-12T18:45:13+00:00"
-      },
-      {
         "id": 339,
         "tipo": "borboleta",
         "desde": "2026-12-12T20:49:12+00:00",
         "ate": "2026-12-12T22:23:04+00:00"
+      },
+      {
+        "id": 340,
+        "tipo": "ratinho",
+        "desde": "2026-12-12T22:17:45+00:00",
+        "ate": "2026-12-12T23:11:16+00:00"
+      },
+      {
+        "id": 341,
+        "tipo": "cobra",
+        "desde": "2026-12-12T22:36:03+00:00",
+        "ate": "2026-12-12T23:18:37+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T20:18:56+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-10T20:41:55+00:00",
-        "texto": "Pangolimo conversou com uma borboleta"
-      },
       {
         "quando": "2026-12-10T21:59:10+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -407,9 +399,17 @@
       {
         "quando": "2026-12-12T20:49:12+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-12T22:17:45+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-12T22:36:03+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 339,
-    "agenda_ate": "2026-12-12T21:30:24+00:00"
+    "seq": 341,
+    "agenda_ate": "2026-12-12T22:57:44+00:00"
   }
 }

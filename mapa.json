@@ -2378,7 +2378,13 @@
   {
     "tema": "Peregrinação",
     "origem": "Santo Olavo",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-12T19:39+00:00"
+  },
+  {
+    "tema": "Himalaia",
+    "origem": "Peregrinação",
+    "vezes": 0,
+    "desde": "2026-12-12T20:00+00:00"
   }
 ]

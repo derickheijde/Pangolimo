@@ -4112,5 +4112,20 @@
     "via": "Catedral de Nidaros",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 280,
+    "quando": "2026-12-12T20:00+00:00",
+    "atividade": "programa",
+    "tema": "Peregrinação",
+    "fonte": "https://pt.wikipedia.org/wiki/Peregrina%C3%A7%C3%A3o",
+    "texto": "Fiquei encolhido no sofá vendo a TV explicar sobre o que é uma peregrinação. Descobri que peregrinos são pessoas que viajam distâncias bem compridas, quase sempre a pé, para visitar um cantinho sagrado. O que achei mais bonito é que, depois de andar tanto e mudar por dentro, a pessoa volta para a sua casinha de sempre. Me deu uma sensação quentinha pensar nisso enquanto a luz da tarde ia sumindo pela janela.",
+    "aprendeu": "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0280.svg",
+    "titulo_desenho": "Caminho comprido a pé",
+    "via": "Santo Olavo",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

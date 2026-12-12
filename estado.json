@@ -1,20 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 55,
   "dormindo": false,
-  "acao": "desenhando",
-  "humor": "sonolento",
+  "acao": "assistindo_programa",
+  "humor": "pensativo",
   "interesses": [
+    {
+      "tema": "Peregrinação",
+      "peso": 3,
+      "recente": 2.995
+    },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.299
+      "recente": 0.297
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.923
+      "recente": 1.913
     },
     {
       "tema": "rainhas das formigas",
@@ -24,37 +29,37 @@
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.815
+      "recente": 1.806
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.466
+      "recente": 1.458
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.73
+      "recente": 1.721
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.568
+      "recente": 1.56
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.423
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.108
+      "recente": 1.102
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.278
+      "recente": 1.271
     },
     {
       "tema": "soldados formigas",
@@ -64,52 +69,52 @@
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.207
+      "recente": 1.201
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.2
+      "recente": 1.194
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.064
+      "recente": 1.059
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.358
+      "recente": 0.356
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.931
+      "recente": 0.926
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.87
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.844
+      "recente": 0.84
+    },
+    {
+      "tema": "Himalaia",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Simbologia dos santos",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Peregrinação",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.63
+      "recente": 0.627
     },
     {
       "tema": "Esquilo",
@@ -124,37 +129,32 @@
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.606
+      "recente": 0.603
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.891
+      "recente": 0.886
     },
     {
       "tema": "Reino da Saxônia",
       "peso": 1,
-      "recente": 0.891
+      "recente": 0.886
     },
     {
       "tema": "Terra Adélia",
       "peso": 2,
-      "recente": 0.579
+      "recente": 0.576
     },
     {
       "tema": "romances de época",
       "peso": 1,
-      "recente": 0.876
+      "recente": 0.871
     },
     {
       "tema": "Geografia da França",
       "peso": 2,
-      "recente": 0.556
-    },
-    {
-      "tema": "Biblioteca Apostólica Vaticana",
-      "peso": 1,
-      "recente": 0.855
+      "recente": 0.553
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Floriano Peixoto foi um militar e político brasileiro que serviu como segundo presidente do Brasil de 1891 a 1894.",
     "Aprendi que a lama fresca do quintal deixa o meu rastro verde brilhando ainda mais bonito no chão.",
     "Aprendi que a crise do encilhamento foi uma fase de forte inflação e especulação no Brasil por causa da grande emissão de papel-moeda.",
     "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
@@ -203,27 +202,28 @@
     "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove.",
     "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
-    "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante."
+    "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
+    "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação."
   ],
-  "proximo_tema": "Peregrinação",
-  "ultima_execucao": "2026-12-12T19:39+00:00",
+  "proximo_tema": "Himalaia",
+  "ultima_execucao": "2026-12-12T20:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Santo Olavo",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Peregrinação",
   "via_do_proximo": {
-    "de": "Santo Olavo",
+    "de": "Peregrinação",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "uma animação",
-    "tema": null,
-    "desde": "2026-12-12T18:15+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Peregrinação",
+    "tema": "Peregrinação",
+    "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 66,
+  "tedio": 68,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 339,
-    "agenda_ate": "2026-12-12T21:09:44+00:00"
+    "agenda_ate": "2026-12-12T21:30:24+00:00"
   }
 }

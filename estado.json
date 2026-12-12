@@ -1,70 +1,70 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 32,
-  "dormindo": false,
-  "acao": "comendo",
-  "humor": "pensativo",
+  "energia": 20,
+  "dormindo": true,
+  "acao": "dormindo",
+  "humor": "sonolento",
   "interesses": [
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.9
+      "recente": 2.881
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.854
+      "recente": 2.835
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.284
+      "recente": 0.282
+    },
+    {
+      "tema": "Rio Yamuna",
+      "peso": 2,
+      "recente": 1.972
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.083
+      "recente": 0.082
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.812
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.721
+      "recente": 1.71
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.39
+      "recente": 1.381
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.641
+      "recente": 1.63
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.486
+      "recente": 1.476
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.356
+      "recente": 1.347
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.051
-    },
-    {
-      "tema": "Revolução Americana",
-      "peso": 2,
-      "recente": 1.211
+      "recente": 1.044
     },
     {
       "tema": "soldados formigas",
@@ -72,59 +72,64 @@
       "recente": 0.018
     },
     {
+      "tema": "Revolução Americana",
+      "peso": 2,
+      "recente": 1.203
+    },
+    {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.145
+      "recente": 1.137
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.138
+      "recente": 1.131
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 1.01
+      "recente": 1.003
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.34
+      "recente": 0.338
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.883
+      "recente": 0.877
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.825
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.795
+    },
+    {
+      "tema": "Agra",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Planície Indo-Gangética",
       "peso": 1,
-      "recente": 0.978
-    },
-    {
-      "tema": "Rio Yamuna",
-      "peso": 1,
-      "recente": 0.978
+      "recente": 0.972
     },
     {
       "tema": "Monte Everest",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     },
     {
       "tema": "Simbologia dos santos",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.942
     },
     {
       "tema": "Esquilo",
@@ -139,22 +144,17 @@
     {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.598
+      "recente": 0.594
     },
     {
       "tema": "Fuso horário",
       "peso": 2,
-      "recente": 0.574
+      "recente": 0.57
     },
     {
       "tema": "Johan Christian Dahl",
       "peso": 1,
-      "recente": 0.844
-    },
-    {
-      "tema": "Reino da Saxônia",
-      "peso": 1,
-      "recente": 0.844
+      "recente": 0.838
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que quando uma cobra aparece no quintal, o melhor é virar bola e correr para a segurança da toca.",
     "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
@@ -203,18 +202,19 @@
     "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
     "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
-    "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra."
+    "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
+    "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia."
   ],
-  "proximo_tema": "Rio Yamuna",
-  "ultima_execucao": "2026-12-12T23:17+00:00",
+  "proximo_tema": "Agra",
+  "ultima_execucao": "2026-12-12T23:44+00:00",
   "tipo": "Limo / Terra",
-  "fome": 16,
+  "fome": 21,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Planície Indo-Gangética",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Rio Yamuna",
   "via_do_proximo": {
-    "de": "Planície Indo-Gangética",
-    "sorteado": false,
+    "de": "Rio Yamuna",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Peregrinação",
     "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 88,
+  "tedio": 91,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -245,13 +245,15 @@
         "tipo": "cobra",
         "desde": "2026-12-12T22:36:03+00:00",
         "ate": "2026-12-12T23:18:37+00:00"
+      },
+      {
+        "id": 342,
+        "tipo": "aranha",
+        "desde": "2026-12-13T01:03:24+00:00",
+        "ate": "2026-12-13T02:16:06+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T21:59:10+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-10T22:20:12+00:00",
         "texto": "uma coruja pousou num galho"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-12T22:36:03+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-13T01:03:24+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 341,
-    "agenda_ate": "2026-12-13T00:47:29+00:00"
+    "seq": 342,
+    "agenda_ate": "2026-12-13T01:14:22+00:00"
   }
 }

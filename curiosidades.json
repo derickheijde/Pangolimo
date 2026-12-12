@@ -2746,5 +2746,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-12T21:47+00:00"
+  },
+  {
+    "id": 196,
+    "pergunta": "Será que as águas desse rio Yamuna passam por debaixo de pedras muito grandes antes de chegarem nas planícies?",
+    "termo": "Rio Yamuna",
+    "origem": "lendo sobre Rio Yamuna",
+    "entrada": 283,
+    "criada": "2026-12-12T23:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-12T23:44+00:00"
   }
 ]

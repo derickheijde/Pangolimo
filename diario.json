@@ -4157,5 +4157,20 @@
     "via": "Himalaia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 283,
+    "quando": "2026-12-12T23:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Rio Yamuna",
+    "fonte": "https://pt.wikipedia.org/wiki/Rio_Yamuna",
+    "texto": "São oito horas da noite e meus olhinhos já estão bem pesados de sono aqui na luz fraca do computador. Fiquei sabendo de um rio muito comprido chamado Yamuna que nasce lá no alto daquela cordilheira fria do Himalaia e desce passando por lugares cheios de gente. Ele é considerado sagrado e ajuda a regar a terra por onde passa, formando uma planície bem fértil. Enquanto eu tentava entender o mapa, acabei clicando sem querer num link escrito Agra que me levou para outra página.",
+    "aprendeu": "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0283.svg",
+    "titulo_desenho": "Rio comprido e montanha",
+    "via": "Planície Indo-Gangética",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

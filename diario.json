@@ -4172,5 +4172,20 @@
     "via": "Planície Indo-Gangética",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 284,
+    "quando": "2026-12-13T03:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Agra",
+    "fonte": "https://pt.wikipedia.org/wiki/Agra",
+    "texto": "Ah, cliquei sem querer num lugar chamado Agra enquanto olhava o rio Yamuna... Fiquei sabendo que lá tem um monumento grandão chamado Taj Mahal, feito de mármore brilhante, e que a cidade fica bem na beirada das águas. Com esse horário da meia-noite e meus olhinhos pesados, fico imaginando como seria caminhar por essas margens quietinhas de madrugada, deixando meu liminho verde na grama de lá. As patinhas estão meio moles de sono, mas achei curioso esse tantão de gente morando numa cidade só.",
+    "aprendeu": "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0284.svg",
+    "titulo_desenho": "Rio e casa de pedra",
+    "via": "Rio Yamuna",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -1,70 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 87,
+  "energia": 67,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.787
+      "recente": 2.73
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.742
+      "recente": 2.686
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.273
+      "recente": 0.267
     },
     {
-      "tema": "Rio Yamuna",
+      "tema": "Agra",
       "peso": 2,
-      "recente": 1.907
+      "recente": 1.947
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.08
+      "recente": 0.078
+    },
+    {
+      "tema": "Rio Yamuna",
+      "peso": 2,
+      "recente": 1.868
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.752
+      "recente": 1.716
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.654
+      "recente": 1.62
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.336
+      "recente": 1.309
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.577
+      "recente": 1.545
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.427
-    },
-    {
-      "tema": "Museu Nacional da História Americana",
-      "peso": 2,
-      "recente": 1.303
+      "recente": 1.398
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 1.01
+      "recente": 0.989
+    },
+    {
+      "tema": "Museu Nacional da História Americana",
+      "peso": 2,
+      "recente": 1.276
     },
     {
       "tema": "soldados formigas",
@@ -74,62 +79,52 @@
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.139
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.077
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.094
+      "recente": 1.072
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.95
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.327
+      "recente": 0.32
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.848
+      "recente": 0.831
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.782
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.753
     },
     {
-      "tema": "Agra",
+      "tema": "Taj Mahal",
       "peso": 1,
-      "recente": 0.967
+      "recente": 1.0
     },
     {
-      "tema": "Planície Indo-Gangética",
+      "tema": "mármore",
       "peso": 1,
-      "recente": 0.94
-    },
-    {
-      "tema": "Monte Everest",
-      "peso": 1,
-      "recente": 0.937
-    },
-    {
-      "tema": "Simbologia dos santos",
-      "peso": 1,
-      "recente": 0.911
+      "recente": 1.0
     },
     {
       "tema": "Esquilo",
@@ -137,24 +132,29 @@
       "recente": 0.023
     },
     {
+      "tema": "Planície Indo-Gangética",
+      "peso": 1,
+      "recente": 0.921
+    },
+    {
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.02
     },
     {
+      "tema": "Monte Everest",
+      "peso": 1,
+      "recente": 0.918
+    },
+    {
+      "tema": "Simbologia dos santos",
+      "peso": 1,
+      "recente": 0.892
+    },
+    {
       "tema": "Mapa-múndi",
       "peso": 2,
-      "recente": 0.574
-    },
-    {
-      "tema": "Fuso horário",
-      "peso": 2,
-      "recente": 0.552
-    },
-    {
-      "tema": "Johan Christian Dahl",
-      "peso": 1,
-      "recente": 0.811
+      "recente": 0.562
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o ciclo do algodão trouxe grande crescimento econômico para o Maranhão entre meados do século XVIII e o começo do século XIX.",
     "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
     "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
@@ -203,22 +202,19 @@
     "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
     "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
-    "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia."
+    "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
+    "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal."
   ],
-  "proximo_tema": "Agra",
-  "ultima_execucao": "2026-12-13T02:01+00:00",
+  "proximo_tema": "Taj Mahal",
+  "ultima_execucao": "2026-12-13T03:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
-  "evento": {
-    "nome": "clima",
-    "tipo": "raios",
-    "ate": "2026-12-13T03:26+00:00"
-  },
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Rio Yamuna",
+  "fome": 44,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Agra",
   "via_do_proximo": {
-    "de": "Rio Yamuna",
-    "sorteado": true,
+    "de": "Agra",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +223,7 @@
     "tema": "Peregrinação",
     "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 80,
+  "tedio": 89,
   "cena": {
     "id": 344,
     "quando": "2026-12-13T02:01:52+00:00",
@@ -269,17 +265,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-13T01:57:58+00:00",
         "ate": "2026-12-13T02:53:54+00:00"
+      },
+      {
+        "id": 345,
+        "tipo": "ratinho",
+        "desde": "2026-12-13T04:17:15+00:00",
+        "ate": "2026-12-13T05:32:52+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T22:34:36+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-12-10T23:27:17+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-10T23:31:49+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -435,9 +429,13 @@
       {
         "quando": "2026-12-13T02:01:52+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-13T04:17:15+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 344,
-    "agenda_ate": "2026-12-13T03:31:52+00:00"
+    "seq": 345,
+    "agenda_ate": "2026-12-13T04:56:37+00:00"
   }
 }

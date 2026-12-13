@@ -1,80 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 55,
+  "energia": 60,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.708
+      "recente": 2.637
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.665
+      "recente": 2.595
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.265
+      "recente": 0.258
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.992
+      "recente": 1.94
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.932
+      "recente": 1.882
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.077
+      "recente": 0.075
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.853
+      "recente": 1.805
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.702
+      "recente": 1.658
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.607
+      "recente": 1.565
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.299
+      "recente": 1.265
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.533
+      "recente": 1.493
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.387
+      "recente": 1.351
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.981
+      "recente": 0.955
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.266
+      "recente": 1.233
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.101
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.068
+      "recente": 1.04
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.064
+      "recente": 1.036
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.917
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.317
+      "recente": 0.309
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.802
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.776
+      "recente": 0.756
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.747
+      "recente": 0.727
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.974
     },
     {
       "tema": "mármore",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.966
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.023
+      "recente": 0.022
     },
     {
       "tema": "Molusco",
       "peso": 4,
-      "recente": 0.02
+      "recente": 0.019
     },
     {
       "tema": "Planície Indo-Gangética",
       "peso": 1,
-      "recente": 0.914
+      "recente": 0.89
     },
     {
       "tema": "Monte Everest",
       "peso": 1,
-      "recente": 0.911
+      "recente": 0.887
     },
     {
       "tema": "Simbologia dos santos",
       "peso": 1,
-      "recente": 0.885
+      "recente": 0.862
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador."
   ],
   "proximo_tema": "Cúpula geodésica",
-  "ultima_execucao": "2026-12-13T03:59+00:00",
+  "ultima_execucao": "2026-12-13T05:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 13,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Taj Mahal",
   "via_do_proximo": {
     "de": "Taj Mahal",
@@ -223,7 +223,7 @@
     "tema": "Peregrinação",
     "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 92,
+  "tedio": 100,
   "cena": {
     "id": 344,
     "quando": "2026-12-13T02:01:52+00:00",
@@ -255,18 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 342,
-        "tipo": "aranha",
-        "desde": "2026-12-13T01:03:24+00:00",
-        "ate": "2026-12-13T02:16:06+00:00"
-      },
-      {
-        "id": 343,
-        "tipo": "ratinho",
-        "desde": "2026-12-13T01:57:58+00:00",
-        "ate": "2026-12-13T02:53:54+00:00"
-      },
-      {
         "id": 345,
         "tipo": "ratinho",
         "desde": "2026-12-13T04:17:15+00:00",
@@ -281,13 +269,15 @@
         "tipo": "coruja",
         "desde": "2026-12-13T05:14:21+00:00",
         "ate": "2026-12-13T07:11:02+00:00"
+      },
+      {
+        "id": 347,
+        "tipo": "aranha",
+        "desde": "2026-12-13T06:03:43+00:00",
+        "ate": "2026-12-13T07:23:40+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T02:30:18+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-11T03:00:31+00:00",
         "texto": "Pangolimo brincou na grama"
@@ -443,9 +433,13 @@
       {
         "quando": "2026-12-13T05:20:08+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-13T06:03:43+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 346,
-    "agenda_ate": "2026-12-13T05:29:03+00:00"
+    "seq": 347,
+    "agenda_ate": "2026-12-13T07:18:54+00:00"
   }
 }

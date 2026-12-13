@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 55,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,67 +9,72 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.73
+      "recente": 2.708
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.686
+      "recente": 2.665
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.267
+      "recente": 0.265
+    },
+    {
+      "tema": "Taj Mahal",
+      "peso": 2,
+      "recente": 1.992
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.947
+      "recente": 1.932
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.078
+      "recente": 0.077
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.868
+      "recente": 1.853
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.716
+      "recente": 1.702
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.62
+      "recente": 1.607
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.309
+      "recente": 1.299
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.533
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.398
+      "recente": 1.387
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.989
+      "recente": 0.981
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.276
+      "recente": 1.266
     },
     {
       "tema": "soldados formigas",
@@ -79,52 +84,52 @@
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.139
+      "recente": 1.13
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 1.077
+      "recente": 1.068
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 1.072
+      "recente": 1.064
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.95
+      "recente": 0.942
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.32
+      "recente": 0.317
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.831
+      "recente": 0.824
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.782
+      "recente": 0.776
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.747
     },
     {
-      "tema": "Taj Mahal",
+      "tema": "Cúpula geodésica",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "mármore",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Esquilo",
@@ -132,29 +137,24 @@
       "recente": 0.023
     },
     {
-      "tema": "Planície Indo-Gangética",
-      "peso": 1,
-      "recente": 0.921
-    },
-    {
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.02
     },
     {
+      "tema": "Planície Indo-Gangética",
+      "peso": 1,
+      "recente": 0.914
+    },
+    {
       "tema": "Monte Everest",
       "peso": 1,
-      "recente": 0.918
+      "recente": 0.911
     },
     {
       "tema": "Simbologia dos santos",
       "peso": 1,
-      "recente": 0.892
-    },
-    {
-      "tema": "Mapa-múndi",
-      "peso": 2,
-      "recente": 0.562
+      "recente": 0.885
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Estado do Grão-Pará e Maranhão foi uma grande unidade administrativa que reuniu várias regiões da Amazônia e do Nordeste colonial.",
     "Aprendi que a Capitania do Maranhão foi criada em 1534 pelo rei João III de Portugal para promover a ocupação e a exploração econômica.",
     "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
     "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
@@ -203,18 +202,19 @@
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
     "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
     "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
-    "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal."
+    "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal.",
+    "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador."
   ],
-  "proximo_tema": "Taj Mahal",
-  "ultima_execucao": "2026-12-13T03:26+00:00",
+  "proximo_tema": "Cúpula geodésica",
+  "ultima_execucao": "2026-12-13T03:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 50,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Agra",
+  "origem_do_proximo": "Taj Mahal",
   "via_do_proximo": {
-    "de": "Agra",
-    "sorteado": false,
+    "de": "Taj Mahal",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Peregrinação",
     "desde": "2026-12-12T20:00+00:00"
   },
-  "tedio": 89,
+  "tedio": 92,
   "cena": {
     "id": 344,
     "quando": "2026-12-13T02:01:52+00:00",
@@ -270,18 +270,20 @@
         "id": 345,
         "tipo": "ratinho",
         "desde": "2026-12-13T04:17:15+00:00",
-        "ate": "2026-12-13T05:32:52+00:00"
+        "ate": "2026-12-13T05:20:14+00:00",
+        "fim": {
+          "quando": "2026-12-13T05:20:08+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 346,
+        "tipo": "coruja",
+        "desde": "2026-12-13T05:14:21+00:00",
+        "ate": "2026-12-13T07:11:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-10T23:31:49+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
-      {
-        "quando": "2026-12-10T23:52:52+00:00",
-        "texto": "Pangolimo brigou com uma coruja, perdeu e voltou para a toca"
-      },
       {
         "quando": "2026-12-11T02:30:18+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -433,9 +435,17 @@
       {
         "quando": "2026-12-13T04:17:15+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-13T05:14:21+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-13T05:20:08+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 345,
-    "agenda_ate": "2026-12-13T04:56:37+00:00"
+    "seq": 346,
+    "agenda_ate": "2026-12-13T05:29:03+00:00"
   }
 }

@@ -4187,5 +4187,20 @@
     "via": "Rio Yamuna",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 285,
+    "quando": "2026-12-13T03:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Taj Mahal",
+    "fonte": "https://pt.wikipedia.org/wiki/Taj_Mahal",
+    "texto": "Meia-noite na casinha e meus olhos estão tão pesados. Fiquei olhando a tela do computador com pouca energia, mas li sobre um monumento muito bonito em Agra chamado Taj Mahal, feito todinho de mármore branco à beira do rio Yamuna. Quase caí no sono ali mesmo, com meu rastro verde-limo brilhando fraquinho no chão. No fim, sem querer, cliquei num link e fui parar numa tal de cúpula geodésica.",
+    "aprendeu": "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0285.svg",
+    "titulo_desenho": "O monumento branco no rio",
+    "via": "Agra",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

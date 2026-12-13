@@ -2414,7 +2414,7 @@
   {
     "tema": "Taj Mahal",
     "origem": "Agra",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-13T03:26+00:00"
   },
   {
@@ -2422,5 +2422,11 @@
     "origem": "Agra",
     "vezes": 0,
     "desde": "2026-12-13T03:26+00:00"
+  },
+  {
+    "tema": "Cúpula geodésica",
+    "origem": "Taj Mahal",
+    "vezes": 0,
+    "desde": "2026-12-13T03:59+00:00"
   }
 ]

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 26,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.812
+      "recente": 2.795
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.412
+      "recente": 2.397
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.374
+      "recente": 2.36
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.236
+      "recente": 0.235
     },
     {
       "tema": "rainhas das formigas",
@@ -34,42 +34,42 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.773
+      "recente": 1.762
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.722
+      "recente": 1.712
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.64
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.517
+      "recente": 1.508
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.157
+      "recente": 1.15
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.422
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.366
+      "recente": 1.358
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.23
     },
     {
       "tema": "soldados formigas",
@@ -79,62 +79,62 @@
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.874
+      "recente": 0.869
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.12
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.008
+      "recente": 1.002
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.946
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.948
+      "recente": 0.942
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.283
+      "recente": 0.281
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.839
+      "recente": 0.834
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.731
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.691
+      "recente": 0.687
     },
     {
       "tema": "M. C. Escher",
       "peso": 1,
-      "recente": 0.96
+      "recente": 0.954
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.66
     },
     {
       "tema": "teias de aranha",
       "peso": 1,
-      "recente": 0.922
+      "recente": 0.916
     },
     {
       "tema": "Esquilo",
@@ -149,12 +149,12 @@
     {
       "tema": "mármore",
       "peso": 1,
-      "recente": 0.884
+      "recente": 0.879
     },
     {
       "tema": "Planície Indo-Gangética",
       "peso": 1,
-      "recente": 0.814
+      "recente": 0.809
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base."
   ],
   "proximo_tema": "M. C. Escher",
-  "ultima_execucao": "2026-12-13T11:54+00:00",
+  "ultima_execucao": "2026-12-13T12:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 28,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
     "ate": "2026-12-13T12:25+00:00"
   },
-  "ultima_atividade": "tv",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Cúpula geodésica",
   "via_do_proximo": {
     "de": "Cúpula geodésica",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-13T11:54+00:00"
   },
-  "tedio": 72,
+  "tedio": 35,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -411,9 +411,13 @@
       {
         "quando": "2026-12-13T13:20:31+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-13T12:19:14+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 351,
-    "agenda_ate": "2026-12-13T13:24:19+00:00"
+    "agenda_ate": "2026-12-13T13:49:14+00:00"
   }
 }

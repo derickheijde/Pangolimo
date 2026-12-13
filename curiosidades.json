@@ -1,19 +1,5 @@
 [
   {
-    "id": 1,
-    "pergunta": "Como será que é morar num país tão comprido que tem montanhas de gelo de um lado?",
-    "termo": "Cordilheira dos Andes",
-    "origem": "lendo sobre Argentina",
-    "entrada": 61,
-    "criada": "2026-11-26T03:33+00:00",
-    "status": "respondida",
-    "resposta": "Li que o Rio Grande do Sul tem limites com outros países e o oceano, parecendo ser bem comprido no mapa.",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T21:09+00:00"
-  },
-  {
     "id": 2,
     "pergunta": "Será que os barulhos desses aviões grandes chegam a sacudir a terra lá no fundo do meu formigueiro?",
     "termo": "Segurança aérea",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T09:08+00:00"
+  },
+  {
+    "id": 201,
+    "pergunta": "Será que as formigas que andam em fila indiana pelo meu formigueiro conseguem enxergar essas ilusões de ótica com degraus infinitos?",
+    "termo": "Ilusão de ótica",
+    "origem": "lendo sobre M. C. Escher",
+    "entrada": 289,
+    "criada": "2026-12-13T14:08+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T14:08+00:00"
   }
 ]

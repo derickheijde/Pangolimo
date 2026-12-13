@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 26,
-  "dormindo": false,
-  "acao": "brincando_lama",
+  "energia": 7,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.795
+      "recente": 2.722
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.397
+      "recente": 2.335
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.36
+      "recente": 2.299
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.235
+      "recente": 0.229
+    },
+    {
+      "tema": "M. C. Escher",
+      "peso": 2,
+      "recente": 1.929
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.068
+      "recente": 0.066
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.762
+      "recente": 1.716
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.712
+      "recente": 1.667
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.64
+      "recente": 1.597
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.508
+      "recente": 1.469
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.15
+      "recente": 1.12
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.422
+      "recente": 1.385
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.358
-    },
-    {
-      "tema": "Biblioteca Nacional de Israel",
-      "peso": 2,
-      "recente": 1.23
+      "recente": 1.323
     },
     {
       "tema": "soldados formigas",
@@ -77,69 +77,74 @@
       "recente": 0.017
     },
     {
+      "tema": "Biblioteca Nacional de Israel",
+      "peso": 2,
+      "recente": 1.198
+    },
+    {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.869
+      "recente": 0.846
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.091
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.976
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.946
+      "recente": 0.921
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.917
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.281
+      "recente": 0.274
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.834
+      "recente": 0.812
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.712
+    },
+    {
+      "tema": "poliedros truncados",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "geometria hiperbólica",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.687
-    },
-    {
-      "tema": "M. C. Escher",
-      "peso": 1,
-      "recente": 0.954
+      "recente": 0.669
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.66
-    },
-    {
-      "tema": "teias de aranha",
-      "peso": 1,
-      "recente": 0.916
+      "recente": 0.643
     },
     {
       "tema": "Esquilo",
       "peso": 4,
-      "recente": 0.021
+      "recente": 0.02
     },
     {
       "tema": "Molusco",
@@ -147,14 +152,9 @@
       "recente": 0.018
     },
     {
-      "tema": "mármore",
+      "tema": "teias de aranha",
       "peso": 1,
-      "recente": 0.879
-    },
-    {
-      "tema": "Planície Indo-Gangética",
-      "peso": 1,
-      "recente": 0.809
+      "recente": 0.892
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a França Equinocial reuniu os esforços da França para colonizar a América do Sul no século XVII, dando origem à cidade de São Luís no Maranhão.",
     "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
     "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
@@ -203,21 +202,22 @@
     "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
     "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal.",
     "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador.",
-    "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base."
+    "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base.",
+    "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis."
   ],
-  "proximo_tema": "M. C. Escher",
-  "ultima_execucao": "2026-12-13T12:19+00:00",
+  "proximo_tema": "George Arnold Escher",
+  "ultima_execucao": "2026-12-13T14:08+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
+  "fome": 46,
   "evento": {
     "nome": "clima",
-    "tipo": "vendaval",
-    "ate": "2026-12-13T12:25+00:00"
+    "tipo": "chuva",
+    "ate": "2026-12-13T15:22+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Cúpula geodésica",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "M. C. Escher",
   "via_do_proximo": {
-    "de": "Cúpula geodésica",
+    "de": "M. C. Escher",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,17 +227,11 @@
     "tema": null,
     "desde": "2026-12-13T11:54+00:00"
   },
-  "tedio": 35,
+  "tedio": 46,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 349,
-        "tipo": "borboleta",
-        "desde": "2026-12-13T10:12:39+00:00",
-        "ate": "2026-12-13T11:45:40+00:00"
-      },
       {
         "id": 350,
         "tipo": "borboleta",
@@ -252,10 +246,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T04:38:51+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-11T04:57:27+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -405,19 +395,19 @@
         "texto": "uma borboleta chegou voando"
       },
       {
+        "quando": "2026-12-13T12:19:14+00:00",
+        "texto": "Pangolimo rolou na lama"
+      },
+      {
         "quando": "2026-12-13T12:32:40+00:00",
         "texto": "uma borboleta chegou voando"
       },
       {
         "quando": "2026-12-13T13:20:31+00:00",
         "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-13T12:19:14+00:00",
-        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 351,
-    "agenda_ate": "2026-12-13T13:49:14+00:00"
+    "agenda_ate": "2026-12-13T15:38:39+00:00"
   }
 }

@@ -2438,7 +2438,19 @@
   {
     "tema": "M. C. Escher",
     "origem": "Cúpula geodésica",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-13T09:08+00:00"
+  },
+  {
+    "tema": "poliedros truncados",
+    "origem": "M. C. Escher",
+    "vezes": 0,
+    "desde": "2026-12-13T14:08+00:00"
+  },
+  {
+    "tema": "geometria hiperbólica",
+    "origem": "M. C. Escher",
+    "vezes": 0,
+    "desde": "2026-12-13T14:08+00:00"
   }
 ]

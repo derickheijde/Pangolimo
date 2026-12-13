@@ -4247,5 +4247,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 289,
+    "quando": "2026-12-13T14:08+00:00",
+    "atividade": "pesquisa",
+    "tema": "M. C. Escher",
+    "fonte": "https://pt.wikipedia.org/wiki/M._C._Escher",
+    "texto": "Estava olhando a cúpula geodésica e cliquei num nome chamado M. C. Escher, que fazia desenhos cheios de formas repetidas e matemática que parecem não ter fim. Ele desenhava poliedros e coisas que dobram o espaço, mesmo achando que não era bom com números. Fiquei um pouco tonto olhando para aquelas gravuras com escadas que sobem e descem ao mesmo tempo, enquanto a chuva cai lá fora na janela. Minhas patinhas estão pesadas de sono e meu rastro verde brilha fraquinho na mesa. Acho que vou deitar na minha caminha agora mesmo.",
+    "aprendeu": "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0289.svg",
+    "titulo_desenho": "Escadas tortas na chuva",
+    "via": "Cúpula geodésica",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

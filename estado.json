@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 88,
+  "energia": 76,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.547
+      "recente": 2.512
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.184
+      "recente": 2.154
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.151
+      "recente": 2.122
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.214
+      "recente": 0.211
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.063
+      "recente": 0.062
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.805
+      "recente": 1.781
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.582
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.56
+      "recente": 1.539
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.473
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.375
+      "recente": 1.356
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.047
+      "recente": 1.033
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.295
+      "recente": 1.277
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.221
     },
     {
       "tema": "soldados formigas",
@@ -79,62 +79,67 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.105
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.791
+      "recente": 0.78
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.021
+      "recente": 1.007
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.913
-    },
-    {
-      "tema": "Benjamin Franklin",
-      "peso": 2,
-      "recente": 0.861
-    },
-    {
-      "tema": "Corrente do Golfo",
-      "peso": 2,
-      "recente": 0.857
+      "recente": 0.901
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.256
+      "recente": 0.253
+    },
+    {
+      "tema": "Benjamin Franklin",
+      "peso": 2,
+      "recente": 0.849
+    },
+    {
+      "tema": "Corrente do Golfo",
+      "peso": 2,
+      "recente": 0.845
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.75
+    },
+    {
+      "tema": "George Arnold Escher",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Engenharia civil",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.658
     },
     {
       "tema": "poliedros truncados",
       "peso": 1,
-      "recente": 0.935
+      "recente": 0.922
     },
     {
       "tema": "geometria hiperbólica",
       "peso": 1,
-      "recente": 0.935
-    },
-    {
-      "tema": "Trópicos",
-      "peso": 2,
-      "recente": 0.626
+      "recente": 0.922
     },
     {
       "tema": "Esquilo",
@@ -142,19 +147,14 @@
       "recente": 0.02
     },
     {
+      "tema": "Trópicos",
+      "peso": 2,
+      "recente": 0.618
+    },
+    {
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.018
-    },
-    {
-      "tema": "Latitude",
-      "peso": 2,
-      "recente": 0.602
-    },
-    {
-      "tema": "teias de aranha",
-      "peso": 1,
-      "recente": 0.834
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Daniel de la Touche foi um navegador francês do século XVII que liderou a expedição para fundar a França Equinocial no Maranhão.",
     "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
@@ -203,21 +202,22 @@
     "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal.",
     "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador.",
     "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base.",
-    "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis."
+    "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis.",
+    "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher."
   ],
-  "proximo_tema": "George Arnold Escher",
-  "ultima_execucao": "2026-12-13T18:41+00:00",
+  "proximo_tema": "Engenharia civil",
+  "ultima_execucao": "2026-12-13T19:37+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 32,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-13T21:15+00:00"
   },
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "M. C. Escher",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "George Arnold Escher",
   "via_do_proximo": {
-    "de": "M. C. Escher",
+    "de": "George Arnold Escher",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 74,
+  "tedio": 80,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -237,12 +237,6 @@
         "tipo": "borboleta",
         "desde": "2026-12-13T16:33:35+00:00",
         "ate": "2026-12-13T18:07:03+00:00"
-      },
-      {
-        "id": 353,
-        "tipo": "cobra",
-        "desde": "2026-12-13T16:47:10+00:00",
-        "ate": "2026-12-13T17:31:45+00:00"
       },
       {
         "id": 354,
@@ -420,6 +414,6 @@
       }
     ],
     "seq": 355,
-    "agenda_ate": "2026-12-13T20:11:45+00:00"
+    "agenda_ate": "2026-12-13T21:07:46+00:00"
   }
 }

@@ -4277,5 +4277,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 291,
+    "quando": "2026-12-13T19:37+00:00",
+    "atividade": "pesquisa",
+    "tema": "George Arnold Escher",
+    "fonte": "https://pt.wikipedia.org/wiki/George_Arnold_Escher",
+    "texto": "Acho que estou ficando com os olhos meio pesados com essa garoa caindo lá fora... Fiquei sabendo que o tal do M. C. Escher, aquele desenhista cheio de escadas malucas, tinha um pai que era engenheiro civil. Fico pensando se construir pontes e estradas dá um trabalho tão grande quanto cavar meus túneis na terra. Deixei um rastro brilhante de limo até a janela para ver a chuva cair na grama, mas agora só quero um cantinho macio na minha cama.",
+    "aprendeu": "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0291.svg",
+    "titulo_desenho": "Papai do Artista",
+    "via": "M. C. Escher",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

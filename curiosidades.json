@@ -1314,20 +1314,6 @@
     "atualizada": "2026-12-04T09:52+00:00"
   },
   {
-    "id": 95,
-    "pergunta": "Será que o barulho dessa chuva pesada batendo na janela tem um ritmo igualzinho ao de um poema sem rima?",
-    "termo": "Ritmo no poema",
-    "origem": "assistindo a um programa sobre Verso livre",
-    "entrada": 172,
-    "criada": "2026-12-04T11:43+00:00",
-    "status": "respondida",
-    "resposta": "O barulho da chuva forte batendo na janela parece um verso sem rima, bem solto e cheio de ritmo.",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-10T05:27+00:00"
-  },
-  {
     "id": 96,
     "pergunta": "Será que o ritmo forte desses trovões da tempestade de hoje seguem uma métrica parecida com a poesia de cavalo que eu li?",
     "termo": "Métrica (poesia)",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T14:08+00:00"
+  },
+  {
+    "id": 202,
+    "pergunta": "Será que as pontes que os engenheiros civis constroem são fortes o suficiente para aguentar o peso de um formigueiro gigante?",
+    "termo": "Engenharia civil",
+    "origem": "lendo sobre George Arnold Escher",
+    "entrada": 291,
+    "criada": "2026-12-13T19:37+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T19:37+00:00"
   }
 ]

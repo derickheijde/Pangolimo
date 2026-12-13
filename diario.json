@@ -4262,5 +4262,20 @@
     "via": "Cúpula geodésica",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 290,
+    "quando": "2026-12-13T18:14+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "A chuva fina cai lá fora, molhando a grama e deixando tudo quietinho no quintal. Eu fico aqui no parapeito da janela, deixando meu limo escorregar devagar enquanto vejo as gotas caírem. Meus olhinhos estão pesados de sono e o dia passa bem devagar.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0290.svg",
+    "titulo_desenho": "Garoa na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

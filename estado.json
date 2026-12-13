@@ -1,35 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 92,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.584
+      "recente": 2.564
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.216
+      "recente": 2.199
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.181
+      "recente": 2.165
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.217
-    },
-    {
-      "tema": "M. C. Escher",
-      "peso": 2,
-      "recente": 1.831
+      "recente": 0.215
     },
     {
       "tema": "rainhas das formigas",
@@ -37,39 +32,44 @@
       "recente": 0.063
     },
     {
+      "tema": "M. C. Escher",
+      "peso": 2,
+      "recente": 1.817
+    },
+    {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.615
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.57
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.514
+      "recente": 1.503
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.395
+      "recente": 1.384
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.062
+      "recente": 1.054
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.314
+      "recente": 1.304
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.255
+      "recente": 1.246
     },
     {
       "tema": "soldados formigas",
@@ -79,67 +79,62 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.128
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.802
+      "recente": 0.796
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.036
+      "recente": 1.028
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.926
+      "recente": 0.919
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.867
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.87
+      "recente": 0.863
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.26
+      "recente": 0.258
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.765
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.671
     },
     {
       "tema": "poliedros truncados",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "geometria hiperbólica",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.635
-    },
-    {
-      "tema": "Latitude",
-      "peso": 2,
-      "recente": 0.611
+      "recente": 0.63
     },
     {
       "tema": "Esquilo",
@@ -152,9 +147,14 @@
       "recente": 0.018
     },
     {
+      "tema": "Latitude",
+      "peso": 2,
+      "recente": 0.606
+    },
+    {
       "tema": "teias de aranha",
       "peso": 1,
-      "recente": 0.846
+      "recente": 0.84
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis."
   ],
   "proximo_tema": "George Arnold Escher",
-  "ultima_execucao": "2026-12-13T17:43+00:00",
+  "ultima_execucao": "2026-12-13T18:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
-  "evento": null,
-  "ultima_atividade": "comida",
+  "fome": 18,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-13T21:15+00:00"
+  },
+  "ultima_atividade": "clima",
   "origem_do_proximo": "M. C. Escher",
   "via_do_proximo": {
     "de": "M. C. Escher",
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-13T11:54+00:00"
   },
-  "tedio": 68,
+  "tedio": 71,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -404,6 +408,6 @@
       }
     ],
     "seq": 353,
-    "agenda_ate": "2026-12-13T19:13:18+00:00"
+    "agenda_ate": "2026-12-13T19:44:28+00:00"
   }
 }

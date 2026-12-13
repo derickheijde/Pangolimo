@@ -4232,5 +4232,20 @@
     "via": "Taj Mahal",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 288,
+    "quando": "2026-12-13T10:10+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "O vento forte lá fora está chacoalhando a janela e levando as folhas e a poeira bem longe. Eu fiquei aqui quietinho no parapeito, enrolado um pouquinho no meu próprio limo verde, me sentindo meio sonolento com esse barulho todo. Agora a energia está bem baixa e acho que vou deitar na minha caminha.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0288.svg",
+    "titulo_desenho": "Folhas voando na janela",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": null
   }
 ]

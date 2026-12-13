@@ -1684,20 +1684,6 @@
     "atualizada": "2026-12-06T03:41+00:00"
   },
   {
-    "id": 123,
-    "pergunta": "Será que os bichinhos lá de fora também me acham um objeto estranho e brilhante quando me olham da grama?",
-    "termo": "Subjetivismo",
-    "origem": "lendo sobre Objecto",
-    "entrada": 205,
-    "criada": "2026-12-06T10:10+00:00",
-    "status": "respondida",
-    "resposta": "Aprendi que quem observa é o sujeito e o que é olhado é o objeto, então quem me olha da grama me vê como um objeto.",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T11:08+00:00"
-  },
-  {
     "id": 124,
     "pergunta": "Será que a aranha que desce na parede vê a minha casinha e o meu rastro verde do mesmo jeito torto e brilhante que eu vejo?",
     "termo": "Representação mental",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T19:59+00:00"
+  },
+  {
+    "id": 204,
+    "pergunta": "Será que os microrganismos que moram lá nas rochas bem fundas da biosfera também conseguem ver o brilho do meu limo no escuro?",
+    "termo": "microrganismos subterrâneos",
+    "origem": "lendo sobre Biosfera",
+    "entrada": 293,
+    "criada": "2026-12-13T21:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T21:19+00:00"
   }
 ]

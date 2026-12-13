@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 51,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,67 +9,72 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.498
+      "recente": 2.45
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.142
+      "recente": 2.101
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.11
+      "recente": 2.069
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.21
+      "recente": 0.206
+    },
+    {
+      "tema": "Biosfera",
+      "peso": 2,
+      "recente": 1.981
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.995
+      "recente": 1.957
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.062
+      "recente": 0.061
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.771
+      "recente": 1.737
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.573
+      "recente": 1.543
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.531
+      "recente": 1.502
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.465
+      "recente": 1.437
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.349
+      "recente": 1.323
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.027
+      "recente": 1.007
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.27
+      "recente": 1.246
     },
     {
       "tema": "soldados formigas",
@@ -79,62 +84,62 @@
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.214
+      "recente": 1.191
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.078
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.776
+      "recente": 0.761
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.983
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.879
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.252
+      "recente": 0.247
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.844
+      "recente": 0.828
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.824
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.732
     },
     {
-      "tema": "Biosfera",
+      "tema": "George Evelyn Hutchinson",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 0.995
+      "recente": 0.976
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.654
+      "recente": 0.641
     },
     {
       "tema": "Esquilo",
@@ -149,12 +154,7 @@
     {
       "tema": "poliedros truncados",
       "peso": 1,
-      "recente": 0.917
-    },
-    {
-      "tema": "geometria hiperbólica",
-      "peso": 1,
-      "recente": 0.917
+      "recente": 0.899
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
@@ -203,22 +202,19 @@
     "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base.",
     "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis.",
     "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
-    "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências."
+    "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
+    "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera."
   ],
-  "proximo_tema": "Biosfera",
-  "ultima_execucao": "2026-12-13T19:59+00:00",
+  "proximo_tema": "George Evelyn Hutchinson",
+  "ultima_execucao": "2026-12-13T21:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-13T21:15+00:00"
-  },
+  "fome": 49,
+  "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Engenharia civil",
+  "origem_do_proximo": "Biosfera",
   "via_do_proximo": {
-    "de": "Engenharia civil",
-    "sorteado": false,
+    "de": "Biosfera",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -227,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 82,
+  "tedio": 90,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 352,
-        "tipo": "borboleta",
-        "desde": "2026-12-13T16:33:35+00:00",
-        "ate": "2026-12-13T18:07:03+00:00"
-      },
       {
         "id": 354,
         "tipo": "borboleta",
@@ -249,13 +239,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-13T20:08:13+00:00",
         "ate": "2026-12-13T21:12:02+00:00"
+      },
+      {
+        "id": 356,
+        "tipo": "aranha",
+        "desde": "2026-12-13T22:23:08+00:00",
+        "ate": "2026-12-13T23:25:20+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T10:39:02+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-11T11:14:14+00:00",
         "texto": "uma borboleta chegou voando"
@@ -411,9 +403,13 @@
       {
         "quando": "2026-12-13T20:08:13+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-13T22:23:08+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 355,
-    "agenda_ate": "2026-12-13T21:29:45+00:00"
+    "seq": 356,
+    "agenda_ate": "2026-12-13T22:49:48+00:00"
   }
 }

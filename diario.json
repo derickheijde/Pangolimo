@@ -4307,5 +4307,20 @@
     "via": "George Arnold Escher",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 293,
+    "quando": "2026-12-13T21:19+00:00",
+    "atividade": "pesquisa",
+    "tema": "Biosfera",
+    "fonte": "https://pt.wikipedia.org/wiki/Biosfera",
+    "texto": "Achei curioso ler sobre a biosfera, que junta todos os seres vivos da Terra, desde o ar até as rochas profundas. Fiquei pensando que até a minha toca e o meu formigueiro fazem parte dessa grande esfera de vida. O sol ajuda a manter tudo funcionando e a matéria vai se transformando sem parar. De repente, cliquei num link sem querer e fui parar num tal de George Evelyn Hutchinson, mas ainda não sei o que é. Enquanto escrevo, deixo um rastro brilhante verde-limo na escrivaninha e meu corpinho vai pesando de sono.",
+    "aprendeu": "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0293.svg",
+    "titulo_desenho": "A Terra e a Biosfera",
+    "via": "Engenharia civil",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

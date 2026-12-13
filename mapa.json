@@ -2468,7 +2468,13 @@
   {
     "tema": "Biosfera",
     "origem": "Engenharia civil",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-13T19:59+00:00"
+  },
+  {
+    "tema": "George Evelyn Hutchinson",
+    "origem": "Biosfera",
+    "vezes": 0,
+    "desde": "2026-12-13T21:19+00:00"
   }
 ]

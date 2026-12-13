@@ -2462,7 +2462,13 @@
   {
     "tema": "Engenharia civil",
     "origem": "George Arnold Escher",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-13T19:37+00:00"
+  },
+  {
+    "tema": "Biosfera",
+    "origem": "Engenharia civil",
+    "vezes": 0,
+    "desde": "2026-12-13T19:59+00:00"
   }
 ]

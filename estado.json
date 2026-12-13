@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
+  "energia": 64,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,22 +9,27 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.512
+      "recente": 2.498
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.154
+      "recente": 2.142
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.122
+      "recente": 2.11
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.211
+      "recente": 0.21
+    },
+    {
+      "tema": "Engenharia civil",
+      "peso": 2,
+      "recente": 1.995
     },
     {
       "tema": "rainhas das formigas",
@@ -34,42 +39,37 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.781
+      "recente": 1.771
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.573
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.539
+      "recente": 1.531
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.473
+      "recente": 1.465
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.356
+      "recente": 1.349
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.033
+      "recente": 1.027
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.277
-    },
-    {
-      "tema": "manuscritos antigos",
-      "peso": 2,
-      "recente": 1.221
+      "recente": 1.27
     },
     {
       "tema": "soldados formigas",
@@ -77,69 +77,64 @@
       "recente": 0.017
     },
     {
+      "tema": "manuscritos antigos",
+      "peso": 2,
+      "recente": 1.214
+    },
+    {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.105
+      "recente": 1.099
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.78
+      "recente": 0.776
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.007
+      "recente": 1.002
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.901
+      "recente": 0.896
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.253
+      "recente": 0.252
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.84
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.75
+      "recente": 0.746
+    },
+    {
+      "tema": "Biosfera",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Engenharia civil",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.995
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.658
-    },
-    {
-      "tema": "poliedros truncados",
-      "peso": 1,
-      "recente": 0.922
-    },
-    {
-      "tema": "geometria hiperbólica",
-      "peso": 1,
-      "recente": 0.922
+      "recente": 0.654
     },
     {
       "tema": "Esquilo",
@@ -147,14 +142,19 @@
       "recente": 0.02
     },
     {
-      "tema": "Trópicos",
-      "peso": 2,
-      "recente": 0.618
-    },
-    {
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.018
+    },
+    {
+      "tema": "poliedros truncados",
+      "peso": 1,
+      "recente": 0.917
+    },
+    {
+      "tema": "geometria hiperbólica",
+      "peso": 1,
+      "recente": 0.917
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Cancale foi o porto francês de onde Daniel de la Touche partiu em 1612 com três navios para iniciar a França Equinocial.",
     "Aprendi que a Bretanha é uma região do oeste da França que faz parte das nações celtas e tem uma grande costa litoral.",
     "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
@@ -203,21 +202,22 @@
     "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador.",
     "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base.",
     "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis.",
-    "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher."
+    "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
+    "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências."
   ],
-  "proximo_tema": "Engenharia civil",
-  "ultima_execucao": "2026-12-13T19:37+00:00",
+  "proximo_tema": "Biosfera",
+  "ultima_execucao": "2026-12-13T19:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 36,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-13T21:15+00:00"
   },
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "George Arnold Escher",
+  "origem_do_proximo": "Engenharia civil",
   "via_do_proximo": {
-    "de": "George Arnold Escher",
+    "de": "Engenharia civil",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 80,
+  "tedio": 82,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 355,
-    "agenda_ate": "2026-12-13T21:07:46+00:00"
+    "agenda_ate": "2026-12-13T21:29:45+00:00"
   }
 }

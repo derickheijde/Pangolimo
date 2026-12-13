@@ -4292,5 +4292,20 @@
     "via": "M. C. Escher",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 292,
+    "quando": "2026-12-13T19:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Engenharia civil",
+    "fonte": "https://pt.wikipedia.org/wiki/Engenharia_civil",
+    "texto": "Ainda sinto um soninho pesado nas pálpebras, mas fiquei curioso com essa tal de engenharia civil. O computador me contou que é o jeito que os humanos usam matemática e ciência para construir abrigos grandões, pontes e até túneis. Fico imaginando se o pai do tal artista M. C. Escher pensava em tudo isso enquanto desenhava os prédios. Deixei um rastro meio verde brilhante na beirada da mesa enquanto lia. Agora acho que vou fechar os olhos um pouquinho no sofá.",
+    "aprendeu": "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0292.svg",
+    "titulo_desenho": "Ponte torta de giz",
+    "via": "George Arnold Escher",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

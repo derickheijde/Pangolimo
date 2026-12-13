@@ -2788,5 +2788,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T03:59+00:00"
+  },
+  {
+    "id": 199,
+    "pergunta": "Será que a aranha da parede consegue enxergar o brilho do meu limo verde no escuro?",
+    "termo": "visao das aranhas",
+    "origem": "conversando com uma aranha",
+    "entrada": 286,
+    "criada": "2026-12-13T06:21+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T06:21+00:00"
   }
 ]

@@ -4202,5 +4202,20 @@
     "via": "Agra",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 286,
+    "quando": "2026-12-13T06:21+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje a aranha da parede desceu bem devagarzinho para me ver. Fiquei um pouco envergonhado no começo, mas a gente trocou uns toquezinhos de patinha e achei tão legal. O meu limo verde deixou um brilho fraquinho no chão perto dela.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0286.svg",
+    "titulo_desenho": "Eu e a aranha",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

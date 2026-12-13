@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 21,
+  "energia": 57,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,67 +9,67 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.704
+      "recente": 2.657
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.319
+      "recente": 2.279
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.284
+      "recente": 2.244
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.227
+      "recente": 0.223
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.916
+      "recente": 1.883
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.066
+      "recente": 0.065
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.704
+      "recente": 1.674
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.627
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.586
+      "recente": 1.558
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.459
+      "recente": 1.434
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.112
+      "recente": 1.093
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.376
+      "recente": 1.352
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.314
+      "recente": 1.291
     },
     {
       "tema": "soldados formigas",
@@ -79,67 +79,67 @@
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.169
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.84
+      "recente": 0.825
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.065
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.952
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.915
+      "recente": 0.899
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.895
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.272
+      "recente": 0.267
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.807
+      "recente": 0.793
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.695
     },
     {
       "tema": "poliedros truncados",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.976
     },
     {
       "tema": "geometria hiperbólica",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.976
     },
     {
       "tema": "Trópicos",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.653
     },
     {
       "tema": "Latitude",
       "peso": 2,
-      "recente": 0.639
+      "recente": 0.628
     },
     {
       "tema": "Esquilo",
@@ -154,7 +154,7 @@
     {
       "tema": "teias de aranha",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.871
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis."
   ],
   "proximo_tema": "George Arnold Escher",
-  "ultima_execucao": "2026-12-13T14:35+00:00",
+  "ultima_execucao": "2026-12-13T15:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-13T15:22+00:00"
-  },
+  "fome": 53,
+  "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "M. C. Escher",
   "via_do_proximo": {
@@ -227,33 +223,31 @@
     "tema": null,
     "desde": "2026-12-13T11:54+00:00"
   },
-  "tedio": 49,
+  "tedio": 56,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 350,
-        "tipo": "borboleta",
-        "desde": "2026-12-13T12:32:40+00:00",
-        "ate": "2026-12-13T13:43:49+00:00"
-      },
-      {
         "id": 351,
         "tipo": "passarinho",
         "desde": "2026-12-13T13:20:31+00:00",
         "ate": "2026-12-13T14:35:34+00:00"
+      },
+      {
+        "id": 352,
+        "tipo": "borboleta",
+        "desde": "2026-12-13T16:33:35+00:00",
+        "ate": "2026-12-13T18:07:03+00:00"
+      },
+      {
+        "id": 353,
+        "tipo": "cobra",
+        "desde": "2026-12-13T16:47:10+00:00",
+        "ate": "2026-12-13T17:31:45+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T04:57:27+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-11T06:19:10+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-11T06:35:16+00:00",
         "texto": "uma coruja pousou num galho"
@@ -405,9 +399,17 @@
       {
         "quando": "2026-12-13T13:20:31+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-13T16:33:35+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-13T16:47:10+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 351,
-    "agenda_ate": "2026-12-13T16:05:58+00:00"
+    "seq": 353,
+    "agenda_ate": "2026-12-13T17:17:41+00:00"
   }
 }

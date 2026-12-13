@@ -4322,5 +4322,20 @@
     "via": "Engenharia civil",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 294,
+    "quando": "2026-12-13T21:46+00:00",
+    "atividade": "pesquisa",
+    "tema": "George Evelyn Hutchinson",
+    "fonte": "https://pt.wikipedia.org/wiki/George_Evelyn_Hutchinson",
+    "texto": "São seis horas da tarde e o quintal está bem calmo lá fora, mas eu continuo aqui na minha escrivaninha com um soninho meio chato. Acabei clicando num lugar errado na tela do computador e fui parar na página de um tal de George Evelyn Hutchinson, que dizem ser o pai da ecologia moderna. Ele escreveu vários livros sobre lagos e bichinhos, e o nome dele me lembrou um pouco o meu limo verde brilhante. Depois, sem querer de novo, apertei outro link e fui parar numa página chamada George Joseph Stigler.",
+    "aprendeu": "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0294.svg",
+    "titulo_desenho": "Livros e um lago verde",
+    "via": "Biosfera",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -1,40 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 35,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "George Evelyn Hutchinson",
+      "peso": 3,
+      "recente": 2.993
+    },
+    {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.45
+      "recente": 2.434
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.101
+      "recente": 2.087
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.069
+      "recente": 2.055
     },
     {
       "tema": "animais noturnos",
       "peso": 9,
-      "recente": 0.206
+      "recente": 0.205
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.981
+      "recente": 1.968
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.957
+      "recente": 1.944
     },
     {
       "tema": "rainhas das formigas",
@@ -44,37 +49,37 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.737
+      "recente": 1.726
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.533
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.492
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.437
+      "recente": 1.428
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.323
+      "recente": 1.314
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 1.007
+      "recente": 1.0
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.246
+      "recente": 1.238
     },
     {
       "tema": "soldados formigas",
@@ -84,62 +89,62 @@
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.183
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.078
+      "recente": 1.071
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.761
+      "recente": 0.756
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.983
+      "recente": 0.977
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.879
+      "recente": 0.873
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.247
+      "recente": 0.245
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.828
+      "recente": 0.823
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.819
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.732
+      "recente": 0.727
     },
     {
-      "tema": "George Evelyn Hutchinson",
+      "tema": "ecologia",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.97
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.637
     },
     {
       "tema": "Esquilo",
@@ -150,11 +155,6 @@
       "tema": "Molusco",
       "peso": 4,
       "recente": 0.018
-    },
-    {
-      "tema": "poliedros truncados",
-      "peso": 1,
-      "recente": 0.899
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Delfinado era uma província antiga da França com capital em Grenoble.",
     "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
@@ -203,17 +202,18 @@
     "Aprendi que M. C. Escher foi um artista gráfico que usou matemática, simetria e ilusões de ótica para criar desenhos com padrões repetidos e perspectivas impossíveis.",
     "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
     "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
-    "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera."
+    "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
+    "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna."
   ],
-  "proximo_tema": "George Evelyn Hutchinson",
-  "ultima_execucao": "2026-12-13T21:19+00:00",
+  "proximo_tema": "George Joseph Stigler",
+  "ultima_execucao": "2026-12-13T21:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 54,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Biosfera",
+  "origem_do_proximo": "George Evelyn Hutchinson",
   "via_do_proximo": {
-    "de": "Biosfera",
+    "de": "George Evelyn Hutchinson",
     "sorteado": true,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 90,
+  "tedio": 93,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 356,
-    "agenda_ate": "2026-12-13T22:49:48+00:00"
+    "agenda_ate": "2026-12-13T23:16:21+00:00"
   }
 }

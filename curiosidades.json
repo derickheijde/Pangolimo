@@ -1,19 +1,5 @@
 [
   {
-    "id": 2,
-    "pergunta": "Será que os barulhos desses aviões grandes chegam a sacudir a terra lá no fundo do meu formigueiro?",
-    "termo": "Segurança aérea",
-    "origem": "lendo sobre Base aérea",
-    "entrada": 63,
-    "criada": "2026-11-26T04:49+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T04:49+00:00"
-  },
-  {
     "id": 3,
     "pergunta": "Será que dá para viajar bem longe num avião comercial sem nunca mais voltar para a mesma toca?",
     "termo": "Viagem só de ida",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T21:19+00:00"
+  },
+  {
+    "id": 205,
+    "pergunta": "Será que esse pai da ecologia moderna lá dos livros conseguia enxergar as formigas pequenininhas andando na grama sem usar óculos?",
+    "termo": "George Evelyn Hutchinson",
+    "origem": "lendo sobre George Evelyn Hutchinson",
+    "entrada": 294,
+    "criada": "2026-12-13T21:46+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T21:46+00:00"
   }
 ]

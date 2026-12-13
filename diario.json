@@ -4337,5 +4337,20 @@
     "via": "Biosfera",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 295,
+    "quando": "2026-12-13T23:18+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Uma aranha desceu bem devagarzinha pela parede da minha toca, balançando no seu fiozinho prateado. Eu fiquei quietinho só olhando, enrolado um pouquinho no meu canto porque o meu soninho já está pesado. A patinha dela fez cócegas no ar e meu limo verde deixou uma marquinha brilhante no chão.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0295.svg",
+    "titulo_desenho": "Aranha na parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "observando uma aranha que desceu pela parede"
   }
 ]

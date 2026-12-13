@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 37,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "observando_aranha",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "animais noturnos",
+      "peso": 10,
+      "recente": 1.201
+    },
+    {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.947
+      "recente": 2.927
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.397
+      "recente": 2.381
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.055
+      "recente": 2.041
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.024
-    },
-    {
-      "tema": "animais noturnos",
-      "peso": 9,
-      "recente": 0.202
+      "recente": 2.01
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.938
+      "recente": 1.925
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.914
+      "recente": 1.901
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,32 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.7
+      "recente": 1.688
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.51
+      "recente": 1.5
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.469
+      "recente": 1.459
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.396
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.285
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.985
-    },
-    {
-      "tema": "Catedral de Nidaros",
-      "peso": 2,
-      "recente": 1.219
+      "recente": 0.978
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +82,79 @@
       "recente": 0.017
     },
     {
+      "tema": "Catedral de Nidaros",
+      "peso": 2,
+      "recente": 1.211
+    },
+    {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.165
+      "recente": 1.157
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.055
+      "recente": 1.048
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.744
+      "recente": 0.739
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.962
+      "recente": 0.955
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.86
+      "recente": 0.854
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.241
+      "recente": 0.239
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.804
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.8
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.716
+      "recente": 0.711
+    },
+    {
+      "tema": "teia de aranha",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "ecologia",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.948
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 2,
-      "recente": 0.627
+      "recente": 0.623
     },
     {
       "tema": "Esquilo",
       "peso": 4,
       "recente": 0.02
-    },
-    {
-      "tema": "Molusco",
-      "peso": 4,
-      "recente": 0.018
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna."
   ],
   "proximo_tema": "George Joseph Stigler",
-  "ultima_execucao": "2026-12-13T22:50+00:00",
+  "ultima_execucao": "2026-12-13T23:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "George Evelyn Hutchinson",
   "via_do_proximo": {
     "de": "George Evelyn Hutchinson",
@@ -223,8 +223,22 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 99,
-  "cena": null,
+  "tedio": 90,
+  "cena": {
+    "id": 357,
+    "quando": "2026-12-13T23:18:39+00:00",
+    "tipo": "observa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "p",
+        "e": "👀"
+      }
+    ],
+    "resultado": "observou",
+    "assunto": null,
+    "iniciou": null
+  },
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
@@ -233,12 +247,6 @@
         "tipo": "borboleta",
         "desde": "2026-12-13T20:03:34+00:00",
         "ate": "2026-12-13T21:35:31+00:00"
-      },
-      {
-        "id": 355,
-        "tipo": "esquilo",
-        "desde": "2026-12-13T20:08:13+00:00",
-        "ate": "2026-12-13T21:12:02+00:00"
       },
       {
         "id": 356,
@@ -407,9 +415,13 @@
       {
         "quando": "2026-12-13T22:23:08+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-13T23:18:39+00:00",
+        "texto": "Pangolimo ficou observando a aranha na parede"
       }
     ],
-    "seq": 356,
-    "agenda_ate": "2026-12-14T00:20:08+00:00"
+    "seq": 357,
+    "agenda_ate": "2026-12-14T00:48:39+00:00"
   }
 }

@@ -2426,7 +2426,7 @@
   {
     "tema": "Cúpula geodésica",
     "origem": "Taj Mahal",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-13T03:59+00:00"
   },
   {
@@ -2434,5 +2434,11 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-13T06:21+00:00"
+  },
+  {
+    "tema": "M. C. Escher",
+    "origem": "Cúpula geodésica",
+    "vezes": 0,
+    "desde": "2026-12-13T09:08+00:00"
   }
 ]

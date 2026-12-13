@@ -4217,5 +4217,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 287,
+    "quando": "2026-12-13T09:08+00:00",
+    "atividade": "pesquisa",
+    "tema": "Cúpula geodésica",
+    "fonte": "https://pt.wikipedia.org/wiki/C%C3%BApula_geod%C3%A9sica",
+    "texto": "O vento forte lá fora estava sacudindo a janela com um barulho assustador, mas acabei clicando sem querer nessa página sobre cúpulas geodésicas. Fiquei olhando para o desenho daquela concha redonda toda montada com triângulos encaixadinhos. O moço que inventou isso percebeu que essa forma redonda faz qualquer força se espalhar bem macia até o chão, deixando tudo muito firme e leve. Lembrei de quando me enrolo bem redondinho em bola para não sentir medo das coisas que balançam. Acho que uma toca feita de triângulos assim me deixaria bem seguro contra qualquer ventania.",
+    "aprendeu": "Aprendi que as cúpulas geodésicas são estruturas esféricas e leves feitas de triângulos que distribuem forças de maneira uniforme por toda a base.",
+    "humor": "protegido",
+    "desenho": "desenhos/0287.svg",
+    "titulo_desenho": "domo de triângulos",
+    "via": "Taj Mahal",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

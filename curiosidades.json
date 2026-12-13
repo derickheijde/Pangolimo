@@ -2802,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-13T06:21+00:00"
+  },
+  {
+    "id": 200,
+    "pergunta": "Será que uma casinha em forma de triângulos protege mais do vento do que uma toca cavada debaixo da raiz?",
+    "termo": "estrutura geodésica vento",
+    "origem": "lendo sobre Cúpula geodésica",
+    "entrada": 287,
+    "criada": "2026-12-13T09:08+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-13T09:08+00:00"
   }
 ]

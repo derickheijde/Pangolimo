@@ -1,19 +1,5 @@
 [
   {
-    "id": 11,
-    "pergunta": "Será que esse museu cheio de conchas é grande o bastante para caber todos os moluscos do mundo lá dentro?",
-    "termo": "Museu Oceanográfico",
-    "origem": "lendo sobre Eliezer de Carvalho Rios",
-    "entrada": 72,
-    "criada": "2026-11-26T19:20+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T19:20+00:00"
-  },
-  {
     "id": 12,
     "pergunta": "Será que esse estado tão comprido do sul tem mais lugares cheios de conchinhas e bichinhos de corpo mole perto da água?",
     "termo": "Rio Grande do Sul",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-14T20:40+00:00"
+  },
+  {
+    "id": 214,
+    "pergunta": "Será que o carvão bem pretinho brilha no escuro embaixo da terra do mesmo jeito que o meu limo verde?",
+    "termo": "Carvão",
+    "origem": "lendo sobre Carvão",
+    "entrada": 301,
+    "criada": "2026-12-14T21:44+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-14T21:44+00:00"
   }
 ]

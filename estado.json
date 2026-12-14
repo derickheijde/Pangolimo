@@ -1,80 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 17,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "Carvão",
+      "peso": 3,
+      "recente": 2.985
+    },
+    {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.88
+      "recente": 0.866
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.365
+      "recente": 2.328
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.146
+      "recente": 2.113
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.745
+      "recente": 1.718
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.935
+      "recente": 1.905
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.045
+      "recente": 0.044
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.811
+      "recente": 1.783
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.495
+      "recente": 1.472
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.474
+      "recente": 1.451
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.714
+      "recente": 1.688
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.644
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.631
+      "recente": 1.606
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.412
+      "recente": 1.39
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.219
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +89,72 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.085
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.07
+      "recente": 1.053
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.025
+      "recente": 1.009
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.717
+      "recente": 0.706
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.927
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.887
-    },
-    {
-      "tema": "manuscritos antigos",
-      "peso": 2,
-      "recente": 0.847
+      "recente": 0.873
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.543
+      "recente": 0.535
+    },
+    {
+      "tema": "manuscritos antigos",
+      "peso": 2,
+      "recente": 0.834
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.175
+      "recente": 0.172
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.767
-    },
-    {
-      "tema": "Aço",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Carvão",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Tratamento térmico",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.755
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.698
+      "recente": 0.687
+    },
+    {
+      "tema": "Aço",
+      "peso": 1,
+      "recente": 0.985
+    },
+    {
+      "tema": "Tratamento térmico",
+      "peso": 1,
+      "recente": 0.985
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.947
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
     "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
     "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
@@ -203,18 +202,19 @@
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
     "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
-    "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar."
+    "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
+    "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas."
   ],
-  "proximo_tema": "Carvão",
-  "ultima_execucao": "2026-12-14T20:40+00:00",
+  "proximo_tema": "Kakirito",
+  "ultima_execucao": "2026-12-14T21:44+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 36,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Aço",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Carvão",
   "via_do_proximo": {
-    "de": "Aço",
-    "sorteado": false,
+    "de": "Carvão",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 370,
-        "tipo": "passarinho",
-        "desde": "2026-12-14T17:14:44+00:00",
-        "ate": "2026-12-14T18:53:09+00:00"
-      },
       {
         "id": 371,
         "tipo": "lagarta",
@@ -460,6 +454,6 @@
       }
     ],
     "seq": 376,
-    "agenda_ate": "2026-12-14T22:10:28+00:00"
+    "agenda_ate": "2026-12-14T23:14:38+00:00"
   }
 }

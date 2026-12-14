@@ -1,17 +1,5 @@
 [
   {
-    "id": 7,
-    "quando": "2026-11-22T07:56+00:00",
-    "atividade": "pesquisa",
-    "tema": "leões",
-    "fonte": "https://pt.wikipedia.org/wiki/Le%C3%A3o",
-    "texto": "São quatro horas da manhã e meu limo verde deixa um brilho fraquinho na mesa do computador. Estive lendo sobre uns bichões grandões chamados leões que pesam mais de duzentos quilos e vivem na África e na Ásia. Eles são bem diferentes de mim e não parecem gostar de formigas ou de se enrolar quietinhos no escuro. Fiquei um pouco sonolento com essa leitura toda, mas achei curioso que existem outros bichos com nomes parecidos, como o leão-marinho.",
-    "aprendeu": "O leão é um grande felino que hoje vive na África subsaariana e na Índia.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0007.svg",
-    "titulo_desenho": "O Leão Gigante"
-  },
-  {
     "id": 8,
     "quando": "2026-11-22T09:32+00:00",
     "atividade": "comida",
@@ -4446,6 +4434,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Ferro e Carvão",
     "via": "Arranha-céu",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T21:44+00:00",
+    "atividade": "pesquisa",
+    "tema": "Carvão",
+    "fonte": "https://pt.wikipedia.org/wiki/Carv%C3%A3o",
+    "texto": "São seis horas da tarde e o sol já está indo embora lá fora. Fiquei curioso com o aço e acabei lendo sobre o carvão no computador, que é uma rocha preta feita de restos de plantas bem antigas. Me deu um soninho leve enquanto eu lia, enroladinho aqui no meu canto. Acabei clicando num link sem querer e fui parar numa página chamada Kakirito.",
+    "aprendeu": "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pedra preta",
+    "via": "Aço",
     "via_sorteio": false,
     "rotulo": null
   }

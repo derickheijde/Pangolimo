@@ -2534,7 +2534,19 @@
   {
     "tema": "Capitalismo autoritário",
     "origem": "Monetarismo",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-14T08:50+00:00"
+  },
+  {
+    "tema": "Abertura econômica da China",
+    "origem": "Capitalismo autoritário",
+    "vezes": 0,
+    "desde": "2026-12-14T11:14+00:00"
+  },
+  {
+    "tema": "Capitalismo democrático",
+    "origem": "Capitalismo autoritário",
+    "vezes": 0,
+    "desde": "2026-12-14T11:14+00:00"
   }
 ]

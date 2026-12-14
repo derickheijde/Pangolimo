@@ -1,16 +1,5 @@
 [
   {
-    "id": 2,
-    "quando": "2026-11-22T02:20+00:00",
-    "tema": "tatus",
-    "fonte": "https://pt.wikipedia.org/wiki/Tatu",
-    "texto": "Hoje olhei na telinha sobre os tatus, que são parentes distantes da minha família e têm umas capas durinhas no corpo. Vi que eles também cavam túneis fundos para se esconder, igualzinho eu faço quando fico com receio de alguma coisa. Deixei um pouco do meu limo verde no teclado enquanto lia quietinho no escuro. Fiquei pensando se eles gostam de comer formigas no café da manhã também.",
-    "aprendeu": "Os tatus também constroem tocas para se proteger dos perigos.",
-    "humor": "curioso",
-    "desenho": "desenhos/0002.svg",
-    "titulo_desenho": "Tatu de giz"
-  },
-  {
     "id": 3,
     "quando": "2026-11-22T04:07+00:00",
     "tema": "Cingulata",
@@ -4431,5 +4420,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma lagarta"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T11:14+00:00",
+    "atividade": "pesquisa",
+    "tema": "Capitalismo autoritário",
+    "fonte": "https://pt.wikipedia.org/wiki/Capitalismo_autorit%C3%A1rio",
+    "texto": "Hum... cliquei sem querer num link de monetarismo e fui parar num tal de capitalismo autoritário, que mistura coisas de mercado com governos bem durões. Fiquei meio encabulado só de pensar em um lugar onde as pessoas não têm total liberdade para falar o que pensam. Com o meu soninho de 8h da manhã batendo forte, mal consigo manter os olhos abertos na tela. Acho que vou enrolar meu corpinho em bola aqui na cama bem quentinha e tirar um cochilo longo.",
+    "aprendeu": "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Fabrica e muros",
+    "via": "Monetarismo",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

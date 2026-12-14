@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 66,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.993
+      "recente": 0.983
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.421
+      "recente": 2.397
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.969
+      "recente": 1.95
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.687
+      "recente": 1.67
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.663
+      "recente": 1.647
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.932
+      "recente": 1.913
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.884
+      "recente": 1.865
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.84
+      "recente": 1.822
     },
     {
       "tema": "rainhas das formigas",
@@ -54,27 +54,27 @@
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.576
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.572
+      "recente": 1.557
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.397
+      "recente": 1.383
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.242
+      "recente": 1.23
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.208
+      "recente": 1.196
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.155
+      "recente": 1.144
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.809
+      "recente": 0.801
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.061
+      "recente": 1.051
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.001
+      "recente": 0.991
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.955
+      "recente": 0.946
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.611
+      "recente": 0.605
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.866
+      "recente": 0.857
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.789
+      "recente": 0.781
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.199
+      "recente": 0.197
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.699
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.973
     },
     {
       "tema": "Capitalismo democrático",
       "peso": 1,
-      "recente": 0.983
+      "recente": 0.973
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.657
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.66
+      "recente": 0.653
     },
     {
       "tema": "Macroeconomia",
       "peso": 1,
-      "recente": 0.905
+      "recente": 0.896
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política."
   ],
   "proximo_tema": "Abertura econômica da China",
-  "ultima_execucao": "2026-12-14T12:23+00:00",
+  "ultima_execucao": "2026-12-14T13:04+00:00",
   "tipo": "Limo / Terra",
-  "fome": 63,
+  "fome": 66,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Capitalismo autoritário",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-14T03:57+00:00"
   },
-  "tedio": 94,
+  "tedio": 98,
   "cena": {
     "id": 364,
     "quando": "2026-12-14T10:08:05+00:00",
@@ -289,13 +289,15 @@
         "tipo": "borboleta",
         "desde": "2026-12-14T13:41:33+00:00",
         "ate": "2026-12-14T15:22:18+00:00"
+      },
+      {
+        "id": 369,
+        "tipo": "lagarta",
+        "desde": "2026-12-14T14:20:34+00:00",
+        "ate": "2026-12-14T16:49:22+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T09:24:27+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-12T09:38:09+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -451,9 +453,13 @@
       {
         "quando": "2026-12-14T13:41:33+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-14T14:20:34+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 368,
-    "agenda_ate": "2026-12-14T13:53:28+00:00"
+    "seq": 369,
+    "agenda_ate": "2026-12-14T14:34:08+00:00"
   }
 }

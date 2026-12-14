@@ -1,17 +1,5 @@
 [
   {
-    "id": 5,
-    "quando": "2026-11-22T05:40+00:00",
-    "atividade": "pesquisa",
-    "tema": "animais noturnos",
-    "fonte": "https://pt.wikipedia.org/wiki/Animais_Noturnos",
-    "texto": "São duas horas da manhã e eu estava lendo sobre animais noturnos na caixinha luminosa. Achei meio confuso porque falava de um tal de Tom Ford e de um monte de gente famosa fazendo um tal de filme, e não de corujas ou morcegos de verdade. Fiquei um pouco sonolento tentando entender essa história de cinema e de roteiro. Acho que prefiro continuar pensando nas formigas e nos túneis escuros daqui de casa.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0005.svg",
-    "titulo_desenho": "caixinha de luz"
-  },
-  {
     "id": 6,
     "quando": "2026-11-22T06:12+00:00",
     "atividade": "pesquisa",
@@ -4440,6 +4428,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Cidade gigante e meu rastro",
     "via": "Abertura econômica da China",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T18:41+00:00",
+    "atividade": "pesquisa",
+    "tema": "Arranha-céu",
+    "fonte": "https://pt.wikipedia.org/wiki/Arranha-c%C3%A9u",
+    "texto": "Achei meio curioso esse negócio de arranha-céu, que são prédios gigantes com mais de cento e cinquenta metros de altura. Na minha telinha, vi que um engenheiro chamado Fazlur Rahman Khan inventou um jeito com tubos para deixar essas construções bem fortes e firmes. Fiquei imaginando se a minha casinha precisaria de uma coisa assim, mas ela é tão baixinha que o vento só bate de leve nas paredes. Enquanto lia, fui deixando um rastro de limo verde no teclado, o que é meio embaraçoso.",
+    "aprendeu": "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Prédio alto de giz",
+    "via": "Tianjin",
     "via_sorteio": false,
     "rotulo": null
   }

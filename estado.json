@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 47,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,27 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.914
+      "recente": 0.906
+    },
+    {
+      "tema": "Engenharia civil",
+      "peso": 3,
+      "recente": 2.435
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.229
+      "recente": 2.209
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.813
+      "recente": 1.797
+    },
+    {
+      "tema": "Arranha-céu",
+      "peso": 2,
+      "recente": 1.991
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.881
-    },
-    {
-      "tema": "Himalaia",
-      "peso": 3,
-      "recente": 1.553
+      "recente": 1.864
     },
     {
       "tema": "rainhas das formigas",
@@ -37,39 +42,39 @@
       "recente": 0.046
     },
     {
+      "tema": "Himalaia",
+      "peso": 3,
+      "recente": 1.539
+    },
+    {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.532
+      "recente": 1.518
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.78
+      "recente": 1.764
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.735
+      "recente": 1.719
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.694
+      "recente": 1.679
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.466
-    },
-    {
-      "tema": "Engenharia civil",
-      "peso": 2,
-      "recente": 1.448
+      "recente": 1.453
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.274
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +84,77 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.134
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.102
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.055
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.745
+      "recente": 0.738
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.969
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.913
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.872
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.563
+      "recente": 0.558
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.79
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.182
+      "recente": 0.18
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.719
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Arranha-céu",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Deng Xiaoping",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.967
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.649
+      "recente": 0.643
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.611
+      "recente": 0.606
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
     "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
@@ -203,17 +202,18 @@
     "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
-    "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante."
+    "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
+    "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes."
   ],
-  "proximo_tema": "Arranha-céu",
-  "ultima_execucao": "2026-12-14T18:04+00:00",
+  "proximo_tema": "Aço",
+  "ultima_execucao": "2026-12-14T18:41+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
+  "fome": 57,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Tianjin",
+  "origem_do_proximo": "Arranha-céu",
   "via_do_proximo": {
-    "de": "Tianjin",
+    "de": "Arranha-céu",
     "sorteado": false,
     "lang": "pt"
   },
@@ -448,6 +448,6 @@
       }
     ],
     "seq": 373,
-    "agenda_ate": "2026-12-14T19:34:29+00:00"
+    "agenda_ate": "2026-12-14T20:11:31+00:00"
   }
 }

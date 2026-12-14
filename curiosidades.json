@@ -1,19 +1,5 @@
 [
   {
-    "id": 10,
-    "pergunta": "Será que esses berbigões que moram no mar conseguem respirar embaixo d'água usando conchinhas parecidas com a casquinha dura que protege os bichinhos daqui de cima?",
-    "termo": "Berbigão",
-    "origem": "lendo sobre Berbigão",
-    "entrada": 71,
-    "criada": "2026-11-26T16:49+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T16:49+00:00"
-  },
-  {
     "id": 11,
     "pergunta": "Será que esse museu cheio de conchas é grande o bastante para caber todos os moluscos do mundo lá dentro?",
     "termo": "Museu Oceanográfico",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-14T18:41+00:00"
+  },
+  {
+    "id": 213,
+    "pergunta": "Será que esse aço brilhante aguenta o peso da terra se a gente fizer uma casinha bem alta com ele lá fora?",
+    "termo": "Aço",
+    "origem": "lendo sobre Aço",
+    "entrada": 301,
+    "criada": "2026-12-14T20:40+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-14T20:40+00:00"
   }
 ]

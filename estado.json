@@ -1,40 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 34,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.889
+      "recente": 0.88
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.389
+      "recente": 2.365
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.168
+      "recente": 2.146
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.763
+      "recente": 1.745
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.954
-    },
-    {
-      "tema": "Abertura econômica da China",
-      "peso": 2,
-      "recente": 1.829
+      "recente": 1.935
     },
     {
       "tema": "rainhas das formigas",
@@ -42,39 +37,44 @@
       "recente": 0.045
     },
     {
+      "tema": "Abertura econômica da China",
+      "peso": 2,
+      "recente": 1.811
+    },
+    {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.51
+      "recente": 1.495
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.489
+      "recente": 1.474
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.714
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.687
+      "recente": 1.67
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.647
+      "recente": 1.631
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.412
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.238
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.113
+      "recente": 1.102
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.07
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.035
+      "recente": 1.025
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.724
+      "recente": 0.717
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.942
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.887
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.856
+      "recente": 0.847
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.548
-    },
-    {
-      "tema": "Biblioteca Nacional de Israel",
-      "peso": 2,
-      "recente": 0.775
+      "recente": 0.543
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.177
+      "recente": 0.175
+    },
+    {
+      "tema": "Biblioteca Nacional de Israel",
+      "peso": 2,
+      "recente": 0.767
+    },
+    {
+      "tema": "Aço",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Carvão",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Tratamento térmico",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.698
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 0.972
-    },
-    {
-      "tema": "Deng Xiaoping",
-      "peso": 1,
-      "recente": 0.949
-    },
-    {
-      "tema": "Revolução Americana",
-      "peso": 2,
-      "recente": 0.631
-    },
-    {
-      "tema": "Benjamin Franklin",
-      "peso": 2,
-      "recente": 0.595
+      "recente": 0.962
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
     "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
@@ -203,17 +202,18 @@
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
     "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
-    "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes."
+    "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
+    "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar."
   ],
-  "proximo_tema": "Aço",
-  "ultima_execucao": "2026-12-14T19:59+00:00",
+  "proximo_tema": "Carvão",
+  "ultima_execucao": "2026-12-14T20:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Arranha-céu",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Aço",
   "via_do_proximo": {
-    "de": "Arranha-céu",
+    "de": "Aço",
     "sorteado": false,
     "lang": "pt"
   },
@@ -289,13 +289,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-14T21:11:53+00:00",
         "ate": "2026-12-14T21:58:02+00:00"
+      },
+      {
+        "id": 376,
+        "tipo": "coruja",
+        "desde": "2026-12-14T22:10:27+00:00",
+        "ate": "2026-12-15T00:58:37+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T20:49:12+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-12T22:17:45+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -451,9 +453,13 @@
       {
         "quando": "2026-12-14T21:11:53+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-14T22:10:27+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 375,
-    "agenda_ate": "2026-12-14T21:29:47+00:00"
+    "seq": 376,
+    "agenda_ate": "2026-12-14T22:10:28+00:00"
   }
 }

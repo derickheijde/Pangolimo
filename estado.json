@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 25,
+  "energia": 62,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,72 +9,72 @@
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.175
+      "recente": 1.154
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.864
+      "recente": 2.813
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.33
+      "recente": 2.289
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.997
+      "recente": 1.961
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.967
+      "recente": 1.932
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.884
+      "recente": 1.851
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.827
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.059
+      "recente": 0.058
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.652
+      "recente": 1.623
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.468
+      "recente": 1.442
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.428
+      "recente": 1.403
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.366
+      "recente": 1.342
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.235
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.957
+      "recente": 0.94
     },
     {
       "tema": "soldados formigas",
@@ -84,72 +84,72 @@
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.185
+      "recente": 1.164
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.112
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.008
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.723
+      "recente": 0.71
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.917
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.821
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.234
+      "recente": 0.23
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.773
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.783
+      "recente": 0.769
     },
     {
       "tema": "George Joseph Stigler",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.982
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.696
+      "recente": 0.684
     },
     {
       "tema": "teia de aranha",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.962
     },
     {
       "tema": "ecologia",
       "peso": 1,
-      "recente": 0.957
+      "recente": 0.94
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 0.928
+      "recente": 0.911
     },
     {
       "tema": "Esquilo",
@@ -206,9 +206,9 @@
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos."
   ],
   "proximo_tema": "Economia pelo lado da oferta",
-  "ultima_execucao": "2026-12-14T00:48+00:00",
+  "ultima_execucao": "2026-12-14T02:02+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 31,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "George Joseph Stigler",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 99,
+  "tedio": 100,
   "cena": {
     "id": 357,
     "quando": "2026-12-13T23:18:39+00:00",
@@ -243,27 +243,25 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 356,
-        "tipo": "aranha",
-        "desde": "2026-12-13T22:23:08+00:00",
-        "ate": "2026-12-13T23:25:20+00:00"
-      },
-      {
         "id": 358,
         "tipo": "aranha",
         "desde": "2026-12-14T01:29:27+00:00",
         "ate": "2026-12-14T02:05:43+00:00"
+      },
+      {
+        "id": 359,
+        "tipo": "coruja",
+        "desde": "2026-12-14T02:36:15+00:00",
+        "ate": "2026-12-14T05:12:39+00:00"
+      },
+      {
+        "id": 360,
+        "tipo": "cobra",
+        "desde": "2026-12-14T03:07:20+00:00",
+        "ate": "2026-12-14T03:55:06+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T15:40:37+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-11T23:35:43+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-12T00:48:53+00:00",
         "texto": "Pangolimo conversou com um ratinho"
@@ -415,9 +413,17 @@
       {
         "quando": "2026-12-14T01:29:27+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-14T02:36:15+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-14T03:07:20+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 358,
-    "agenda_ate": "2026-12-14T02:18:10+00:00"
+    "seq": 360,
+    "agenda_ate": "2026-12-14T03:32:32+00:00"
   }
 }

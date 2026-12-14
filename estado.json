@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 10,
+  "energia": 45,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,72 +9,72 @@
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.01
+      "recente": 0.993
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.462
+      "recente": 2.421
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.002
+      "recente": 1.969
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.715
+      "recente": 1.687
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.691
+      "recente": 1.663
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.965
+      "recente": 1.932
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.916
+      "recente": 1.884
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.84
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.05
+      "recente": 0.049
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.619
+      "recente": 1.592
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.599
+      "recente": 1.572
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.421
+      "recente": 1.397
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.263
+      "recente": 1.242
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.208
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.174
+      "recente": 1.155
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.823
+      "recente": 0.809
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.061
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.018
+      "recente": 1.001
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.955
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.621
+      "recente": 0.611
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.866
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.789
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.202
+      "recente": 0.199
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.718
+      "recente": 0.706
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     },
     {
       "tema": "Capitalismo democrático",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.983
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.664
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.671
+      "recente": 0.66
     },
     {
       "tema": "Macroeconomia",
       "peso": 1,
-      "recente": 0.92
+      "recente": 0.905
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política."
   ],
   "proximo_tema": "Abertura econômica da China",
-  "ultima_execucao": "2026-12-14T11:14+00:00",
+  "ultima_execucao": "2026-12-14T12:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 63,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Capitalismo autoritário",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-14T03:57+00:00"
   },
-  "tedio": 87,
+  "tedio": 94,
   "cena": {
     "id": 364,
     "quando": "2026-12-14T10:08:05+00:00",
@@ -277,17 +277,21 @@
         "tipo": "passarinho",
         "desde": "2026-12-14T11:49:46+00:00",
         "ate": "2026-12-14T13:05:41+00:00"
+      },
+      {
+        "id": 367,
+        "tipo": "esquilo",
+        "desde": "2026-12-14T13:12:11+00:00",
+        "ate": "2026-12-14T14:22:17+00:00"
+      },
+      {
+        "id": 368,
+        "tipo": "borboleta",
+        "desde": "2026-12-14T13:41:33+00:00",
+        "ate": "2026-12-14T15:22:18+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T07:01:52+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-12T09:06:50+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
       {
         "quando": "2026-12-12T09:24:27+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -439,9 +443,17 @@
       {
         "quando": "2026-12-14T11:49:46+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-14T13:12:11+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-14T13:41:33+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 366,
-    "agenda_ate": "2026-12-14T12:44:53+00:00"
+    "seq": 368,
+    "agenda_ate": "2026-12-14T13:53:28+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 41,
+  "energia": 54,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.951
+      "recente": 2.932
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.856
+      "recente": 0.851
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.302
+      "recente": 2.287
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.089
+      "recente": 2.076
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.699
+      "recente": 1.688
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.883
+      "recente": 1.871
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.763
+      "recente": 1.752
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.455
+      "recente": 1.446
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.435
+      "recente": 1.426
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.669
+      "recente": 1.658
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.625
+      "recente": 1.615
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.588
+      "recente": 1.578
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.374
+      "recente": 1.365
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.205
+      "recente": 1.197
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.073
+      "recente": 1.066
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.041
+      "recente": 1.034
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.992
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.698
+      "recente": 0.694
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.911
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.857
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.529
+      "recente": 0.526
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.82
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.17
+      "recente": 0.169
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.741
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.675
     },
     {
       "tema": "Aço",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     },
     {
       "tema": "Tratamento térmico",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas."
   ],
   "proximo_tema": "Kakirito",
-  "ultima_execucao": "2026-12-14T22:31+00:00",
+  "ultima_execucao": "2026-12-14T22:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
+  "fome": 41,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Carvão",
@@ -255,22 +255,10 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 371,
-        "tipo": "lagarta",
-        "desde": "2026-12-14T18:27:28+00:00",
-        "ate": "2026-12-14T20:46:59+00:00"
-      },
-      {
         "id": 372,
         "tipo": "borboleta",
         "desde": "2026-12-14T19:26:52+00:00",
         "ate": "2026-12-14T21:24:25+00:00"
-      },
-      {
-        "id": 373,
-        "tipo": "esquilo",
-        "desde": "2026-12-14T19:31:14+00:00",
-        "ate": "2026-12-14T20:48:52+00:00"
       },
       {
         "id": 374,
@@ -454,6 +442,6 @@
       }
     ],
     "seq": 376,
-    "agenda_ate": "2026-12-15T00:01:12+00:00"
+    "agenda_ate": "2026-12-15T00:27:38+00:00"
   }
 }

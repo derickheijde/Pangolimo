@@ -1,80 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 62,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 86,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.154
+      "recente": 1.132
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.813
+      "recente": 2.76
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.289
+      "recente": 2.246
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.961
+      "recente": 1.924
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.932
-    },
-    {
-      "tema": "Biosfera",
-      "peso": 2,
-      "recente": 1.851
-    },
-    {
-      "tema": "Engenharia civil",
-      "peso": 2,
-      "recente": 1.827
+      "recente": 1.896
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.058
+      "recente": 0.057
+    },
+    {
+      "tema": "Biosfera",
+      "peso": 2,
+      "recente": 1.816
+    },
+    {
+      "tema": "Engenharia civil",
+      "peso": 2,
+      "recente": 1.793
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.623
+      "recente": 1.592
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.442
+      "recente": 1.415
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.377
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.342
-    },
-    {
-      "tema": "Santo Olavo",
-      "peso": 2,
-      "recente": 1.235
+      "recente": 1.317
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.94
+      "recente": 0.922
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.017
     },
     {
+      "tema": "Santo Olavo",
+      "peso": 2,
+      "recente": 1.212
+    },
+    {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.164
+      "recente": 1.142
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.112
-    },
-    {
-      "tema": "Biblioteca Nacional de Israel",
-      "peso": 2,
-      "recente": 1.008
+      "recente": 1.091
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.71
+      "recente": 0.697
+    },
+    {
+      "tema": "Biblioteca Nacional de Israel",
+      "peso": 2,
+      "recente": 0.989
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.917
-    },
-    {
-      "tema": "Revolução Americana",
-      "peso": 2,
-      "recente": 0.821
+      "recente": 0.9
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.23
+      "recente": 0.226
+    },
+    {
+      "tema": "Revolução Americana",
+      "peso": 2,
+      "recente": 0.806
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.758
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.754
     },
     {
-      "tema": "George Joseph Stigler",
+      "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 0.982
+      "recente": 1.0
+    },
+    {
+      "tema": "Adam Smith",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Ibne Caldune",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.684
+      "recente": 0.671
+    },
+    {
+      "tema": "George Joseph Stigler",
+      "peso": 1,
+      "recente": 0.963
     },
     {
       "tema": "teia de aranha",
       "peso": 1,
-      "recente": 0.962
-    },
-    {
-      "tema": "ecologia",
-      "peso": 1,
-      "recente": 0.94
-    },
-    {
-      "tema": "George Arnold Escher",
-      "peso": 1,
-      "recente": 0.911
-    },
-    {
-      "tema": "Esquilo",
-      "peso": 4,
-      "recente": 0.02
+      "recente": 0.944
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
@@ -203,17 +202,18 @@
     "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
     "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
-    "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos."
+    "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
+    "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção."
   ],
-  "proximo_tema": "Economia pelo lado da oferta",
-  "ultima_execucao": "2026-12-14T02:02+00:00",
+  "proximo_tema": "Macroeconomia",
+  "ultima_execucao": "2026-12-14T03:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 36,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "George Joseph Stigler",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Economia pelo lado da oferta",
   "via_do_proximo": {
-    "de": "George Joseph Stigler",
+    "de": "Economia pelo lado da oferta",
     "sorteado": false,
     "lang": "pt"
   },
@@ -424,6 +424,6 @@
       }
     ],
     "seq": 360,
-    "agenda_ate": "2026-12-14T03:32:32+00:00"
+    "agenda_ate": "2026-12-14T04:51:09+00:00"
   }
 }

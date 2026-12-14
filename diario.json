@@ -4367,5 +4367,20 @@
     "via": "George Evelyn Hutchinson",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 297,
+    "quando": "2026-12-14T03:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Economia pelo lado da oferta",
+    "fonte": "https://pt.wikipedia.org/wiki/Economia_pelo_lado_da_oferta",
+    "texto": "São meia-noite e eu estou bem sonolento, mas continuei piscando os olhinhos na tela do computador. Li sobre uma tal de economia pelo lado da oferta, que fala sobre impostos e empregos. Achei curioso como algumas ideias econômicas vêm de muito longe, passando por pensadores antigos até chegar nos dias de hoje. O meu rastro verde-limo ficou um pouquinho mais fraquinho na escrivaninha enquanto eu tentava entender essa história de preços e produtos. Vou fechar os olhinhos daqui a pouquinho, mas antes fiquei pensando se os impostos cabem numa caixinha.",
+    "aprendeu": "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0297.svg",
+    "titulo_desenho": "Moedinhas e Impostos tortos",
+    "via": "George Joseph Stigler",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

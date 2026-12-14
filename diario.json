@@ -4352,5 +4352,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "observando uma aranha que desceu pela parede"
+  },
+  {
+    "id": 296,
+    "quando": "2026-12-14T00:48+00:00",
+    "atividade": "pesquisa",
+    "tema": "George Joseph Stigler",
+    "fonte": "https://pt.wikipedia.org/wiki/George_Joseph_Stigler",
+    "texto": "São quase nove horas da noite e meus olhos estão bem pesadinhos, mas acabei clicando num lugar errado no computador e fui parar na história de um senhor chamado George Stigler. Ele estudou um monte de coisas sobre economia e contas matemáticas numa época difícil. Meu limo verde brilha fraquinho na cadeira e o formigueiro ali no canto já está bem quieto. Acho que vou fechar os olhos e ir deitar na cama agorinha mesmo.",
+    "aprendeu": "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0296.svg",
+    "titulo_desenho": "Moedinha torta",
+    "via": "George Evelyn Hutchinson",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -1,80 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 37,
-  "dormindo": false,
-  "acao": "observando_aranha",
+  "energia": 25,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.201
+      "recente": 1.175
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.927
+      "recente": 2.864
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.381
+      "recente": 2.33
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 2.041
+      "recente": 1.997
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 2.01
+      "recente": 1.967
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.925
+      "recente": 1.884
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.901
+      "recente": 1.86
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.06
+      "recente": 0.059
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.652
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.5
+      "recente": 1.468
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.459
+      "recente": 1.428
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.396
+      "recente": 1.366
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.285
+      "recente": 1.257
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.978
+      "recente": 0.957
     },
     {
       "tema": "soldados formigas",
@@ -84,72 +84,72 @@
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.185
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.157
+      "recente": 1.132
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 1.048
+      "recente": 1.026
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.739
+      "recente": 0.723
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.955
+      "recente": 0.934
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.854
+      "recente": 0.836
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.239
+      "recente": 0.234
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.787
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.783
     },
     {
-      "tema": "Dinamarca",
-      "peso": 2,
-      "recente": 0.711
-    },
-    {
-      "tema": "teia de aranha",
+      "tema": "George Joseph Stigler",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Dinamarca",
+      "peso": 2,
+      "recente": 0.696
+    },
+    {
+      "tema": "teia de aranha",
+      "peso": 1,
+      "recente": 0.979
+    },
+    {
       "tema": "ecologia",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.957
     },
     {
       "tema": "George Arnold Escher",
       "peso": 1,
-      "recente": 0.948
-    },
-    {
-      "tema": "Círculo Polar Ártico",
-      "peso": 2,
-      "recente": 0.623
+      "recente": 0.928
     },
     {
       "tema": "Esquilo",
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a França tem uma grande variedade de paisagens, incluindo montanhas, planícies e litorais, cobrindo uma área imensa.",
     "Aprendi que a Terra Adélia é um distrito coberto de gelo nas Terras Austrais e Antárticas Francesas onde vivem pinguins.",
     "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
@@ -203,18 +202,19 @@
     "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
     "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
     "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
-    "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna."
+    "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
+    "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos."
   ],
-  "proximo_tema": "George Joseph Stigler",
-  "ultima_execucao": "2026-12-13T23:18+00:00",
+  "proximo_tema": "Economia pelo lado da oferta",
+  "ultima_execucao": "2026-12-14T00:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 26,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "George Evelyn Hutchinson",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "George Joseph Stigler",
   "via_do_proximo": {
-    "de": "George Evelyn Hutchinson",
-    "sorteado": true,
+    "de": "George Joseph Stigler",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-13T18:41+00:00"
   },
-  "tedio": 90,
+  "tedio": 99,
   "cena": {
     "id": 357,
     "quando": "2026-12-13T23:18:39+00:00",
@@ -243,27 +243,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 354,
-        "tipo": "borboleta",
-        "desde": "2026-12-13T20:03:34+00:00",
-        "ate": "2026-12-13T21:35:31+00:00"
-      },
-      {
         "id": 356,
         "tipo": "aranha",
         "desde": "2026-12-13T22:23:08+00:00",
         "ate": "2026-12-13T23:25:20+00:00"
+      },
+      {
+        "id": 358,
+        "tipo": "aranha",
+        "desde": "2026-12-14T01:29:27+00:00",
+        "ate": "2026-12-14T02:05:43+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-11T11:14:14+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-11T14:31:48+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-11T15:40:37+00:00",
         "texto": "uma borboleta chegou voando"
@@ -419,9 +411,13 @@
       {
         "quando": "2026-12-13T23:18:39+00:00",
         "texto": "Pangolimo ficou observando a aranha na parede"
+      },
+      {
+        "quando": "2026-12-14T01:29:27+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 357,
-    "agenda_ate": "2026-12-14T00:48:39+00:00"
+    "seq": 358,
+    "agenda_ate": "2026-12-14T02:18:10+00:00"
   }
 }

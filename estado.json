@@ -1,70 +1,70 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 69,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.097
+      "recente": 1.086
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.675
+      "recente": 2.648
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.176
+      "recente": 2.154
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.864
+      "recente": 1.845
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.837
+      "recente": 1.819
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.055
+      "recente": 0.054
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.76
+      "recente": 1.742
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.737
+      "recente": 1.72
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.528
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.372
+      "recente": 1.358
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.335
+      "recente": 1.322
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.276
+      "recente": 1.263
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.894
+      "recente": 0.885
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.174
+      "recente": 1.162
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.107
+      "recente": 1.096
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.057
+      "recente": 1.046
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.676
+      "recente": 0.669
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.948
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.863
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.219
+      "recente": 0.217
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.773
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.727
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.723
     },
     {
       "tema": "Macroeconomia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.99
     },
     {
       "tema": "Recessão",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.99
     },
     {
       "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.959
     },
     {
       "tema": "Adam Smith",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.959
     },
     {
       "tema": "Ibne Caldune",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.959
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.644
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo."
   ],
   "proximo_tema": "Recessão",
-  "ultima_execucao": "2026-12-14T05:30+00:00",
+  "ultima_execucao": "2026-12-14T06:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 8,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Macroeconomia",
   "via_do_proximo": {
     "de": "Macroeconomia",
@@ -247,12 +247,6 @@
         "tipo": "coruja",
         "desde": "2026-12-14T02:36:15+00:00",
         "ate": "2026-12-14T05:12:39+00:00"
-      },
-      {
-        "id": 360,
-        "tipo": "cobra",
-        "desde": "2026-12-14T03:07:20+00:00",
-        "ate": "2026-12-14T03:55:06+00:00"
       },
       {
         "id": 361,
@@ -424,6 +418,6 @@
       }
     ],
     "seq": 361,
-    "agenda_ate": "2026-12-14T07:00:43+00:00"
+    "agenda_ate": "2026-12-14T07:41:42+00:00"
   }
 }

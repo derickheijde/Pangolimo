@@ -1,80 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 47,
+  "energia": 52,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.906
+      "recente": 0.889
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.435
+      "recente": 2.389
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.209
+      "recente": 2.168
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.797
+      "recente": 1.763
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.991
+      "recente": 1.954
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.864
+      "recente": 1.829
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.046
+      "recente": 0.045
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.539
+      "recente": 1.51
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.518
+      "recente": 1.489
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.764
+      "recente": 1.731
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.719
+      "recente": 1.687
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.647
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.453
+      "recente": 1.426
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.274
+      "recente": 1.25
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.134
+      "recente": 1.113
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.081
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.055
+      "recente": 1.035
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.738
+      "recente": 0.724
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.951
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.913
+      "recente": 0.896
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.856
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.558
+      "recente": 0.548
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.775
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.18
+      "recente": 0.177
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.705
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.972
     },
     {
       "tema": "Deng Xiaoping",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.949
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.643
+      "recente": 0.631
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.606
+      "recente": 0.595
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes."
   ],
   "proximo_tema": "Aço",
-  "ultima_execucao": "2026-12-14T18:41+00:00",
+  "ultima_execucao": "2026-12-14T19:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 18,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Arranha-céu",
   "via_do_proximo": {
     "de": "Arranha-céu",
@@ -255,12 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 369,
-        "tipo": "lagarta",
-        "desde": "2026-12-14T14:20:34+00:00",
-        "ate": "2026-12-14T16:49:22+00:00"
-      },
-      {
         "id": 370,
         "tipo": "passarinho",
         "desde": "2026-12-14T17:14:44+00:00",
@@ -283,17 +277,21 @@
         "tipo": "esquilo",
         "desde": "2026-12-14T19:31:14+00:00",
         "ate": "2026-12-14T20:48:52+00:00"
+      },
+      {
+        "id": 374,
+        "tipo": "passarinho",
+        "desde": "2026-12-14T21:07:08+00:00",
+        "ate": "2026-12-14T22:16:54+00:00"
+      },
+      {
+        "id": 375,
+        "tipo": "esquilo",
+        "desde": "2026-12-14T21:11:53+00:00",
+        "ate": "2026-12-14T21:58:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T16:45:04+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-12-12T17:44:22+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-12T20:49:12+00:00",
         "texto": "uma borboleta chegou voando"
@@ -445,9 +443,17 @@
       {
         "quando": "2026-12-14T19:31:14+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-14T21:07:08+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-14T21:11:53+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 373,
-    "agenda_ate": "2026-12-14T20:11:31+00:00"
+    "seq": 375,
+    "agenda_ate": "2026-12-14T21:29:47+00:00"
   }
 }

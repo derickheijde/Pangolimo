@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 82,
+  "energia": 78,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.937
+      "recente": 0.929
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.285
+      "recente": 2.266
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.859
+      "recente": 1.843
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.928
+      "recente": 1.912
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.591
+      "recente": 1.578
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.57
+      "recente": 1.557
     },
     {
       "tema": "rainhas das formigas",
@@ -44,32 +44,32 @@
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.824
+      "recente": 1.809
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.778
+      "recente": 1.763
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.737
+      "recente": 1.722
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.503
+      "recente": 1.49
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.484
+      "recente": 1.472
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.307
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.163
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.14
+      "recente": 1.13
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.091
+      "recente": 1.082
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.763
+      "recente": 0.757
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.002
+      "recente": 0.994
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.944
+      "recente": 0.936
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.902
+      "recente": 0.894
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.577
+      "recente": 0.572
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.817
+      "recente": 0.81
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.187
+      "recente": 0.185
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.738
     },
     {
       "tema": "Deng Xiaoping",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.666
+      "recente": 0.66
     },
     {
       "tema": "Capitalismo democrático",
       "peso": 1,
-      "recente": 0.928
+      "recente": 0.92
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.626
+      "recente": 0.621
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.618
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas."
   ],
   "proximo_tema": "Tianjin",
-  "ultima_execucao": "2026-12-14T16:23+00:00",
+  "ultima_execucao": "2026-12-14T16:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 40,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Abertura econômica da China",
   "via_do_proximo": {
     "de": "Abertura econômica da China",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "um programa de humor",
+    "genero": "musical",
+    "descricao": "um programa de karaokê",
     "tema": null,
-    "desde": "2026-12-14T03:57+00:00"
+    "desde": "2026-12-14T16:57+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -271,13 +271,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-14T17:14:44+00:00",
         "ate": "2026-12-14T18:53:09+00:00"
+      },
+      {
+        "id": 371,
+        "tipo": "lagarta",
+        "desde": "2026-12-14T18:27:28+00:00",
+        "ate": "2026-12-14T20:46:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T10:18:44+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-12T12:22:51+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -433,9 +435,13 @@
       {
         "quando": "2026-12-14T17:14:44+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-14T18:27:28+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 370,
-    "agenda_ate": "2026-12-14T17:53:07+00:00"
+    "seq": 371,
+    "agenda_ate": "2026-12-14T18:27:59+00:00"
   }
 }

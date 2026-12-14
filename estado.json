@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 32,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,67 +9,67 @@
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.062
+      "recente": 1.045
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.591
+      "recente": 2.549
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.107
+      "recente": 2.073
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.805
+      "recente": 1.776
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.78
+      "recente": 1.751
+    },
+    {
+      "tema": "Monetarismo",
+      "peso": 2,
+      "recente": 1.984
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.969
+      "recente": 1.937
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.053
+      "recente": 0.052
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.704
+      "recente": 1.676
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.683
+      "recente": 1.656
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.495
+      "recente": 1.471
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.307
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.293
-    },
-    {
-      "tema": "Rio Yamuna",
-      "peso": 2,
-      "recente": 1.236
+      "recente": 1.272
     },
     {
       "tema": "soldados formigas",
@@ -77,84 +77,84 @@
       "recente": 0.017
     },
     {
+      "tema": "Rio Yamuna",
+      "peso": 2,
+      "recente": 1.216
+    },
+    {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.866
+      "recente": 0.852
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.118
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.072
+      "recente": 1.055
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.006
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.654
+      "recente": 0.643
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.912
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.844
+      "recente": 0.83
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.212
+      "recente": 0.209
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.756
+      "recente": 0.744
     },
     {
-      "tema": "Benjamin Franklin",
-      "peso": 2,
-      "recente": 0.711
-    },
-    {
-      "tema": "Corrente do Golfo",
-      "peso": 2,
-      "recente": 0.707
-    },
-    {
-      "tema": "Monetarismo",
+      "tema": "Capitalismo autoritário",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Benjamin Franklin",
+      "peso": 2,
+      "recente": 0.699
+    },
+    {
+      "tema": "Corrente do Golfo",
+      "peso": 2,
+      "recente": 0.695
+    },
+    {
       "tema": "Macroeconomia",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.953
     },
     {
       "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 0.938
+      "recente": 0.923
     },
     {
       "tema": "Adam Smith",
       "peso": 1,
-      "recente": 0.938
-    },
-    {
-      "tema": "Ibne Caldune",
-      "peso": 1,
-      "recente": 0.938
+      "recente": 0.923
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
@@ -203,17 +202,18 @@
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
     "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção.",
     "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo.",
-    "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos."
+    "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos.",
+    "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade."
   ],
-  "proximo_tema": "Monetarismo",
-  "ultima_execucao": "2026-12-14T07:42+00:00",
+  "proximo_tema": "Capitalismo autoritário",
+  "ultima_execucao": "2026-12-14T08:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 34,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Recessão",
+  "origem_do_proximo": "Monetarismo",
   "via_do_proximo": {
-    "de": "Recessão",
+    "de": "Monetarismo",
     "sorteado": true,
     "lang": "pt"
   },
@@ -247,13 +247,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-14T06:31:22+00:00",
         "ate": "2026-12-14T07:31:12+00:00"
+      },
+      {
+        "id": 362,
+        "tipo": "lagarta",
+        "desde": "2026-12-14T09:37:59+00:00",
+        "ate": "2026-12-14T11:45:11+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T01:05:28+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-12T03:30:35+00:00",
         "texto": "uma coruja pousou num galho"
@@ -409,9 +411,13 @@
       {
         "quando": "2026-12-14T06:31:22+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-14T09:37:59+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 361,
-    "agenda_ate": "2026-12-14T09:12:03+00:00"
+    "seq": 362,
+    "agenda_ate": "2026-12-14T10:20:16+00:00"
   }
 }

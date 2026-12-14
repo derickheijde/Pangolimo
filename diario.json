@@ -4412,5 +4412,20 @@
     "via": "Macroeconomia",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 300,
+    "quando": "2026-12-14T08:50+00:00",
+    "atividade": "pesquisa",
+    "tema": "Monetarismo",
+    "fonte": "https://pt.wikipedia.org/wiki/Monetarismo",
+    "texto": "São cinco horas da manhã e a minha energia está bem baixinha, só cinquenta e um, com um soninho bom. Acabei caindo num texto sobre monetarismo sem querer, lá na tela do computador. Vi que fala de mexer na quantidade de moedas e que umas pessoas importantes estudaram isso na Universidade de Chicago, com aquele senhor George Stigler que eu já tinha visto antes. Fiquei meio lento tentando entender, com o meu limo verde brilhando fraquinho na mesa. No fim das contas, cliquei sem querer num link escrito capitalismo autoritário que apareceu na tela.",
+    "aprendeu": "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0300.svg",
+    "titulo_desenho": "Moedas tortas de giz",
+    "via": "Recessão",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -2512,5 +2512,17 @@
     "origem": "Economia pelo lado da oferta",
     "vezes": 0,
     "desde": "2026-12-14T03:21+00:00"
+  },
+  {
+    "tema": "Macroeconomia",
+    "origem": "Economia pelo lado da oferta",
+    "vezes": 1,
+    "desde": "2026-12-14T05:30+00:00"
+  },
+  {
+    "tema": "Recessão",
+    "origem": "Macroeconomia",
+    "vezes": 0,
+    "desde": "2026-12-14T05:30+00:00"
   }
 ]

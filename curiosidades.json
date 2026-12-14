@@ -1,19 +1,5 @@
 [
   {
-    "id": 5,
-    "pergunta": "Será que as borboletas também sentem cócegas quando a gente passa perto delas com o vento?",
-    "termo": "como borboletas voam",
-    "origem": "conversando com uma borboleta",
-    "entrada": 66,
-    "criada": "2026-11-26T09:50+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T09:50+00:00"
-  },
-  {
     "id": 6,
     "pergunta": "Será que os bichinhos que foram para o espaço conseguiam ver as estrelas bem de pertinho sem precisar subir na árvore?",
     "termo": "Animais no espaço",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-14T03:21+00:00"
+  },
+  {
+    "id": 208,
+    "pergunta": "Será que as formigas lá do quintal fazem as continhas de toda a comidinha que guardam juntas usando um montão de cabecinhas parecidas com essa tal de macroeconomia?",
+    "termo": "Recessão",
+    "origem": "lendo sobre Macroeconomia",
+    "entrada": 298,
+    "criada": "2026-12-14T05:30+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-14T05:30+00:00"
   }
 ]

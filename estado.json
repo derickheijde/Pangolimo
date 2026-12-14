@@ -1,75 +1,70 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 64,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.122
+      "recente": 1.097
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.736
+      "recente": 2.675
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.226
+      "recente": 2.176
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.907
+      "recente": 1.864
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.879
+      "recente": 1.837
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.056
+      "recente": 0.055
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.8
+      "recente": 1.76
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.777
+      "recente": 1.737
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.578
+      "recente": 1.543
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.372
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.335
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.305
-    },
-    {
-      "tema": "Groenlândia",
-      "peso": 3,
-      "recente": 0.914
+      "recente": 1.276
     },
     {
       "tema": "soldados formigas",
@@ -77,84 +72,89 @@
       "recente": 0.017
     },
     {
+      "tema": "Groenlândia",
+      "peso": 3,
+      "recente": 0.894
+    },
+    {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.174
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.107
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.057
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.691
+      "recente": 0.676
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.98
+      "recente": 0.958
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.872
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.224
+      "recente": 0.219
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.781
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.751
+      "recente": 0.734
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.747
+      "recente": 0.73
+    },
+    {
+      "tema": "Macroeconomia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Recessão",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.969
     },
     {
       "tema": "Adam Smith",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.969
     },
     {
       "tema": "Ibne Caldune",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.969
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.665
-    },
-    {
-      "tema": "George Joseph Stigler",
-      "peso": 1,
-      "recente": 0.955
-    },
-    {
-      "tema": "teia de aranha",
-      "peso": 1,
-      "recente": 0.936
+      "recente": 0.65
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os fusos horários servem para organizar as horas em regiões inteiras da Terra, evitando que cada cidade mude o relógio o tempo todo.",
     "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
@@ -203,17 +202,18 @@
     "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
-    "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção."
+    "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção.",
+    "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo."
   ],
-  "proximo_tema": "Macroeconomia",
-  "ultima_execucao": "2026-12-14T03:57+00:00",
+  "proximo_tema": "Recessão",
+  "ultima_execucao": "2026-12-14T05:30+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 58,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Economia pelo lado da oferta",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Macroeconomia",
   "via_do_proximo": {
-    "de": "Economia pelo lado da oferta",
+    "de": "Macroeconomia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -243,12 +243,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 358,
-        "tipo": "aranha",
-        "desde": "2026-12-14T01:29:27+00:00",
-        "ate": "2026-12-14T02:05:43+00:00"
-      },
-      {
         "id": 359,
         "tipo": "coruja",
         "desde": "2026-12-14T02:36:15+00:00",
@@ -259,13 +253,15 @@
         "tipo": "cobra",
         "desde": "2026-12-14T03:07:20+00:00",
         "ate": "2026-12-14T03:55:06+00:00"
+      },
+      {
+        "id": 361,
+        "tipo": "ratinho",
+        "desde": "2026-12-14T06:31:22+00:00",
+        "ate": "2026-12-14T07:31:12+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T00:48:53+00:00",
-        "texto": "Pangolimo conversou com um ratinho"
-      },
       {
         "quando": "2026-12-12T01:05:28+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -421,9 +417,13 @@
       {
         "quando": "2026-12-14T03:07:20+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-14T06:31:22+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 360,
-    "agenda_ate": "2026-12-14T05:27:49+00:00"
+    "seq": 361,
+    "agenda_ate": "2026-12-14T07:00:43+00:00"
   }
 }

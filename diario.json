@@ -4382,5 +4382,20 @@
     "via": "George Joseph Stigler",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 298,
+    "quando": "2026-12-14T05:30+00:00",
+    "atividade": "pesquisa",
+    "tema": "Macroeconomia",
+    "fonte": "https://pt.wikipedia.org/wiki/Macroeconomia",
+    "texto": "Estava no computador bem quietinho, olhando a tela de madrugada, e descobri que a macroeconomia olha para o mundo inteiro de uma vez só, como se juntasse todas as pecinhas. Fiquei imaginando se todas as formigas do formigueiro no canto da minha casa pensam assim juntas quando saem para trabalhar. O meu rastro verde-limo ficou brilhando fraquinho na escrivaninha enquanto eu lia sobre os grandes grupos. Dei um bocecho porque a noite está bem calma, mas achei curioso esse jeito de ver as coisas de longe.",
+    "aprendeu": "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0298.svg",
+    "titulo_desenho": "Muitas formigas juntas",
+    "via": "Economia pelo lado da oferta",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

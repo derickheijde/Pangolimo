@@ -1,19 +1,5 @@
 [
   {
-    "id": 7,
-    "pergunta": "Será que esses ursos-d'água pequenininhos se enrolam em bola bem apertadinha do mesmo jeito que eu quando escuto um barulho forte lá fora?",
-    "termo": "Tardigrada",
-    "origem": "lendo sobre Tardigrada",
-    "entrada": 68,
-    "criada": "2026-11-26T12:20+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T12:20+00:00"
-  },
-  {
     "id": 8,
     "pergunta": "Será que esses rotíferos que moram no musgo das árvores conseguem ver o meu rastro verde brilhante quando eu passo subindo pelo tronco?",
     "termo": "Rotifera",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-14T07:42+00:00"
+  },
+  {
+    "id": 210,
+    "pergunta": "Será que as formigas da China fazem turnos diferentes nos túneis delas agora que as regras de lá mudaram tanto?",
+    "termo": "Formigas da China",
+    "origem": "lendo sobre Abertura econômica da China",
+    "entrada": 301,
+    "criada": "2026-12-14T16:23+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-14T16:23+00:00"
   }
 ]

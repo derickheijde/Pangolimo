@@ -1,80 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 82,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.96
+      "recente": 0.937
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.342
+      "recente": 2.285
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.905
+      "recente": 1.859
+    },
+    {
+      "tema": "Abertura econômica da China",
+      "peso": 2,
+      "recente": 1.928
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.631
+      "recente": 1.591
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.609
-    },
-    {
-      "tema": "Capitalismo autoritário",
-      "peso": 2,
-      "recente": 1.869
-    },
-    {
-      "tema": "Monetarismo",
-      "peso": 2,
-      "recente": 1.822
-    },
-    {
-      "tema": "Recessão",
-      "peso": 2,
-      "recente": 1.78
+      "recente": 1.57
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.048
+      "recente": 0.047
+    },
+    {
+      "tema": "Capitalismo autoritário",
+      "peso": 2,
+      "recente": 1.824
+    },
+    {
+      "tema": "Monetarismo",
+      "peso": 2,
+      "recente": 1.778
+    },
+    {
+      "tema": "Recessão",
+      "peso": 2,
+      "recente": 1.737
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.54
+      "recente": 1.503
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.521
+      "recente": 1.484
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.351
-    },
-    {
-      "tema": "Taj Mahal",
-      "peso": 2,
-      "recente": 1.202
-    },
-    {
-      "tema": "Agra",
-      "peso": 2,
-      "recente": 1.168
+      "recente": 1.318
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.017
     },
     {
+      "tema": "Taj Mahal",
+      "peso": 2,
+      "recente": 1.173
+    },
+    {
+      "tema": "Agra",
+      "peso": 2,
+      "recente": 1.14
+    },
+    {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.091
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.782
+      "recente": 0.763
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.027
+      "recente": 1.002
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.968
+      "recente": 0.944
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.924
+      "recente": 0.902
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.591
+      "recente": 0.577
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.837
-    },
-    {
-      "tema": "Museu Nacional da História Americana",
-      "peso": 2,
-      "recente": 0.763
+      "recente": 0.817
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.192
+      "recente": 0.187
+    },
+    {
+      "tema": "Museu Nacional da História Americana",
+      "peso": 2,
+      "recente": 0.744
+    },
+    {
+      "tema": "Deng Xiaoping",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.683
-    },
-    {
-      "tema": "Abertura econômica da China",
-      "peso": 1,
-      "recente": 0.951
+      "recente": 0.666
     },
     {
       "tema": "Capitalismo democrático",
       "peso": 1,
-      "recente": 0.951
+      "recente": 0.928
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.642
+      "recente": 0.626
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.638
-    },
-    {
-      "tema": "Macroeconomia",
-      "peso": 1,
-      "recente": 0.875
+      "recente": 0.623
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
     "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
@@ -203,17 +202,18 @@
     "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo.",
     "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos.",
     "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
-    "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política."
+    "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
+    "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas."
   ],
-  "proximo_tema": "Abertura econômica da China",
-  "ultima_execucao": "2026-12-14T14:41+00:00",
+  "proximo_tema": "Tianjin",
+  "ultima_execucao": "2026-12-14T16:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
+  "fome": 34,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Capitalismo autoritário",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Abertura econômica da China",
   "via_do_proximo": {
-    "de": "Capitalismo autoritário",
+    "de": "Abertura econômica da China",
     "sorteado": false,
     "lang": "pt"
   },
@@ -255,24 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 365,
-        "tipo": "esquilo",
-        "desde": "2026-12-14T11:47:59+00:00",
-        "ate": "2026-12-14T12:50:08+00:00"
-      },
-      {
-        "id": 366,
-        "tipo": "passarinho",
-        "desde": "2026-12-14T11:49:46+00:00",
-        "ate": "2026-12-14T13:05:41+00:00"
-      },
-      {
-        "id": 367,
-        "tipo": "esquilo",
-        "desde": "2026-12-14T13:12:11+00:00",
-        "ate": "2026-12-14T14:22:17+00:00"
-      },
-      {
         "id": 368,
         "tipo": "borboleta",
         "desde": "2026-12-14T13:41:33+00:00",
@@ -283,13 +265,15 @@
         "tipo": "lagarta",
         "desde": "2026-12-14T14:20:34+00:00",
         "ate": "2026-12-14T16:49:22+00:00"
+      },
+      {
+        "id": 370,
+        "tipo": "passarinho",
+        "desde": "2026-12-14T17:14:44+00:00",
+        "ate": "2026-12-14T18:53:09+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T09:38:09+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-12T10:18:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -445,9 +429,13 @@
       {
         "quando": "2026-12-14T14:20:34+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-14T17:14:44+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 369,
-    "agenda_ate": "2026-12-14T16:11:06+00:00"
+    "seq": 370,
+    "agenda_ate": "2026-12-14T17:53:07+00:00"
   }
 }

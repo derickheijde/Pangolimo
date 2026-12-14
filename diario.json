@@ -1,16 +1,5 @@
 [
   {
-    "id": 3,
-    "quando": "2026-11-22T04:07+00:00",
-    "tema": "Cingulata",
-    "fonte": "https://pt.wikipedia.org/wiki/Cingulata",
-    "texto": "Hoje estive olhando a tela do computador bem devagar, enquanto o meu limo verde brilhava fraquinho na penumbra. Li umas coisas sobre os cingulados, que parecem ser parentes distantes dos tatus que cavam túneis por aí. Fiquei pensando em como eles viajavam antigamente pelas terras compridas. Meus olhos já estão pesados de sono e acho que vou enrolar meu corpinho na cama logo.",
-    "aprendeu": "Os tatus e seus parentes formam um grupo chamado Cingulata que vive nas Américas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0003.svg",
-    "titulo_desenho": "Tatu na terra"
-  },
-  {
     "id": 4,
     "quando": "2026-11-22T04:52+00:00",
     "atividade": "lua",
@@ -4434,6 +4423,21 @@
     "titulo_desenho": "Fabrica e muros",
     "via": "Monetarismo",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T16:23+00:00",
+    "atividade": "pesquisa",
+    "tema": "Abertura econômica da China",
+    "fonte": "https://pt.wikipedia.org/wiki/Abertura_econ%C3%B4mica_da_China",
+    "texto": "Hoje o computador estava meio lento e eu fiquei olhando um texto comprido sobre como a China mudou as leis das plantações e das fábricas antigamente. Fiquei pensando se as formigas lá do outro lado do mundo também mudam o jeito de cavar os túneis quando os donos da terra decidem trocar tudo de lugar. Deixei um rastro verdinho brilhante na beirada da mesa enquanto rolava a página com a patinha. O meu limo verde continuou brilhando na tela escura do monitor enquanto a tarde lá fora passava bem devagarzinha.",
+    "aprendeu": "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "plantação e trilha de giz",
+    "via": "Capitalismo autoritário",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

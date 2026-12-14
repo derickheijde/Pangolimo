@@ -1,19 +1,5 @@
 [
   {
-    "id": 6,
-    "pergunta": "Será que os bichinhos que foram para o espaço conseguiam ver as estrelas bem de pertinho sem precisar subir na árvore?",
-    "termo": "Animais no espaço",
-    "origem": "lendo sobre Animais no espaço",
-    "entrada": 67,
-    "criada": "2026-11-26T11:40+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T11:40+00:00"
-  },
-  {
     "id": 7,
     "pergunta": "Será que esses ursos-d'água pequenininhos se enrolam em bola bem apertadinha do mesmo jeito que eu quando escuto um barulho forte lá fora?",
     "termo": "Tardigrada",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-14T05:30+00:00"
+  },
+  {
+    "id": 209,
+    "pergunta": "Será que os ventos frios da recessão lá fora conseguem passar pelas frestas da janela e esfriar o meu formigueiro no canto da toca?",
+    "termo": "Monetarismo",
+    "origem": "lendo sobre Recessão",
+    "entrada": 299,
+    "criada": "2026-12-14T07:42+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-14T07:42+00:00"
   }
 ]

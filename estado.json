@@ -1,70 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 51,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.086
+      "recente": 1.062
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.648
+      "recente": 2.591
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.154
+      "recente": 2.107
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.845
+      "recente": 1.805
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.819
+      "recente": 1.78
+    },
+    {
+      "tema": "Recessão",
+      "peso": 2,
+      "recente": 1.969
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.054
+      "recente": 0.053
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.742
+      "recente": 1.704
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.683
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.528
+      "recente": 1.495
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.358
+      "recente": 1.329
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.322
+      "recente": 1.293
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.263
+      "recente": 1.236
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +79,82 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.885
+      "recente": 0.866
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.162
+      "recente": 1.137
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.096
+      "recente": 1.072
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.046
+      "recente": 1.023
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.669
+      "recente": 0.654
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.948
+      "recente": 0.927
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.844
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.217
+      "recente": 0.212
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.756
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.711
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.707
+    },
+    {
+      "tema": "Monetarismo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Macroeconomia",
       "peso": 1,
-      "recente": 0.99
-    },
-    {
-      "tema": "Recessão",
-      "peso": 1,
-      "recente": 0.99
+      "recente": 0.969
     },
     {
       "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.938
     },
     {
       "tema": "Adam Smith",
       "peso": 1,
-      "recente": 0.959
+      "recente": 0.938
     },
     {
       "tema": "Ibne Caldune",
       "peso": 1,
-      "recente": 0.959
-    },
-    {
-      "tema": "Dinamarca",
-      "peso": 2,
-      "recente": 0.644
+      "recente": 0.938
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que desenhar um mapa da Terra inteira numa folha plana sempre acaba esticando as coisas, porque a superfície do planeta é redonda.",
     "Aprendi que virar uma bolinha apertada faz os bichos compridos desistirem de me cutucar.",
     "Aprendi que a projeção quincuncial de Peirce transforma o mapa redondo num quadrado com o polo norte no centro e o polo sul nos cantos.",
     "Aprendi que aranha da parede sabe conversar com patinhas e silêncio.",
@@ -203,18 +202,19 @@
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
     "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção.",
-    "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo."
+    "Aprendi que a macroeconomia é a área da economia que estuda o comportamento e as relações de toda a economia de um lugar como um todo.",
+    "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos."
   ],
-  "proximo_tema": "Recessão",
-  "ultima_execucao": "2026-12-14T06:11+00:00",
+  "proximo_tema": "Monetarismo",
+  "ultima_execucao": "2026-12-14T07:42+00:00",
   "tipo": "Limo / Terra",
-  "fome": 8,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Macroeconomia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Recessão",
   "via_do_proximo": {
-    "de": "Macroeconomia",
-    "sorteado": false,
+    "de": "Recessão",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -242,12 +242,6 @@
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 359,
-        "tipo": "coruja",
-        "desde": "2026-12-14T02:36:15+00:00",
-        "ate": "2026-12-14T05:12:39+00:00"
-      },
       {
         "id": 361,
         "tipo": "ratinho",
@@ -418,6 +412,6 @@
       }
     ],
     "seq": 361,
-    "agenda_ate": "2026-12-14T07:41:42+00:00"
+    "agenda_ate": "2026-12-14T09:12:03+00:00"
   }
 }

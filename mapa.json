@@ -2522,7 +2522,13 @@
   {
     "tema": "Recessão",
     "origem": "Macroeconomia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-14T05:30+00:00"
+  },
+  {
+    "tema": "Monetarismo",
+    "origem": "Recessão",
+    "vezes": 0,
+    "desde": "2026-12-14T07:42+00:00"
   }
 ]

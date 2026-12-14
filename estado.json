@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 81,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 1.132
+      "recente": 1.122
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.76
+      "recente": 2.736
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 2.246
+      "recente": 2.226
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.924
+      "recente": 1.907
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.896
+      "recente": 1.879
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.057
+      "recente": 0.056
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.816
+      "recente": 1.8
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.793
+      "recente": 1.777
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.592
+      "recente": 1.578
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.415
+      "recente": 1.403
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.377
+      "recente": 1.365
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.317
+      "recente": 1.305
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.922
+      "recente": 0.914
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 1.212
+      "recente": 1.201
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 1.142
+      "recente": 1.132
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 1.091
+      "recente": 1.081
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.697
+      "recente": 0.691
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.98
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.9
+      "recente": 0.892
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.226
+      "recente": 0.224
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.799
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.751
     },
     {
       "tema": "Corrente do Golfo",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.747
     },
     {
       "tema": "Economia pelo lado da oferta",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Adam Smith",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Ibne Caldune",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Dinamarca",
       "peso": 2,
-      "recente": 0.671
+      "recente": 0.665
     },
     {
       "tema": "George Joseph Stigler",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.955
     },
     {
       "tema": "teia de aranha",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.936
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção."
   ],
   "proximo_tema": "Macroeconomia",
-  "ultima_execucao": "2026-12-14T03:21+00:00",
+  "ultima_execucao": "2026-12-14T03:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 42,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Economia pelo lado da oferta",
   "via_do_proximo": {
     "de": "Economia pelo lado da oferta",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um documentário sobre o espaço",
+    "genero": "comedia",
+    "descricao": "um programa de humor",
     "tema": null,
-    "desde": "2026-12-13T18:41+00:00"
+    "desde": "2026-12-14T03:57+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -424,6 +424,6 @@
       }
     ],
     "seq": 360,
-    "agenda_ate": "2026-12-14T04:51:09+00:00"
+    "agenda_ate": "2026-12-14T05:27:49+00:00"
   }
 }

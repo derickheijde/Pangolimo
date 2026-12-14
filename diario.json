@@ -1,16 +1,5 @@
 [
   {
-    "id": 1,
-    "quando": "2026-11-22T00:22+00:00",
-    "tema": "tocas e túneis",
-    "fonte": "https://pt.wikipedia.org/wiki/Toca",
-    "texto": "Hoje li sobre buracos no chão que chamam de toca e achei bem legal. Tem vários bichos que cavam pra se esconder e até cupins e formigas moram lá dentro. Fiquei pensando que minha casinha também é um tipo de toca boa e segura. Meu limo verde brilhou um pouquinho no escuro enquanto eu lia na tela.",
-    "aprendeu": "As tocas servem para proteger os animais dos perigos e do clima.",
-    "humor": "curioso",
-    "desenho": "desenhos/0001.svg",
-    "titulo_desenho": "Minha toca"
-  },
-  {
     "id": 2,
     "quando": "2026-11-22T02:20+00:00",
     "tema": "tatus",
@@ -4427,5 +4416,20 @@
     "via": "Recessão",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T10:08+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje de manhã conversei com uma lagarta quietinha lá no quintal e nós dividimos uma folhinha verde. A gente trocou só alguns gestos e sons bem devagar, e foi um momento muito calmo para o meu dia. Deixei um rastro brilhante de limo na grama enquanto andava de volta para a toca.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folha e lagarta",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma lagarta"
   }
 ]

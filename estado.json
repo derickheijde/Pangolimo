@@ -1,75 +1,75 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 59,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.929
+      "recente": 0.914
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.266
+      "recente": 2.229
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.843
+      "recente": 1.813
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.912
+      "recente": 1.881
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.578
-    },
-    {
-      "tema": "Peregrinação",
-      "peso": 3,
-      "recente": 1.557
+      "recente": 1.553
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.047
+      "recente": 0.046
+    },
+    {
+      "tema": "Peregrinação",
+      "peso": 3,
+      "recente": 1.532
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.809
+      "recente": 1.78
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.763
+      "recente": 1.735
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.722
+      "recente": 1.694
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.466
     },
     {
       "tema": "Engenharia civil",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.448
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.307
+      "recente": 1.286
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.144
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.112
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 1.082
+      "recente": 1.065
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.757
+      "recente": 0.745
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.994
+      "recente": 0.978
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.921
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.88
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.572
+      "recente": 0.563
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.797
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.185
+      "recente": 0.182
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.738
+      "recente": 0.726
+    },
+    {
+      "tema": "Tianjin",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Arranha-céu",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Deng Xiaoping",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.976
     },
     {
       "tema": "Revolução Americana",
       "peso": 2,
-      "recente": 0.66
-    },
-    {
-      "tema": "Capitalismo democrático",
-      "peso": 1,
-      "recente": 0.92
+      "recente": 0.649
     },
     {
       "tema": "Benjamin Franklin",
       "peso": 2,
-      "recente": 0.621
-    },
-    {
-      "tema": "Corrente do Golfo",
-      "peso": 2,
-      "recente": 0.618
+      "recente": 0.611
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a projeção de Eckert IV usa linhas de longitude em forma de semi-elipses para mostrar o mapa sem distorcer as áreas.",
     "Aprendi que a latitude mede a posição norte-sul usando linhas que passam deitarzinhas pelo planeta.",
     "Aprendi que os trópicos são linhas de latitude que marcam onde o sol pode aparecer bem no alto, dependendo da inclinação do eixo da Terra.",
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol simplesmente não nasce ou não se põe.",
@@ -203,17 +202,18 @@
     "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos.",
     "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
-    "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas."
+    "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
+    "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante."
   ],
-  "proximo_tema": "Tianjin",
-  "ultima_execucao": "2026-12-14T16:57+00:00",
+  "proximo_tema": "Arranha-céu",
+  "ultima_execucao": "2026-12-14T18:04+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 51,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Abertura econômica da China",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Tianjin",
   "via_do_proximo": {
-    "de": "Abertura econômica da China",
+    "de": "Tianjin",
     "sorteado": false,
     "lang": "pt"
   },
@@ -255,12 +255,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 368,
-        "tipo": "borboleta",
-        "desde": "2026-12-14T13:41:33+00:00",
-        "ate": "2026-12-14T15:22:18+00:00"
-      },
-      {
         "id": 369,
         "tipo": "lagarta",
         "desde": "2026-12-14T14:20:34+00:00",
@@ -277,17 +271,21 @@
         "tipo": "lagarta",
         "desde": "2026-12-14T18:27:28+00:00",
         "ate": "2026-12-14T20:46:59+00:00"
+      },
+      {
+        "id": 372,
+        "tipo": "borboleta",
+        "desde": "2026-12-14T19:26:52+00:00",
+        "ate": "2026-12-14T21:24:25+00:00"
+      },
+      {
+        "id": 373,
+        "tipo": "esquilo",
+        "desde": "2026-12-14T19:31:14+00:00",
+        "ate": "2026-12-14T20:48:52+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T12:22:51+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-12T12:42:59+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-12T16:45:04+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -439,9 +437,17 @@
       {
         "quando": "2026-12-14T18:27:28+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-14T19:26:52+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-14T19:31:14+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 371,
-    "agenda_ate": "2026-12-14T18:27:59+00:00"
+    "seq": 373,
+    "agenda_ate": "2026-12-14T19:34:29+00:00"
   }
 }

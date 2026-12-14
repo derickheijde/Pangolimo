@@ -2554,5 +2554,17 @@
     "origem": "Abertura econômica da China",
     "vezes": 0,
     "desde": "2026-12-14T16:23+00:00"
+  },
+  {
+    "tema": "Tianjin",
+    "origem": "Abertura econômica da China",
+    "vezes": 1,
+    "desde": "2026-12-14T18:04+00:00"
+  },
+  {
+    "tema": "Arranha-céu",
+    "origem": "Tianjin",
+    "vezes": 0,
+    "desde": "2026-12-14T18:04+00:00"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "id": 4,
-    "quando": "2026-11-22T04:52+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "A lua tá redonda lá fora e brilha um pouquinho no meu limo verde. Fiquei aqui quietinho na janela pensando se a lua é redonda igualzinho a mim quando me enrolo todo. O vento tá calmo e dá um sono bom...",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0004.svg",
-    "titulo_desenho": "A lua brilhando na janela"
-  },
-  {
     "id": 5,
     "quando": "2026-11-22T05:40+00:00",
     "atividade": "pesquisa",
@@ -4437,6 +4425,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "plantação e trilha de giz",
     "via": "Capitalismo autoritário",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-14T18:04+00:00",
+    "atividade": "pesquisa",
+    "tema": "Tianjin",
+    "fonte": "https://pt.wikipedia.org/wiki/Tianjin",
+    "texto": "Sabe, eu estava ali no computador com o meu corpinho coberto de limo verde brilhante, meio com soninho, e acabei clicando num lugar chamado Tianjin, que é uma cidade muito gigante lá na China. Tinha um monte de gente morando lá, mais do que eu consigo imaginar olhando para o meu formigueiro. Fiquei pensando se todas aquelas pessoinhas conseguem andar juntas sem trombar umas nas outras na rua, parecendo formiguinhas organizadas.",
+    "aprendeu": "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Cidade gigante e meu rastro",
+    "via": "Abertura econômica da China",
     "via_sorteio": false,
     "rotulo": null
   }

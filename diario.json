@@ -1,17 +1,5 @@
 [
   {
-    "id": 12,
-    "quando": "2026-11-22T16:28+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fui até o formigueiro no canto do quarto porque minha barriga roncava muito. Usei minha língua comprida para pegar as formiguinhas que andavam por lá, deixando um rastro de limo brilhante no chão. Enquanto comia, fiquei pensando em como as tocas guardam tantas coisinhas escondidas na terra.",
-    "aprendeu": "As formigas constroem túneis fundos na terra que servem de casa para elas.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0012.svg",
-    "titulo_desenho": "formigueiro torto"
-  },
-  {
     "id": 13,
     "quando": "2026-11-22T17:00+00:00",
     "atividade": "pesquisa",
@@ -4463,5 +4451,20 @@
     "via": "Coquina",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T11:54+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Eu fui rolar lá na área de lama do quintal para espantar o tédio desta manhã tão calma. A lama fria cobriu meu limo verde e deixou tudo bem escorregadinho, e eu andei devagarzinho para ver o rastro brilhante sumindo no marrom.",
+    "aprendeu": "",
+    "humor": "pensativo",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "meu rastro na lama",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "rolando na lama"
   }
 ]

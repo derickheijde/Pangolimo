@@ -768,20 +768,6 @@
     "atualizada": "2026-11-30T22:21+00:00"
   },
   {
-    "id": 70,
-    "pergunta": "Será que a lama guarda os rastros da gente por muitos dias se ninguém vier varrer com o vento?",
-    "termo": "Superfície terrestre",
-    "origem": "rolando na lama",
-    "entrada": 143,
-    "criada": "2026-12-01T00:06+00:00",
-    "status": "respondida",
-    "resposta": "Hoje eu vi que a lama fresca guarda bem o meu rastro verde, mas ela logo vai secando e mudando de forma quando a gente passa de novo.",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-15T11:54+00:00"
-  },
-  {
     "id": 71,
     "pergunta": "Será que os sons que os bichinhos fazem na floresta também viram onomatopeias escritas nos livros de lá?",
     "termo": "Língua japonesa",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-15T09:21+00:00"
+  },
+  {
+    "id": 219,
+    "pergunta": "Será que os bichinhos que caçam à noite também têm a língua compridinha igual à minha?",
+    "termo": "Língua dos animais",
+    "origem": "comendo no cupinzeiro",
+    "entrada": 301,
+    "criada": "2026-12-15T13:08+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-15T13:08+00:00"
   }
 ]

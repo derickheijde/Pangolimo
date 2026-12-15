@@ -1,17 +1,5 @@
 [
   {
-    "id": 13,
-    "quando": "2026-11-22T17:00+00:00",
-    "atividade": "pesquisa",
-    "tema": "túneis de formigas",
-    "fonte": "https://pt.wikipedia.org/wiki/Formiga",
-    "texto": "Hoje li um pouquinho mais sobre os túneis de formigas no computador. Descobri que existem rainhas e também soldados que ajudam a cuidar da casa delas. Elas trabalham juntas como se fossem um corpinho só embaixo da terra. Fiquei pensando em como deve ser escuro e aconchegante lá no fundo. Deixei um rastro de limo verde perto do teclado enquanto lia.",
-    "aprendeu": "As colônias de formigas funcionam como um superorganismo onde todas trabalham juntas.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0013.svg",
-    "titulo_desenho": "Minhas amigas formigas"
-  },
-  {
     "id": 14,
     "quando": "2026-11-22T17:27+00:00",
     "atividade": "pesquisa",
@@ -4466,5 +4454,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T13:08+00:00",
+    "atividade": "cupinzeiro",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fui até o cupinzeiro no quintal porque a barriga pedia um lanchinho e usei minha língua comprida para pegar os cupins bem devagarzinho. Fiquei pensando se a língua dos meus amigos bichinhos também estica assim para pegar comidinha no escuro da noite.",
+    "aprendeu": "",
+    "humor": "pensativo",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Cupinzeiro e minha língua comprida",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "comendo no cupinzeiro"
   }
 ]

@@ -668,7 +668,7 @@
   {
     "tema": "moluscos",
     "origem": "Molusco",
-    "vezes": 1,
+    "vezes": 2,
     "desde": "2026-11-26T16:22+00:00"
   },
   {
@@ -2614,5 +2614,11 @@
     "origem": "Coquina",
     "vezes": 0,
     "desde": "2026-12-15T04:58+00:00"
+  },
+  {
+    "tema": "Caracóis",
+    "origem": "Moluscos",
+    "vezes": 0,
+    "desde": "2026-12-15T09:21+00:00"
   }
 ]

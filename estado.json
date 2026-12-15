@@ -1,85 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 59,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "pensativo",
   "interesses": [
     {
-      "tema": "Argilito",
+      "tema": "Moluscos",
       "peso": 3,
-      "recente": 2.797
+      "recente": 2.938
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.753
+      "recente": 0.732
+    },
+    {
+      "tema": "Argilito",
+      "peso": 3,
+      "recente": 2.718
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.595
+      "recente": 2.521
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.024
+      "recente": 1.967
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.837
-    },
-    {
-      "tema": "Cúpula geodésica",
-      "peso": 3,
-      "recente": 1.493
+      "recente": 1.785
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.04
+      "recente": 0.039
+    },
+    {
+      "tema": "Cúpula geodésica",
+      "peso": 3,
+      "recente": 1.451
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.609
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.28
+      "recente": 1.244
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.263
+      "recente": 1.227
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.551
+      "recente": 1.507
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.466
+      "recente": 1.424
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.389
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.396
-    },
-    {
-      "tema": "Biosfera",
-      "peso": 2,
-      "recente": 1.207
+      "recente": 1.356
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +87,74 @@
       "recente": 0.016
     },
     {
+      "tema": "Biosfera",
+      "peso": 2,
+      "recente": 1.173
+    },
+    {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.06
+      "recente": 1.03
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.943
-    },
-    {
-      "tema": "Agra",
-      "peso": 2,
-      "recente": 0.915
+      "recente": 0.916
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.614
+      "recente": 0.597
+    },
+    {
+      "tema": "Agra",
+      "peso": 2,
+      "recente": 0.889
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.852
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.806
-    },
-    {
-      "tema": "Catedral de Nidaros",
-      "peso": 2,
-      "recente": 0.759
+      "recente": 0.783
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.464
+      "recente": 0.451
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.148
+      "recente": 0.144
+    },
+    {
+      "tema": "Catedral de Nidaros",
+      "peso": 2,
+      "recente": 0.737
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.705
+    },
+    {
+      "tema": "Caracóis",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Moluscos",
-      "peso": 1,
-      "recente": 0.965
+      "recente": 0.938
     },
     {
       "tema": "Rocha sedimentar",
       "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Biblioteca Nacional de Israel",
-      "peso": 2,
-      "recente": 0.655
+      "recente": 0.938
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
     "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
     "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa.",
     "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques.",
@@ -203,25 +202,26 @@
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
     "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
     "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
-    "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas."
+    "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas.",
+    "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas."
   ],
-  "proximo_tema": "Moluscos",
-  "ultima_execucao": "2026-12-15T07:22+00:00",
+  "proximo_tema": "Polyplacophora",
+  "ultima_execucao": "2026-12-15T09:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
+  "fome": 30,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Coquina",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Moluscos",
   "via_do_proximo": {
-    "de": "Coquina",
+    "de": "Moluscos",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "novela",
-    "descricao": "uma novela",
-    "tema": null,
-    "desde": "2026-12-15T07:22+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Moluscos",
+    "tema": "Moluscos",
+    "desde": "2026-12-15T09:21+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -255,23 +255,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 379,
-        "tipo": "coruja",
-        "desde": "2026-12-15T04:13:11+00:00",
-        "ate": "2026-12-15T06:48:05+00:00"
-      },
-      {
         "id": 381,
         "tipo": "coruja",
         "desde": "2026-12-15T08:42:33+00:00",
         "ate": "2026-12-15T10:52:40+00:00"
+      },
+      {
+        "id": 382,
+        "tipo": "borboleta",
+        "desde": "2026-12-15T09:35:18+00:00",
+        "ate": "2026-12-15T11:25:53+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-13T06:03:43+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-13T06:21:36+00:00",
         "texto": "Pangolimo conversou com uma aranha"
@@ -427,9 +423,13 @@
       {
         "quando": "2026-12-15T08:42:33+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-15T09:35:18+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 381,
-    "agenda_ate": "2026-12-15T08:52:30+00:00"
+    "seq": 382,
+    "agenda_ate": "2026-12-15T10:51:27+00:00"
   }
 }

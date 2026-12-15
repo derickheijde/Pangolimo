@@ -1,17 +1,5 @@
 [
   {
-    "id": 15,
-    "quando": "2026-11-22T17:55+00:00",
-    "atividade": "pesquisa",
-    "tema": "soldados formigas",
-    "fonte": "https://pt.wikipedia.org/wiki/Formiga",
-    "texto": "Hoje li sobre as formigas no computador e descobri que existem castas chamadas dinergates, que são os soldados da colônia. Eles são maiores e ajudam a defender todo mundo que mora lá embaixo. Fiquei pensando em como a nossa casinha é simples perto de uma cidade dessas. Minhas escamas meio limosas brilharam um pouco na tela enquanto eu lia.",
-    "aprendeu": "Os soldados formigas, chamados dinergates, ajudam a defender as grandes colônias.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0015.svg",
-    "titulo_desenho": "soldado formiga"
-  },
-  {
     "id": 16,
     "quando": "2026-11-22T19:08+00:00",
     "atividade": "pesquisa",
@@ -4472,5 +4460,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brincando na grama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T17:06+00:00",
+    "atividade": "pesquisa",
+    "tema": "Polyplacophora",
+    "fonte": "https://pt.wikipedia.org/wiki/Polyplacophora",
+    "texto": "Hum... hoje o computador me levou de novo para a página dos moluscos, e lá cliquei num tal de Polyplacophora. Descobri que são bichinhos que moram no mar e têm uma concha dividida em oito pedacinhos em cima das costas. Eles não têm olhos e nem cabeça muito desenvolvida, mas vivem grudados nas pedras raspando comidinhas. Eu deixo um rastro de limo verdinho e brilhante por onde passo no chão da minha toca, e fiquei pensando se esses bichinhos do mar também deixam algum rastro parecido nas pedras onde eles moram.",
+    "aprendeu": "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos.",
+    "humor": "com sono",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Quíton com oito pedacinhos",
+    "via": "Moluscos",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,85 +1,80 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "recuperando",
+  "energia": 15,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "com sono",
   "interesses": [
     {
-      "tema": "animais noturnos",
-      "peso": 10,
-      "recente": 0.666
+      "tema": "Moluscos",
+      "peso": 4,
+      "recente": 3.625
     },
     {
-      "tema": "Moluscos",
-      "peso": 3,
-      "recente": 2.671
+      "tema": "animais noturnos",
+      "peso": 10,
+      "recente": 0.654
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.471
+      "recente": 2.428
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.292
+      "recente": 2.252
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.788
+      "recente": 1.757
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.624
+      "recente": 1.596
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.319
+      "recente": 1.296
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.438
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.13
+      "recente": 1.11
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.116
+      "recente": 1.097
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.37
+      "recente": 1.346
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.272
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.264
-    },
-    {
-      "tema": "Recessão",
-      "peso": 2,
-      "recente": 1.233
+      "recente": 1.242
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +82,79 @@
       "recente": 0.016
     },
     {
+      "tema": "Recessão",
+      "peso": 2,
+      "recente": 1.212
+    },
+    {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.067
+      "recente": 1.049
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.92
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.543
+      "recente": 0.534
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.832
+      "recente": 0.818
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.807
+      "recente": 0.793
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.761
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.131
-    },
-    {
-      "tema": "Santo Olavo",
-      "peso": 2,
-      "recente": 0.713
+      "recente": 0.129
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.411
+      "recente": 0.404
+    },
+    {
+      "tema": "Santo Olavo",
+      "peso": 2,
+      "recente": 0.701
+    },
+    {
+      "tema": "Polyplacophora",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.67
+      "recente": 0.658
     },
     {
       "tema": "Língua de animais",
       "peso": 1,
-      "recente": 0.961
+      "recente": 0.944
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.63
     },
     {
       "tema": "Caracóis",
       "peso": 1,
-      "recente": 0.91
-    },
-    {
-      "tema": "Coquina",
-      "peso": 1,
-      "recente": 0.853
+      "recente": 0.894
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
     "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa.",
     "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques.",
     "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin.",
@@ -203,17 +202,18 @@
     "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
     "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas.",
-    "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas."
+    "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas.",
+    "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos."
   ],
-  "proximo_tema": "Polyplacophora",
-  "ultima_execucao": "2026-12-15T15:54+00:00",
+  "proximo_tema": "Rádula",
+  "ultima_execucao": "2026-12-15T17:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "recuo",
-  "origem_do_proximo": "Moluscos",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Polyplacophora",
   "via_do_proximo": {
-    "de": "Moluscos",
+    "de": "Polyplacophora",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 0,
+  "tedio": 7,
   "cena": {
     "id": 388,
     "quando": "2026-12-15T15:54:42+00:00",
@@ -279,17 +279,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-15T16:22:20+00:00",
         "ate": "2026-12-15T18:07:26+00:00"
+      },
+      {
+        "id": 389,
+        "tipo": "esquilo",
+        "desde": "2026-12-15T17:37:28+00:00",
+        "ate": "2026-12-15T18:44:37+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-13T20:08:13+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-13T22:23:08+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-13T23:18:39+00:00",
         "texto": "Pangolimo ficou observando a aranha na parede"
@@ -435,6 +433,10 @@
         "texto": "uma cobra entrou no quintal"
       },
       {
+        "quando": "2026-12-15T15:54:42+00:00",
+        "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
+      },
+      {
         "quando": "2026-12-15T16:10:39+00:00",
         "texto": "uma borboleta chegou voando"
       },
@@ -443,11 +445,11 @@
         "texto": "um passarinho pousou na árvore"
       },
       {
-        "quando": "2026-12-15T15:54:42+00:00",
-        "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
+        "quando": "2026-12-15T17:37:28+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 388,
-    "agenda_ate": "2026-12-15T17:24:42+00:00"
+    "seq": 389,
+    "agenda_ate": "2026-12-15T18:36:34+00:00"
   }
 }

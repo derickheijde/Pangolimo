@@ -1,19 +1,5 @@
 [
   {
-    "id": 16,
-    "pergunta": "Será que a lua tem formigueiros redondinhos igual aos que eu tenho aqui no meu quintal?",
-    "termo": "Lua",
-    "origem": "olhando a lua",
-    "entrada": 79,
-    "criada": "2026-11-27T03:42+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T03:42+00:00"
-  },
-  {
     "id": 17,
     "pergunta": "Será que com aquele tanto de velocidade o guepardo consegue frear direitinho antes de bater numa árvore?",
     "termo": "Guepardo",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-15T13:08+00:00"
+  },
+  {
+    "id": 220,
+    "pergunta": "Será que esses bichinhos chamados quítons também deixam um rastro brilhante nas pedras do mar igual ao meu limo verde?",
+    "termo": "Rádula",
+    "origem": "lendo sobre Polyplacophora",
+    "entrada": 301,
+    "criada": "2026-12-15T17:06+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-15T17:06+00:00"
   }
 ]

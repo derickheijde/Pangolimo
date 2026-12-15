@@ -3,38 +3,38 @@
   "especie": "pangolim",
   "energia": 64,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.896
+      "recente": 2.88
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.779
+      "recente": 0.775
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.687
+      "recente": 2.672
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.096
+      "recente": 2.084
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.903
+      "recente": 1.892
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.547
+      "recente": 1.538
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.715
+      "recente": 1.705
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.325
+      "recente": 1.318
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.307
+      "recente": 1.3
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.606
+      "recente": 1.597
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.519
+      "recente": 1.51
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.48
+      "recente": 1.472
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.437
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.25
+      "recente": 1.243
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.097
+      "recente": 1.091
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.942
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.637
+      "recente": 0.633
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.903
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.835
+      "recente": 0.83
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.781
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.481
+      "recente": 0.478
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.154
+      "recente": 0.153
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.751
+      "recente": 0.747
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Moluscos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Rocha sedimentar",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.675
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas."
   ],
   "proximo_tema": "Moluscos",
-  "ultima_execucao": "2026-12-15T04:58+00:00",
+  "ultima_execucao": "2026-12-15T05:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 41,
+  "fome": 45,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Coquina",
@@ -444,6 +444,6 @@
       }
     ],
     "seq": 380,
-    "agenda_ate": "2026-12-15T06:28:06+00:00"
+    "agenda_ate": "2026-12-15T06:51:29+00:00"
   }
 }

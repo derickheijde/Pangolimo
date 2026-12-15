@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 64,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.814
+      "recente": 2.797
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.757
+      "recente": 0.753
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.61
+      "recente": 2.595
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.036
+      "recente": 2.024
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.848
+      "recente": 1.837
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.502
+      "recente": 1.493
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.656
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.288
+      "recente": 1.28
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.27
+      "recente": 1.263
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.56
+      "recente": 1.551
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.475
+      "recente": 1.466
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.438
+      "recente": 1.43
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.404
+      "recente": 1.396
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.214
+      "recente": 1.207
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.066
+      "recente": 1.06
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.949
+      "recente": 0.943
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.92
+      "recente": 0.915
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.618
+      "recente": 0.614
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.882
+      "recente": 0.877
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.806
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.759
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.467
+      "recente": 0.464
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.149
+      "recente": 0.148
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.726
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Moluscos",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Rocha sedimentar",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.659
+      "recente": 0.655
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas."
   ],
   "proximo_tema": "Moluscos",
-  "ultima_execucao": "2026-12-15T06:58+00:00",
+  "ultima_execucao": "2026-12-15T07:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 10,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Coquina",
   "via_do_proximo": {
     "de": "Coquina",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Kakirito",
-    "tema": "Kakirito",
-    "desde": "2026-12-15T00:53+00:00"
+    "genero": "novela",
+    "descricao": "uma novela",
+    "tema": null,
+    "desde": "2026-12-15T07:22+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -259,13 +259,15 @@
         "tipo": "coruja",
         "desde": "2026-12-15T04:13:11+00:00",
         "ate": "2026-12-15T06:48:05+00:00"
+      },
+      {
+        "id": 381,
+        "tipo": "coruja",
+        "desde": "2026-12-15T08:42:33+00:00",
+        "ate": "2026-12-15T10:52:40+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-13T05:20:08+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-13T06:03:43+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -421,9 +423,13 @@
       {
         "quando": "2026-12-15T04:33:54+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-15T08:42:33+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 380,
-    "agenda_ate": "2026-12-15T08:28:02+00:00"
+    "seq": 381,
+    "agenda_ate": "2026-12-15T08:52:30+00:00"
   }
 }

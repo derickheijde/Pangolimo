@@ -1,85 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 97,
+  "dormindo": false,
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.932
+      "recente": 2.867
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.851
+      "recente": 0.832
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.287
+      "recente": 2.237
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.076
+      "recente": 2.03
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.688
+      "recente": 1.651
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.871
+      "recente": 1.83
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.044
+      "recente": 0.043
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.752
+      "recente": 1.713
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.446
+      "recente": 1.414
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.426
+      "recente": 1.395
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.621
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.615
+      "recente": 1.579
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.578
+      "recente": 1.543
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.335
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.197
+      "recente": 1.171
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.066
+      "recente": 1.042
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.034
+      "recente": 1.011
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.992
+      "recente": 0.97
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.694
+      "recente": 0.679
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.891
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.838
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.526
+      "recente": 0.514
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.802
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.169
+      "recente": 0.165
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.725
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.66
     },
     {
       "tema": "Aço",
       "peso": 1,
-      "recente": 0.968
+      "recente": 0.947
     },
     {
       "tema": "Tratamento térmico",
       "peso": 1,
-      "recente": 0.968
+      "recente": 0.947
     },
     {
       "tema": "Tianjin",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.909
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas."
   ],
   "proximo_tema": "Kakirito",
-  "ultima_execucao": "2026-12-14T22:57+00:00",
+  "ultima_execucao": "2026-12-15T00:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 41,
+  "fome": 47,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Carvão",
   "via_do_proximo": {
     "de": "Carvão",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um programa de karaokê",
+    "genero": "comedia",
+    "descricao": "uma sitcom",
     "tema": null,
-    "desde": "2026-12-14T16:57+00:00"
+    "desde": "2026-12-15T00:29+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -255,39 +255,23 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 372,
-        "tipo": "borboleta",
-        "desde": "2026-12-14T19:26:52+00:00",
-        "ate": "2026-12-14T21:24:25+00:00"
-      },
-      {
-        "id": 374,
-        "tipo": "passarinho",
-        "desde": "2026-12-14T21:07:08+00:00",
-        "ate": "2026-12-14T22:16:54+00:00"
-      },
-      {
-        "id": 375,
-        "tipo": "esquilo",
-        "desde": "2026-12-14T21:11:53+00:00",
-        "ate": "2026-12-14T21:58:02+00:00"
-      },
-      {
         "id": 376,
         "tipo": "coruja",
         "desde": "2026-12-14T22:10:27+00:00",
         "ate": "2026-12-15T00:58:37+00:00"
+      },
+      {
+        "id": 377,
+        "tipo": "ratinho",
+        "desde": "2026-12-15T00:52:07+00:00",
+        "ate": "2026-12-15T00:56:25+00:00",
+        "fim": {
+          "quando": "2026-12-15T00:56:19+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-12T22:17:45+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-12T22:36:03+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-13T01:03:24+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -439,9 +423,17 @@
       {
         "quando": "2026-12-14T22:10:27+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-15T00:52:07+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-15T00:56:19+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 376,
-    "agenda_ate": "2026-12-15T00:27:38+00:00"
+    "seq": 377,
+    "agenda_ate": "2026-12-15T01:59:43+00:00"
   }
 }

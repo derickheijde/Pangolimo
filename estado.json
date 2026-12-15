@@ -1,85 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 69,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "comendo",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.88
+      "recente": 2.814
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.775
+      "recente": 0.757
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.672
+      "recente": 2.61
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.084
+      "recente": 2.036
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.892
+      "recente": 1.848
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.538
+      "recente": 1.502
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.041
+      "recente": 0.04
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.705
+      "recente": 1.666
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.318
+      "recente": 1.288
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.3
+      "recente": 1.27
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.597
+      "recente": 1.56
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.51
+      "recente": 1.475
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.438
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.437
+      "recente": 1.404
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.243
+      "recente": 1.214
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.091
+      "recente": 1.066
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.949
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.92
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.633
+      "recente": 0.618
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.903
+      "recente": 0.882
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.811
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.763
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.478
+      "recente": 0.467
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.153
+      "recente": 0.149
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.747
+      "recente": 0.73
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.971
     },
     {
       "tema": "Moluscos",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.971
     },
     {
       "tema": "Rocha sedimentar",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.971
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.659
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas."
   ],
   "proximo_tema": "Moluscos",
-  "ultima_execucao": "2026-12-15T05:21+00:00",
+  "ultima_execucao": "2026-12-15T06:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Coquina",
   "via_do_proximo": {
     "de": "Coquina",
@@ -255,30 +255,10 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 378,
-        "tipo": "ratinho",
-        "desde": "2026-12-15T03:53:43+00:00",
-        "ate": "2026-12-15T04:21:44+00:00",
-        "fim": {
-          "quando": "2026-12-15T04:21:38+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 379,
         "tipo": "coruja",
         "desde": "2026-12-15T04:13:11+00:00",
         "ate": "2026-12-15T06:48:05+00:00"
-      },
-      {
-        "id": 380,
-        "tipo": "ratinho",
-        "desde": "2026-12-15T04:25:17+00:00",
-        "ate": "2026-12-15T04:34:00+00:00",
-        "fim": {
-          "quando": "2026-12-15T04:33:54+00:00",
-          "resultado": "fugiu"
-        }
       }
     ],
     "log": [
@@ -444,6 +424,6 @@
       }
     ],
     "seq": 380,
-    "agenda_ate": "2026-12-15T06:51:29+00:00"
+    "agenda_ate": "2026-12-15T08:28:02+00:00"
   }
 }

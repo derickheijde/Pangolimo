@@ -1,40 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 97,
+  "energia": 91,
   "dormindo": false,
-  "acao": "assistindo_tv",
-  "humor": "sonolento",
+  "acao": "assistindo_programa",
+  "humor": "pensativo",
   "interesses": [
-    {
-      "tema": "Carvão",
-      "peso": 3,
-      "recente": 2.867
-    },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.832
+      "recente": 0.827
+    },
+    {
+      "tema": "Carvão",
+      "peso": 3,
+      "recente": 2.85
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.237
+      "recente": 2.224
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.03
+      "recente": 2.018
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.651
-    },
-    {
-      "tema": "Arranha-céu",
-      "peso": 2,
-      "recente": 1.83
+      "recente": 1.641
     },
     {
       "tema": "rainhas das formigas",
@@ -42,44 +37,44 @@
       "recente": 0.043
     },
     {
-      "tema": "Abertura econômica da China",
+      "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.713
+      "recente": 1.819
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.414
+      "recente": 1.406
+    },
+    {
+      "tema": "Abertura econômica da China",
+      "peso": 2,
+      "recente": 1.703
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.395
+      "recente": 1.387
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.621
+      "recente": 1.611
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.579
+      "recente": 1.57
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.534
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.335
-    },
-    {
-      "tema": "M. C. Escher",
-      "peso": 2,
-      "recente": 1.171
+      "recente": 1.327
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +82,79 @@
       "recente": 0.017
     },
     {
+      "tema": "M. C. Escher",
+      "peso": 2,
+      "recente": 1.164
+    },
+    {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.042
+      "recente": 1.036
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.011
-    },
-    {
-      "tema": "Rio Yamuna",
-      "peso": 2,
-      "recente": 0.97
+      "recente": 1.005
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.679
+      "recente": 0.675
+    },
+    {
+      "tema": "Rio Yamuna",
+      "peso": 2,
+      "recente": 0.964
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.891
+      "recente": 0.886
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.833
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.514
+      "recente": 0.511
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.797
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.165
+      "recente": 0.164
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.721
+    },
+    {
+      "tema": "Kakirito",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Argilito",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Cisalhamento",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.66
-    },
-    {
-      "tema": "Aço",
-      "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Tratamento térmico",
-      "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Tianjin",
-      "peso": 1,
-      "recente": 0.909
+      "recente": 0.656
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Groenlândia é a maior ilha do mundo e fica na região gelada perto do Ártico.",
     "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
     "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
     "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
@@ -203,25 +202,30 @@
     "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
     "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
-    "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas."
+    "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
+    "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra."
   ],
-  "proximo_tema": "Kakirito",
-  "ultima_execucao": "2026-12-15T00:29+00:00",
+  "proximo_tema": "Argilito",
+  "ultima_execucao": "2026-12-15T00:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
-  "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Carvão",
+  "fome": 51,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-15T03:18+00:00"
+  },
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Kakirito",
   "via_do_proximo": {
-    "de": "Carvão",
-    "sorteado": true,
+    "de": "Kakirito",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "uma sitcom",
-    "tema": null,
-    "desde": "2026-12-15T00:29+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Kakirito",
+    "tema": "Kakirito",
+    "desde": "2026-12-15T00:53+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -434,6 +438,6 @@
       }
     ],
     "seq": 377,
-    "agenda_ate": "2026-12-15T01:59:43+00:00"
+    "agenda_ate": "2026-12-15T02:23:34+00:00"
   }
 }

@@ -2584,5 +2584,23 @@
     "origem": "Aço",
     "vezes": 0,
     "desde": "2026-12-14T20:40+00:00"
+  },
+  {
+    "tema": "Kakirito",
+    "origem": "Carvão",
+    "vezes": 1,
+    "desde": "2026-12-15T00:53+00:00"
+  },
+  {
+    "tema": "Argilito",
+    "origem": "Kakirito",
+    "vezes": 0,
+    "desde": "2026-12-15T00:53+00:00"
+  },
+  {
+    "tema": "Cisalhamento",
+    "origem": "Kakirito",
+    "vezes": 0,
+    "desde": "2026-12-15T00:53+00:00"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "id": 8,
-    "quando": "2026-11-22T09:32+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "Acordei com a barriga roncando por causa da tempestade e fui até o formigueiro no canto do quarto. Minha língua comprida pegou várias formigas de um jeito bem calminho enquanto eu pensava nas tocas quentinhas dos tatus. Agora meu limo verde escorre devagar na caminha e meus olhos estão fechando sozinhos.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": null,
-    "titulo_desenho": ""
-  },
-  {
     "id": 9,
     "quando": "2026-11-22T09:43+00:00",
     "atividade": "pesquisa",
@@ -4450,6 +4438,21 @@
     "titulo_desenho": "Pedra preta",
     "via": "Aço",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T00:53+00:00",
+    "atividade": "programa",
+    "tema": "Kakirito",
+    "fonte": "https://pt.wikipedia.org/wiki/Kakirito",
+    "texto": "O controle escorregou da minha patinha cheia de limo e a televisão mudou para um programa sobre kakirito. Fiquei olhando do sofá e descobri que é um tipo de rocha toda esmagada que parece uma farinha de pedra bem fina. Isso acontece lá no fundo da terra quando as forças apertam tanto as pedras que elas se moem sozinhas. Fiquei imaginando se cavar nessa farinha de pedra seria mais macio para as minhas garras do que a terra do quintal.",
+    "aprendeu": "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "farinha de pedra na terra",
+    "via": "Carvão",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

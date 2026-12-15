@@ -1,17 +1,5 @@
 [
   {
-    "id": 16,
-    "quando": "2026-11-22T19:08+00:00",
-    "atividade": "pesquisa",
-    "tema": "rainhas das formigas",
-    "fonte": "https://pt.wikipedia.org/wiki/Formiga-rainha",
-    "texto": "Hoje choveu lá fora e fiquei no computador lendo sobre as rainhas das formigas. Descobri que elas são bem maiores que as outras e têm três olhos no topo da cabeça para olhar o céu. Achei meio engraçado pensar nelas tirando as próprias asas depois do voo. Fiquei imaginando como deve ser pesado carregar esse corpão todo pelo formigueiro no canto do meu quarto.",
-    "aprendeu": "As rainhas das formigas têm três olhos extras no topo da cabeça usados durante o voo nupcial.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0016.svg",
-    "titulo_desenho": "Rainha com asas"
-  },
-  {
     "id": 17,
     "quando": "2026-11-22T19:35+00:00",
     "atividade": "pesquisa",
@@ -4473,6 +4461,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Quíton com oito pedacinhos",
     "via": "Moluscos",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T20:53+00:00",
+    "atividade": "pesquisa",
+    "tema": "Rádula",
+    "fonte": "https://pt.wikipedia.org/wiki/R%C3%A1dula",
+    "texto": "Eu li sobre a rádula, que é como se fosse uma língua cheia de dentinhos que os moluscos usam para raspar as coisas. Achei curioso que esses dentinhos da frente vão se desgastando e outros novinhos nascem lá atrás para empurrar os velhos. Eu não tenho dentes na minha boquinha, então fico imaginando como deve ser ter uma fileira inteira raspando tudo por aí. Olhei pela janela e vi a casca da árvore lá fora, meio áspera no fim da tarde. Fiquei pensando se um caracol com uma linguinha dessas conseguiria fazer cócegas no tronco bem devagarzinho.",
+    "aprendeu": "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "língua com dentinhos",
+    "via": "Polyplacophora",
     "via_sorteio": false,
     "rotulo": null
   }

@@ -2632,5 +2632,17 @@
     "origem": "Moluscos",
     "vezes": 1,
     "desde": "2026-12-15T17:06+00:00"
+  },
+  {
+    "tema": "Rádula",
+    "origem": "Polyplacophora",
+    "vezes": 1,
+    "desde": "2026-12-15T20:53+00:00"
+  },
+  {
+    "tema": "Gastropoda",
+    "origem": "Rádula",
+    "vezes": 0,
+    "desde": "2026-12-15T20:53+00:00"
   }
 ]

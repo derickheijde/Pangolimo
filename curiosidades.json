@@ -1,19 +1,5 @@
 [
   {
-    "id": 17,
-    "pergunta": "Será que com aquele tanto de velocidade o guepardo consegue frear direitinho antes de bater numa árvore?",
-    "termo": "Guepardo",
-    "origem": "lendo sobre Guepardo",
-    "entrada": 80,
-    "criada": "2026-11-27T04:49+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T04:49+00:00"
-  },
-  {
     "id": 18,
     "pergunta": "Será que a mordida forte dessas hienas faz barulho lá no fundo da terra quando elas caçam à noite?",
     "termo": "Pachycrocuta",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-15T17:06+00:00"
+  },
+  {
+    "id": 221,
+    "pergunta": "Será que os moluscos que têm rádula sentem os dentes nascendo lá no fundo da boca igual quando a gente tem dente mole?",
+    "termo": "dentes da rádula moluscos",
+    "origem": "lendo sobre Rádula",
+    "entrada": 301,
+    "criada": "2026-12-15T20:53+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-15T20:53+00:00"
   }
 ]

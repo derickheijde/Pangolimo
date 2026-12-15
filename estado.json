@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 91,
+  "energia": 96,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.827
+      "recente": 0.802
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.85
+      "recente": 2.765
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.224
+      "recente": 2.157
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 2.018
+      "recente": 1.958
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.641
+      "recente": 1.592
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.043
+      "recente": 0.042
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.819
+      "recente": 1.765
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.406
+      "recente": 1.364
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.703
+      "recente": 1.652
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.387
+      "recente": 1.345
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.611
+      "recente": 1.563
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.523
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.488
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.327
+      "recente": 1.287
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.164
+      "recente": 1.129
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.036
+      "recente": 1.005
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.975
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.675
+      "recente": 0.655
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.935
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.886
+      "recente": 0.859
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.808
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.511
+      "recente": 0.496
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.773
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.164
+      "recente": 0.159
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.721
+      "recente": 0.699
     },
     {
       "tema": "Kakirito",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.97
     },
     {
       "tema": "Argilito",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.97
     },
     {
       "tema": "Cisalhamento",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.97
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.656
+      "recente": 0.636
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra."
   ],
   "proximo_tema": "Argilito",
-  "ultima_execucao": "2026-12-15T00:53+00:00",
+  "ultima_execucao": "2026-12-15T02:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
+  "fome": 21,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-15T03:18+00:00"
   },
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Kakirito",
   "via_do_proximo": {
     "de": "Kakirito",
@@ -259,43 +259,33 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 376,
-        "tipo": "coruja",
-        "desde": "2026-12-14T22:10:27+00:00",
-        "ate": "2026-12-15T00:58:37+00:00"
+        "id": 378,
+        "tipo": "ratinho",
+        "desde": "2026-12-15T03:53:43+00:00",
+        "ate": "2026-12-15T04:21:44+00:00",
+        "fim": {
+          "quando": "2026-12-15T04:21:38+00:00",
+          "resultado": "fugiu"
+        }
       },
       {
-        "id": 377,
+        "id": 379,
+        "tipo": "coruja",
+        "desde": "2026-12-15T04:13:11+00:00",
+        "ate": "2026-12-15T06:48:05+00:00"
+      },
+      {
+        "id": 380,
         "tipo": "ratinho",
-        "desde": "2026-12-15T00:52:07+00:00",
-        "ate": "2026-12-15T00:56:25+00:00",
+        "desde": "2026-12-15T04:25:17+00:00",
+        "ate": "2026-12-15T04:34:00+00:00",
         "fim": {
-          "quando": "2026-12-15T00:56:19+00:00",
-          "resultado": "pegou"
+          "quando": "2026-12-15T04:33:54+00:00",
+          "resultado": "fugiu"
         }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-13T01:03:24+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-13T01:57:58+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-13T02:01:52+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
-      {
-        "quando": "2026-12-13T04:17:15+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-13T05:14:21+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-13T05:20:08+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -435,9 +425,29 @@
       {
         "quando": "2026-12-15T00:56:19+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-15T03:53:43+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-15T04:13:11+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-15T04:21:38+00:00",
+        "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-15T04:25:17+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-15T04:33:54+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 377,
-    "agenda_ate": "2026-12-15T02:23:34+00:00"
+    "seq": 380,
+    "agenda_ate": "2026-12-15T04:29:20+00:00"
   }
 }

@@ -1,85 +1,85 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 42,
   "dormindo": false,
   "acao": "brincando_grama",
-  "humor": "pensativo",
+  "humor": "com sono",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.684
+      "recente": 0.671
     },
     {
       "tema": "Moluscos",
       "peso": 3,
-      "recente": 2.746
+      "recente": 2.693
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.54
+      "recente": 2.491
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.357
+      "recente": 2.311
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.839
+      "recente": 1.803
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.669
+      "recente": 1.637
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.037
+      "recente": 0.036
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.356
+      "recente": 1.33
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.504
+      "recente": 1.475
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.162
+      "recente": 1.139
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.147
+      "recente": 1.125
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.408
+      "recente": 1.381
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.305
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.274
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.268
+      "recente": 1.243
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.097
+      "recente": 1.076
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.963
-    },
-    {
-      "tema": "Taj Mahal",
-      "peso": 2,
-      "recente": 0.856
+      "recente": 0.944
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.558
+      "recente": 0.547
+    },
+    {
+      "tema": "Taj Mahal",
+      "peso": 2,
+      "recente": 0.839
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.814
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.795
-    },
-    {
-      "tema": "Santo Olavo",
-      "peso": 2,
-      "recente": 0.733
+      "recente": 0.78
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.135
+      "recente": 0.132
+    },
+    {
+      "tema": "Santo Olavo",
+      "peso": 2,
+      "recente": 0.719
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.422
-    },
-    {
-      "tema": "Língua de animais",
-      "peso": 1,
-      "recente": 0.988
+      "recente": 0.414
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.675
+    },
+    {
+      "tema": "Língua de animais",
+      "peso": 1,
+      "recente": 0.969
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.659
+      "recente": 0.646
     },
     {
       "tema": "Caracóis",
       "peso": 1,
-      "recente": 0.935
+      "recente": 0.917
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 0.877
+      "recente": 0.86
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas."
   ],
   "proximo_tema": "Polyplacophora",
-  "ultima_execucao": "2026-12-15T14:00+00:00",
+  "ultima_execucao": "2026-12-15T15:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 32,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Moluscos",
@@ -223,35 +223,31 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 15,
+  "tedio": 3,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 383,
-        "tipo": "aranha",
-        "desde": "2026-12-15T12:02:39+00:00",
-        "ate": "2026-12-15T12:49:22+00:00"
+        "id": 385,
+        "tipo": "cobra",
+        "desde": "2026-12-15T15:47:21+00:00",
+        "ate": "2026-12-15T17:11:27+00:00"
+      },
+      {
+        "id": 386,
+        "tipo": "borboleta",
+        "desde": "2026-12-15T16:10:39+00:00",
+        "ate": "2026-12-15T17:21:54+00:00"
+      },
+      {
+        "id": 387,
+        "tipo": "passarinho",
+        "desde": "2026-12-15T16:22:20+00:00",
+        "ate": "2026-12-15T18:07:26+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-13T12:32:40+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-13T13:20:31+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-13T16:33:35+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-13T16:47:10+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-13T20:03:34+00:00",
         "texto": "uma borboleta chegou voando"
@@ -399,9 +395,25 @@
       {
         "quando": "2026-12-15T14:00:12+00:00",
         "texto": "Pangolimo brincou na grama"
+      },
+      {
+        "quando": "2026-12-15T15:47:21+00:00",
+        "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-15T16:10:39+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-15T16:22:20+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-15T15:21:20+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
-    "seq": 384,
-    "agenda_ate": "2026-12-15T15:30:12+00:00"
+    "seq": 387,
+    "agenda_ate": "2026-12-15T16:51:20+00:00"
   }
 }

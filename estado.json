@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "com sono",
   "interesses": [
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.53
+      "recente": 3.486
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.637
+      "recente": 0.629
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.365
+      "recente": 2.336
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.193
+      "recente": 2.166
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.711
+      "recente": 1.69
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.554
+      "recente": 1.535
     },
     {
       "tema": "rainhas das formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.262
+      "recente": 1.246
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.401
+      "recente": 1.384
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.081
+      "recente": 1.068
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.068
+      "recente": 1.055
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.311
+      "recente": 1.295
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.223
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.21
+      "recente": 1.195
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.18
+      "recente": 1.165
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.021
+      "recente": 1.008
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.885
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.52
+      "recente": 0.514
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.796
+      "recente": 0.786
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.763
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.732
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.126
+      "recente": 0.124
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.393
+      "recente": 0.388
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.675
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.962
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.633
     },
     {
       "tema": "Língua de animais",
       "peso": 1,
-      "recente": 0.919
+      "recente": 0.908
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.613
+      "recente": 0.605
     },
     {
       "tema": "Caracóis",
       "peso": 1,
-      "recente": 0.871
+      "recente": 0.86
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos."
   ],
   "proximo_tema": "Rádula",
-  "ultima_execucao": "2026-12-15T18:55+00:00",
+  "ultima_execucao": "2026-12-15T19:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 4,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Polyplacophora",
   "via_do_proximo": {
     "de": "Polyplacophora",
@@ -223,7 +223,7 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 18,
+  "tedio": 23,
   "cena": {
     "id": 388,
     "quando": "2026-12-15T15:54:42+00:00",
@@ -262,18 +262,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 385,
-        "tipo": "cobra",
-        "desde": "2026-12-15T15:47:21+00:00",
-        "ate": "2026-12-15T17:11:27+00:00"
-      },
-      {
-        "id": 386,
-        "tipo": "borboleta",
-        "desde": "2026-12-15T16:10:39+00:00",
-        "ate": "2026-12-15T17:21:54+00:00"
-      },
       {
         "id": 387,
         "tipo": "passarinho",
@@ -450,6 +438,6 @@
       }
     ],
     "seq": 389,
-    "agenda_ate": "2026-12-15T20:25:56+00:00"
+    "agenda_ate": "2026-12-15T21:16:39+00:00"
   }
 }

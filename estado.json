@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 49,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "brincando_grama",
   "humor": "pensativo",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.693
+      "recente": 0.684
     },
     {
       "tema": "Moluscos",
       "peso": 3,
-      "recente": 2.781
+      "recente": 2.746
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.572
+      "recente": 2.54
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.387
+      "recente": 2.357
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.862
+      "recente": 1.839
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.69
+      "recente": 1.669
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.373
+      "recente": 1.356
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.523
+      "recente": 1.504
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.177
+      "recente": 1.162
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.161
+      "recente": 1.147
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.408
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.348
+      "recente": 1.331
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.315
+      "recente": 1.299
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.284
+      "recente": 1.268
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.111
+      "recente": 1.097
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.963
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.867
+      "recente": 0.856
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.565
+      "recente": 0.558
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.83
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.795
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.742
+      "recente": 0.733
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.137
+      "recente": 0.135
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.427
+      "recente": 0.422
     },
     {
       "tema": "Língua de animais",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.988
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.688
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.667
+      "recente": 0.659
     },
     {
       "tema": "Caracóis",
       "peso": 1,
-      "recente": 0.947
+      "recente": 0.935
     },
     {
       "tema": "Coquina",
       "peso": 1,
-      "recente": 0.888
+      "recente": 0.877
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas."
   ],
   "proximo_tema": "Polyplacophora",
-  "ultima_execucao": "2026-12-15T13:08+00:00",
+  "ultima_execucao": "2026-12-15T14:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 9,
+  "fome": 18,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Moluscos",
   "via_do_proximo": {
     "de": "Moluscos",
@@ -223,17 +223,11 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 30,
+  "tedio": 15,
   "cena": null,
   "sem_quintal_ate": "2026-12-11T01:52:52+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 382,
-        "tipo": "borboleta",
-        "desde": "2026-12-15T09:35:18+00:00",
-        "ate": "2026-12-15T11:25:53+00:00"
-      },
       {
         "id": 383,
         "tipo": "aranha",
@@ -401,9 +395,13 @@
       {
         "quando": "2026-12-15T12:02:39+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-15T14:00:12+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
     "seq": 384,
-    "agenda_ate": "2026-12-15T14:38:13+00:00"
+    "agenda_ate": "2026-12-15T15:30:12+00:00"
   }
 }

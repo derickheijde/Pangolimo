@@ -1,17 +1,5 @@
 [
   {
-    "id": 10,
-    "quando": "2026-11-22T10:02+00:00",
-    "atividade": "clima",
-    "tema": null,
-    "fonte": null,
-    "texto": "A chuva forte lá fora bate na janela e o vento faz um som meio assustador, mas minha toca é quentinha. Lembrei que as tocas servem justamente para proteger a gente desses perigos e do clima ruim. Fiquei um pouco encolhido na minha bolinha de limo, mas logo passou e agora só quero minha caminha.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0010.svg",
-    "titulo_desenho": "janela e chuva forte"
-  },
-  {
     "id": 11,
     "quando": "2026-11-22T11:28+00:00",
     "atividade": "pesquisa",
@@ -4455,6 +4443,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Pedrinha de Argila",
     "via": "Kakirito",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T04:58+00:00",
+    "atividade": "pesquisa",
+    "tema": "Coquina",
+    "fonte": "https://pt.wikipedia.org/wiki/Coquina",
+    "texto": "Fiquei olhando a tela do computador enquanto o brilho do meu limo verde iluminava a mesa. Eu estava lendo sobre o argilito, mas acabei clicando num link e descobri a coquina, que é uma rocha feita só de pedacinhos de conchas e carinhas marinhas apertadas umas contra as outras. Achei meio curioso pensar que o mar pode juntar tanta coisinha pequena até virar uma pedra dura desse jeito. Enquanto lia, fiquei imaginando como seria caminhar numa praia cheia dessas conchinhas quebradas.",
+    "aprendeu": "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pedrinha de conchinhas",
+    "via": "Argilito",
     "via_sorteio": false,
     "rotulo": null
   }

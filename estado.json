@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
+  "energia": 64,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "pensativo",
@@ -9,77 +9,77 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.965
+      "recente": 2.896
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.798
+      "recente": 0.779
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.751
+      "recente": 2.687
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.146
+      "recente": 2.096
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.948
+      "recente": 1.903
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.584
+      "recente": 1.547
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.042
+      "recente": 0.041
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.756
+      "recente": 1.715
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.357
-    },
-    {
-      "tema": "Abertura econômica da China",
-      "peso": 2,
-      "recente": 1.644
+      "recente": 1.325
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.338
+      "recente": 1.307
+    },
+    {
+      "tema": "Abertura econômica da China",
+      "peso": 2,
+      "recente": 1.606
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.555
+      "recente": 1.519
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.515
+      "recente": 1.48
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.48
+      "recente": 1.445
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.28
+      "recente": 1.25
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.097
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.0
+      "recente": 0.977
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.947
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.652
+      "recente": 0.637
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.93
+      "recente": 0.908
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.835
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.785
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.493
-    },
-    {
-      "tema": "manuscritos antigos",
-      "peso": 2,
-      "recente": 0.769
+      "recente": 0.481
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.158
+      "recente": 0.154
+    },
+    {
+      "tema": "manuscritos antigos",
+      "peso": 2,
+      "recente": 0.751
+    },
+    {
+      "tema": "Coquina",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Moluscos",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Rocha sedimentar",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.695
-    },
-    {
-      "tema": "Kakirito",
-      "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Cisalhamento",
-      "peso": 1,
-      "recente": 0.965
-    },
-    {
-      "tema": "Museu Nacional da História Americana",
-      "peso": 2,
-      "recente": 0.633
+      "recente": 0.679
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
     "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
     "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
     "Aprendi que a Corrente do Golfo é uma água quente e rápida que viaja pelo oceano atlântico e ajuda a esquentar os países do oeste da Europa.",
@@ -203,17 +202,18 @@
     "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
     "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
-    "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas."
+    "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
+    "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas."
   ],
-  "proximo_tema": "Coquina",
-  "ultima_execucao": "2026-12-15T03:20+00:00",
+  "proximo_tema": "Moluscos",
+  "ultima_execucao": "2026-12-15T04:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 41,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Argilito",
+  "origem_do_proximo": "Coquina",
   "via_do_proximo": {
-    "de": "Argilito",
+    "de": "Coquina",
     "sorteado": false,
     "lang": "pt"
   },
@@ -444,6 +444,6 @@
       }
     ],
     "seq": 380,
-    "agenda_ate": "2026-12-15T04:50:16+00:00"
+    "agenda_ate": "2026-12-15T06:28:06+00:00"
   }
 }

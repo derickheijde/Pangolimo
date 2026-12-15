@@ -1,19 +1,5 @@
 [
   {
-    "id": 14,
-    "pergunta": "Será que os peixinhos desse rio Rupunúni conseguem nadar por debaixo da terra até chegar nos rios aqui do Brasil?",
-    "termo": "Rio Essequibo",
-    "origem": "lendo sobre Rio Rupunúni",
-    "entrada": 77,
-    "criada": "2026-11-27T01:44+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T01:44+00:00"
-  },
-  {
     "id": 15,
     "pergunta": "Será que as formigas da savana conseguem andar por esse capim todo sem se perder no meio de tanta planície?",
     "termo": "Savana",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-15T03:20+00:00"
+  },
+  {
+    "id": 217,
+    "pergunta": "Será que essas conchinhas que formam a coquina lá no mar se parecem com aquelas que às vezes a chuva traz para perto do meu formigueiro?",
+    "termo": "Moluscos",
+    "origem": "lendo sobre Coquina",
+    "entrada": 301,
+    "criada": "2026-12-15T04:58+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-15T04:58+00:00"
   }
 ]

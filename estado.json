@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 70,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "com sono",
@@ -9,72 +9,72 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.592
+      "recente": 3.53
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.648
+      "recente": 0.637
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.406
+      "recente": 2.365
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.231
+      "recente": 2.193
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.741
+      "recente": 1.711
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.581
+      "recente": 1.554
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.035
+      "recente": 0.034
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.284
+      "recente": 1.262
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.401
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.1
+      "recente": 1.081
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.087
+      "recente": 1.068
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.334
+      "recente": 1.311
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.26
+      "recente": 1.238
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.231
+      "recente": 1.21
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.18
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.039
+      "recente": 1.021
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.896
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.529
+      "recente": 0.52
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.796
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.786
+      "recente": 0.773
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.741
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.128
+      "recente": 0.126
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.4
+      "recente": 0.393
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.695
+      "recente": 0.683
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.974
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.652
+      "recente": 0.641
     },
     {
       "tema": "Língua de animais",
       "peso": 1,
-      "recente": 0.935
+      "recente": 0.919
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.624
+      "recente": 0.613
     },
     {
       "tema": "Caracóis",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.871
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos."
   ],
   "proximo_tema": "Rádula",
-  "ultima_execucao": "2026-12-15T17:44+00:00",
+  "ultima_execucao": "2026-12-15T18:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 58,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Polyplacophora",
@@ -223,7 +223,7 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 11,
+  "tedio": 18,
   "cena": {
     "id": 388,
     "quando": "2026-12-15T15:54:42+00:00",
@@ -450,6 +450,6 @@
       }
     ],
     "seq": 389,
-    "agenda_ate": "2026-12-15T19:14:21+00:00"
+    "agenda_ate": "2026-12-15T20:25:56+00:00"
   }
 }

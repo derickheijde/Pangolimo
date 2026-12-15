@@ -1,17 +1,5 @@
 [
   {
-    "id": 9,
-    "quando": "2026-11-22T09:43+00:00",
-    "atividade": "pesquisa",
-    "tema": "tocas e túneis",
-    "fonte": "https://pt.wikipedia.org/wiki/Toca",
-    "texto": "A chuva tá forte lá fora e eu fiquei aqui no computador lendo sobre tocas e túneis. Vi que não só eu e os tatus que fazemos buracos no chão, mas um montão de outros bichos também. Tem até peixe e aranha que criam suas próprias casinhas na terra. Achei legal pensar que todo mundo precisa de um cantinho seguro quando o tempo fica bravo assim.",
-    "aprendeu": "Descobri que vários animais diferentes, como peixes, anfíbios e aranhas, também constroem tocas para se abrigar.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0009.svg",
-    "titulo_desenho": "Toca na chuva"
-  },
-  {
     "id": 10,
     "quando": "2026-11-22T10:02+00:00",
     "atividade": "clima",
@@ -4453,6 +4441,21 @@
     "titulo_desenho": "farinha de pedra na terra",
     "via": "Carvão",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-15T03:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Argilito",
+    "fonte": "https://pt.wikipedia.org/wiki/Argilito",
+    "texto": "São meia-noite e a minha casinha está bem quieta, só com o brilho verdinho do meu limo na parede. Fiquei um tempão olhando para a tela do computador lendo sobre uma rocha chamada argilito, que é feita de pedacinhos menores que um grãozinho de poeira e fica bem durinha. É engraçado pensar que essas pedras tão miúdas conseguem guardar cheiro de moringa nova quando a gente bafeja nelas. Fiquei aqui imaginando se essa argila fina guarda segredos lá no fundo da terra onde ninguém mexe.",
+    "aprendeu": "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
+    "humor": "pensativo",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pedrinha de Argila",
+    "via": "Kakirito",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

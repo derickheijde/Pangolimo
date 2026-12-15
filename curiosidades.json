@@ -1,19 +1,5 @@
 [
   {
-    "id": 13,
-    "pergunta": "Será que os bichinhos que moram lá no alto do monte Roraima conseguem ver a minha toca debaixo da terra quando olham para baixo?",
-    "termo": "monte Roraima",
-    "origem": "lendo sobre Fronteira Brasil–Guiana",
-    "entrada": 75,
-    "criada": "2026-11-26T22:13+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-26T22:13+00:00"
-  },
-  {
     "id": 14,
     "pergunta": "Será que os peixinhos desse rio Rupunúni conseguem nadar por debaixo da terra até chegar nos rios aqui do Brasil?",
     "termo": "Rio Essequibo",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-15T00:53+00:00"
+  },
+  {
+    "id": 216,
+    "pergunta": "Será que o cheiro de moringa nova que o argilito solta quando a gente bafeja perto é um jeito da pedra respirar o ar de fora?",
+    "termo": "Argilito",
+    "origem": "lendo sobre Argilito",
+    "entrada": 301,
+    "criada": "2026-12-15T03:20+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-15T03:20+00:00"
   }
 ]

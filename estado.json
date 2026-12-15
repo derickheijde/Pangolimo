@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 84,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "pensativo",
   "interesses": [
     {
+      "tema": "Argilito",
+      "peso": 3,
+      "recente": 2.965
+    },
+    {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.802
+      "recente": 0.798
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.765
+      "recente": 2.751
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 2.157
+      "recente": 2.146
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.958
+      "recente": 1.948
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.592
+      "recente": 1.584
     },
     {
       "tema": "rainhas das formigas",
@@ -39,42 +44,42 @@
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.765
+      "recente": 1.756
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 1.364
+      "recente": 1.357
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.652
+      "recente": 1.644
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 1.345
+      "recente": 1.338
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.563
+      "recente": 1.555
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.523
+      "recente": 1.515
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.488
+      "recente": 1.48
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.28
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +89,72 @@
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 1.129
+      "recente": 1.123
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 1.005
+      "recente": 1.0
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.97
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.655
+      "recente": 0.652
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.935
+      "recente": 0.93
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.855
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.804
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.496
+      "recente": 0.493
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.769
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.159
+      "recente": 0.158
     },
     {
       "tema": "Biblioteca Nacional de Israel",
       "peso": 2,
-      "recente": 0.699
+      "recente": 0.695
     },
     {
       "tema": "Kakirito",
       "peso": 1,
-      "recente": 0.97
-    },
-    {
-      "tema": "Argilito",
-      "peso": 1,
-      "recente": 0.97
+      "recente": 0.965
     },
     {
       "tema": "Cisalhamento",
       "peso": 1,
-      "recente": 0.97
+      "recente": 0.965
     },
     {
       "tema": "Museu Nacional da História Americana",
       "peso": 2,
-      "recente": 0.636
+      "recente": 0.633
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Copenhaga é a capital da Dinamarca e fica espalhada por ilhas na costa.",
     "Aprendi que a Dinamarca é formada por uma península e por um arquipélago com mais de mil ilhas.",
     "Aprendi que a Estónia fica na Europa Setentrional e a sua língua é parecida com o finlandês.",
     "Aprendi que a Noruega fica na Europa do Norte, na Península Escandinava, e é famosa por seus fiordes.",
@@ -203,21 +202,18 @@
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
     "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
-    "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra."
+    "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
+    "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas."
   ],
-  "proximo_tema": "Argilito",
-  "ultima_execucao": "2026-12-15T02:59+00:00",
+  "proximo_tema": "Coquina",
+  "ultima_execucao": "2026-12-15T03:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-15T03:18+00:00"
-  },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Kakirito",
+  "fome": 25,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Argilito",
   "via_do_proximo": {
-    "de": "Kakirito",
+    "de": "Argilito",
     "sorteado": false,
     "lang": "pt"
   },
@@ -448,6 +444,6 @@
       }
     ],
     "seq": 380,
-    "agenda_ate": "2026-12-15T04:29:20+00:00"
+    "agenda_ate": "2026-12-15T04:50:16+00:00"
   }
 }

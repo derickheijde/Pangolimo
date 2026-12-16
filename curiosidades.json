@@ -1,19 +1,5 @@
 [
   {
-    "id": 20,
-    "pergunta": "Será que esses felinos lá da África conseguem ouvir o barulho do meu formigueiro quando andam de noite?",
-    "termo": "Caracal",
-    "origem": "lendo sobre Caracal (género)",
-    "entrada": 84,
-    "criada": "2026-11-27T13:39+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T13:39+00:00"
-  },
-  {
     "id": 21,
     "pergunta": "Será que essa aranha que desce na minha parede tem muitos filhotinhos escondidos lá em cima no teto?",
     "termo": "filhotes de aranha",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T03:25+00:00"
+  },
+  {
+    "id": 224,
+    "pergunta": "Será que a lua consegue ver o brilho do meu limo verde lá de cima do céu?",
+    "termo": "animais noturnos",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2026-12-16T03:57+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T03:57+00:00"
   }
 ]

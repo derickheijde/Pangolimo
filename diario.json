@@ -1,19 +1,5 @@
 [
   {
-    "id": 25,
-    "quando": "2026-11-23T03:42+00:00",
-    "atividade": "pesquisa",
-    "tema": "Lêmure",
-    "fonte": "https://pt.wikipedia.org/wiki/L%C3%AAmure",
-    "texto": "Ainda é meia-noite e meu limo verde brilha fraquinho na escuridão do quarto. Fiquei curioso lendo sobre os lêmures, que moram numa ilha bem longe chamada Madagascar. Vi que muitos deles gostam de passear nas árvores quando o sol está se pondo, assim como eu que acordo de noite. Fiquei imaginando como deve ser viver pulando nos galhos com aqueles olhos grandões. Sem querer, cliquei num link e fui parar numa página chamada Pitheciidae.",
-    "aprendeu": "Os lêmures são primatas que vivem na ilha de Madagascar e têm hábitos noturnos ou crepusculares.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0025.svg",
-    "titulo_desenho": "Lêmure na árvore",
-    "via": "Evolução da visão em cores em primatas",
-    "via_sorteio": false
-  },
-  {
     "id": 26,
     "quando": "2026-11-23T04:32+00:00",
     "atividade": "lua",
@@ -4488,5 +4474,20 @@
     "via": "Invertebrados",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T13:17+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje de manhã conversei com um passarinho bem perto da árvore do quintal. A gente trocou sons baixinho e foi tão calmo, parecia até que o tempo parou um pouquinho. Meu corpo ficou meio quentinho por dentro enquanto eu balançava a cabeça devagar para acompanhar o canto dele.",
+    "aprendeu": "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "passarinho e eu",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com um passarinho"
   }
 ]

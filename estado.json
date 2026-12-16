@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 63,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
-      "peso": 11,
-      "recente": 1.349
+      "peso": 12,
+      "recente": 2.332
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.734
+      "recente": 2.701
+    },
+    {
+      "tema": "Fauna",
+      "peso": 3,
+      "recente": 2.759
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.831
+      "recente": 1.809
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.698
+      "recente": 1.677
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.885
     },
     {
       "tema": "rainhas das formigas",
@@ -37,29 +42,24 @@
       "recente": 0.03
     },
     {
-      "tema": "Fauna",
-      "peso": 2,
-      "recente": 1.781
-    },
-    {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.673
+      "recente": 1.653
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.327
+      "recente": 1.311
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.202
+      "recente": 1.187
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.979
+      "recente": 0.967
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.838
+      "recente": 0.828
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.827
+      "recente": 0.817
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.071
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.015
+      "recente": 1.003
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.946
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.937
+      "recente": 0.926
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.914
+      "recente": 0.903
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.781
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.403
-    },
-    {
-      "tema": "Lesma",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Pulmonata",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Respiração cutânea",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "M. C. Escher",
-      "peso": 2,
-      "recente": 0.695
+      "recente": 0.398
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.094
+      "recente": 0.093
+    },
+    {
+      "tema": "Lesma",
+      "peso": 1,
+      "recente": 0.988
+    },
+    {
+      "tema": "Pulmonata",
+      "peso": 1,
+      "recente": 0.988
+    },
+    {
+      "tema": "Respiração cutânea",
+      "peso": 1,
+      "recente": 0.988
+    },
+    {
+      "tema": "M. C. Escher",
+      "peso": 2,
+      "recente": 0.686
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.615
-    },
-    {
-      "tema": "fases da lua",
-      "peso": 1,
-      "recente": 0.909
+      "recente": 0.607
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.307
+      "recente": 0.303
+    },
+    {
+      "tema": "fases da lua",
+      "peso": 1,
+      "recente": 0.898
     },
     {
       "tema": "Biota (ecologia)",
       "peso": 1,
-      "recente": 0.902
+      "recente": 0.891
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa.",
     "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove.",
     "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
@@ -203,14 +202,15 @@
     "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros.",
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral.",
-    "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão."
+    "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão.",
+    "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar."
   ],
   "proximo_tema": "Pulmonata",
-  "ultima_execucao": "2026-12-16T12:26+00:00",
+  "ultima_execucao": "2026-12-16T13:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 51,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Lesma",
   "via_do_proximo": {
     "de": "Lesma",
@@ -223,8 +223,34 @@
     "tema": null,
     "desde": "2026-12-16T11:58+00:00"
   },
-  "tedio": 15,
-  "cena": null,
+  "tedio": 0,
+  "cena": {
+    "id": 400,
+    "quando": "2026-12-16T13:17:10+00:00",
+    "tipo": "conversa",
+    "visitante": "passarinho",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🎶"
+      },
+      {
+        "q": "p",
+        "e": "😊"
+      },
+      {
+        "q": "v",
+        "e": "🎵"
+      },
+      {
+        "q": "p",
+        "e": "🥰"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "cantaram juntos",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -251,13 +277,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-16T13:44:31+00:00",
         "ate": "2026-12-16T14:34:15+00:00"
+      },
+      {
+        "id": 399,
+        "tipo": "borboleta",
+        "desde": "2026-12-16T14:13:30+00:00",
+        "ate": "2026-12-16T15:36:04+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T19:31:14+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-14T21:07:08+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -413,9 +441,17 @@
       {
         "quando": "2026-12-16T13:44:31+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-16T14:13:30+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-16T13:17:10+00:00",
+        "texto": "Pangolimo conversou com um passarinho"
       }
     ],
-    "seq": 398,
-    "agenda_ate": "2026-12-16T13:56:38+00:00"
+    "seq": 400,
+    "agenda_ate": "2026-12-16T14:47:10+00:00"
   }
 }

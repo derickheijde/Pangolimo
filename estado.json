@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 46,
+  "energia": 44,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.26
+      "recente": 2.244
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.618
+      "recente": 2.599
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.673
+      "recente": 2.654
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.753
+      "recente": 1.741
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.932
+      "recente": 1.918
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.625
+      "recente": 1.614
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.828
+      "recente": 1.815
     },
     {
       "tema": "rainhas das formigas",
@@ -49,22 +49,22 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.602
+      "recente": 1.591
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.271
+      "recente": 1.262
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.15
+      "recente": 1.142
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.937
+      "recente": 0.93
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.802
+      "recente": 0.796
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.792
+      "recente": 0.786
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.038
+      "recente": 1.031
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.973
+      "recente": 0.966
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.916
+      "recente": 0.91
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.891
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.87
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.752
     },
     {
       "tema": "Pérmico",
       "peso": 1,
-      "recente": 0.975
+      "recente": 0.968
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.386
+      "recente": 0.383
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.09
+      "recente": 0.089
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.951
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.66
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.589
+      "recente": 0.585
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.294
+      "recente": 0.292
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.871
+      "recente": 0.865
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão."
   ],
   "proximo_tema": "Pérmico",
-  "ultima_execucao": "2026-12-16T15:26+00:00",
+  "ultima_execucao": "2026-12-16T15:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 27,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Pulmonata",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T15:26+00:00"
   },
-  "tedio": 12,
+  "tedio": 15,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 397,
-        "tipo": "passarinho",
-        "desde": "2026-12-16T12:09:35+00:00",
-        "ate": "2026-12-16T13:39:39+00:00"
-      },
       {
         "id": 398,
         "tipo": "esquilo",
@@ -442,6 +436,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T16:56:04+00:00"
+    "agenda_ate": "2026-12-16T17:25:29+00:00"
   }
 }

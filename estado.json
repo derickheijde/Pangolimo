@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 21,
+  "energia": 36,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.485
+      "recente": 1.474
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.007
+      "recente": 2.985
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.016
+      "recente": 2.001
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.869
+      "recente": 1.856
     },
     {
       "tema": "Fauna",
       "peso": 2,
-      "recente": 1.957
+      "recente": 1.943
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.841
+      "recente": 1.828
     },
     {
       "tema": "rainhas das formigas",
@@ -44,22 +44,22 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.459
+      "recente": 1.448
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.323
+      "recente": 1.313
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.076
+      "recente": 1.068
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.921
+      "recente": 0.914
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.909
+      "recente": 0.902
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.192
+      "recente": 1.183
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.11
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.054
+      "recente": 1.046
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.03
+      "recente": 1.023
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.006
+      "recente": 0.999
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.863
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.758
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.445
+      "recente": 0.442
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.105
+      "recente": 0.104
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Biota (ecologia)",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.986
     },
     {
       "tema": "Megafauna",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.986
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.677
+      "recente": 0.672
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.659
+      "recente": 0.654
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.336
+      "recente": 0.334
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.632
+      "recente": 0.627
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.581
+      "recente": 0.577
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra."
   ],
   "proximo_tema": "Invertebrados",
-  "ultima_execucao": "2026-12-16T05:55+00:00",
+  "ultima_execucao": "2026-12-16T06:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 54,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Fauna",
@@ -223,16 +223,19 @@
     "tema": null,
     "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 18,
+  "tedio": 21,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-14T11:49:46+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
+        "id": 394,
+        "tipo": "cobra",
+        "desde": "2026-12-16T07:50:28+00:00",
+        "ate": "2026-12-16T08:53:30+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-14T13:12:11+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -388,9 +391,13 @@
       {
         "quando": "2026-12-16T02:56:35+00:00",
         "texto": "Pangolimo brincou na grama"
+      },
+      {
+        "quando": "2026-12-16T07:50:28+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
-    "seq": 393,
-    "agenda_ate": "2026-12-16T07:25:25+00:00"
+    "seq": 394,
+    "agenda_ate": "2026-12-16T07:55:03+00:00"
   }
 }

@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 92,
+  "energia": 87,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "brincando_grama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.406
+      "recente": 1.396
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.85
+      "recente": 2.829
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.909
+      "recente": 1.895
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.77
+      "recente": 1.757
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.988
+      "recente": 1.973
     },
     {
       "tema": "Fauna",
       "peso": 2,
-      "recente": 1.855
+      "recente": 1.841
     },
     {
       "tema": "rainhas das formigas",
@@ -44,22 +44,22 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.731
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.383
+      "recente": 1.373
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.253
+      "recente": 1.244
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.02
+      "recente": 1.012
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.873
+      "recente": 0.867
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.861
+      "recente": 0.855
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.129
+      "recente": 1.121
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.051
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.998
+      "recente": 0.991
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.976
+      "recente": 0.969
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.953
+      "recente": 0.946
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.824
+      "recente": 0.818
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.719
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.421
+      "recente": 0.418
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.099
+      "recente": 0.098
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.947
+      "recente": 0.94
     },
     {
       "tema": "Biota (ecologia)",
       "peso": 1,
-      "recente": 0.94
+      "recente": 0.933
     },
     {
       "tema": "Megafauna",
       "peso": 1,
-      "recente": 0.94
+      "recente": 0.933
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.636
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.618
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.319
+      "recente": 0.317
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.598
+      "recente": 0.594
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral."
   ],
   "proximo_tema": "Lesma",
-  "ultima_execucao": "2026-12-16T09:37+00:00",
+  "ultima_execucao": "2026-12-16T10:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 19,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Invertebrados",
@@ -239,17 +239,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-16T10:26:39+00:00",
         "ate": "2026-12-16T11:49:48+00:00"
+      },
+      {
+        "id": 396,
+        "tipo": "borboleta",
+        "desde": "2026-12-16T11:09:12+00:00",
+        "ate": "2026-12-16T12:22:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T13:41:33+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-14T14:20:34+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-14T17:14:44+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -399,15 +397,23 @@
         "texto": "uma cobra entrou no quintal"
       },
       {
+        "quando": "2026-12-16T09:37:20+00:00",
+        "texto": "Pangolimo rolou na lama"
+      },
+      {
         "quando": "2026-12-16T10:26:39+00:00",
         "texto": "um passarinho pousou na árvore"
       },
       {
-        "quando": "2026-12-16T09:37:20+00:00",
-        "texto": "Pangolimo rolou na lama"
+        "quando": "2026-12-16T11:09:12+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-16T10:07:50+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
-    "seq": 395,
-    "agenda_ate": "2026-12-16T11:07:20+00:00"
+    "seq": 396,
+    "agenda_ate": "2026-12-16T11:37:50+00:00"
   }
 }

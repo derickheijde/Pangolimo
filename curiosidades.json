@@ -1,19 +1,5 @@
 [
   {
-    "id": 23,
-    "pergunta": "Será que os esquilos que vêm no meu quintal lembram de todos os buraquinhos onde esconderam as sementes na terra?",
-    "termo": "Esquilo-arborícola",
-    "origem": "lendo sobre Esquilo",
-    "entrada": 88,
-    "criada": "2026-11-27T18:06+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T18:06+00:00"
-  },
-  {
     "id": 24,
     "pergunta": "Será que esse bicho com nome tão comprido que eu cliquei sem querer também mora em alguma árvore perto do meu quintal?",
     "termo": "Petaurista petaurista",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T05:55+00:00"
+  },
+  {
+    "id": 227,
+    "pergunta": "Será que as formigas do meu formigueiro também são desses bichos sem espinha que aparecem na televisão?",
+    "termo": "Invertebrados",
+    "origem": "assistindo a um programa sobre Invertebrados",
+    "entrada": 301,
+    "criada": "2026-12-16T09:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T09:12+00:00"
   }
 ]

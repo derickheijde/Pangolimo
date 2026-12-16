@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 46,
+  "energia": 42,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.529
+      "recente": 1.518
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.095
+      "recente": 3.073
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.074
+      "recente": 2.06
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.923
+      "recente": 1.91
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.894
+      "recente": 1.881
     },
     {
       "tema": "rainhas das formigas",
@@ -39,32 +39,32 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.501
+      "recente": 1.491
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.362
+      "recente": 1.352
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.107
+      "recente": 1.099
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.948
+      "recente": 0.941
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.936
+      "recente": 0.929
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.227
+      "recente": 1.218
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.15
+      "recente": 1.142
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.085
+      "recente": 1.077
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.06
+      "recente": 1.053
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.035
+      "recente": 1.028
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.888
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.78
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.457
+      "recente": 0.454
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.109
+      "recente": 0.108
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.692
     },
     {
       "tema": "Fauna",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.985
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.673
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.651
+      "recente": 0.646
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.345
+      "recente": 0.343
     },
     {
       "tema": "Rádula",
       "peso": 1,
-      "recente": 0.902
+      "recente": 0.896
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.598
+      "recente": 0.594
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.563
+      "recente": 0.559
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.853
+      "recente": 0.847
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros."
   ],
   "proximo_tema": "Fauna",
-  "ultima_execucao": "2026-12-16T03:57+00:00",
+  "ultima_execucao": "2026-12-16T04:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "lua",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Gastropoda",
   "via_do_proximo": {
     "de": "Gastropoda",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Moluscos",
-    "tema": "Moluscos",
-    "desde": "2026-12-15T09:21+00:00"
+    "genero": "musical",
+    "descricao": "um show de música",
+    "tema": null,
+    "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 6,
+  "tedio": 9,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 393,
-    "agenda_ate": "2026-12-16T05:27:37+00:00"
+    "agenda_ate": "2026-12-16T05:56:06+00:00"
   }
 }

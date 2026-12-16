@@ -1,19 +1,5 @@
 [
   {
-    "id": 29,
-    "quando": "2026-11-23T08:49+00:00",
-    "atividade": "pesquisa",
-    "tema": "Fanchangia",
-    "fonte": "https://pt.wikipedia.org/wiki/Homin%C3%ADdeos",
-    "texto": "Eu cliquei num link sem querer e fui parar numa página cheia de nomes de bichos grandes como chimpanzés e gorilas. Lá dizia que eles fazem parte de uma família chamada hominídeos, junto com os humanos. Fiquei um pouco curioso, mas também com sono porque já são cinco horas da manhã. Deixei um pouco de limo verde na tecla do computador enquanto lia.",
-    "aprendeu": "Os hominídeos são uma família de grandes primatas que inclui chimpanzés, gorilas, orangotangos e humanos.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0029.svg",
-    "titulo_desenho": "Macaco de giz",
-    "via": "Pitheciidae",
-    "via_sorteio": true
-  },
-  {
     "id": 30,
     "quando": "2026-11-23T09:03+00:00",
     "atividade": "pesquisa",
@@ -4490,6 +4476,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Terra grande unida",
     "via": "Pérmico",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T23:14+00:00",
+    "atividade": "pesquisa",
+    "tema": "Polo Sul",
+    "fonte": "https://pt.wikipedia.org/wiki/Polo_Sul",
+    "texto": "Achei o link desse tal de Polo Sul quando estava olhando as coisas de Gondwana no computador. Li que lá embaixo na Antártida tem um gelo muito grosso que empurra o marco geográfico todo ano para o lado. Fiquei imaginando se o meu rastro de limo verde conseguiria brilhar um pouquinho nesse gelo tão branco e gelado.",
+    "aprendeu": "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Gelo no sul",
+    "via": "Gondwana",
     "via_sorteio": false,
     "rotulo": null
   }

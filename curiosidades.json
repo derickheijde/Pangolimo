@@ -1,19 +1,5 @@
 [
   {
-    "id": 27,
-    "pergunta": "Será que esses esquilos-voadores pequenininhos conseguem planar até a minha janela no escuro?",
-    "termo": "Petaurillus hosei",
-    "origem": "lendo sobre Petaurillus",
-    "entrada": 93,
-    "criada": "2026-11-27T23:13+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T23:13+00:00"
-  },
-  {
     "id": 28,
     "pergunta": "Será que esse tal de Charles Hose gostava de andar na chuva com o guarda-chuva aberto lá na floresta?",
     "termo": "Charles Hose",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T22:49+00:00"
+  },
+  {
+    "id": 232,
+    "pergunta": "Será que esse gelo grosso do Polo Sul conseguiria congelar o meu limo verdinho se eu andasse por lá?",
+    "termo": "Antártida",
+    "origem": "lendo sobre Polo Sul",
+    "entrada": 301,
+    "criada": "2026-12-16T23:14+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T23:14+00:00"
   }
 ]

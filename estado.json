@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 64,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.027
+      "recente": 2.015
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.348
+      "recente": 2.334
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.396
+      "recente": 2.381
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.896
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.572
+      "recente": 1.562
     },
     {
       "tema": "rainhas das formigas",
@@ -39,37 +39,37 @@
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.781
+      "recente": 1.77
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.455
+      "recente": 1.446
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.732
+      "recente": 1.721
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.637
+      "recente": 1.627
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.141
+      "recente": 1.134
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.438
+      "recente": 1.429
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.033
+      "recente": 1.027
     },
     {
       "tema": "soldados formigas",
@@ -79,57 +79,67 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.84
+      "recente": 0.835
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.718
+      "recente": 0.714
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.709
+      "recente": 0.705
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.931
+      "recente": 0.925
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.873
+      "recente": 0.868
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.821
+      "recente": 0.816
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.799
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.786
+      "recente": 0.781
+    },
+    {
+      "tema": "Polo Sul",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Antártida",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Gelo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Paleogeografia",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Biosfera",
-      "peso": 2,
-      "recente": 0.68
+      "recente": 0.994
     },
     {
       "tema": "Verso livre",
@@ -137,24 +147,14 @@
       "recente": 0.078
     },
     {
+      "tema": "Biosfera",
+      "peso": 2,
+      "recente": 0.676
+    },
+    {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.346
-    },
-    {
-      "tema": "Pangeia",
-      "peso": 1,
-      "recente": 0.908
-    },
-    {
-      "tema": "M. C. Escher",
-      "peso": 2,
-      "recente": 0.595
-    },
-    {
-      "tema": "Projeção quincuncial de Peirce",
-      "peso": 3,
-      "recente": 0.261
+      "recente": 0.344
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
     "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
     "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
@@ -203,17 +202,18 @@
     "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
-    "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul."
+    "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
+    "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida."
   ],
-  "proximo_tema": "Polo Sul",
-  "ultima_execucao": "2026-12-16T22:49+00:00",
+  "proximo_tema": "Sol da meia-noite",
+  "ultima_execucao": "2026-12-16T23:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 36,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Gondwana",
+  "origem_do_proximo": "Polo Sul",
   "via_do_proximo": {
-    "de": "Gondwana",
+    "de": "Polo Sul",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 28,
+  "tedio": 31,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -250,18 +250,20 @@
         "id": 407,
         "tipo": "ratinho",
         "desde": "2026-12-17T00:02:59+00:00",
-        "ate": "2026-12-17T01:12:04+00:00"
+        "ate": "2026-12-17T00:27:27+00:00",
+        "fim": {
+          "quando": "2026-12-17T00:27:21+00:00",
+          "resultado": "fugiu"
+        }
+      },
+      {
+        "id": 408,
+        "tipo": "coruja",
+        "desde": "2026-12-17T00:25:16+00:00",
+        "ate": "2026-12-17T01:38:33+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T08:42:33+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-15T09:35:18+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-15T09:43:13+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -413,9 +415,17 @@
       {
         "quando": "2026-12-17T00:02:59+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-17T00:25:16+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-17T00:27:21+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 407,
-    "agenda_ate": "2026-12-17T00:19:55+00:00"
+    "seq": 408,
+    "agenda_ate": "2026-12-17T00:44:31+00:00"
   }
 }

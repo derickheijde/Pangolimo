@@ -2716,5 +2716,23 @@
     "origem": "Gondwana",
     "vezes": 0,
     "desde": "2026-12-16T22:49+00:00"
+  },
+  {
+    "tema": "Polo Sul",
+    "origem": "Gondwana",
+    "vezes": 1,
+    "desde": "2026-12-16T23:14+00:00"
+  },
+  {
+    "tema": "Antártida",
+    "origem": "Polo Sul",
+    "vezes": 0,
+    "desde": "2026-12-16T23:14+00:00"
+  },
+  {
+    "tema": "Gelo",
+    "origem": "Polo Sul",
+    "vezes": 0,
+    "desde": "2026-12-16T23:14+00:00"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 18,
-    "quando": "2026-11-22T22:27+00:00",
-    "atividade": "pesquisa",
-    "tema": "cultivo de fungos",
-    "fonte": "https://pt.wikipedia.org/wiki/Formiga-cortadeira",
-    "texto": "Já são sete horas da noite e o tempo está bem calmo lá fora. Fiquei aqui no computador lendo sobre as formigas-cortadeiras e descobri que elas cultivam plantinhas de fungo no escuro da terra. Minhas escamas deixaram um brilho verde na cadeira enquanto eu lia tudo bem quietinho. Acho muito bonito como bichinhos tão pequenos conseguem cuidar de uma horta inteira embaixo do chão.",
-    "aprendeu": "As formigas-cortadeiras cultivam fungos dentro do formigueiro para usar como alimento.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0018.svg",
-    "titulo_desenho": "Horta da Formiga",
-    "via": null,
-    "via_sorteio": null
-  },
-  {
     "id": 19,
     "quando": "2026-11-22T22:58+00:00",
     "atividade": "pesquisa",
@@ -4481,5 +4467,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma coruja"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T02:56+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Dei uma voltinha rápida pela grama úmida do quintal, deixando meu rastro verde brilhante no escuro. Brinquei um pouquinho perto do cupinzeiro, sentindo o ventinho fresco da noite. Fiquei um pouco cansado, mas foi divertido correr na grama.",
+    "aprendeu": "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Rastro verde na grama",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "brincando na grama"
   }
 ]

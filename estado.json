@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 28,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 21,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.496
+      "recente": 1.485
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.029
+      "recente": 3.007
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.031
+      "recente": 2.016
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.883
+      "recente": 1.869
     },
     {
       "tema": "Fauna",
       "peso": 2,
-      "recente": 1.971
+      "recente": 1.957
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.855
+      "recente": 1.841
     },
     {
       "tema": "rainhas das formigas",
@@ -44,27 +44,22 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.47
+      "recente": 1.459
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.333
+      "recente": 1.323
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.084
+      "recente": 1.076
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.928
-    },
-    {
-      "tema": "Peregrinação",
-      "peso": 3,
-      "recente": 0.916
+      "recente": 0.921
     },
     {
       "tema": "soldados formigas",
@@ -72,89 +67,94 @@
       "recente": 0.016
     },
     {
+      "tema": "Peregrinação",
+      "peso": 3,
+      "recente": 0.909
+    },
+    {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.192
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.126
+      "recente": 1.118
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.062
+      "recente": 1.054
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.038
+      "recente": 1.03
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.013
+      "recente": 1.006
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.869
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.763
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.448
+      "recente": 0.445
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.106
+      "recente": 0.105
+    },
+    {
+      "tema": "fases da lua",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Biota (ecologia)",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Megafauna",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.677
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.664
+      "recente": 0.659
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.338
+      "recente": 0.336
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.637
+      "recente": 0.632
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.585
-    },
-    {
-      "tema": "Rádula",
-      "peso": 1,
-      "recente": 0.883
+      "recente": 0.581
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra."
   ],
   "proximo_tema": "Invertebrados",
-  "ultima_execucao": "2026-12-16T05:25+00:00",
+  "ultima_execucao": "2026-12-16T05:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 52,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Fauna",
   "via_do_proximo": {
     "de": "Fauna",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 15,
+  "tedio": 18,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -391,6 +391,6 @@
       }
     ],
     "seq": 393,
-    "agenda_ate": "2026-12-16T06:55:19+00:00"
+    "agenda_ate": "2026-12-16T07:25:25+00:00"
   }
 }

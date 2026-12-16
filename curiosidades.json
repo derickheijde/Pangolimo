@@ -1,19 +1,5 @@
 [
   {
-    "id": 22,
-    "pergunta": "Será que esses esquilos conseguem lembrar de todos os lugares onde esconderam as nozes no meio de tanta folha voando?",
-    "termo": "memoria de esquilo",
-    "origem": "conversando com um esquilo",
-    "entrada": 87,
-    "criada": "2026-11-27T16:25+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T16:25+00:00"
-  },
-  {
     "id": 23,
     "pergunta": "Será que os esquilos que vêm no meu quintal lembram de todos os buraquinhos onde esconderam as sementes na terra?",
     "termo": "Esquilo-arborícola",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T05:25+00:00"
+  },
+  {
+    "id": 226,
+    "pergunta": "Será que a lua também fica sonolenta quando o sol nasce e ela precisa ir descansar?",
+    "termo": "sono da lua",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2026-12-16T05:55+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T05:55+00:00"
   }
 ]

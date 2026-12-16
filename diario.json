@@ -1,19 +1,5 @@
 [
   {
-    "id": 27,
-    "quando": "2026-11-23T06:25+00:00",
-    "atividade": "programa",
-    "tema": "Pitheciidae",
-    "fonte": "https://pt.wikipedia.org/wiki/Pitheciidae",
-    "texto": "Oi, diário. Eu estava no sofá quentinho e, sem querer, deixei o controle remoto cair e mudou para um programa sobre macacos chamados piteciídeos. Descobri que existem bichos como os uacaris e os cuxiús dentro dessa família. Achei curioso que eles têm tantos nomes diferentes e vivem em lugares com árvores. Fiquei enroladinho no sofá com meu limo verde brilhante, pensando em como o mundo tem bichos variados. No fim, sem querer, apertei o botão errado de novo e caí num programa sobre Fanchangia.",
-    "aprendeu": "Os piteciídeos são uma família de macacos do Novo Mundo que inclui uacaris e cuxiús.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0027.svg",
-    "titulo_desenho": "Macaco na arvore",
-    "via": "Lêmure",
-    "via_sorteio": true
-  },
-  {
     "id": 28,
     "quando": "2026-11-23T06:52+00:00",
     "atividade": "comida",
@@ -4489,6 +4475,21 @@
     "titulo_desenho": "lesma respirando no ar",
     "via": "Lesma",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T16:17+00:00",
+    "atividade": "pesquisa",
+    "tema": "Pérmico",
+    "fonte": "https://pt.wikipedia.org/wiki/P%C3%A9rmico",
+    "texto": "Cliquei sem querer numa letrinha azul e caí numa época muito antiga chamada Pérmico. Fiquei sabendo que antigamente a terra inteira era colada numa coisa só chamada Pangeia, no meio de uma água sem fim. Fico pensando se um bichinho com passos miúdos como os meus conseguiria andar por todo esse mundão sem tropeçar. Meu limo parece até um pouquinho quentinho hoje, mas minha cabeça está pesada. Vou desligar a telinha e me enrolar na cama para tirar uma boa soneca.",
+    "aprendeu": "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "A terra toda juntinha",
+    "via": "Pulmonata",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

@@ -2690,7 +2690,19 @@
   {
     "tema": "Pérmico",
     "origem": "Pulmonata",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-16T13:39+00:00"
+  },
+  {
+    "tema": "Pangeia",
+    "origem": "Pérmico",
+    "vezes": 0,
+    "desde": "2026-12-16T16:17+00:00"
+  },
+  {
+    "tema": "Gondwana",
+    "origem": "Pérmico",
+    "vezes": 0,
+    "desde": "2026-12-16T16:17+00:00"
   }
 ]

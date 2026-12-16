@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 44,
+  "energia": 32,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.244
+      "recente": 2.232
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.599
+      "recente": 2.585
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.654
+      "recente": 2.639
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.741
+      "recente": 1.731
+    },
+    {
+      "tema": "Pérmico",
+      "peso": 2,
+      "recente": 1.963
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.918
+      "recente": 1.908
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.614
-    },
-    {
-      "tema": "Invertebrados",
-      "peso": 2,
-      "recente": 1.815
+      "recente": 1.605
     },
     {
       "tema": "rainhas das formigas",
@@ -47,24 +47,29 @@
       "recente": 0.03
     },
     {
+      "tema": "Invertebrados",
+      "peso": 2,
+      "recente": 1.805
+    },
+    {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.591
+      "recente": 1.582
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.262
+      "recente": 1.255
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.142
+      "recente": 1.136
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.93
+      "recente": 0.925
     },
     {
       "tema": "soldados formigas",
@@ -74,52 +79,52 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.796
+      "recente": 0.792
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.786
+      "recente": 0.782
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.025
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.961
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.91
+      "recente": 0.905
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.891
+      "recente": 0.886
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.87
+      "recente": 0.865
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.752
+      "recente": 0.748
     },
     {
-      "tema": "Pérmico",
+      "tema": "Pangeia",
       "peso": 1,
-      "recente": 0.968
+      "recente": 1.0
     },
     {
-      "tema": "Groenlândia",
-      "peso": 3,
-      "recente": 0.383
+      "tema": "Gondwana",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Verso livre",
@@ -127,34 +132,29 @@
       "recente": 0.089
     },
     {
-      "tema": "Lesma",
-      "peso": 1,
-      "recente": 0.951
-    },
-    {
-      "tema": "Respiração cutânea",
-      "peso": 1,
-      "recente": 0.951
+      "tema": "Groenlândia",
+      "peso": 3,
+      "recente": 0.381
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.66
+      "recente": 0.656
     },
     {
-      "tema": "Taj Mahal",
-      "peso": 2,
-      "recente": 0.585
+      "tema": "Lesma",
+      "peso": 1,
+      "recente": 0.946
+    },
+    {
+      "tema": "Respiração cutânea",
+      "peso": 1,
+      "recente": 0.946
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.292
-    },
-    {
-      "tema": "fases da lua",
-      "peso": 1,
-      "recente": 0.865
+      "recente": 0.29
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
     "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
     "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
@@ -203,18 +202,19 @@
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral.",
     "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão.",
     "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
-    "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão."
+    "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
+    "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa."
   ],
-  "proximo_tema": "Pérmico",
-  "ultima_execucao": "2026-12-16T15:55+00:00",
+  "proximo_tema": "Gondwana",
+  "ultima_execucao": "2026-12-16T16:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 31,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Pulmonata",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Pérmico",
   "via_do_proximo": {
-    "de": "Pulmonata",
-    "sorteado": true,
+    "de": "Pérmico",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T15:26+00:00"
   },
-  "tedio": 15,
+  "tedio": 17,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T17:25:29+00:00"
+    "agenda_ate": "2026-12-16T17:47:47+00:00"
   }
 }

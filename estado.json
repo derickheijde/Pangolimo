@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 49,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.3
+      "recente": 2.271
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.664
+      "recente": 2.631
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.721
+      "recente": 2.687
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.784
+      "recente": 1.762
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.967
+      "recente": 1.942
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.654
+      "recente": 1.633
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.837
     },
     {
       "tema": "rainhas das formigas",
@@ -49,22 +49,22 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.63
+      "recente": 1.61
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.293
+      "recente": 1.277
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.171
+      "recente": 1.156
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.954
+      "recente": 0.942
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.816
+      "recente": 0.806
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.806
+      "recente": 0.796
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.056
+      "recente": 1.043
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.99
+      "recente": 0.978
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.933
+      "recente": 0.921
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.913
+      "recente": 0.902
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.891
+      "recente": 0.88
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.761
     },
     {
       "tema": "Pérmico",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.98
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.393
+      "recente": 0.388
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.091
+      "recente": 0.09
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.975
+      "recente": 0.963
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.975
+      "recente": 0.963
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.668
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.592
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.299
+      "recente": 0.295
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.886
+      "recente": 0.875
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão."
   ],
   "proximo_tema": "Pérmico",
-  "ultima_execucao": "2026-12-16T14:13+00:00",
+  "ultima_execucao": "2026-12-16T15:05+00:00",
   "tipo": "Limo / Terra",
-  "fome": 9,
+  "fome": 18,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-16T15:07+00:00"
   },
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Pulmonata",
   "via_do_proximo": {
     "de": "Pulmonata",
@@ -222,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "uma animação",
+    "genero": "jornal",
+    "descricao": "o telejornal",
     "tema": null,
-    "desde": "2026-12-16T11:58+00:00"
+    "desde": "2026-12-16T15:05+00:00"
   },
-  "tedio": 5,
+  "tedio": 10,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -258,12 +258,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 396,
-        "tipo": "borboleta",
-        "desde": "2026-12-16T11:09:12+00:00",
-        "ate": "2026-12-16T12:22:02+00:00"
-      },
       {
         "id": 397,
         "tipo": "passarinho",
@@ -452,6 +446,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T15:43:18+00:00"
+    "agenda_ate": "2026-12-16T16:35:19+00:00"
   }
 }

@@ -3,43 +3,43 @@
   "especie": "pangolim",
   "energia": 32,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.232
+      "recente": 2.21
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.585
+      "recente": 2.56
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.639
+      "recente": 2.613
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.731
+      "recente": 1.714
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.944
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.889
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.605
+      "recente": 1.589
     },
     {
       "tema": "rainhas das formigas",
@@ -49,27 +49,27 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.805
+      "recente": 1.787
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.567
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.255
+      "recente": 1.243
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.136
+      "recente": 1.125
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.925
+      "recente": 0.916
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.792
+      "recente": 0.784
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.782
+      "recente": 0.774
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.025
+      "recente": 1.015
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.961
+      "recente": 0.952
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.905
+      "recente": 0.896
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.886
+      "recente": 0.877
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.865
+      "recente": 0.857
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.741
     },
     {
       "tema": "Pangeia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.99
     },
     {
       "tema": "Gondwana",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.99
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.089
+      "recente": 0.088
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.381
+      "recente": 0.377
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.656
+      "recente": 0.65
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.946
+      "recente": 0.937
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.946
+      "recente": 0.937
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.29
+      "recente": 0.287
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa."
   ],
   "proximo_tema": "Gondwana",
-  "ultima_execucao": "2026-12-16T16:17+00:00",
+  "ultima_execucao": "2026-12-16T16:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 38,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Pérmico",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T15:26+00:00"
   },
-  "tedio": 17,
+  "tedio": 21,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -254,12 +254,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 398,
-        "tipo": "esquilo",
-        "desde": "2026-12-16T13:44:31+00:00",
-        "ate": "2026-12-16T14:34:15+00:00"
-      },
       {
         "id": 399,
         "tipo": "borboleta",
@@ -436,6 +430,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T17:47:47+00:00"
+    "agenda_ate": "2026-12-16T18:27:37+00:00"
   }
 }

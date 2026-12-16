@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 46,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.015
+      "recente": 1.999
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.334
+      "recente": 2.315
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.381
+      "recente": 2.362
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.896
+      "recente": 1.881
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.562
+      "recente": 1.549
     },
     {
       "tema": "rainhas das formigas",
@@ -39,37 +39,37 @@
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.77
+      "recente": 1.756
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.446
+      "recente": 1.434
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.721
+      "recente": 1.707
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.614
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.134
+      "recente": 1.125
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.429
+      "recente": 1.417
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.027
+      "recente": 1.019
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.835
+      "recente": 0.828
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.714
+      "recente": 0.708
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.705
+      "recente": 0.699
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.918
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.868
+      "recente": 0.861
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.809
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.793
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.775
+    },
+    {
+      "tema": "Sol da meia-noite",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Criosfera",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Horizonte",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Polo Sul",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Antártida",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Gelo",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Paleogeografia",
       "peso": 1,
-      "recente": 0.994
-    },
-    {
-      "tema": "Verso livre",
-      "peso": 4,
-      "recente": 0.078
-    },
-    {
-      "tema": "Biosfera",
-      "peso": 2,
-      "recente": 0.676
-    },
-    {
-      "tema": "Groenlândia",
-      "peso": 3,
-      "recente": 0.344
+      "recente": 0.986
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
     "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
     "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
@@ -203,17 +202,18 @@
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
     "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
-    "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida."
+    "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida.",
+    "Aprendi que o sol da meia-noite é um fenômeno onde o sol fica visível por 24 horas perto dos polos da Terra."
   ],
-  "proximo_tema": "Sol da meia-noite",
-  "ultima_execucao": "2026-12-16T23:14+00:00",
+  "proximo_tema": "Criosfera",
+  "ultima_execucao": "2026-12-16T23:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 42,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Polo Sul",
+  "origem_do_proximo": "Sol da meia-noite",
   "via_do_proximo": {
-    "de": "Polo Sul",
+    "de": "Sol da meia-noite",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 31,
+  "tedio": 34,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -426,6 +426,6 @@
       }
     ],
     "seq": 408,
-    "agenda_ate": "2026-12-17T00:44:31+00:00"
+    "agenda_ate": "2026-12-17T01:17:41+00:00"
   }
 }

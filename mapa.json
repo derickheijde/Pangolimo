@@ -2734,5 +2734,23 @@
     "origem": "Polo Sul",
     "vezes": 0,
     "desde": "2026-12-16T23:14+00:00"
+  },
+  {
+    "tema": "Sol da meia-noite",
+    "origem": "Polo Sul",
+    "vezes": 1,
+    "desde": "2026-12-16T23:47+00:00"
+  },
+  {
+    "tema": "Criosfera",
+    "origem": "Sol da meia-noite",
+    "vezes": 0,
+    "desde": "2026-12-16T23:47+00:00"
+  },
+  {
+    "tema": "Horizonte",
+    "origem": "Sol da meia-noite",
+    "vezes": 0,
+    "desde": "2026-12-16T23:47+00:00"
   }
 ]

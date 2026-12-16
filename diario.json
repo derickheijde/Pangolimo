@@ -1,19 +1,5 @@
 [
   {
-    "id": 30,
-    "quando": "2026-11-23T09:03+00:00",
-    "atividade": "pesquisa",
-    "tema": "Bonobo",
-    "fonte": "https://pt.wikipedia.org/wiki/Bonobo",
-    "texto": "A chuva fina ainda cai lá fora e minhas patinhas deixam um brilho verde no chão enquanto digito devagar. Fiquei sabendo que o bonobo é um parente dos grandes primatas que vive na Bacia do Congo e gosta de comer muitas frutas e folhas na floresta. Ele tem o rosto bem escuro e braços compridos, parecendo um primo distante dos hominídeos que eu tinha lido antes. Meu soninho está chegando e minhas pálpebras estão pesadinhas, mas, sem querer, cliquei em um link chamado Estado de conservação.",
-    "aprendeu": "Os bonobos são encontrados na Bacia do Congo e se alimentam principalmente de frutas e folhas.",
-    "humor": "com sono",
-    "desenho": "desenhos/0030.svg",
-    "titulo_desenho": "Bonobo na floresta",
-    "via": "Fanchangia",
-    "via_sorteio": false
-  },
-  {
     "id": 31,
     "quando": "2026-11-23T12:12+00:00",
     "atividade": "pesquisa",
@@ -4491,6 +4477,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Gelo no sul",
     "via": "Gondwana",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T23:47+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sol da meia-noite",
+    "fonte": "https://pt.wikipedia.org/wiki/Sol_da_meia-noite",
+    "texto": "Fiquei piscando os olhos bem devagar para a tela escura do computador, porque já são oito horas e minha energia está meio baixinha. Li sobre um tal de sol da meia-noite, que brilha o dia inteiro lá em cima no Polo Sul e no Polo Norte onde o gelo se move. Fiquei imaginando se esse sol lá longe é brilhante igual ao rastro de limo verdinho que deixo no chão da minha casinha. Com meus traços de giz de cera tortos, tentei desenhar essa luz que não quer ir embora de jeito nenhum.",
+    "aprendeu": "Aprendi que o sol da meia-noite é um fenômeno onde o sol fica visível por 24 horas perto dos polos da Terra.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Sol da Meia-Noite no Gelo",
+    "via": "Polo Sul",
     "via_sorteio": false,
     "rotulo": null
   }

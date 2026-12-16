@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.446
+      "recente": 1.427
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.929
+      "recente": 2.89
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.963
+      "recente": 1.937
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.821
+      "recente": 1.796
     },
     {
       "tema": "Fauna",
       "peso": 2,
-      "recente": 1.907
+      "recente": 1.881
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.793
+      "recente": 1.769
     },
     {
       "tema": "rainhas das formigas",
@@ -44,22 +44,22 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.421
+      "recente": 1.402
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.288
+      "recente": 1.271
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.048
+      "recente": 1.034
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.897
+      "recente": 0.885
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +69,92 @@
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.885
+      "recente": 0.873
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.161
+      "recente": 1.145
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.074
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.012
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.004
+      "recente": 0.99
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.98
+      "recente": 0.967
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.836
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.734
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.433
+      "recente": 0.427
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.102
+      "recente": 0.101
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.961
     },
     {
       "tema": "Biota (ecologia)",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.954
     },
     {
       "tema": "Megafauna",
       "peso": 1,
-      "recente": 0.967
+      "recente": 0.954
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.659
+      "recente": 0.65
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.641
+      "recente": 0.632
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.328
+      "recente": 0.324
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.615
+      "recente": 0.607
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.566
+      "recente": 0.558
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra."
   ],
   "proximo_tema": "Invertebrados",
-  "ultima_execucao": "2026-12-16T07:43+00:00",
+  "ultima_execucao": "2026-12-16T08:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 60,
+  "fome": 4,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Fauna",
   "via_do_proximo": {
     "de": "Fauna",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 28,
+  "tedio": 34,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 394,
-    "agenda_ate": "2026-12-16T09:13:41+00:00"
+    "agenda_ate": "2026-12-16T10:09:17+00:00"
   }
 }

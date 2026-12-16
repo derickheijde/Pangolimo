@@ -1,19 +1,5 @@
 [
   {
-    "id": 21,
-    "pergunta": "Será que essa aranha que desce na minha parede tem muitos filhotinhos escondidos lá em cima no teto?",
-    "termo": "filhotes de aranha",
-    "origem": "conversando com uma aranha",
-    "entrada": 86,
-    "criada": "2026-11-27T15:15+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T15:15+00:00"
-  },
-  {
     "id": 22,
     "pergunta": "Será que esses esquilos conseguem lembrar de todos os lugares onde esconderam as nozes no meio de tanta folha voando?",
     "termo": "memoria de esquilo",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T03:57+00:00"
+  },
+  {
+    "id": 225,
+    "pergunta": "Será que essa deusa romana da terra chamada Fauna também gostava de dormir de dia igual a mim?",
+    "termo": "Fauna",
+    "origem": "lendo sobre Fauna",
+    "entrada": 301,
+    "criada": "2026-12-16T05:25+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T05:25+00:00"
   }
 ]

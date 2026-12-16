@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 42,
+  "energia": 28,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.506
+      "recente": 1.496
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.049
+      "recente": 3.029
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.044
+      "recente": 2.031
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.895
+      "recente": 1.883
+    },
+    {
+      "tema": "Fauna",
+      "peso": 2,
+      "recente": 1.971
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.867
+      "recente": 1.855
     },
     {
       "tema": "rainhas das formigas",
@@ -39,32 +44,27 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.48
+      "recente": 1.47
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.342
+      "recente": 1.333
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.091
+      "recente": 1.084
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.934
+      "recente": 0.928
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.922
-    },
-    {
-      "tema": "Arranha-céu",
-      "peso": 2,
-      "recente": 1.209
+      "recente": 0.916
     },
     {
       "tema": "soldados formigas",
@@ -72,89 +72,89 @@
       "recente": 0.016
     },
     {
+      "tema": "Arranha-céu",
+      "peso": 2,
+      "recente": 1.201
+    },
+    {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.133
+      "recente": 1.126
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.069
+      "recente": 1.062
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.038
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.013
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.875
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.769
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.451
+      "recente": 0.448
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.107
+      "recente": 0.106
+    },
+    {
+      "tema": "Biota (ecologia)",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Megafauna",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.687
-    },
-    {
-      "tema": "Fauna",
-      "peso": 1,
-      "recente": 0.977
+      "recente": 0.682
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.668
-    },
-    {
-      "tema": "Rio Yamuna",
-      "peso": 2,
-      "recente": 0.641
+      "recente": 0.664
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.34
+      "recente": 0.338
     },
     {
-      "tema": "Rádula",
-      "peso": 1,
-      "recente": 0.889
+      "tema": "Rio Yamuna",
+      "peso": 2,
+      "recente": 0.637
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.589
+      "recente": 0.585
     },
     {
-      "tema": "Catedral de Nidaros",
-      "peso": 2,
-      "recente": 0.555
-    },
-    {
-      "tema": "Polyplacophora",
+      "tema": "Rádula",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.883
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
     "Aprendi que a Biblioteca Apostólica Vaticana foi fundada em 1450 e é uma das mais antigas da Europa.",
@@ -203,17 +202,18 @@
     "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente.",
     "Aprendi que a coruja dá conselhos balançando a cabeça bem devagar.",
     "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão.",
-    "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros."
+    "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros.",
+    "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra."
   ],
-  "proximo_tema": "Fauna",
-  "ultima_execucao": "2026-12-16T04:58+00:00",
+  "proximo_tema": "Invertebrados",
+  "ultima_execucao": "2026-12-16T05:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 47,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Gastropoda",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Fauna",
   "via_do_proximo": {
-    "de": "Gastropoda",
+    "de": "Fauna",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 12,
+  "tedio": 15,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -391,6 +391,6 @@
       }
     ],
     "seq": 393,
-    "agenda_ate": "2026-12-16T06:28:04+00:00"
+    "agenda_ate": "2026-12-16T06:55:19+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 21,
-    "quando": "2026-11-22T23:56+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fui até o formigueiro no canto do meu quarto comer um pouco com a minha língua comprida. Enquanto engolia as formigas, fiquei pensando em como elas andam em fila certinha para cuidar da casa delas. Minha barriga ficou bem quentinha e agora estou com sono.",
-    "aprendeu": "As formigas andam em filas organizadas para encontrar comida para a colônia.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0021.svg",
-    "titulo_desenho": "Minha refeição no formigueiro",
-    "via": null,
-    "via_sorteio": null
-  },
-  {
     "id": 22,
     "quando": "2026-11-23T00:28+00:00",
     "atividade": "clima",
@@ -4483,6 +4469,21 @@
     "titulo_desenho": "A lua e o parapeito brilhante",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T05:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fauna",
+    "fonte": "https://pt.wikipedia.org/wiki/Fauna",
+    "texto": "São duas horas da manhã e meus olhinhos já estão bem pesadinhos na frente da tela. Li que a palavra fauna veio de uma deusa romana da terra e dos bichinhos, e que os livros que guardam os nomes dos animais também se chamam assim. Fiquei pensando se a minha toca e o meu quintal formam uma pequena fauna particular no meio do silêncio da noite. Deixei um rastro brilhante de limo verde vindo até a cama, e acho que agora vou só me enrolar no meu cantinho.",
+    "aprendeu": "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Deusa e bichinhos",
+    "via": "Gastropoda",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

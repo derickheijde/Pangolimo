@@ -1,19 +1,5 @@
 [
   {
-    "id": 26,
-    "quando": "2026-11-23T04:32+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fiquei sentadinho na janela olhando a lua redonda brilhar lá no céu escuro. Deixei um pouco do meu limo verde no parapeito enquanto olhava as estrelas. Me perguntei se a lua é redonda e dura igualzinha a uma casquinha de formigueiro.",
-    "aprendeu": "",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0026.svg",
-    "titulo_desenho": "A lua verde",
-    "via": null,
-    "via_sorteio": null
-  },
-  {
     "id": 27,
     "quando": "2026-11-23T06:25+00:00",
     "atividade": "programa",
@@ -4489,5 +4475,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com um passarinho"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T13:39+00:00",
+    "atividade": "pesquisa",
+    "tema": "Pulmonata",
+    "fonte": "https://pt.wikipedia.org/wiki/Pulmonata",
+    "texto": "A tela do computador brilha fraquinha enquanto estou aqui sentado, sentindo um pouco de sono. Fiquei sabendo que a ordem Pulmonata junta várias lesmas e caracóis que vivem na terra firme. Eles conseguiram mudar a cavidade do manto para virar um pulmão de verdade e respirar o ar de fora. Meu corpinho verde-limo deixou um rastro brilhante no chão enquanto eu andava até a mesa. Sem querer, cliquei em um link bem pequenininho e fui parar numa tal de Pérmico que eu ainda não conheço.",
+    "aprendeu": "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "lesma respirando no ar",
+    "via": "Lesma",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,40 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 48,
   "dormindo": false,
-  "acao": "conversando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.332
+      "recente": 2.319
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.701
+      "recente": 2.686
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.759
+      "recente": 2.744
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.809
+      "recente": 1.799
+    },
+    {
+      "tema": "Pulmonata",
+      "peso": 2,
+      "recente": 1.983
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.677
+      "recente": 1.668
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.885
+      "recente": 1.875
     },
     {
       "tema": "rainhas das formigas",
@@ -44,22 +49,22 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.653
+      "recente": 1.644
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.311
+      "recente": 1.304
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.187
+      "recente": 1.181
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.967
+      "recente": 0.962
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +74,87 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.828
+      "recente": 0.823
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.817
+      "recente": 0.813
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.065
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.003
+      "recente": 0.998
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.946
+      "recente": 0.941
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.926
+      "recente": 0.921
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.903
+      "recente": 0.898
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.777
+    },
+    {
+      "tema": "Pérmico",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.398
+      "recente": 0.396
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.093
+      "recente": 0.092
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.988
-    },
-    {
-      "tema": "Pulmonata",
-      "peso": 1,
-      "recente": 0.988
+      "recente": 0.983
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.983
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.686
+      "recente": 0.682
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.607
+      "recente": 0.604
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.303
+      "recente": 0.301
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.898
-    },
-    {
-      "tema": "Biota (ecologia)",
-      "peso": 1,
-      "recente": 0.891
+      "recente": 0.893
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Jane Austen foi uma escritora inglesa que publicava seus romances anonimamente no século dezenove.",
     "Aprendi que Johan Christian Dahl foi um artista dinamarquês-norueguês conhecido como o pai da pintura de paisagem norueguesa.",
     "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
     "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
@@ -203,18 +202,23 @@
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral.",
     "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão.",
-    "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar."
+    "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
+    "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão."
   ],
-  "proximo_tema": "Pulmonata",
-  "ultima_execucao": "2026-12-16T13:17+00:00",
+  "proximo_tema": "Pérmico",
+  "ultima_execucao": "2026-12-16T13:39+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
-  "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Lesma",
+  "fome": 55,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-16T15:07+00:00"
+  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Pulmonata",
   "via_do_proximo": {
-    "de": "Lesma",
-    "sorteado": false,
+    "de": "Pulmonata",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-16T11:58+00:00"
   },
-  "tedio": 0,
+  "tedio": 2,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -286,10 +290,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T21:07:08+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-14T21:11:53+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -439,19 +439,19 @@
         "texto": "um passarinho pousou na árvore"
       },
       {
+        "quando": "2026-12-16T13:17:10+00:00",
+        "texto": "Pangolimo conversou com um passarinho"
+      },
+      {
         "quando": "2026-12-16T13:44:31+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
       },
       {
         "quando": "2026-12-16T14:13:30+00:00",
         "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-16T13:17:10+00:00",
-        "texto": "Pangolimo conversou com um passarinho"
       }
     ],
     "seq": 400,
-    "agenda_ate": "2026-12-16T14:47:10+00:00"
+    "agenda_ate": "2026-12-16T15:09:45+00:00"
   }
 }

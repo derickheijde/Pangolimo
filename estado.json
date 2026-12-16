@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 46,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.271
+      "recente": 2.26
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.631
+      "recente": 2.618
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.687
+      "recente": 2.673
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.762
+      "recente": 1.753
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.942
+      "recente": 1.932
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.633
+      "recente": 1.625
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.837
+      "recente": 1.828
     },
     {
       "tema": "rainhas das formigas",
@@ -49,22 +49,22 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.602
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.277
+      "recente": 1.271
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.156
+      "recente": 1.15
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.942
+      "recente": 0.937
     },
     {
       "tema": "soldados formigas",
@@ -74,52 +74,52 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.806
+      "recente": 0.802
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.796
+      "recente": 0.792
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.043
+      "recente": 1.038
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.973
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.916
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.902
+      "recente": 0.897
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.876
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.761
+      "recente": 0.757
     },
     {
       "tema": "Pérmico",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.975
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.388
+      "recente": 0.386
     },
     {
       "tema": "Verso livre",
@@ -129,32 +129,32 @@
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.958
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.958
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.668
+      "recente": 0.665
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.592
+      "recente": 0.589
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.295
+      "recente": 0.294
     },
     {
       "tema": "fases da lua",
       "peso": 1,
-      "recente": 0.875
+      "recente": 0.871
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão."
   ],
   "proximo_tema": "Pérmico",
-  "ultima_execucao": "2026-12-16T15:05+00:00",
+  "ultima_execucao": "2026-12-16T15:26+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-16T15:07+00:00"
-  },
+  "fome": 22,
+  "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Pulmonata",
   "via_do_proximo": {
@@ -222,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "jornal",
-    "descricao": "o telejornal",
+    "genero": "musical",
+    "descricao": "um clipe de música",
     "tema": null,
-    "desde": "2026-12-16T15:05+00:00"
+    "desde": "2026-12-16T15:26+00:00"
   },
-  "tedio": 10,
+  "tedio": 12,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -446,6 +442,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T16:35:19+00:00"
+    "agenda_ate": "2026-12-16T16:56:04+00:00"
   }
 }

@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.104
+      "recente": 2.084
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.437
+      "recente": 2.414
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.488
+      "recente": 2.464
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.632
+      "recente": 1.617
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.85
+      "recente": 1.832
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.798
+      "recente": 1.781
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.511
+      "recente": 1.497
     },
     {
       "tema": "rainhas das formigas",
@@ -49,27 +49,27 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.7
+      "recente": 1.684
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.479
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.184
+      "recente": 1.173
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.072
+      "recente": 1.062
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.872
+      "recente": 0.864
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.746
+      "recente": 0.739
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.736
+      "recente": 0.729
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.957
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.898
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.844
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.834
+      "recente": 0.826
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.808
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.698
     },
     {
       "tema": "Pangeia",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.934
     },
     {
       "tema": "Gondwana",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.934
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.082
+      "recente": 0.081
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.359
+      "recente": 0.356
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.619
+      "recente": 0.613
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.884
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.884
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.272
+      "recente": 0.269
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa."
   ],
   "proximo_tema": "Gondwana",
-  "ultima_execucao": "2026-12-16T20:17+00:00",
+  "ultima_execucao": "2026-12-16T20:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 61,
+  "fome": 14,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Pérmico",
   "via_do_proximo": {
     "de": "Pérmico",
@@ -223,7 +223,7 @@
     "tema": "Gondwana",
     "desde": "2026-12-16T17:19+00:00"
   },
-  "tedio": 13,
+  "tedio": 17,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -239,21 +239,27 @@
         "tipo": "borboleta",
         "desde": "2026-12-16T19:13:19+00:00",
         "ate": "2026-12-16T20:21:55+00:00"
+      },
+      {
+        "id": 404,
+        "tipo": "esquilo",
+        "desde": "2026-12-16T21:52:52+00:00",
+        "ate": "2026-12-16T22:38:57+00:00"
+      },
+      {
+        "id": 405,
+        "tipo": "aranha",
+        "desde": "2026-12-16T22:05:51+00:00",
+        "ate": "2026-12-16T23:06:34+00:00"
+      },
+      {
+        "id": 406,
+        "tipo": "ratinho",
+        "desde": "2026-12-16T22:14:31+00:00",
+        "ate": "2026-12-16T23:13:21+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T04:13:11+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-15T04:21:38+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
-      {
-        "quando": "2026-12-15T04:25:17+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-15T04:33:54+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -401,9 +407,21 @@
       {
         "quando": "2026-12-16T19:13:19+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-16T21:52:52+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-16T22:05:51+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-16T22:14:31+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 403,
-    "agenda_ate": "2026-12-16T21:47:46+00:00"
+    "seq": 406,
+    "agenda_ate": "2026-12-16T22:26:37+00:00"
   }
 }

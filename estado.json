@@ -3,43 +3,43 @@
   "especie": "pangolim",
   "energia": 32,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.21
+      "recente": 2.198
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.56
+      "recente": 2.546
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.613
+      "recente": 2.599
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.714
+      "recente": 1.705
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.944
+      "recente": 1.933
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.889
+      "recente": 1.879
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.589
+      "recente": 1.58
     },
     {
       "tema": "rainhas das formigas",
@@ -49,27 +49,27 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.787
+      "recente": 1.777
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.567
+      "recente": 1.559
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.243
+      "recente": 1.236
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.125
+      "recente": 1.119
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.916
+      "recente": 0.911
     },
     {
       "tema": "soldados formigas",
@@ -79,52 +79,52 @@
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.784
+      "recente": 0.78
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.774
+      "recente": 0.77
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.015
+      "recente": 1.01
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.947
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.896
+      "recente": 0.891
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.872
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.852
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.741
+      "recente": 0.737
     },
     {
       "tema": "Pangeia",
       "peso": 1,
-      "recente": 0.99
+      "recente": 0.985
     },
     {
       "tema": "Gondwana",
       "peso": 1,
-      "recente": 0.99
+      "recente": 0.985
     },
     {
       "tema": "Verso livre",
@@ -134,27 +134,27 @@
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.377
+      "recente": 0.375
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.65
+      "recente": 0.646
     },
     {
       "tema": "Lesma",
       "peso": 1,
-      "recente": 0.937
+      "recente": 0.932
     },
     {
       "tema": "Respiração cutânea",
       "peso": 1,
-      "recente": 0.937
+      "recente": 0.932
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.287
+      "recente": 0.285
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa."
   ],
   "proximo_tema": "Gondwana",
-  "ultima_execucao": "2026-12-16T16:57+00:00",
+  "ultima_execucao": "2026-12-16T17:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 42,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Pérmico",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um clipe de música",
-    "tema": null,
-    "desde": "2026-12-16T15:26+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Gondwana",
+    "tema": "Gondwana",
+    "desde": "2026-12-16T17:19+00:00"
   },
-  "tedio": 21,
+  "tedio": 23,
   "cena": {
     "id": 400,
     "quando": "2026-12-16T13:17:10+00:00",
@@ -430,6 +430,6 @@
       }
     ],
     "seq": 401,
-    "agenda_ate": "2026-12-16T18:27:37+00:00"
+    "agenda_ate": "2026-12-16T18:49:34+00:00"
   }
 }

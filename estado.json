@@ -3,33 +3,33 @@
   "especie": "pangolim",
   "energia": 42,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.518
+      "recente": 1.506
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.073
+      "recente": 3.049
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.06
+      "recente": 2.044
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.91
+      "recente": 1.895
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.867
     },
     {
       "tema": "rainhas das formigas",
@@ -39,32 +39,32 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.491
+      "recente": 1.48
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.352
+      "recente": 1.342
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.099
+      "recente": 1.091
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.941
+      "recente": 0.934
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.929
+      "recente": 0.922
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.218
+      "recente": 1.209
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.142
+      "recente": 1.133
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.077
+      "recente": 1.069
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.053
+      "recente": 1.045
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.028
+      "recente": 1.02
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.881
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.774
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.454
+      "recente": 0.451
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.108
+      "recente": 0.107
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.687
     },
     {
       "tema": "Fauna",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.977
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.673
+      "recente": 0.668
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.646
+      "recente": 0.641
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.343
+      "recente": 0.34
     },
     {
       "tema": "Rádula",
       "peso": 1,
-      "recente": 0.896
+      "recente": 0.889
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.594
+      "recente": 0.589
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.559
+      "recente": 0.555
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.847
+      "recente": 0.84
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros."
   ],
   "proximo_tema": "Fauna",
-  "ultima_execucao": "2026-12-16T04:26+00:00",
+  "ultima_execucao": "2026-12-16T04:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 37,
+  "fome": 42,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Gastropoda",
@@ -223,18 +223,11 @@
     "tema": null,
     "desde": "2026-12-16T04:26+00:00"
   },
-  "tedio": 9,
+  "tedio": 12,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 392,
-        "tipo": "coruja",
-        "desde": "2026-12-16T01:16:08+00:00",
-        "ate": "2026-12-16T02:52:14+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-14T11:49:46+00:00",
@@ -398,6 +391,6 @@
       }
     ],
     "seq": 393,
-    "agenda_ate": "2026-12-16T05:56:06+00:00"
+    "agenda_ate": "2026-12-16T06:28:04+00:00"
   }
 }

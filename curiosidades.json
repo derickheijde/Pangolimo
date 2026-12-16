@@ -1656,20 +1656,6 @@
     "atualizada": "2026-12-07T18:44+00:00"
   },
   {
-    "id": 145,
-    "pergunta": "Será que os bichinhos da lama também deixam rastros brilhantes quando andam no escuro?",
-    "termo": "animais noturnos",
-    "origem": "rolando na lama",
-    "entrada": 229,
-    "criada": "2026-12-07T22:24+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T22:24+00:00"
-  },
-  {
     "id": 146,
     "pergunta": "Será que aqueles papéis de dinheiro antigo da crise do encilhamento serviam para os bichinhos fazerem caminhas quentinhas no inverno?",
     "termo": "Papel-moeda",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T09:12+00:00"
+  },
+  {
+    "id": 228,
+    "pergunta": "Será que o rastro brilhante que as lesmas deixam no escuro brilha da mesma cor verde-limo que o meu?",
+    "termo": "Muco de lesma",
+    "origem": "lendo sobre Lesma",
+    "entrada": 301,
+    "criada": "2026-12-16T12:26+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T12:26+00:00"
   }
 ]

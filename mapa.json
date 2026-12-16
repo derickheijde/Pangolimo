@@ -2668,5 +2668,23 @@
     "origem": "Fauna",
     "vezes": 1,
     "desde": "2026-12-16T09:12+00:00"
+  },
+  {
+    "tema": "Lesma",
+    "origem": "Invertebrados",
+    "vezes": 1,
+    "desde": "2026-12-16T12:26+00:00"
+  },
+  {
+    "tema": "Pulmonata",
+    "origem": "Lesma",
+    "vezes": 0,
+    "desde": "2026-12-16T12:26+00:00"
+  },
+  {
+    "tema": "Respiração cutânea",
+    "origem": "Lesma",
+    "vezes": 0,
+    "desde": "2026-12-16T12:26+00:00"
   }
 ]

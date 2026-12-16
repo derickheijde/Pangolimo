@@ -1,45 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 90,
+  "energia": 78,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 2.043
+      "recente": 2.027
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.366
+      "recente": 2.348
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.414
+      "recente": 2.396
+    },
+    {
+      "tema": "Gondwana",
+      "peso": 2,
+      "recente": 1.908
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.584
-    },
-    {
-      "tema": "Pérmico",
-      "peso": 2,
-      "recente": 1.795
-    },
-    {
-      "tema": "Pulmonata",
-      "peso": 2,
-      "recente": 1.745
-    },
-    {
-      "tema": "Carvão",
-      "peso": 3,
-      "recente": 1.466
+      "recente": 1.572
     },
     {
       "tema": "rainhas das formigas",
@@ -47,29 +37,39 @@
       "recente": 0.03
     },
     {
-      "tema": "Invertebrados",
+      "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.781
     },
     {
-      "tema": "Gastropoda",
+      "tema": "Carvão",
+      "peso": 3,
+      "recente": 1.455
+    },
+    {
+      "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.732
+    },
+    {
+      "tema": "Invertebrados",
+      "peso": 2,
+      "recente": 1.637
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.15
+      "recente": 1.141
+    },
+    {
+      "tema": "Gastropoda",
+      "peso": 2,
+      "recente": 1.438
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.041
-    },
-    {
-      "tema": "Cúpula geodésica",
-      "peso": 3,
-      "recente": 0.846
+      "recente": 1.033
     },
     {
       "tema": "soldados formigas",
@@ -77,84 +77,84 @@
       "recente": 0.016
     },
     {
+      "tema": "Cúpula geodésica",
+      "peso": 3,
+      "recente": 0.84
+    },
+    {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.724
+      "recente": 0.718
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.714
+      "recente": 0.709
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.938
+      "recente": 0.931
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.873
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.827
+      "recente": 0.821
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.804
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.786
+    },
+    {
+      "tema": "Geologia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Paleogeografia",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.685
-    },
-    {
-      "tema": "Pangeia",
-      "peso": 1,
-      "recente": 0.915
-    },
-    {
-      "tema": "Gondwana",
-      "peso": 1,
-      "recente": 0.915
+      "recente": 0.68
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.079
+      "recente": 0.078
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.349
+      "recente": 0.346
+    },
+    {
+      "tema": "Pangeia",
+      "peso": 1,
+      "recente": 0.908
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.6
-    },
-    {
-      "tema": "Lesma",
-      "peso": 1,
-      "recente": 0.866
-    },
-    {
-      "tema": "Respiração cutânea",
-      "peso": 1,
-      "recente": 0.866
+      "recente": 0.595
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.263
+      "recente": 0.261
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Catedral de Nidaros foi construída na Noruega sobre a tumba do rei Olavo II e se tornou a maior igreja da Escandinávia medieval.",
     "Aprendi que o Rei Olavo II da Noruega foi sepultado na Catedral de Nidaros e depois virou um santo muito importante.",
     "Aprendi que uma peregrinação é uma jornada longa até um lugar sagrado, frequentemente feita a pé, em busca de renovação ou transformação.",
     "Aprendi que o Himalaia é a mais alta cadeia montanhosa do mundo, conhecida como a morada da neve e lar do Monte Everest.",
@@ -203,17 +202,18 @@
     "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão.",
     "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
-    "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa."
+    "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
+    "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul."
   ],
-  "proximo_tema": "Gondwana",
-  "ultima_execucao": "2026-12-16T22:18+00:00",
+  "proximo_tema": "Polo Sul",
+  "ultima_execucao": "2026-12-16T22:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 32,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Pérmico",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Gondwana",
   "via_do_proximo": {
-    "de": "Pérmico",
+    "de": "Gondwana",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 25,
+  "tedio": 28,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 403,
-        "tipo": "borboleta",
-        "desde": "2026-12-16T19:13:19+00:00",
-        "ate": "2026-12-16T20:21:55+00:00"
-      },
       {
         "id": 404,
         "tipo": "esquilo",
@@ -251,13 +245,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-16T22:14:31+00:00",
         "ate": "2026-12-16T23:13:21+00:00"
+      },
+      {
+        "id": 407,
+        "tipo": "ratinho",
+        "desde": "2026-12-17T00:02:59+00:00",
+        "ate": "2026-12-17T01:12:04+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T04:33:54+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
       {
         "quando": "2026-12-15T08:42:33+00:00",
         "texto": "uma coruja pousou num galho"
@@ -413,9 +409,13 @@
       {
         "quando": "2026-12-16T22:14:31+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-17T00:02:59+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 406,
-    "agenda_ate": "2026-12-16T23:48:59+00:00"
+    "seq": 407,
+    "agenda_ate": "2026-12-17T00:19:55+00:00"
   }
 }

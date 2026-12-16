@@ -1,19 +1,5 @@
 [
   {
-    "id": 26,
-    "pergunta": "Será que esse esquilo voador lá do alto das árvores consegue ver o meu rastro verde-limo brilhando na grama quando passa planando de noite?",
-    "termo": "Petaurillus",
-    "origem": "lendo sobre Pteromyini",
-    "entrada": 92,
-    "criada": "2026-11-27T22:12+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-27T22:12+00:00"
-  },
-  {
     "id": 27,
     "pergunta": "Será que esses esquilos-voadores pequenininhos conseguem planar até a minha janela no escuro?",
     "termo": "Petaurillus hosei",
@@ -2816,5 +2802,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T16:17+00:00"
+  },
+  {
+    "id": 231,
+    "pergunta": "Será que os animaizinhos que andavam lá em Gondwana conseguiam atravessar andando de um pedaço que hoje é a África até a Antártida sem molhar as patinhas?",
+    "termo": "Polo Sul",
+    "origem": "lendo sobre Gondwana",
+    "entrada": 301,
+    "criada": "2026-12-16T22:49+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-16T22:49+00:00"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 28,
-    "quando": "2026-11-23T06:52+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "A barriga roncou baixinho lá pelas três da manhã, então fui até o formigueiro no canto do quarto. Estiquei minha língua comprida e pegajosa para pegar as formigas, pensando em como os soldados formigas protegem a casa delas. Deixei um rastro de limo verde no chão enquanto comia e fiquei satisfeito.",
-    "aprendeu": "",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0028.svg",
-    "titulo_desenho": "Minha refeição de formigas",
-    "via": null,
-    "via_sorteio": null
-  },
-  {
     "id": 29,
     "quando": "2026-11-23T08:49+00:00",
     "atividade": "pesquisa",
@@ -4490,6 +4476,21 @@
     "titulo_desenho": "A terra toda juntinha",
     "via": "Pulmonata",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T22:49+00:00",
+    "atividade": "pesquisa",
+    "tema": "Gondwana",
+    "fonte": "https://pt.wikipedia.org/wiki/Gondwana",
+    "texto": "A noite já caiu lá fora e meu corpinho brilha fraquinho na penumbra enquanto eu mexo no computador. Fui parar num lugar chamado Gondwana, que era um pedaço enorme de terra juntando um monte de países que hoje ficam bem longe uns dos outros. Fico imaginando como seria caminhar por um chão tão gigante assim, sem fim, onde a Antártida e a Índia eram vizinhas de grama e de pedra.",
+    "aprendeu": "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Terra grande unida",
+    "via": "Pérmico",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

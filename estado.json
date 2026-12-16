@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 72,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "Moluscos",
-      "peso": 4,
-      "recente": 3.209
+      "tema": "animais noturnos",
+      "peso": 11,
+      "recente": 1.577
     },
     {
-      "tema": "animais noturnos",
-      "peso": 10,
-      "recente": 0.58
+      "tema": "Moluscos",
+      "peso": 4,
+      "recente": 3.193
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.151
+      "recente": 2.14
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.994
+      "recente": 1.984
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.557
+      "recente": 1.549
     },
     {
       "tema": "rainhas das formigas",
@@ -39,32 +39,27 @@
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.413
+      "recente": 1.406
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.148
-    },
-    {
-      "tema": "Arranha-céu",
-      "peso": 2,
-      "recente": 1.273
+      "recente": 1.142
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.983
+      "recente": 0.978
+    },
+    {
+      "tema": "Arranha-céu",
+      "peso": 2,
+      "recente": 1.266
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.971
-    },
-    {
-      "tema": "Abertura econômica da China",
-      "peso": 2,
-      "recente": 1.192
+      "recente": 0.966
     },
     {
       "tema": "soldados formigas",
@@ -72,89 +67,94 @@
       "recente": 0.016
     },
     {
+      "tema": "Abertura econômica da China",
+      "peso": 2,
+      "recente": 1.186
+    },
+    {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.126
+      "recente": 1.12
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.1
+      "recente": 1.094
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.072
+      "recente": 1.067
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.922
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.814
+      "recente": 0.81
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.474
+      "recente": 0.472
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.723
-    },
-    {
-      "tema": "Agra",
-      "peso": 2,
-      "recente": 0.703
+      "recente": 0.719
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.114
+      "recente": 0.113
+    },
+    {
+      "tema": "Agra",
+      "peso": 2,
+      "recente": 0.699
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.675
-    },
-    {
-      "tema": "Rádula",
-      "peso": 1,
-      "recente": 0.935
-    },
-    {
-      "tema": "Gastropoda",
-      "peso": 1,
-      "recente": 0.935
+      "recente": 0.672
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.358
+      "recente": 0.356
+    },
+    {
+      "tema": "Rádula",
+      "peso": 1,
+      "recente": 0.93
+    },
+    {
+      "tema": "Gastropoda",
+      "peso": 1,
+      "recente": 0.93
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.62
+      "recente": 0.617
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.885
+      "recente": 0.88
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.583
+      "recente": 0.58
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.557
+      "recente": 0.554
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Benjamin Franklin foi um dos líderes que ajudou a fundar os Estados Unidos e escrevia jornais e almanaques.",
     "Aprendi que a Declaração de Independência dos Estados Unidos foi escrita em 1776 por um comitê que incluía Benjamin Franklin.",
     "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
     "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
@@ -203,14 +202,15 @@
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas.",
     "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas.",
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos.",
-    "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente."
+    "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente.",
+    "Aprendi que a coruja dá conselhos balançando a cabeça bem devagar."
   ],
   "proximo_tema": "Gastropoda",
-  "ultima_execucao": "2026-12-16T01:28+00:00",
+  "ultima_execucao": "2026-12-16T01:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 7,
+  "fome": 11,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Rádula",
   "via_do_proximo": {
     "de": "Rádula",
@@ -223,8 +223,34 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 4,
-  "cena": null,
+  "tedio": 0,
+  "cena": {
+    "id": 393,
+    "quando": "2026-12-16T01:49:16+00:00",
+    "tipo": "conversa",
+    "visitante": "coruja",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🦉"
+      },
+      {
+        "q": "p",
+        "e": "😮"
+      },
+      {
+        "q": "v",
+        "e": "🌙"
+      },
+      {
+        "q": "p",
+        "e": "🤩"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a coruja deu conselhos da noite",
+    "iniciou": "pangolimo"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -252,10 +278,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T10:08:05+00:00",
-        "texto": "Pangolimo conversou com uma lagarta"
-      },
       {
         "quando": "2026-12-14T10:20:26+00:00",
         "texto": "uma borboleta chegou voando"
@@ -415,9 +437,13 @@
       {
         "quando": "2026-12-16T01:28:54+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-16T01:49:16+00:00",
+        "texto": "Pangolimo conversou com uma coruja"
       }
     ],
-    "seq": 392,
-    "agenda_ate": "2026-12-16T02:58:54+00:00"
+    "seq": 393,
+    "agenda_ate": "2026-12-16T03:19:16+00:00"
   }
 }

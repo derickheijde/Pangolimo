@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 75,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.244
+      "recente": 3.209
     },
     {
       "tema": "animais noturnos",
       "peso": 10,
-      "recente": 0.586
+      "recente": 0.58
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.174
+      "recente": 2.151
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 2.016
+      "recente": 1.994
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.574
+      "recente": 1.557
     },
     {
       "tema": "rainhas das formigas",
@@ -39,32 +39,32 @@
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.428
+      "recente": 1.413
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.16
+      "recente": 1.148
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.273
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.994
+      "recente": 0.983
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.982
+      "recente": 0.971
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.205
+      "recente": 1.192
     },
     {
       "tema": "soldados formigas",
@@ -74,87 +74,87 @@
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.138
+      "recente": 1.126
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.1
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.084
+      "recente": 1.072
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.937
+      "recente": 0.927
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.823
+      "recente": 0.814
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.479
+      "recente": 0.474
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.723
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.703
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.115
+      "recente": 0.114
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.675
     },
     {
       "tema": "Rádula",
       "peso": 1,
-      "recente": 0.945
+      "recente": 0.935
     },
     {
       "tema": "Gastropoda",
       "peso": 1,
-      "recente": 0.945
+      "recente": 0.935
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.362
+      "recente": 0.358
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.627
+      "recente": 0.62
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.895
+      "recente": 0.885
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.589
+      "recente": 0.583
     },
     {
       "tema": "manuscritos antigos",
       "peso": 2,
-      "recente": 0.563
+      "recente": 0.557
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente."
   ],
   "proximo_tema": "Gastropoda",
-  "ultima_execucao": "2026-12-16T00:44+00:00",
+  "ultima_execucao": "2026-12-16T01:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 54,
+  "fome": 7,
   "evento": null,
-  "ultima_atividade": "quintal",
+  "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Rádula",
   "via_do_proximo": {
     "de": "Rádula",
@@ -223,7 +223,7 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 0,
+  "tedio": 4,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -252,10 +252,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T09:37:59+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-14T10:08:05+00:00",
         "texto": "Pangolimo conversou com uma lagarta"
@@ -401,6 +397,10 @@
         "texto": "um ratinho apareceu perto da árvore"
       },
       {
+        "quando": "2026-12-16T00:44:03+00:00",
+        "texto": "Pangolimo brincou na grama"
+      },
+      {
         "quando": "2026-12-16T01:10:37+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -413,11 +413,11 @@
         "texto": "a coruja pegou o ratinho"
       },
       {
-        "quando": "2026-12-16T00:44:03+00:00",
-        "texto": "Pangolimo brincou na grama"
+        "quando": "2026-12-16T01:28:54+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
     "seq": 392,
-    "agenda_ate": "2026-12-16T02:14:03+00:00"
+    "agenda_ate": "2026-12-16T02:58:54+00:00"
   }
 }

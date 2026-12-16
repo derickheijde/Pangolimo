@@ -1,30 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 53,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 11,
-      "recente": 1.552
+      "recente": 1.541
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 3.141
+      "recente": 3.119
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 2.105
+      "recente": 2.09
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.952
+      "recente": 1.938
+    },
+    {
+      "tema": "Gastropoda",
+      "peso": 2,
+      "recente": 1.909
     },
     {
       "tema": "rainhas das formigas",
@@ -34,32 +39,32 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.524
+      "recente": 1.513
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.383
+      "recente": 1.373
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 1.124
+      "recente": 1.116
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.962
+      "recente": 0.955
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.95
+      "recente": 0.943
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 1.246
+      "recente": 1.237
     },
     {
       "tema": "soldados formigas",
@@ -69,92 +74,87 @@
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.159
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.094
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.068
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 1.05
+      "recente": 1.043
     },
     {
       "tema": "Biosfera",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.901
     },
     {
       "tema": "M. C. Escher",
       "peso": 2,
-      "recente": 0.797
+      "recente": 0.791
     },
     {
       "tema": "Groenlândia",
       "peso": 3,
-      "recente": 0.464
+      "recente": 0.461
     },
     {
       "tema": "Verso livre",
       "peso": 4,
-      "recente": 0.111
+      "recente": 0.11
     },
     {
       "tema": "Taj Mahal",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.702
+    },
+    {
+      "tema": "Fauna",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Agra",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.683
     },
     {
       "tema": "Rio Yamuna",
       "peso": 2,
-      "recente": 0.661
+      "recente": 0.656
     },
     {
       "tema": "Projeção quincuncial de Peirce",
       "peso": 3,
-      "recente": 0.35
+      "recente": 0.348
     },
     {
       "tema": "Rádula",
       "peso": 1,
-      "recente": 0.915
-    },
-    {
-      "tema": "Gastropoda",
-      "peso": 1,
-      "recente": 0.915
+      "recente": 0.909
     },
     {
       "tema": "Santo Olavo",
       "peso": 2,
-      "recente": 0.607
+      "recente": 0.603
     },
     {
       "tema": "Catedral de Nidaros",
       "peso": 2,
-      "recente": 0.571
+      "recente": 0.567
     },
     {
       "tema": "Polyplacophora",
       "peso": 1,
-      "recente": 0.866
-    },
-    {
-      "tema": "manuscritos antigos",
-      "peso": 2,
-      "recente": 0.545
+      "recente": 0.86
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Revolução Americana transformou treze colônias britânicas em um país independente sob a liderança militar de George Washington.",
     "Aprendi que houve uma grande estátua de mármore de George Washington feita em 1840 em que ele aparecia sem camisa sentado como um rei antigo, o que gerou muita polêmica.",
     "Aprendi que o Museu Nacional da História Americana guarda milhões de objetos e documentos sobre a ciência, a cultura e a política dos Estados Unidos.",
     "Aprendi que a Biblioteca Nacional de Israel guarda mais de cinco milhões de livros e manuscritos raros.",
@@ -203,17 +202,18 @@
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos.",
     "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente.",
     "Aprendi que a coruja dá conselhos balançando a cabeça bem devagar.",
-    "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão."
+    "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão.",
+    "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros."
   ],
-  "proximo_tema": "Gastropoda",
-  "ultima_execucao": "2026-12-16T02:56+00:00",
+  "proximo_tema": "Fauna",
+  "ultima_execucao": "2026-12-16T03:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 27,
   "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Rádula",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Gastropoda",
   "via_do_proximo": {
-    "de": "Rádula",
+    "de": "Gastropoda",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,21 +223,11 @@
     "tema": "Moluscos",
     "desde": "2026-12-15T09:21+00:00"
   },
-  "tedio": 0,
+  "tedio": 3,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 391,
-        "tipo": "ratinho",
-        "desde": "2026-12-16T01:10:37+00:00",
-        "ate": "2026-12-16T01:21:20+00:00",
-        "fim": {
-          "quando": "2026-12-16T01:21:14+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 392,
         "tipo": "coruja",
@@ -246,10 +236,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-14T11:47:59+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-14T11:49:46+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -412,6 +398,6 @@
       }
     ],
     "seq": 393,
-    "agenda_ate": "2026-12-16T04:26:35+00:00"
+    "agenda_ate": "2026-12-16T04:55:03+00:00"
   }
 }

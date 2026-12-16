@@ -2642,7 +2642,13 @@
   {
     "tema": "Gastropoda",
     "origem": "Rádula",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-15T20:53+00:00"
+  },
+  {
+    "tema": "Fauna",
+    "origem": "Gastropoda",
+    "vezes": 0,
+    "desde": "2026-12-16T03:25+00:00"
   }
 ]

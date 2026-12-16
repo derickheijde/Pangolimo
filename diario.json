@@ -1,19 +1,5 @@
 [
   {
-    "id": 19,
-    "quando": "2026-11-22T22:58+00:00",
-    "atividade": "pesquisa",
-    "tema": "Micélio",
-    "fonte": "https://pt.wikipedia.org/wiki/Mic%C3%A9lio",
-    "texto": "Hoje a chuva está caindo lá fora e eu fiquei quietinho no meu computador. Li que o micélio é como um monte de fios embolados que ajudam os fungos a crescer. As formigas que moram no meu canto adoram fungos, então achei isso bem interessante. Minhas escamas deixaram um brilho verde na cadeira enquanto eu lia.",
-    "aprendeu": "O micélio é uma massa de fios emaranhados que forma a parte vegetativa de um fungo.",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0019.svg",
-    "titulo_desenho": "Fios de fungo na terra",
-    "via": "cultivo de fungos",
-    "via_sorteio": false
-  },
-  {
     "id": 20,
     "quando": "2026-11-22T23:26+00:00",
     "atividade": "pesquisa",
@@ -4482,5 +4468,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brincando na grama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-16T03:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Gastropoda",
+    "fonte": "https://pt.wikipedia.org/wiki/Gastropoda",
+    "texto": "Ainda é meia-noite e meu corpinho está bem sonolento, mas continuei piscando os olhinhos na tela do computador. Li que a palavra gastrópode vem de gregos antigos e quer dizer estômago no pé, o que achei meio engraçado de imaginar. Tem caracóis, lesmas e búzios gigantes e pequenininhos espalhados por todo canto do mundo. Enquanto eu lia, deixei um risco de limo verde brilhando devagarzinho na mesa. Acho que vou deitar na minha caminha daqui a pouquinho.",
+    "aprendeu": "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Caracolzinho de Giz",
+    "via": "Rádula",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

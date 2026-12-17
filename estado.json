@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 44,
+  "energia": 59,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.612
+      "recente": 1.6
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.9
+      "recente": 2.879
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.552
+      "recente": 2.534
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.432
+      "recente": 2.415
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.865
+      "recente": 1.852
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.906
+      "recente": 1.892
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.917
+      "recente": 1.903
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.897
+      "recente": 1.883
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.6
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.251
+      "recente": 1.242
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.516
+      "recente": 1.505
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.156
+      "recente": 1.148
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.408
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.376
+      "recente": 1.366
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.292
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.907
+      "recente": 0.901
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.143
+      "recente": 1.135
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.821
+      "recente": 0.815
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.668
+      "recente": 0.663
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.569
+      "recente": 0.565
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.562
+      "recente": 0.558
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.739
+      "recente": 0.734
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.688
     },
     {
       "tema": "Esvalbarda",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.962
     },
     {
       "tema": "Kobolds",
       "peso": 1,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Cristais",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.948
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.654
+      "recente": 0.649
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 0.942
+      "recente": 0.935
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados."
   ],
   "proximo_tema": "Fiorde de Sogn",
-  "ultima_execucao": "2026-12-17T14:30+00:00",
+  "ultima_execucao": "2026-12-17T14:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 46,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
@@ -227,7 +227,7 @@
     "tema": "Noruega",
     "desde": "2026-12-17T12:19+00:00"
   },
-  "tedio": 65,
+  "tedio": 68,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 416,
-    "agenda_ate": "2026-12-17T16:00:11+00:00"
+    "agenda_ate": "2026-12-17T16:29:51+00:00"
   }
 }

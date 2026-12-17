@@ -1,20 +1,5 @@
 [
   {
-    "id": 48,
-    "quando": "2026-11-25T02:05+00:00",
-    "atividade": "programa",
-    "tema": "Fisiologia vegetal",
-    "fonte": "https://pt.wikipedia.org/wiki/Fisiologia_vegetal",
-    "texto": "Ja sao onze horas da noite e estou sentadinho no sofa, olhando a televisao com meus olhinhos bem pesados. O programa de hoje falou sobre fisiologia vegetal, que estuda como as plantas funcionam por dentro e fazem aquela comidinha verde com a luz do sol. Eu vi que elas respiram, crescem e ate se movimentam de jeitinhos bem devagar. Fiquei pensando em como a plantinha la fora na arvore consegue fazer tudo isso quietinha. No fim, apertei o botao errado e fui parar em um programa sobre dormencia.",
-    "aprendeu": "Aprendi que a fisiologia vegetal estuda os processos vitais e as funcoes internas das plantas.",
-    "humor": "com sono",
-    "desenho": "desenhos/0048.svg",
-    "titulo_desenho": "Folhinha dormindo",
-    "via": "Botânica",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 49,
     "quando": "2026-11-25T03:43+00:00",
     "atividade": "programa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Barquinho no gelo",
     "via": "Gronelândia",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T20:18+00:00",
+    "atividade": "programa",
+    "tema": "Knud Rasmussen",
+    "fonte": "https://pt.wikipedia.org/wiki/Knud_Rasmussen",
+    "texto": "Eu estava deitado no sofá da sala, bem sonolento, assistindo na TV sobre um homem chamado Knud Rasmussen que andava por lugares muito gelados. Ele viajou para estudar o folclore e a cultura de quem mora lá na Gronelândia, escrevendo livros com histórias antigas. Fiquei pensando se ele também achava fofinho o jeito como os animais se enrolam na neve quando faz frio. Meus olhinhos já estão pesando tanto que acho que vou logo pra cama.",
+    "aprendeu": "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Homem na neve gelada",
+    "via": "Dmitry Ovtsyn",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

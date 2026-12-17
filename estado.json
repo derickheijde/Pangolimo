@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
+  "energia": 32,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.491
+      "recente": 1.481
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.682
+      "recente": 2.665
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.361
+      "recente": 2.346
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.25
+      "recente": 2.235
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.725
+      "recente": 1.714
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.762
+      "recente": 1.751
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.964
+      "recente": 1.951
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.949
+      "recente": 1.936
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.943
+      "recente": 1.93
     },
     {
       "tema": "rainhas das formigas",
@@ -59,47 +59,42 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.773
+      "recente": 1.761
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.754
+      "recente": 1.743
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.491
+      "recente": 1.481
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.156
+      "recente": 1.148
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.403
+      "recente": 1.394
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.07
+      "recente": 1.063
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.312
+      "recente": 1.303
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.272
-    },
-    {
-      "tema": "Invertebrados",
-      "peso": 2,
-      "recente": 1.204
+      "recente": 1.264
     },
     {
       "tema": "soldados formigas",
@@ -107,54 +102,59 @@
       "recente": 0.016
     },
     {
-      "tema": "Engenharia civil",
-      "peso": 3,
-      "recente": 0.839
+      "tema": "Invertebrados",
+      "peso": 2,
+      "recente": 1.196
     },
     {
-      "tema": "Gastropoda",
-      "peso": 2,
-      "recente": 1.057
+      "tema": "Engenharia civil",
+      "peso": 3,
+      "recente": 0.834
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.76
+      "recente": 0.755
+    },
+    {
+      "tema": "Gastropoda",
+      "peso": 2,
+      "recente": 1.05
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.617
+      "recente": 0.613
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.526
+      "recente": 0.523
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.52
+      "recente": 0.517
+    },
+    {
+      "tema": "Knud Rasmussen",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Antropologia Ártica",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Folclore Inuit",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Exploradores árticos",
       "peso": 1,
-      "recente": 0.988
-    },
-    {
-      "tema": "Hidrografia",
-      "peso": 1,
-      "recente": 0.988
-    },
-    {
-      "tema": "Arranha-céu",
-      "peso": 2,
-      "recente": 0.684
-    },
-    {
-      "tema": "Fiorde de Sogn",
-      "peso": 1,
-      "recente": 0.963
+      "recente": 0.982
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a recessão é uma fase de retração na atividade econômica com queda na produção, no consumo e nos investimentos.",
     "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
@@ -203,27 +202,28 @@
     "Aprendi que o fiorde de Sogn é o maior e mais profundo da Noruega, com falésias que passam de mil metros de altura.",
     "Aprendi que o Scoresby Sund é o maior fiorde do mundo, fica na Gronelândia e tem cerca de mil e quinhentos metros de profundidade.",
     "Aprendi que a Gronelândia é uma grande ilha com costas banhadas por águas geladas e ligada culturalmente à Dinamarca e à Noruega.",
-    "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering."
+    "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
+    "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit."
   ],
-  "proximo_tema": "Knud Rasmussen",
-  "ultima_execucao": "2026-12-17T19:51+00:00",
+  "proximo_tema": "Hubert Wilkins",
+  "ultima_execucao": "2026-12-17T20:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 38,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Dmitry Ovtsyn",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Knud Rasmussen",
   "via_do_proximo": {
-    "de": "Dmitry Ovtsyn",
+    "de": "Knud Rasmussen",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "terror",
-    "descricao": "uma série de terror",
-    "tema": null,
-    "desde": "2026-12-17T19:27+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Knud Rasmussen",
+    "tema": "Knud Rasmussen",
+    "desde": "2026-12-17T20:18+00:00"
   },
-  "tedio": 97,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -422,6 +422,6 @@
       }
     ],
     "seq": 422,
-    "agenda_ate": "2026-12-17T21:21:19+00:00"
+    "agenda_ate": "2026-12-17T21:48:03+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 44,
-    "pergunta": "Será que essas plantinhas chamadas rabo-de-cavalo gostam de correr igual aos cavalos de verdade lá no campo?",
-    "termo": "Equisetum",
-    "origem": "assistindo a um programa sobre Equisetum hyemale",
-    "entrada": 116,
-    "criada": "2026-11-29T09:07+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T09:07+00:00"
-  },
-  {
     "id": 45,
     "pergunta": "Será que essas samambaias grandes que ficam penduradas nas varandas também deixam um rastro brilhantinho de limo igualzinho ao meu?",
     "termo": "Samambaia",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T19:01+00:00"
+  },
+  {
+    "id": 249,
+    "pergunta": "Será que lá na Gronelândia os exploradores também levavam um potinho de limo verde para brilhar no escuro?",
+    "termo": "Thule Trading Station",
+    "origem": "assistindo a um programa sobre Knud Rasmussen",
+    "entrada": 301,
+    "criada": "2026-12-17T20:18+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T20:18+00:00"
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "id": 29,
-    "pergunta": "Será que toda essa água da tempestade consegue encharcar os andares mais fundos lá do meu formigueiro?",
-    "termo": "Cumulonimbus",
-    "origem": "observando o tempo pela janela",
-    "entrada": 96,
-    "criada": "2026-11-28T03:10+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [
-      {
-        "quando": "2026-12-05T02:18+00:00",
-        "texto": "A tempestade está forte, e pensei que assim como os dados precisam de proteção contra falhas, os andares mais fundos do meu formigueiro devem precisar de terra bem firme para não encharcar.",
-        "tipo": "consideracao"
-      }
-    ],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T02:18+00:00"
-  },
-  {
     "id": 30,
     "pergunta": "Será que os zoólogos que cuidam de museus de passarinhos também conseguem imitar o canto de todas aquelas aves quando estão sozinhos na sala?",
     "termo": "Zoólogo",
@@ -2816,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-16T23:47+00:00"
+  },
+  {
+    "id": 234,
+    "pergunta": "Será que todo esse gelo lá da criosfera caberia no quintal de casa se caísse de uma vez só?",
+    "termo": "Criosfera",
+    "origem": "lendo sobre Criosfera",
+    "entrada": 301,
+    "criada": "2026-12-17T00:14+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T00:14+00:00"
   }
 ]

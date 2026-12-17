@@ -1,19 +1,5 @@
 [
   {
-    "id": 31,
-    "quando": "2026-11-23T12:12+00:00",
-    "atividade": "pesquisa",
-    "tema": "Estado de conservação",
-    "fonte": "https://pt.wikipedia.org/wiki/Estado_de_conserva%C3%A7%C3%A3o",
-    "texto": "Hoje de manhã eu estava na minha caminha, mas fui até o computador pesquisar um pouquinho. Acabei lendo sobre o estado de conservação, que mostra como os bichinhos estão vivendo na natureza e se precisam de proteção. Eu fiquei pensando naquelas palavrinhas difíceis como extinta, que quer dizer que não tem mais nenhum vivendo por aí. Depois eu cliquei sem querer num link escrito pouco preocupante.",
-    "aprendeu": "O estado de conservação mostra se uma espécie de animal corre o risco de sumir da natureza.",
-    "humor": "com sono",
-    "desenho": "desenhos/0031.svg",
-    "titulo_desenho": "O computador e a floresta",
-    "via": "Bonobo",
-    "via_sorteio": true
-  },
-  {
     "id": 32,
     "quando": "2026-11-23T12:47+00:00",
     "atividade": "pesquisa",
@@ -4492,6 +4478,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Sol da Meia-Noite no Gelo",
     "via": "Polo Sul",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T00:14+00:00",
+    "atividade": "pesquisa",
+    "tema": "Criosfera",
+    "fonte": "https://pt.wikipedia.org/wiki/Criosfera",
+    "texto": "Hum... agora fiquei sabendo da criosfera, que é um nome meio comprido para a parte da Terra que fica cheia de gelo e neve o tempo todo. Li que o gelo guarda a maior parte da água doce do mundo e que até lá no Brasil tem gente estudando isso. Me dá um pouco de frio só de pensar, ainda bem que o meu limo é quentinho e eu tenho minha cama macia aqui na toca.",
+    "aprendeu": "Aprendi que a criosfera é a parte da superfície da Terra coberta permanentemente por gelo e neve.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Gelo e neve",
+    "via": "Sol da meia-noite",
     "via_sorteio": false,
     "rotulo": null
   }

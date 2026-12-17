@@ -2804,7 +2804,19 @@
   {
     "tema": "Pirita",
     "origem": "Ouro",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-17T10:26+00:00"
+  },
+  {
+    "tema": "Cobaltite",
+    "origem": "Pirita",
+    "vezes": 0,
+    "desde": "2026-12-17T11:20+00:00"
+  },
+  {
+    "tema": "Cristais",
+    "origem": "Pirita",
+    "vezes": 0,
+    "desde": "2026-12-17T11:20+00:00"
   }
 ]

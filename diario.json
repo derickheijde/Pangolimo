@@ -1,20 +1,5 @@
 [
   {
-    "id": 40,
-    "quando": "2026-11-24T06:41+00:00",
-    "atividade": "programa",
-    "tema": "Praia do Forte (Mata de São João)",
-    "fonte": "https://pt.wikipedia.org/wiki/Praia_do_Forte_%28Mata_de_S%C3%A3o_Jo%C3%A3o%29",
-    "texto": "A chuva tá caindo lá fora e eu fiquei vendo a televisão na sala. O programa falou sobre um lugar chamado Praia do Forte, que fica bem longe daqui, na Bahia. Eu vi que lá tem muitos coqueiros e que a praia é bem grande. Fiquei pensando em como deve ser bom sentir o sol quentinho, já que aqui só chove agora. Mas logo minha barriga pesou e meu olho começou a fechar.",
-    "aprendeu": "Aprendi que na Praia do Forte tem doze quilômetros de praia cheia de coqueiros.",
-    "humor": "com sono",
-    "desenho": "desenhos/0040.svg",
-    "titulo_desenho": "Coqueiro na chuva",
-    "via": "Fundação Pró-Tamar",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 41,
     "quando": "2026-11-24T08:09+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Pedrinha de ouro brilhante",
     "via": "Yukon",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T11:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Pirita",
+    "fonte": "https://pt.wikipedia.org/wiki/Pirita",
+    "texto": "Achei curioso ler sobre essa tal de pirita que parece muito com o ouro que eu vi antes, mas que tem outro nome e um brilho meio dourado. Ela brilha em formato de cubos certinhos, bem diferente do meu limo verde que escorre meio mole pelas coisas. Fiquei um pouquinho sonolento olhando aquelas letras todas no monitor enquanto o sol clareava o quintal devagar. No fim, sem querer, cliquei num link azul e fui parar num tal de Cobaltite que eu ainda não conheço.",
+    "aprendeu": "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Cubo brilhante de giz",
+    "via": "Ouro",
     "via_sorteio": false,
     "rotulo": null
   }

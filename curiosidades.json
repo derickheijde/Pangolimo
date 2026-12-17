@@ -1,19 +1,5 @@
 [
   {
-    "id": 37,
-    "pergunta": "Será que lá no tempo desse tal de Cretáceo o limo do meu corpinho já brilhava nas pedras?",
-    "termo": "Cretáceo",
-    "origem": "lendo sobre Cretáceo",
-    "entrada": 107,
-    "criada": "2026-11-28T21:03+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T21:03+00:00"
-  },
-  {
     "id": 38,
     "pergunta": "Será que esse dragão pequenininho também se enrolava em bola igual a mim quando ficava com medo?",
     "termo": "Eudromaeosauria",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T10:26+00:00"
+  },
+  {
+    "id": 242,
+    "pergunta": "Será que esses cubos brilhantes de pirita também nascem escondidos lá no fundo da terra onde o carvão descansa?",
+    "termo": "Pirita",
+    "origem": "lendo sobre Pirita",
+    "entrada": 301,
+    "criada": "2026-12-17T11:20+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T11:20+00:00"
   }
 ]

@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 58,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.699
+      "recente": 1.689
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.689
+      "recente": 2.674
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.561
+      "recente": 2.547
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.965
+      "recente": 1.954
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.007
+      "recente": 1.996
+    },
+    {
+      "tema": "Pirita",
+      "peso": 2,
+      "recente": 1.987
     },
     {
       "tema": "rainhas das formigas",
@@ -39,42 +44,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.698
+      "recente": 1.689
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.318
+      "recente": 1.311
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.597
+      "recente": 1.588
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.218
+      "recente": 1.211
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.485
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.45
+      "recente": 1.442
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.371
+      "recente": 1.363
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.956
+      "recente": 0.951
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +89,72 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.204
+      "recente": 1.197
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.865
+      "recente": 0.86
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.704
+      "recente": 0.7
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.6
+      "recente": 0.597
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.593
+      "recente": 0.59
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.775
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.726
+    },
+    {
+      "tema": "Cobaltite",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Cristais",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 0.993
-    },
-    {
-      "tema": "Pirita",
-      "peso": 1,
-      "recente": 0.993
+      "recente": 0.987
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.685
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.671
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.658
+      "recente": 0.654
     },
     {
       "tema": "Yukon",
       "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "Geografia do Canadá",
-      "peso": 1,
-      "recente": 0.936
-    },
-    {
-      "tema": "Língua inuctitute",
-      "peso": 1,
-      "recente": 0.929
+      "recente": 0.931
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o famoso artista M. C. Escher era filho de um engenheiro civil neerlandês chamado George Arnold Escher.",
     "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
     "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
@@ -203,18 +202,19 @@
     "Aprendi que as línguas esquimó-aleútes são faladas por povos em regiões bem geladas como a Groenlândia e o Alasca.",
     "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
-    "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra."
+    "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
+    "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido."
   ],
-  "proximo_tema": "Pirita",
-  "ultima_execucao": "2026-12-17T10:57+00:00",
+  "proximo_tema": "Cobaltite",
+  "ultima_execucao": "2026-12-17T11:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 17,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Ouro",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Pirita",
   "via_do_proximo": {
-    "de": "Ouro",
-    "sorteado": false,
+    "de": "Pirita",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 83,
+  "tedio": 85,
   "cena": {
     "id": 415,
     "quando": "2026-12-17T10:01:26+00:00",
@@ -254,16 +254,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 411,
-        "tipo": "ratinho",
-        "desde": "2026-12-17T08:15:49+00:00",
-        "ate": "2026-12-17T09:00:14+00:00",
-        "fim": {
-          "quando": "2026-12-17T09:00:08+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 412,
         "tipo": "coruja",
@@ -446,6 +436,6 @@
       }
     ],
     "seq": 415,
-    "agenda_ate": "2026-12-17T12:27:06+00:00"
+    "agenda_ate": "2026-12-17T12:50:17+00:00"
   }
 }

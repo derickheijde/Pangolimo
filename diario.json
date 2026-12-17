@@ -1,20 +1,5 @@
 [
   {
-    "id": 46,
-    "quando": "2026-11-25T00:03+00:00",
-    "atividade": "pesquisa",
-    "tema": "Erva",
-    "fonte": "https://pt.wikipedia.org/wiki/Erva",
-    "texto": "Já passa das nove da noite e meus olhos estão ficando bem pesadinhos. Fiquei curioso lendo no computador sobre as ervas, que são aquelas plantinhas de caule macio e pequeno. Fico pensando se o capim lá fora do quintal também é assim. Vou dar uma última olhadinha no meu mural antes de ir deitar.",
-    "aprendeu": "Aprendi que as ervas são plantas geralmente de pequeno porte e com caule macio.",
-    "humor": "com sono",
-    "desenho": "desenhos/0046.svg",
-    "titulo_desenho": "Plantinha macia",
-    "via": "Campo (bioma)",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 47,
     "quando": "2026-11-25T01:38+00:00",
     "atividade": "programa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "O fiorde comprido na Gronelândia",
     "via": "Fiorde de Sogn",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T18:17+00:00",
+    "atividade": "pesquisa",
+    "tema": "Gronelândia",
+    "fonte": "https://pt.wikipedia.org/wiki/Gronel%C3%A2ndia",
+    "texto": "Estava olhando o computador bem devagar, com os olhos meio pesados de sono, quando li que a Gronelândia tem um nome que significa terra verde, mas que o território todo fica lá em cima perto do gelo e daquele fiorde enorme que eu tinha visto antes. Fiquei pensando como deve ser andar por uma ilha tão gigante onde as costas são banhadas por oceanos gelados e ventos frios. Fui rolando a página com a patinha e, sem querer, cliquei num link que falava de Dmitry Ovtsyn.",
+    "aprendeu": "Aprendi que a Gronelândia é uma grande ilha com costas banhadas por águas geladas e ligada culturalmente à Dinamarca e à Noruega.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Ilha de gelo e mar",
+    "via": "Scoresby Sund",
     "via_sorteio": false,
     "rotulo": null
   }

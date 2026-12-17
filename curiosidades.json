@@ -1,19 +1,5 @@
 [
   {
-    "id": 42,
-    "pergunta": "Será que os esquilos acordam no meio da noite só para ver a lua brilhar nas folhas da árvore?",
-    "termo": "Esquilo",
-    "origem": "olhando a lua",
-    "entrada": 114,
-    "criada": "2026-11-29T04:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T04:48+00:00"
-  },
-  {
     "id": 43,
     "pergunta": "Será que essas cavalinhas que parecem rabinhos de cavalo conseguem crescer no meio da lama do meu quintal?",
     "termo": "Equisetum hyemale",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T17:50+00:00"
+  },
+  {
+    "id": 247,
+    "pergunta": "Será que lá na Gronelândia o meu limo verde brilhante ia ficar mais brilhante ainda com esse frio todo?",
+    "termo": "Gronelândia",
+    "origem": "lendo sobre Gronelândia",
+    "entrada": 301,
+    "criada": "2026-12-17T18:17+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T18:17+00:00"
   }
 ]

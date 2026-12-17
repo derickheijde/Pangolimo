@@ -2858,7 +2858,13 @@
   {
     "tema": "Gronelândia",
     "origem": "Scoresby Sund",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-17T17:50+00:00"
+  },
+  {
+    "tema": "Dmitry Ovtsyn",
+    "origem": "Gronelândia",
+    "vezes": 0,
+    "desde": "2026-12-17T18:17+00:00"
   }
 ]

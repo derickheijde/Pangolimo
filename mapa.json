@@ -2810,7 +2810,7 @@
   {
     "tema": "Cobaltite",
     "origem": "Pirita",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-17T11:20+00:00"
   },
   {
@@ -2818,5 +2818,11 @@
     "origem": "Pirita",
     "vezes": 0,
     "desde": "2026-12-17T11:20+00:00"
+  },
+  {
+    "tema": "Kobolds",
+    "origem": "Cobaltite",
+    "vezes": 0,
+    "desde": "2026-12-17T11:53+00:00"
   }
 ]

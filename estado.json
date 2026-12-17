@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 58,
+  "energia": 39,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,32 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.689
+      "recente": 1.675
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.674
+      "recente": 2.652
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.547
+      "recente": 2.526
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.954
+      "recente": 1.938
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.996
+      "recente": 1.98
+    },
+    {
+      "tema": "Cobaltite",
+      "peso": 2,
+      "recente": 1.992
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.987
+      "recente": 1.971
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +49,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.675
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.311
+      "recente": 1.3
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.588
+      "recente": 1.575
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.211
+      "recente": 1.201
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.485
+      "recente": 1.473
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.442
+      "recente": 1.43
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.363
+      "recente": 1.352
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.951
+      "recente": 0.943
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +94,67 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.197
+      "recente": 1.187
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.86
+      "recente": 0.853
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.7
+      "recente": 0.694
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.597
+      "recente": 0.592
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.59
+      "recente": 0.585
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.775
+      "recente": 0.769
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.72
     },
     {
-      "tema": "Cobaltite",
+      "tema": "Kobolds",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Noruega",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Cristais",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.979
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.685
+      "recente": 0.679
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.671
-    },
-    {
-      "tema": "Recessão",
-      "peso": 2,
-      "recente": 0.654
-    },
-    {
-      "tema": "Yukon",
-      "peso": 1,
-      "recente": 0.931
+      "recente": 0.666
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a engenharia civil é a área que planeja e constrói grandes estruturas, abrigos e pontes usando matemática e ciências.",
     "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
@@ -203,18 +202,19 @@
     "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
-    "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido."
+    "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido.",
+    "Aprendi que a cobaltita é um mineral com um nome que veio do alemão Kobold e que se parece estruturalmente com a pirita."
   ],
-  "proximo_tema": "Cobaltite",
-  "ultima_execucao": "2026-12-17T11:20+00:00",
+  "proximo_tema": "Noruega",
+  "ultima_execucao": "2026-12-17T11:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
+  "fome": 23,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Pirita",
+  "origem_do_proximo": "Cobaltite",
   "via_do_proximo": {
-    "de": "Pirita",
-    "sorteado": true,
+    "de": "Cobaltite",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 85,
+  "tedio": 88,
   "cena": {
     "id": 415,
     "quando": "2026-12-17T10:01:26+00:00",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 415,
-    "agenda_ate": "2026-12-17T12:50:17+00:00"
+    "agenda_ate": "2026-12-17T13:23:54+00:00"
   }
 }

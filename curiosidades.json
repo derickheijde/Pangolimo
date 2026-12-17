@@ -1,19 +1,5 @@
 [
   {
-    "id": 38,
-    "pergunta": "Será que esse dragão pequenininho também se enrolava em bola igual a mim quando ficava com medo?",
-    "termo": "Eudromaeosauria",
-    "origem": "lendo sobre Scipionyx",
-    "entrada": 108,
-    "criada": "2026-11-28T21:28+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T21:28+00:00"
-  },
-  {
     "id": 39,
     "pergunta": "Será que esse tal de Avialae que eu clique sem querer tem alguma parenteza com os passarinhos que dormem na árvore do meu quintal?",
     "termo": "Avialae",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T11:20+00:00"
+  },
+  {
+    "id": 243,
+    "pergunta": "Será que lá na Noruega, onde a cobaltita aparece, os bichinhos também tropeçam nessas pedras brilhantes quando andam de noite?",
+    "termo": "Noruega",
+    "origem": "lendo sobre Cobaltite",
+    "entrada": 301,
+    "criada": "2026-12-17T11:53+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T11:53+00:00"
   }
 ]

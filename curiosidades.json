@@ -1,19 +1,5 @@
 [
   {
-    "id": 33,
-    "pergunta": "Será que os caracóis que são moluscos deixam um rastro brilhante parecido com o meu limo verde?",
-    "termo": "Caracol",
-    "origem": "lendo sobre Moluscos",
-    "entrada": 102,
-    "criada": "2026-11-28T10:37+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T10:37+00:00"
-  },
-  {
     "id": 34,
     "pergunta": "Será que lá no livro dos cientistas eu fico na mesma caixinha de filo que o esquilo só porque nós dois temos pelinho?",
     "termo": "Filo",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T04:59+00:00"
+  },
+  {
+    "id": 238,
+    "pergunta": "Será que a lua também fica coberta de poeira branquinha parecida com a neve da criosfera?",
+    "termo": "Criosfera",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2026-12-17T05:27+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T05:27+00:00"
   }
 ]

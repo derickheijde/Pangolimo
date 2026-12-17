@@ -1,20 +1,5 @@
 [
   {
-    "id": 35,
-    "quando": "2026-11-23T23:35+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "Minha barriga estava fazendo um barulho engraçado de fome, então fui até o cantinho da casa onde fica o formigueiro. Coloquei minha língua bem comprida para fora e ela grudou num montinho de formigas saborosas, que engoli inteirinhas porque não tenho dentes. Enquanto comia devagar, fiquei imaginando como as formigas soldados protegem a rainha lá no fundo dos túneis.",
-    "aprendeu": "",
-    "humor": "satisfeito",
-    "desenho": "desenhos/0035.svg",
-    "titulo_desenho": "língua comprida pegando formiguinhas",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 36,
     "quando": "2026-11-24T03:08+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Palavras no gelo",
     "via": "Povos circumpolares",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T05:27+00:00",
+    "atividade": "lua",
+    "tema": null,
+    "fonte": null,
+    "texto": "São duas horas da manhã e a noite está tão calma lá fora. Fiquei sentado no parapeito da janela olhando para a lua brilhando sozinha no céu escuro. Deixei um rastro de limo verde no batente enquanto me ajeitava bem quietinho.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": null,
+    "titulo_desenho": "",
+    "via": null,
+    "via_sorteio": null,
     "rotulo": null
   }
 ]

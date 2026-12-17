@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 38,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,47 +9,47 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.5
+      "recente": 1.491
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.698
+      "recente": 2.682
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.375
+      "recente": 2.361
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.263
+      "recente": 2.25
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.735
+      "recente": 1.725
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.772
+      "recente": 1.762
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.976
+      "recente": 1.964
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.96
+      "recente": 1.949
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.954
+      "recente": 1.943
     },
     {
       "tema": "rainhas das formigas",
@@ -59,47 +59,47 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.783
+      "recente": 1.773
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.764
+      "recente": 1.754
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.5
+      "recente": 1.491
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.163
+      "recente": 1.156
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.411
+      "recente": 1.403
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.076
+      "recente": 1.07
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.32
+      "recente": 1.312
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.279
+      "recente": 1.272
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.204
     },
     {
       "tema": "soldados formigas",
@@ -109,52 +109,52 @@
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.844
+      "recente": 0.839
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.057
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.764
+      "recente": 0.76
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.621
+      "recente": 0.617
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.529
+      "recente": 0.526
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.523
+      "recente": 0.52
     },
     {
       "tema": "Exploradores árticos",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.988
     },
     {
       "tema": "Hidrografia",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.988
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.684
     },
     {
       "tema": "Fiorde de Sogn",
       "peso": 1,
-      "recente": 0.969
+      "recente": 0.963
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering."
   ],
   "proximo_tema": "Knud Rasmussen",
-  "ultima_execucao": "2026-12-17T19:27+00:00",
+  "ultima_execucao": "2026-12-17T19:51+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 33,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Dmitry Ovtsyn",
@@ -223,23 +223,11 @@
     "tema": null,
     "desde": "2026-12-17T19:27+00:00"
   },
-  "tedio": 95,
+  "tedio": 97,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 416,
-        "tipo": "lagarta",
-        "desde": "2026-12-17T14:58:26+00:00",
-        "ate": "2026-12-17T17:49:04+00:00"
-      },
-      {
-        "id": 417,
-        "tipo": "esquilo",
-        "desde": "2026-12-17T16:38:22+00:00",
-        "ate": "2026-12-17T17:41:28+00:00"
-      },
       {
         "id": 418,
         "tipo": "borboleta",
@@ -263,13 +251,15 @@
         "tipo": "borboleta",
         "desde": "2026-12-17T20:41:48+00:00",
         "ate": "2026-12-17T22:35:52+00:00"
+      },
+      {
+        "id": 422,
+        "tipo": "esquilo",
+        "desde": "2026-12-17T21:04:49+00:00",
+        "ate": "2026-12-17T21:55:57+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T01:16:08+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-16T01:21:14+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -425,9 +415,13 @@
       {
         "quando": "2026-12-17T20:41:48+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-17T21:04:49+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 421,
-    "agenda_ate": "2026-12-17T20:57:12+00:00"
+    "seq": 422,
+    "agenda_ate": "2026-12-17T21:21:19+00:00"
   }
 }

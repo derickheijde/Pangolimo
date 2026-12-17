@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
+  "energia": 77,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.712
+      "recente": 1.699
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.709
+      "recente": 2.689
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.58
+      "recente": 2.561
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.98
+      "recente": 1.965
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.022
+      "recente": 2.007
     },
     {
       "tema": "rainhas das formigas",
@@ -39,42 +39,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.711
+      "recente": 1.698
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.328
+      "recente": 1.318
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.609
+      "recente": 1.597
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.227
+      "recente": 1.218
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.504
+      "recente": 1.493
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.461
+      "recente": 1.45
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.381
+      "recente": 1.371
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.213
+      "recente": 1.204
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.871
+      "recente": 0.865
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.709
+      "recente": 0.704
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.605
+      "recente": 0.6
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.597
+      "recente": 0.593
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.779
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.73
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Pirita",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.694
+      "recente": 0.689
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.68
+      "recente": 0.675
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.663
+      "recente": 0.658
     },
     {
       "tema": "Yukon",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.936
     },
     {
       "tema": "Geografia do Canadá",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.936
     },
     {
       "tema": "Língua inuctitute",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.929
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra."
   ],
   "proximo_tema": "Pirita",
-  "ultima_execucao": "2026-12-17T10:26+00:00",
+  "ultima_execucao": "2026-12-17T10:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 13,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Ouro",
   "via_do_proximo": {
     "de": "Ouro",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 80,
+  "tedio": 83,
   "cena": {
     "id": 415,
     "quando": "2026-12-17T10:01:26+00:00",
@@ -446,6 +446,6 @@
       }
     ],
     "seq": 415,
-    "agenda_ate": "2026-12-17T11:56:01+00:00"
+    "agenda_ate": "2026-12-17T12:27:06+00:00"
   }
 }

@@ -2240,7 +2240,7 @@
   {
     "tema": "Noruega",
     "origem": "Estónia",
-    "vezes": 1,
+    "vezes": 2,
     "desde": "2026-12-11T06:54+00:00"
   },
   {
@@ -2824,5 +2824,11 @@
     "origem": "Cobaltite",
     "vezes": 0,
     "desde": "2026-12-17T11:53+00:00"
+  },
+  {
+    "tema": "Esvalbarda",
+    "origem": "Noruega",
+    "vezes": 0,
+    "desde": "2026-12-17T12:19+00:00"
   }
 ]

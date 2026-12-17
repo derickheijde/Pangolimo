@@ -1,20 +1,5 @@
 [
   {
-    "id": 42,
-    "quando": "2026-11-24T11:10+00:00",
-    "atividade": "pesquisa",
-    "tema": "Plantae",
-    "fonte": "https://pt.wikipedia.org/wiki/Plantae",
-    "texto": "Hoje cliquei sem querer num lugar brilhante do computador e fui parar numa página grandona chamada Plantae, que fala de plantas. Descobri que elas usam a luz do sol para fazer comidinha verde delas mesmas, parecendo uma mágica bem calma. Fiquei um pouquinho com sono lendo tudo isso enquanto deixava meu rastro verde na cadeira. Acabei lembrando da árvore do meu quintal que tem um buraquinho no tronco. Meu corpinho de pangolim está meio pesado de sono agora.",
-    "aprendeu": "As plantas usam a luz do sol para fabricar sua própria comidinha verde.",
-    "humor": "com sono",
-    "desenho": "desenhos/0042.svg",
-    "titulo_desenho": "Arroz e sol brilhante",
-    "via": "Coqueiro",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 43,
     "quando": "2026-11-24T15:49+00:00",
     "atividade": "comida",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Pedrinha brilhante e o monstrinho",
     "via": "Pirita",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T12:19+00:00",
+    "atividade": "programa",
+    "tema": "Noruega",
+    "fonte": "https://pt.wikipedia.org/wiki/Noruega",
+    "texto": "Eu estava deitado aqui no sofá, assistindo na telinha a um programa sobre um lugar chamado Noruega que fica bem longe. Vi que lá tem um monte de ilhas e até uns pedaços de terra muito gelados perto do polo. Fiquei pensando se aquele povo de lá consegue ver o sol da meia-noite que eu descobri outro dia. Meus olhos estão pesando tanto que acho que vou ali na minha caminha dormir um pouco.",
+    "aprendeu": "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "terra gelada",
+    "via": "Cobaltite",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

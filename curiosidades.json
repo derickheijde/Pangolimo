@@ -1,19 +1,5 @@
 [
   {
-    "id": 39,
-    "pergunta": "Será que esse tal de Avialae que eu clique sem querer tem alguma parenteza com os passarinhos que dormem na árvore do meu quintal?",
-    "termo": "Avialae",
-    "origem": "lendo sobre Duonychus",
-    "entrada": 111,
-    "criada": "2026-11-29T01:57+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T01:57+00:00"
-  },
-  {
     "id": 40,
     "pergunta": "Será que esses dinossauros com penas do grupo Avialae conseguiam cantar de noite igual aos passarinhos que dormem na árvore do meu quintal?",
     "termo": "Archaeopteryx",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T11:53+00:00"
+  },
+  {
+    "id": 244,
+    "pergunta": "Será que lá na Noruega o meu rastro verde-limo brilha mais forte no escuro daquele sol da meia-noite?",
+    "termo": "Noruega",
+    "origem": "assistindo a um programa sobre Noruega",
+    "entrada": 301,
+    "criada": "2026-12-17T12:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T12:19+00:00"
   }
 ]

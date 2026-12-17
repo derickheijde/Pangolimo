@@ -1,45 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 39,
+  "energia": 32,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.675
+      "recente": 1.664
+    },
+    {
+      "tema": "Noruega",
+      "peso": 3,
+      "recente": 2.994
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.652
+      "recente": 2.635
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.526
+      "recente": 2.51
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.938
+      "recente": 1.926
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.98
+      "recente": 1.967
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.992
+      "recente": 1.979
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.971
+      "recente": 1.958
     },
     {
       "tema": "rainhas das formigas",
@@ -49,42 +54,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.675
+      "recente": 1.664
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.3
+      "recente": 1.292
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.575
+      "recente": 1.565
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.201
+      "recente": 1.193
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.473
+      "recente": 1.464
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.421
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.352
+      "recente": 1.343
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.943
+      "recente": 0.937
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +99,62 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.179
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.853
+      "recente": 0.848
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.694
+      "recente": 0.69
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.592
+      "recente": 0.588
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.585
+      "recente": 0.581
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.764
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.715
+    },
+    {
+      "tema": "Esvalbarda",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Kobolds",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Noruega",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Cristais",
       "peso": 1,
-      "recente": 0.992
-    },
-    {
-      "tema": "Ouro",
-      "peso": 1,
-      "recente": 0.979
+      "recente": 0.986
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.675
     },
     {
-      "tema": "Monetarismo",
-      "peso": 2,
-      "recente": 0.666
+      "tema": "Ouro",
+      "peso": 1,
+      "recente": 0.973
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a biosfera é o sistema que reúne todos os seres vivos da Terra e os ambientes que eles ocupam, desde a superfície até rochas profundas e a atmosfera.",
     "Aprendi que George Evelyn Hutchinson foi um ecólogo anglo-americano conhecido como o pai da ecologia moderna.",
     "Aprendi que George Stigler foi um economista estadunidense que ganhou um prêmio importante por seus estudos.",
     "Aprendi que a economia pelo lado da oferta estuda como diminuir os impostos para ajudar a gerar mais empregos e melhorar a produção.",
@@ -203,27 +202,28 @@
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
     "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido.",
-    "Aprendi que a cobaltita é um mineral com um nome que veio do alemão Kobold e que se parece estruturalmente com a pirita."
+    "Aprendi que a cobaltita é um mineral com um nome que veio do alemão Kobold e que se parece estruturalmente com a pirita.",
+    "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados."
   ],
-  "proximo_tema": "Noruega",
-  "ultima_execucao": "2026-12-17T11:53+00:00",
+  "proximo_tema": "Fiorde de Sogn",
+  "ultima_execucao": "2026-12-17T12:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 27,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Cobaltite",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Noruega",
   "via_do_proximo": {
-    "de": "Cobaltite",
+    "de": "Noruega",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "esporte",
-    "descricao": "uma corrida de Fórmula 1",
-    "tema": null,
-    "desde": "2026-12-17T07:19+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Noruega",
+    "tema": "Noruega",
+    "desde": "2026-12-17T12:19+00:00"
   },
-  "tedio": 88,
+  "tedio": 91,
   "cena": {
     "id": 415,
     "quando": "2026-12-17T10:01:26+00:00",
@@ -259,12 +259,6 @@
         "tipo": "coruja",
         "desde": "2026-12-17T08:53:41+00:00",
         "ate": "2026-12-17T10:56:52+00:00"
-      },
-      {
-        "id": 413,
-        "tipo": "aranha",
-        "desde": "2026-12-17T09:12:07+00:00",
-        "ate": "2026-12-17T10:05:46+00:00"
       },
       {
         "id": 414,
@@ -436,6 +430,6 @@
       }
     ],
     "seq": 415,
-    "agenda_ate": "2026-12-17T13:23:54+00:00"
+    "agenda_ate": "2026-12-17T13:49:51+00:00"
   }
 }

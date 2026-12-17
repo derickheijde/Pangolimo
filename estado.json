@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 20,
+  "energia": 44,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.631
+      "recente": 1.612
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.934
+      "recente": 2.9
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.582
+      "recente": 2.552
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.46
+      "recente": 2.432
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.887
+      "recente": 1.865
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.928
+      "recente": 1.906
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.939
+      "recente": 1.917
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.919
+      "recente": 1.897
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.631
+      "recente": 1.612
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.266
+      "recente": 1.251
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.516
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.169
+      "recente": 1.156
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.418
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.392
+      "recente": 1.376
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.316
+      "recente": 1.301
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.918
+      "recente": 0.907
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.156
+      "recente": 1.143
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.831
+      "recente": 0.821
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.676
+      "recente": 0.668
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.576
+      "recente": 0.569
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.569
+      "recente": 0.562
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.748
+      "recente": 0.739
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.693
     },
     {
       "tema": "Esvalbarda",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.969
     },
     {
       "tema": "Kobolds",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.963
     },
     {
       "tema": "Cristais",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.955
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.662
+      "recente": 0.654
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 0.953
+      "recente": 0.942
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados."
   ],
   "proximo_tema": "Fiorde de Sogn",
-  "ultima_execucao": "2026-12-17T13:42+00:00",
+  "ultima_execucao": "2026-12-17T14:30+00:00",
   "tipo": "Limo / Terra",
-  "fome": 41,
+  "fome": 44,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
@@ -227,17 +227,11 @@
     "tema": "Noruega",
     "desde": "2026-12-17T12:19+00:00"
   },
-  "tedio": 60,
+  "tedio": 65,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 414,
-        "tipo": "borboleta",
-        "desde": "2026-12-17T11:08:15+00:00",
-        "ate": "2026-12-17T12:19:09+00:00"
-      },
       {
         "id": 416,
         "tipo": "lagarta",
@@ -408,6 +402,6 @@
       }
     ],
     "seq": 416,
-    "agenda_ate": "2026-12-17T15:12:29+00:00"
+    "agenda_ate": "2026-12-17T16:00:11+00:00"
   }
 }

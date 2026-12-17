@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 32,
+  "energia": 27,
   "dormindo": false,
   "acao": "assistindo_programa",
   "humor": "sonolento",
@@ -9,47 +9,47 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.481
+      "recente": 1.468
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.665
+      "recente": 2.641
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.346
+      "recente": 2.325
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.235
+      "recente": 2.215
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.714
+      "recente": 1.699
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.751
+      "recente": 1.735
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.951
+      "recente": 1.934
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.936
+      "recente": 1.919
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.93
+      "recente": 1.913
     },
     {
       "tema": "rainhas das formigas",
@@ -59,42 +59,42 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.761
+      "recente": 1.745
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.743
+      "recente": 1.728
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.481
+      "recente": 1.468
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.148
+      "recente": 1.138
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.382
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.063
+      "recente": 1.054
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.303
+      "recente": 1.291
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.264
+      "recente": 1.253
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.196
+      "recente": 1.185
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.834
+      "recente": 0.827
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.755
+      "recente": 0.748
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.05
+      "recente": 1.041
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.613
+      "recente": 0.608
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.523
+      "recente": 0.518
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.517
+      "recente": 0.512
+    },
+    {
+      "tema": "Hubert Wilkins",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Ornitologia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Cruz Militar",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Antropologia Ártica",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Folclore Inuit",
-      "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Exploradores árticos",
-      "peso": 1,
-      "recente": 0.982
+      "recente": 0.991
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o monetarismo é uma teoria econômica focada no controle da oferta de moeda para manter a estabilidade.",
     "Aprendi que o capitalismo autoritário é um sistema que junta a economia de mercado com governos que controlam fortemente a liberdade e a política.",
     "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
     "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
@@ -203,37 +202,32 @@
     "Aprendi que o Scoresby Sund é o maior fiorde do mundo, fica na Gronelândia e tem cerca de mil e quinhentos metros de profundidade.",
     "Aprendi que a Gronelândia é uma grande ilha com costas banhadas por águas geladas e ligada culturalmente à Dinamarca e à Noruega.",
     "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
-    "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit."
+    "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
+    "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
-  "proximo_tema": "Hubert Wilkins",
-  "ultima_execucao": "2026-12-17T20:18+00:00",
+  "proximo_tema": "Ornitologia",
+  "ultima_execucao": "2026-12-17T20:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 44,
   "evento": null,
   "ultima_atividade": "programa",
-  "origem_do_proximo": "Knud Rasmussen",
+  "origem_do_proximo": "Hubert Wilkins",
   "via_do_proximo": {
-    "de": "Knud Rasmussen",
+    "de": "Hubert Wilkins",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Knud Rasmussen",
-    "tema": "Knud Rasmussen",
-    "desde": "2026-12-17T20:18+00:00"
+    "descricao": "um programa sobre Hubert Wilkins",
+    "tema": "Hubert Wilkins",
+    "desde": "2026-12-17T20:55+00:00"
   },
   "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 418,
-        "tipo": "borboleta",
-        "desde": "2026-12-17T16:45:44+00:00",
-        "ate": "2026-12-17T18:19:12+00:00"
-      },
       {
         "id": 419,
         "tipo": "cobra",
@@ -422,6 +416,6 @@
       }
     ],
     "seq": 422,
-    "agenda_ate": "2026-12-17T21:48:03+00:00"
+    "agenda_ate": "2026-12-17T22:25:04+00:00"
   }
 }

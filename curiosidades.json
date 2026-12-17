@@ -1,19 +1,5 @@
 [
   {
-    "id": 45,
-    "pergunta": "Será que essas samambaias grandes que ficam penduradas nas varandas também deixam um rastro brilhantinho de limo igualzinho ao meu?",
-    "termo": "Samambaia",
-    "origem": "lendo sobre Pteridophyta",
-    "entrada": 117,
-    "criada": "2026-11-29T10:09+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T10:09+00:00"
-  },
-  {
     "id": 46,
     "pergunta": "Será que essas plantinhas chamadas fetos leptosporangiados crescem lá no fundo do meu quintal, bem debaixo da terra escura?",
     "termo": "fetos leptosporangiados",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T20:18+00:00"
+  },
+  {
+    "id": 250,
+    "pergunta": "Será que os passarinhos que visitam meu quintal voam lá para cima daquelas terras geladas que Hubert Wilkins fotografou?",
+    "termo": "Ornitologia",
+    "origem": "assistindo a um programa sobre Hubert Wilkins",
+    "entrada": 301,
+    "criada": "2026-12-17T20:55+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T20:55+00:00"
   }
 ]

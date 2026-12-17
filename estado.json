@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 89,
+  "dormindo": false,
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.735
+      "recente": 1.722
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.746
+      "recente": 2.725
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.616
+      "recente": 2.596
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.007
+      "recente": 1.992
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.049
+      "recente": 2.034
     },
     {
       "tema": "rainhas das formigas",
@@ -39,47 +39,47 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.734
+      "recente": 1.721
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.346
+      "recente": 1.336
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.631
+      "recente": 1.619
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.243
+      "recente": 1.234
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.524
+      "recente": 1.513
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.481
+      "recente": 1.47
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.4
+      "recente": 1.389
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.976
+      "recente": 0.969
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.229
+      "recente": 1.22
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.883
+      "recente": 0.876
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.718
+      "recente": 0.713
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.614
+      "recente": 0.609
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.606
+      "recente": 0.601
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.796
+      "recente": 0.79
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.739
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.698
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.684
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.672
+      "recente": 0.667
     },
     {
       "tema": "Yukon",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.949
     },
     {
       "tema": "Geografia do Canadá",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.949
     },
     {
       "tema": "Língua inuctitute",
       "peso": 1,
-      "recente": 0.949
+      "recente": 0.942
     },
     {
       "tema": "Canadá",
       "peso": 1,
-      "recente": 0.949
+      "recente": 0.942
     },
     {
       "tema": "Línguas esquimó-aleútes",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.929
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio."
   ],
   "proximo_tema": "Ouro",
-  "ultima_execucao": "2026-12-17T09:30+00:00",
+  "ultima_execucao": "2026-12-17T10:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 55,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Yukon",
   "via_do_proximo": {
     "de": "Yukon",
@@ -223,8 +223,34 @@
     "tema": null,
     "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 94,
-  "cena": null,
+  "tedio": 77,
+  "cena": {
+    "id": 415,
+    "quando": "2026-12-17T10:01:26+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🕸️"
+      },
+      {
+        "q": "p",
+        "e": "😮"
+      },
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "🤩"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a aranha mostrou a teia que está tecendo",
+    "iniciou": "pangolimo"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -255,13 +281,15 @@
         "tipo": "aranha",
         "desde": "2026-12-17T09:12:07+00:00",
         "ate": "2026-12-17T10:05:46+00:00"
+      },
+      {
+        "id": 414,
+        "tipo": "borboleta",
+        "desde": "2026-12-17T11:08:15+00:00",
+        "ate": "2026-12-17T12:19:09+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T15:47:21+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
       {
         "quando": "2026-12-15T15:54:42+00:00",
         "texto": "Pangolimo brigou com uma cobra, perdeu e voltou para a toca"
@@ -417,9 +445,17 @@
       {
         "quando": "2026-12-17T09:12:07+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-17T11:08:15+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-17T10:01:26+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 413,
-    "agenda_ate": "2026-12-17T11:00:03+00:00"
+    "seq": 415,
+    "agenda_ate": "2026-12-17T11:31:26+00:00"
   }
 }

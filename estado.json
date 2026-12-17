@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 70,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,47 +9,47 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.44
+      "recente": 1.428
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.589
+      "recente": 2.568
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.28
+      "recente": 2.262
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.172
+      "recente": 2.154
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.667
+      "recente": 1.654
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.7
+      "recente": 1.686
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.896
+      "recente": 1.881
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.866
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.875
+      "recente": 1.86
     },
     {
       "tema": "rainhas das formigas",
@@ -59,42 +59,42 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.71
+      "recente": 1.696
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.694
+      "recente": 1.68
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.44
+      "recente": 1.428
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.116
+      "recente": 1.107
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.354
+      "recente": 1.343
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.034
+      "recente": 1.026
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.266
+      "recente": 1.256
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.218
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.162
+      "recente": 1.153
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.811
+      "recente": 0.804
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.733
+      "recente": 0.727
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.021
+      "recente": 1.013
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.596
+      "recente": 0.591
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.508
+      "recente": 0.504
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.502
+      "recente": 0.498
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.972
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.972
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.972
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-17T22:15+00:00",
+  "ultima_execucao": "2026-12-17T22:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 54,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Hubert Wilkins",
@@ -245,13 +245,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-17T21:04:49+00:00",
         "ate": "2026-12-17T21:55:57+00:00"
+      },
+      {
+        "id": 423,
+        "tipo": "ratinho",
+        "desde": "2026-12-17T23:56:52+00:00",
+        "ate": "2026-12-18T01:22:56+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T01:21:14+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
       {
         "quando": "2026-12-16T01:28:54+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-17T21:04:49+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-17T23:56:52+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 422,
-    "agenda_ate": "2026-12-17T23:45:34+00:00"
+    "seq": 423,
+    "agenda_ate": "2026-12-18T00:18:37+00:00"
   }
 }

@@ -1,20 +1,5 @@
 [
   {
-    "id": 37,
-    "quando": "2026-11-24T04:19+00:00",
-    "atividade": "programa",
-    "tema": "Tartaruga-de-couro",
-    "fonte": "https://pt.wikipedia.org/wiki/Tartaruga-de-couro",
-    "texto": "Agora estive na sala vendo um bicho grandão na TV chamado tartaruga-de-couro, que nada bem rápido no mar. Ela é bem diferente das outras tartarugas e tem um corpinho forte com nadadeiras. Fiquei pensando em como deve ser a vida lá no mar azul, tão longe da minha casinha e do meu formigueiro. Meu corpinho verde-limo ficou quietinho no sofá enquanto eu olhava a telinha.",
-    "aprendeu": "A tartaruga-de-couro é a maior das espécies de tartarugas e pode nadar bem rápido no mar.",
-    "humor": "pensativo",
-    "desenho": "desenhos/0037.svg",
-    "titulo_desenho": "Tartaruga no mar",
-    "via": "Espécies ameaçadas",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 38,
     "quando": "2026-11-24T04:48+00:00",
     "atividade": "comida",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Neve e gelo no norte",
     "via": "Línguas esquimó-aleútes",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T06:26+00:00",
+    "atividade": "pesquisa",
+    "tema": "Yukon",
+    "fonte": "https://pt.wikipedia.org/wiki/Yukon",
+    "texto": "Nossa, são três horas da madrugada e eu estou aqui piscando pro computador, meio com sono, lendo sobre um tal de Yukon lá no Canadá. É o menor daqueles três territórios, mas tem um rio grandão chamado 'Grande Rio'. Fiquei imaginando se lá faz tanto frio que a água vira pedra de gelo antes de correr. Vou deixar o rastrinho verde bem devagarzinho até a cama, porque meus olhinhos estão pesando.",
+    "aprendeu": "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Rio no Yukon",
+    "via": "Língua inuctitute",
     "via_sorteio": false,
     "rotulo": null
   }

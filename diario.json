@@ -1,19 +1,5 @@
 [
   {
-    "id": 34,
-    "quando": "2026-11-23T22:08+00:00",
-    "atividade": "comida",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fui até o formigueiro no canto do meu quarto porque minha barriga roncava muito. Usei minha língua comprida e pegajosa para pegar várias formigas, já que não tenho dentes. Fiquei pensando em como as rainhas devem mandar em tudo lá embaixo na terra escura.",
-    "aprendeu": "As formigas andam em filas organizadas para encontrar comida para a colônia.",
-    "humor": "com sono",
-    "desenho": "desenhos/0034.svg",
-    "titulo_desenho": "Linha de formigas",
-    "via": null,
-    "via_sorteio": null
-  },
-  {
     "id": 35,
     "quando": "2026-11-23T23:35+00:00",
     "atividade": "comida",
@@ -4495,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Gelo e frio do norte",
     "via": "Círculo Polar Ártico",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T04:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "Línguas esquimó-aleútes",
+    "fonte": "https://pt.wikipedia.org/wiki/L%C3%ADnguas_esquim%C3%B3-ale%C3%BAtes",
+    "texto": "São uma hora da manhã e a casa está quietinha enquanto eu mexo no computador bem devagar. Eu estava lendo sobre as línguas dos povos que moram lá longe, onde tem bastante gelo e neve. Achei curioso que eles usam nomes diferentes para falar dependendo de quem está ouvindo, igualzinho quando a gente troca sons de leve com os passarinhos do quintal. Minha patinha verde deixou um rastro brilhante na mesa enquanto eu passava os olhos pelas letrinhas.",
+    "aprendeu": "Aprendi que as línguas esquimó-aleútes são faladas por povos em regiões bem geladas como a Groenlândia e o Alasca.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Palavras no gelo",
+    "via": "Povos circumpolares",
     "via_sorteio": false,
     "rotulo": null
   }

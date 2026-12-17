@@ -1,19 +1,5 @@
 [
   {
-    "id": 32,
-    "pergunta": "Será que esse pessoal que estuda os animais lá nos livros também acha formiguinhas doces igual eu acho?",
-    "termo": "Zoologia",
-    "origem": "lendo sobre Zoólogo",
-    "entrada": 101,
-    "criada": "2026-11-28T10:08+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T10:08+00:00"
-  },
-  {
     "id": 33,
     "pergunta": "Será que os caracóis que são moluscos deixam um rastro brilhante parecido com o meu limo verde?",
     "termo": "Caracol",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T04:27+00:00"
+  },
+  {
+    "id": 237,
+    "pergunta": "Será que o jeito que esse pessoal lá do gelo conversa com os bichinhos deles é parecido com o jeitinho que eu converso com os passarinhos daqui?",
+    "termo": "Língua inuctitute",
+    "origem": "lendo sobre Línguas esquimó-aleútes",
+    "entrada": 301,
+    "criada": "2026-12-17T04:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T04:59+00:00"
   }
 ]

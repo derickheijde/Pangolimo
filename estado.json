@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "assistindo_programa",
+  "energia": 25,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.468
+      "recente": 1.459
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.641
+      "recente": 2.625
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.325
+      "recente": 2.311
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.215
+      "recente": 2.201
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.699
+      "recente": 1.689
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.735
+      "recente": 1.724
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.934
+      "recente": 1.922
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.919
+      "recente": 1.907
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.913
+      "recente": 1.901
     },
     {
       "tema": "rainhas das formigas",
@@ -59,42 +59,42 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.745
+      "recente": 1.734
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.728
+      "recente": 1.717
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.468
+      "recente": 1.459
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.138
+      "recente": 1.131
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.382
+      "recente": 1.373
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.054
+      "recente": 1.048
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.283
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.253
+      "recente": 1.245
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.185
+      "recente": 1.178
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.827
+      "recente": 0.822
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.748
+      "recente": 0.743
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.041
+      "recente": 1.035
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.608
+      "recente": 0.604
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.518
+      "recente": 0.515
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.512
+      "recente": 0.509
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.985
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-17T20:55+00:00",
+  "ultima_execucao": "2026-12-17T21:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 48,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Hubert Wilkins",
   "via_do_proximo": {
     "de": "Hubert Wilkins",
@@ -416,6 +416,6 @@
       }
     ],
     "seq": 422,
-    "agenda_ate": "2026-12-17T22:25:04+00:00"
+    "agenda_ate": "2026-12-17T22:50:41+00:00"
   }
 }

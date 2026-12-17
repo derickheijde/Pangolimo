@@ -1,50 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 32,
+  "energia": 28,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.664
+      "recente": 1.641
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.994
+      "recente": 2.952
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.635
+      "recente": 2.598
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.51
+      "recente": 2.475
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.926
+      "recente": 1.899
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.967
+      "recente": 1.94
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.979
+      "recente": 1.951
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.958
+      "recente": 1.931
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,42 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.664
+      "recente": 1.641
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.292
+      "recente": 1.274
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.565
+      "recente": 1.543
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.193
+      "recente": 1.176
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.444
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.421
+      "recente": 1.401
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.343
+      "recente": 1.324
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.937
+      "recente": 0.924
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.179
+      "recente": 1.163
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.848
+      "recente": 0.836
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.69
+      "recente": 0.68
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.588
+      "recente": 0.58
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.581
+      "recente": 0.573
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.753
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.715
+      "recente": 0.705
     },
     {
       "tema": "Esvalbarda",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.986
     },
     {
       "tema": "Kobolds",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.98
     },
     {
       "tema": "Cristais",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.972
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.666
     },
     {
       "tema": "Ouro",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.959
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados."
   ],
   "proximo_tema": "Fiorde de Sogn",
-  "ultima_execucao": "2026-12-17T12:19+00:00",
+  "ultima_execucao": "2026-12-17T13:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 27,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Noruega",
   "via_do_proximo": {
     "de": "Noruega",
@@ -223,43 +223,11 @@
     "tema": "Noruega",
     "desde": "2026-12-17T12:19+00:00"
   },
-  "tedio": 91,
-  "cena": {
-    "id": 415,
-    "quando": "2026-12-17T10:01:26+00:00",
-    "tipo": "conversa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🕸️"
-      },
-      {
-        "q": "p",
-        "e": "😮"
-      },
-      {
-        "q": "v",
-        "e": "🕷️"
-      },
-      {
-        "q": "p",
-        "e": "🤩"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "a aranha mostrou a teia que está tecendo",
-    "iniciou": "pangolimo"
-  },
+  "tedio": 57,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 412,
-        "tipo": "coruja",
-        "desde": "2026-12-17T08:53:41+00:00",
-        "ate": "2026-12-17T10:56:52+00:00"
-      },
       {
         "id": 414,
         "tipo": "borboleta",
@@ -427,9 +395,13 @@
       {
         "quando": "2026-12-17T11:08:15+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-17T13:17:28+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 415,
-    "agenda_ate": "2026-12-17T13:49:51+00:00"
+    "agenda_ate": "2026-12-17T14:47:28+00:00"
   }
 }

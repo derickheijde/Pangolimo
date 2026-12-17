@@ -1,20 +1,5 @@
 [
   {
-    "id": 47,
-    "quando": "2026-11-25T01:38+00:00",
-    "atividade": "programa",
-    "tema": "Botânica",
-    "fonte": "https://pt.wikipedia.org/wiki/Bot%C3%A2nica",
-    "texto": "São dez horas da noite e eu estou enroladinho no sofá, olhando a televisão. Vi um programa chamado Botânica que fala sobre as plantas e algas. Descobri que as plantas ajudam a gente de muitas maneiras, dando madeira para abrigo e até papel para os livros. Fiquei pensando em como as plantas são importantes para o mundo e para a minha casinha.",
-    "aprendeu": "Aprendi que a botânica é a área que estuda a vida das plantas e algas, que nos fornecem madeira, fibras e papel.",
-    "humor": "com sono",
-    "desenho": "desenhos/0047.svg",
-    "titulo_desenho": "Folha verde e simples",
-    "via": "Erva",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 48,
     "quando": "2026-11-25T02:05+00:00",
     "atividade": "programa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Ilha de gelo e mar",
     "via": "Scoresby Sund",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T19:01+00:00",
+    "atividade": "pesquisa",
+    "tema": "Dmitry Ovtsyn",
+    "fonte": "https://pt.wikipedia.org/wiki/Dmitry_Ovtsyn",
+    "texto": "São quase dezesseis horas e a energia está baixinha, com sessenta e dois por cento. Dei um clique sem querer e fui parar numa página sobre um tal de Dmitry Ovtsyn, que andava por mares bem gelados e mapeava costas na Rússia. Ele navegou por lugares cheios de gelo que me lembram a Gronelândia e a Noruega. Fiquei meio sonolento olhando aquelas palavras todas, mas achei curioso como ele andava de barco por águas tão frias. Fechei os olhos um pouquinho no sofá, pensando em como deve ser difícil navegar com tanto gelo em volta.",
+    "aprendeu": "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Barquinho no gelo",
+    "via": "Gronelândia",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

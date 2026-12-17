@@ -1,19 +1,5 @@
 [
   {
-    "id": 43,
-    "pergunta": "Será que essas cavalinhas que parecem rabinhos de cavalo conseguem crescer no meio da lama do meu quintal?",
-    "termo": "Equisetum hyemale",
-    "origem": "assistindo a um programa sobre Cavalinha (planta)",
-    "entrada": 115,
-    "criada": "2026-11-29T06:37+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T06:37+00:00"
-  },
-  {
     "id": 44,
     "pergunta": "Será que essas plantinhas chamadas rabo-de-cavalo gostam de correr igual aos cavalos de verdade lá no campo?",
     "termo": "Equisetum",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T18:17+00:00"
+  },
+  {
+    "id": 248,
+    "pergunta": "Será que esses exploradores do gelo conseguiam achar formigas escondidas debaixo da neve lá na Rússia?",
+    "termo": "Insetos na Sibéria",
+    "origem": "lendo sobre Dmitry Ovtsyn",
+    "entrada": 301,
+    "criada": "2026-12-17T19:01+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T19:01+00:00"
   }
 ]

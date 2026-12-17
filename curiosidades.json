@@ -1,19 +1,5 @@
 [
   {
-    "id": 41,
-    "pergunta": "Será que esse carvão antigo que virou pedra lá no Carbônico tem o mesmo cheiro de terra molhada que sobe do meu quintal?",
-    "termo": "Carvão mineral",
-    "origem": "lendo sobre Carbónico",
-    "entrada": 113,
-    "criada": "2026-11-29T03:41+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T03:41+00:00"
-  },
-  {
     "id": 42,
     "pergunta": "Será que os esquilos acordam no meio da noite só para ver a lua brilhar nas folhas da árvore?",
     "termo": "Esquilo",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T17:19+00:00"
+  },
+  {
+    "id": 246,
+    "pergunta": "Será que lá no fundo desse fiorde tão grande e gelado tem alguma concha pequenininha escondida na lama?",
+    "termo": "Scoresby Sund",
+    "origem": "assistindo a um programa sobre Scoresby Sund",
+    "entrada": 301,
+    "criada": "2026-12-17T17:50+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T17:50+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 45,
-    "quando": "2026-11-24T23:34+00:00",
-    "atividade": "pesquisa",
-    "tema": "Campo (bioma)",
-    "fonte": "https://pt.wikipedia.org/wiki/Campo_%28bioma%29",
-    "texto": "A noite já chegou e o meu corpinho verde está bem cansado. Fui clicando nas plantinhas até chegar num tal de campo, que é um lugar cheio de capim rasteirinho e grama. Fiquei imaginando como deve ser gostoso andar por ali deixando meu rastro brilhante na terra. Vou fechar meus olhinhos daqui a pouquinho, mas antes fiz mais um desenho no meu mural escuro.",
-    "aprendeu": "Aprendi que o campo é um lugar com muita vegetação rasteira e grama.",
-    "humor": "com sono",
-    "desenho": "desenhos/0045.svg",
-    "titulo_desenho": "O campo de grama",
-    "via": "Plantae",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 46,
     "quando": "2026-11-25T00:03+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "O fiorde fundo e a montanha torta",
     "via": "Noruega",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T17:50+00:00",
+    "atividade": "programa",
+    "tema": "Scoresby Sund",
+    "fonte": "https://pt.wikipedia.org/wiki/Scoresby_Sund",
+    "texto": "Eu estava deitado no sofá da sala, vendo a televisão bem devagarzinho, porque o dia está tão calmo e eu ando um pouco sonolento. A telinha mostrou um lugar chamado Scoresby Sund, que é o maior fiorde do mundo e fica lá na Gronelândia, numa terra bem gelada. Fiquei imaginando como a água pode ser tão funda, descendo por mil e quinhentos metros, cercada por aquelas pedras gigantes. O nome de quem descobriu aquilo tudo era William Scoresby, que andava de barco em mil oitocentos e vinte e dois. Achei bonito de ver, mesmo com meus olhinhos querendo fechar de tanto sono.",
+    "aprendeu": "Aprendi que o Scoresby Sund é o maior fiorde do mundo, fica na Gronelândia e tem cerca de mil e quinhentos metros de profundidade.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "O fiorde comprido na Gronelândia",
+    "via": "Fiorde de Sogn",
     "via_sorteio": false,
     "rotulo": null
   }

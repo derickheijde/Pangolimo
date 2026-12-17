@@ -1,19 +1,5 @@
 [
   {
-    "id": 34,
-    "pergunta": "Será que lá no livro dos cientistas eu fico na mesma caixinha de filo que o esquilo só porque nós dois temos pelinho?",
-    "termo": "Filo",
-    "origem": "assistindo a um programa sobre Filo",
-    "entrada": 103,
-    "criada": "2026-11-28T13:51+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T13:51+00:00"
-  },
-  {
     "id": 35,
     "pergunta": "Será que essa aranha que anda na minha parede também tem oito perninhas e usa seda para passear por aí?",
     "termo": "Dipluridae",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T05:27+00:00"
+  },
+  {
+    "id": 239,
+    "pergunta": "Será que as pessoinhas que falam inuctitute lá no Canadá também deixam rastrinhos brilhantes quando andam na neve?",
+    "termo": "Inuítes",
+    "origem": "lendo sobre Língua inuctitute",
+    "entrada": 301,
+    "criada": "2026-12-17T05:56+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T05:56+00:00"
   }
 ]

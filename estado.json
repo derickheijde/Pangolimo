@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 32,
+  "energia": 30,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.814
+      "recente": 1.791
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.871
+      "recente": 2.834
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.734
+      "recente": 2.699
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.099
+      "recente": 2.072
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.143
+      "recente": 2.115
     },
     {
       "tema": "rainhas das formigas",
@@ -39,52 +39,52 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.813
+      "recente": 1.79
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.407
+      "recente": 1.389
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.705
+      "recente": 1.683
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.3
+      "recente": 1.283
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.594
+      "recente": 1.573
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.548
+      "recente": 1.528
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.445
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.02
+      "recente": 1.007
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.269
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.924
+      "recente": 0.912
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.751
+      "recente": 0.741
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.643
+      "recente": 0.635
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.634
+      "recente": 0.626
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.833
+      "recente": 0.822
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.77
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.725
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.71
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.702
+      "recente": 0.693
     },
     {
       "tema": "Yukon",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.987
     },
     {
       "tema": "Geografia do Canadá",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.987
     },
     {
       "tema": "Língua inuctitute",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.98
     },
     {
       "tema": "Canadá",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.98
     },
     {
       "tema": "Línguas esquimó-aleútes",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.966
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio."
   ],
   "proximo_tema": "Ouro",
-  "ultima_execucao": "2026-12-17T06:26+00:00",
+  "ultima_execucao": "2026-12-17T07:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 42,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Yukon",
   "via_do_proximo": {
     "de": "Yukon",
@@ -218,34 +218,30 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "um desenho animado",
+    "genero": "esporte",
+    "descricao": "uma corrida de Fórmula 1",
     "tema": null,
-    "desde": "2026-12-16T22:18+00:00"
+    "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 75,
+  "tedio": 80,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 409,
-        "tipo": "ratinho",
-        "desde": "2026-12-17T03:43:12+00:00",
-        "ate": "2026-12-17T04:40:30+00:00"
-      },
-      {
         "id": 410,
         "tipo": "coruja",
         "desde": "2026-12-17T06:55:48+00:00",
         "ate": "2026-12-17T08:04:48+00:00"
+      },
+      {
+        "id": 411,
+        "tipo": "ratinho",
+        "desde": "2026-12-17T08:15:49+00:00",
+        "ate": "2026-12-17T09:07:54+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T11:54:04+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-15T12:02:39+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -401,9 +397,13 @@
       {
         "quando": "2026-12-17T06:55:48+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-17T08:15:49+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 410,
-    "agenda_ate": "2026-12-17T07:56:48+00:00"
+    "seq": 411,
+    "agenda_ate": "2026-12-17T08:49:47+00:00"
   }
 }

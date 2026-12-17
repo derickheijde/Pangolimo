@@ -1,19 +1,5 @@
 [
   {
-    "id": 40,
-    "pergunta": "Será que esses dinossauros com penas do grupo Avialae conseguiam cantar de noite igual aos passarinhos que dormem na árvore do meu quintal?",
-    "termo": "Archaeopteryx",
-    "origem": "lendo sobre Avialae",
-    "entrada": 112,
-    "criada": "2026-11-29T03:07+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T03:07+00:00"
-  },
-  {
     "id": 41,
     "pergunta": "Será que esse carvão antigo que virou pedra lá no Carbônico tem o mesmo cheiro de terra molhada que sobe do meu quintal?",
     "termo": "Carvão mineral",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T12:19+00:00"
+  },
+  {
+    "id": 245,
+    "pergunta": "Será que os barquinhos que andam no meio desse fiorde gigante sentem frio igual eu sinto quando a brisa bate na minha toca?",
+    "termo": "Scoresby Sund",
+    "origem": "assistindo a um programa sobre Fiorde de Sogn",
+    "entrada": 301,
+    "criada": "2026-12-17T17:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T17:19+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 44,
-    "quando": "2026-11-24T23:14+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Eu estava no quintal escuro quando a dona coruja fez um barulho grande e desceu muito perto de mim. Fiquei com tanto medo que virei uma bolinha bem apertada e corri ligeiro para dentro da toca. Meu coração ainda bate devagar aqui no cantinho, mas acho que já passou.",
-    "aprendeu": "",
-    "humor": "com sono",
-    "desenho": "desenhos/0044.svg",
-    "titulo_desenho": "bolinha verde na toca",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "brigando com uma coruja"
-  },
-  {
     "id": 45,
     "quando": "2026-11-24T23:34+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Chuva na janela",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T17:19+00:00",
+    "atividade": "programa",
+    "tema": "Fiorde de Sogn",
+    "fonte": "https://pt.wikipedia.org/wiki/Fiorde_de_Sogn",
+    "texto": "A televisão continuava ligada na Noruega fria e agora mostrava um lugar chamado Fiorde de Sogn, que parece ser um vale de água bem comprido e fundo cercado por montanhas gigantescas. Eu fiquei olhando para aquelas falésias enormes subindo mil metros acima da água, pensando em como seria escalar tudo isso com minhas patinhas curtas. A minha cauda meio que se enrolou um pouquinho enquanto eu bocejava, porque o som da água no aparelho me deu mais sono ainda. Fiquei curioso para saber se barquinhos pequenininhos conseguem navegar por um lugar tão grande assim sem se perder na imensidão.",
+    "aprendeu": "Aprendi que o fiorde de Sogn é o maior e mais profundo da Noruega, com falésias que passam de mil metros de altura.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "O fiorde fundo e a montanha torta",
+    "via": "Noruega",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

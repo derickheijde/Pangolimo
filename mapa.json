@@ -2830,5 +2830,23 @@
     "origem": "Noruega",
     "vezes": 0,
     "desde": "2026-12-17T12:19+00:00"
+  },
+  {
+    "tema": "Fiorde de Sogn",
+    "origem": "Noruega",
+    "vezes": 1,
+    "desde": "2026-12-17T17:19+00:00"
+  },
+  {
+    "tema": "Montanhas",
+    "origem": "Fiorde de Sogn",
+    "vezes": 0,
+    "desde": "2026-12-17T17:19+00:00"
+  },
+  {
+    "tema": "Água",
+    "origem": "Fiorde de Sogn",
+    "vezes": 0,
+    "desde": "2026-12-17T17:19+00:00"
   }
 ]

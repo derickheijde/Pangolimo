@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
+  "energia": 43,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.946
+      "recente": 1.924
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.932
+      "recente": 2.899
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.252
+      "recente": 2.226
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.298
+      "recente": 2.272
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.945
+      "recente": 1.923
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.829
+      "recente": 1.808
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.508
+      "recente": 1.491
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.708
+      "recente": 1.689
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.394
+      "recente": 1.378
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.661
+      "recente": 1.642
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.57
+      "recente": 1.552
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.094
+      "recente": 1.082
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.363
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.991
+      "recente": 0.98
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.805
+      "recente": 0.796
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.689
+      "recente": 0.681
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.68
+      "recente": 0.672
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.884
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.827
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.778
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.772
+      "recente": 0.763
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.745
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 0.995
+      "recente": 0.984
     },
     {
       "tema": "Povos circumpolares",
       "peso": 1,
-      "recente": 0.995
+      "recente": 0.984
     },
     {
       "tema": "Sol da meia-noite",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.961
     },
     {
       "tema": "Horizonte",
       "peso": 1,
-      "recente": 0.972
+      "recente": 0.961
     },
     {
       "tema": "Polo Sul",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.953
     },
     {
       "tema": "Antártida",
       "peso": 1,
-      "recente": 0.964
+      "recente": 0.953
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce."
   ],
   "proximo_tema": "Povos circumpolares",
-  "ultima_execucao": "2026-12-17T01:40+00:00",
+  "ultima_execucao": "2026-12-17T02:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 62,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Círculo Polar Ártico",
@@ -223,33 +223,25 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 46,
+  "tedio": 51,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 407,
-        "tipo": "ratinho",
-        "desde": "2026-12-17T00:02:59+00:00",
-        "ate": "2026-12-17T00:27:27+00:00",
-        "fim": {
-          "quando": "2026-12-17T00:27:21+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 408,
         "tipo": "coruja",
         "desde": "2026-12-17T00:25:16+00:00",
         "ate": "2026-12-17T01:38:33+00:00"
+      },
+      {
+        "id": 409,
+        "tipo": "ratinho",
+        "desde": "2026-12-17T03:43:12+00:00",
+        "ate": "2026-12-17T04:40:30+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-15T09:43:13+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-15T11:20:33+00:00",
         "texto": "Pangolimo ficou observando uma borboleta"
@@ -405,9 +397,13 @@
       {
         "quando": "2026-12-17T00:27:21+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-17T03:43:12+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 408,
-    "agenda_ate": "2026-12-17T03:10:02+00:00"
+    "seq": 409,
+    "agenda_ate": "2026-12-17T03:57:39+00:00"
   }
 }

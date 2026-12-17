@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 76,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.746
+      "recente": 1.735
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.763
+      "recente": 2.746
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.632
+      "recente": 2.616
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.02
+      "recente": 2.007
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.062
+      "recente": 2.049
     },
     {
       "tema": "rainhas das formigas",
@@ -39,47 +39,47 @@
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.745
+      "recente": 1.734
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.354
+      "recente": 1.346
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.641
+      "recente": 1.631
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.251
+      "recente": 1.243
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.524
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.49
+      "recente": 1.481
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.409
+      "recente": 1.4
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.229
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.889
+      "recente": 0.883
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.723
+      "recente": 0.718
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.618
+      "recente": 0.614
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.61
+      "recente": 0.606
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.801
+      "recente": 0.796
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.75
+      "recente": 0.745
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.703
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.689
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.676
+      "recente": 0.672
     },
     {
       "tema": "Yukon",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.956
     },
     {
       "tema": "Geografia do Canadá",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.956
     },
     {
       "tema": "Língua inuctitute",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.949
     },
     {
       "tema": "Canadá",
       "peso": 1,
-      "recente": 0.955
+      "recente": 0.949
     },
     {
       "tema": "Línguas esquimó-aleútes",
       "peso": 1,
-      "recente": 0.942
+      "recente": 0.936
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio."
   ],
   "proximo_tema": "Ouro",
-  "ultima_execucao": "2026-12-17T09:04+00:00",
+  "ultima_execucao": "2026-12-17T09:30+00:00",
   "tipo": "Limo / Terra",
-  "fome": 51,
+  "fome": 53,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Yukon",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-17T07:19+00:00"
   },
-  "tedio": 91,
+  "tedio": 94,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -420,6 +420,6 @@
       }
     ],
     "seq": 413,
-    "agenda_ate": "2026-12-17T10:34:33+00:00"
+    "agenda_ate": "2026-12-17T11:00:03+00:00"
   }
 }

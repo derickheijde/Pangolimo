@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 94,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.897
+      "recente": 1.882
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.859
+      "recente": 2.836
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.196
+      "recente": 2.178
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.241
+      "recente": 2.223
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.896
+      "recente": 1.881
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.783
+      "recente": 1.769
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.471
+      "recente": 1.459
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.653
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.36
+      "recente": 1.349
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.62
+      "recente": 1.607
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.531
+      "recente": 1.519
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.067
+      "recente": 1.058
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.345
+      "recente": 1.334
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.967
+      "recente": 0.959
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.785
+      "recente": 0.779
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.672
+      "recente": 0.667
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.663
+      "recente": 0.658
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.865
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.809
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.767
+      "recente": 0.761
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.752
+      "recente": 0.746
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.728
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     },
     {
       "tema": "Povos circumpolares",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     },
     {
       "tema": "Sol da meia-noite",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.94
     },
     {
       "tema": "Horizonte",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.94
     },
     {
       "tema": "Polo Sul",
       "peso": 1,
-      "recente": 0.94
+      "recente": 0.932
     },
     {
       "tema": "Antártida",
       "peso": 1,
-      "recente": 0.94
+      "recente": 0.932
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce."
   ],
   "proximo_tema": "Povos circumpolares",
-  "ultima_execucao": "2026-12-17T03:23+00:00",
+  "ultima_execucao": "2026-12-17T03:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 66,
+  "fome": 8,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Círculo Polar Ártico",
   "via_do_proximo": {
     "de": "Círculo Polar Ártico",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 57,
+  "tedio": 60,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 408,
-        "tipo": "coruja",
-        "desde": "2026-12-17T00:25:16+00:00",
-        "ate": "2026-12-17T01:38:33+00:00"
-      },
       {
         "id": 409,
         "tipo": "ratinho",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 409,
-    "agenda_ate": "2026-12-17T04:53:24+00:00"
+    "agenda_ate": "2026-12-17T05:26:46+00:00"
   }
 }

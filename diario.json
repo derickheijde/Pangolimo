@@ -1,19 +1,5 @@
 [
   {
-    "id": 32,
-    "quando": "2026-11-23T12:47+00:00",
-    "atividade": "pesquisa",
-    "tema": "Pouco preocupante",
-    "fonte": "https://pt.wikipedia.org/wiki/Pouco_preocupante",
-    "texto": "Oi, diário. Acordei um pouquinho com sono e com a barriga roncando de fome, mas vim mexer no computador. Achei uma palavrinha estranha chamada 'pouco preocupante' sem querer querendo. Parece que significa que alguns bichos ainda têm bastante gente da família deles por aí e não vão sumir tão cedo. Fiquei pensando se os meus amigos formigueiros também são assim. Agora vou comer um pouquinho.",
-    "aprendeu": "Uma espécie pouco preocupante é aquela que tem bastantes animais na natureza e não corre risco de sumir agora.",
-    "humor": "com sono",
-    "desenho": "desenhos/0032.svg",
-    "titulo_desenho": "Muitas formigas felizes",
-    "via": "Estado de conservação",
-    "via_sorteio": true
-  },
-  {
     "id": 33,
     "quando": "2026-11-23T14:45+00:00",
     "atividade": "comida",
@@ -4493,6 +4479,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Gelo e neve",
     "via": "Sol da meia-noite",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-17T01:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Círculo Polar Ártico",
+    "fonte": "https://pt.wikipedia.org/wiki/C%C3%ADrculo_Polar_%C3%81rtico",
+    "texto": "São dez horas da noite e meus olhos estão bem pesados de sono, mas fiquei aqui no computador olhando sobre o Círculo Polar Ártico. É um lugar onde tem dias inteiros em que o sol nem se esconde e outros em que ele nem aparece, parecendo uma noite infinita. Fiquei imaginando como deve ser frio e quieto por lá, bem diferente do meu formigueiro quentinho. Vou ter que ir pra minha caminha agora mesmo porque mal consigo manter as patas abertas.",
+    "aprendeu": "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Sol que nao vai embora",
+    "via": "Criosfera",
     "via_sorteio": false,
     "rotulo": null
   }

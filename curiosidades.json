@@ -1,19 +1,5 @@
 [
   {
-    "id": 30,
-    "pergunta": "Será que os zoólogos que cuidam de museus de passarinhos também conseguem imitar o canto de todas aquelas aves quando estão sozinhos na sala?",
-    "termo": "Zoólogo",
-    "origem": "lendo sobre Richard Bowdler Sharpe",
-    "entrada": 97,
-    "criada": "2026-11-28T03:39+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T03:39+00:00"
-  },
-  {
     "id": 31,
     "pergunta": "Será que essa coruja grande consegue enxergar o brilho do meu limo verde lá do alto do galho no escuro?",
     "termo": "visao da coruja",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T00:14+00:00"
+  },
+  {
+    "id": 235,
+    "pergunta": "Será que lá no Círculo Polar Ártico os bichinhos também sentem esse sono pesado quando o sol passa dias inteiros sem aparecer?",
+    "termo": "Povos circumpolares",
+    "origem": "lendo sobre Círculo Polar Ártico",
+    "entrada": 301,
+    "criada": "2026-12-17T01:20+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T01:20+00:00"
   }
 ]

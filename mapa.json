@@ -2168,7 +2168,7 @@
   {
     "tema": "Círculo Polar Ártico",
     "origem": "Trópicos",
-    "vezes": 1,
+    "vezes": 2,
     "desde": "2026-12-10T12:19+00:00"
   },
   {
@@ -2752,5 +2752,11 @@
     "origem": "Sol da meia-noite",
     "vezes": 0,
     "desde": "2026-12-16T23:47+00:00"
+  },
+  {
+    "tema": "Povos circumpolares",
+    "origem": "Círculo Polar Ártico",
+    "vezes": 0,
+    "desde": "2026-12-17T01:20+00:00"
   }
 ]

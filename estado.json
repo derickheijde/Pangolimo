@@ -1,45 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 29,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 9,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.986
+      "recente": 1.955
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.993
+      "recente": 2.946
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.299
+      "recente": 2.263
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.346
+      "recente": 2.309
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.985
+      "recente": 1.954
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.868
-    },
-    {
-      "tema": "Argilito",
-      "peso": 3,
-      "recente": 1.539
+      "recente": 1.838
     },
     {
       "tema": "rainhas das formigas",
@@ -47,39 +42,44 @@
       "recente": 0.03
     },
     {
+      "tema": "Argilito",
+      "peso": 3,
+      "recente": 1.515
+    },
+    {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.716
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.424
+      "recente": 1.401
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.696
+      "recente": 1.669
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.603
+      "recente": 1.578
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.117
+      "recente": 1.099
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.408
+      "recente": 1.386
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 1.012
+      "recente": 0.996
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.822
+      "recente": 0.809
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.703
+      "recente": 0.692
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.694
+      "recente": 0.683
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.898
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.841
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.791
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.776
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.758
+    },
+    {
+      "tema": "Círculo Polar Ártico",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Povos circumpolares",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Sol da meia-noite",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.977
     },
     {
       "tema": "Horizonte",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.977
     },
     {
       "tema": "Polo Sul",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.969
     },
     {
       "tema": "Antártida",
       "peso": 1,
-      "recente": 0.985
-    },
-    {
-      "tema": "Geologia",
-      "peso": 1,
-      "recente": 0.979
-    },
-    {
-      "tema": "Paleogeografia",
-      "peso": 1,
-      "recente": 0.979
+      "recente": 0.969
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Planície Indo-Gangética fica logo aos pés do Himalaia, tem rios gigantes e é uma das regiões mais populosas da Terra.",
     "Aprendi que o rio Yamuna nasce no Himalaia, tem mais de mil quilômetros e é um dos rios sagrados da Índia.",
     "Aprendi que a cidade de Agra fica nas margens do rio Yamuna e é famosa por abrigar o Taj Mahal.",
     "Aprendi que o Taj Mahal é um mausoléu de mármore branco construído em Agra às margens do rio Yamuna em memória da esposa de um imperador.",
@@ -203,17 +202,18 @@
     "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
     "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida.",
     "Aprendi que o sol da meia-noite é um fenômeno onde o sol fica visível por 24 horas perto dos polos da Terra.",
-    "Aprendi que a criosfera é a parte da superfície da Terra coberta permanentemente por gelo e neve."
+    "Aprendi que a criosfera é a parte da superfície da Terra coberta permanentemente por gelo e neve.",
+    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce."
   ],
-  "proximo_tema": "Círculo Polar Ártico",
-  "ultima_execucao": "2026-12-17T00:14+00:00",
+  "proximo_tema": "Povos circumpolares",
+  "ultima_execucao": "2026-12-17T01:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 58,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Criosfera",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Círculo Polar Ártico",
   "via_do_proximo": {
-    "de": "Criosfera",
+    "de": "Círculo Polar Ártico",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,29 +223,11 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 37,
+  "tedio": 44,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 404,
-        "tipo": "esquilo",
-        "desde": "2026-12-16T21:52:52+00:00",
-        "ate": "2026-12-16T22:38:57+00:00"
-      },
-      {
-        "id": 405,
-        "tipo": "aranha",
-        "desde": "2026-12-16T22:05:51+00:00",
-        "ate": "2026-12-16T23:06:34+00:00"
-      },
-      {
-        "id": 406,
-        "tipo": "ratinho",
-        "desde": "2026-12-16T22:14:31+00:00",
-        "ate": "2026-12-16T23:13:21+00:00"
-      },
       {
         "id": 407,
         "tipo": "ratinho",
@@ -426,6 +408,6 @@
       }
     ],
     "seq": 408,
-    "agenda_ate": "2026-12-17T01:44:55+00:00"
+    "agenda_ate": "2026-12-17T02:50:17+00:00"
   }
 }

@@ -2794,5 +2794,17 @@
     "origem": "Yukon",
     "vezes": 0,
     "desde": "2026-12-17T06:26+00:00"
+  },
+  {
+    "tema": "Ouro",
+    "origem": "Yukon",
+    "vezes": 1,
+    "desde": "2026-12-17T10:26+00:00"
+  },
+  {
+    "tema": "Pirita",
+    "origem": "Ouro",
+    "vezes": 0,
+    "desde": "2026-12-17T10:26+00:00"
   }
 ]

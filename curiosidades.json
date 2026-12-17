@@ -1,19 +1,5 @@
 [
   {
-    "id": 36,
-    "pergunta": "Será que os meus antepassados de milhões de anos atrás já gostavam de cavar túneis no escuro igual eu?",
-    "termo": "Eoceno",
-    "origem": "lendo sobre Eoceno",
-    "entrada": 106,
-    "criada": "2026-11-28T20:31+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-28T20:31+00:00"
-  },
-  {
     "id": 37,
     "pergunta": "Será que lá no tempo desse tal de Cretáceo o limo do meu corpinho já brilhava nas pedras?",
     "termo": "Cretáceo",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T06:26+00:00"
+  },
+  {
+    "id": 241,
+    "pergunta": "Será que debaixo da terra do meu quintal também tem alguma pedrinha brilhante de ouro escondida perto das raízes?",
+    "termo": "pepitas de ouro na terra",
+    "origem": "lendo sobre Ouro",
+    "entrada": 301,
+    "criada": "2026-12-17T10:26+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-17T10:26+00:00"
   }
 ]

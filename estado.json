@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 72,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.909
+      "recente": 1.897
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.877
+      "recente": 2.859
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 2.209
+      "recente": 2.196
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 2.255
+      "recente": 2.241
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.896
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.794
+      "recente": 1.783
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.48
+      "recente": 1.471
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.676
+      "recente": 1.666
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.368
+      "recente": 1.36
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.63
+      "recente": 1.62
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.54
+      "recente": 1.531
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 1.074
+      "recente": 1.067
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 1.353
+      "recente": 1.345
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.973
+      "recente": 0.967
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.79
+      "recente": 0.785
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.676
+      "recente": 0.672
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.667
+      "recente": 0.663
     },
     {
       "tema": "Arranha-céu",
       "peso": 2,
-      "recente": 0.877
+      "recente": 0.872
     },
     {
       "tema": "Abertura econômica da China",
       "peso": 2,
-      "recente": 0.821
+      "recente": 0.816
     },
     {
       "tema": "Capitalismo autoritário",
       "peso": 2,
-      "recente": 0.772
+      "recente": 0.767
     },
     {
       "tema": "Monetarismo",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.752
     },
     {
       "tema": "Recessão",
       "peso": 2,
-      "recente": 0.739
+      "recente": 0.734
     },
     {
       "tema": "Círculo Polar Ártico",
       "peso": 1,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Povos circumpolares",
       "peso": 1,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Sol da meia-noite",
       "peso": 1,
-      "recente": 0.954
+      "recente": 0.948
     },
     {
       "tema": "Horizonte",
       "peso": 1,
-      "recente": 0.954
+      "recente": 0.948
     },
     {
       "tema": "Polo Sul",
       "peso": 1,
-      "recente": 0.946
+      "recente": 0.94
     },
     {
       "tema": "Antártida",
       "peso": 1,
-      "recente": 0.946
+      "recente": 0.94
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce."
   ],
   "proximo_tema": "Povos circumpolares",
-  "ultima_execucao": "2026-12-17T02:58+00:00",
+  "ultima_execucao": "2026-12-17T03:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 64,
+  "fome": 66,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Círculo Polar Ártico",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-16T22:18+00:00"
   },
-  "tedio": 54,
+  "tedio": 57,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 409,
-    "agenda_ate": "2026-12-17T04:28:44+00:00"
+    "agenda_ate": "2026-12-17T04:53:24+00:00"
   }
 }

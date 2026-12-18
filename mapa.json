@@ -986,7 +986,7 @@
   {
     "tema": "Archaeopteryx",
     "origem": "Avialae",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-11-29T03:07+00:00"
   },
   {
@@ -2980,5 +2980,11 @@
     "origem": "Dinossauro",
     "vezes": 0,
     "desde": "2026-12-18T14:58+00:00"
+  },
+  {
+    "tema": "Theropoda",
+    "origem": "Archaeopteryx",
+    "vezes": 0,
+    "desde": "2026-12-18T18:15+00:00"
   }
 ]

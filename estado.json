@@ -1,45 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
-  "dormindo": false,
-  "acao": "pesquisando",
+  "energia": 22,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.913
+      "recente": 1.9
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.495
+      "recente": 2.478
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.111
+      "recente": 2.096
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.941
+      "recente": 1.928
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.713
+      "recente": 1.701
+    },
+    {
+      "tema": "Archaeopteryx",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.628
+      "recente": 1.617
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.252
+      "recente": 1.243
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +54,37 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.744
+      "recente": 1.732
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.71
+      "recente": 1.698
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.424
+      "recente": 1.414
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.412
+      "recente": 1.402
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.397
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.285
+      "recente": 1.276
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.263
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +94,67 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.839
+      "recente": 0.833
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.074
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.778
+      "recente": 0.773
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.014
+      "recente": 1.007
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.95
+      "recente": 0.943
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.915
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.611
+      "recente": 0.607
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.866
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.548
+      "recente": 0.544
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.763
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.448
+      "recente": 0.445
+    },
+    {
+      "tema": "Theropoda",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.96
-    },
-    {
-      "tema": "Dinossauros",
-      "peso": 1,
-      "recente": 0.96
-    },
-    {
-      "tema": "Extinções",
-      "peso": 1,
-      "recente": 0.96
+      "recente": 0.953
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
     "Aprendi que a coquina é uma rocha sedimentar formada pela acumulação de fragmentos de conchas e carapaças marinhas.",
     "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas.",
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos.",
@@ -203,17 +202,18 @@
     "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
     "Aprendi que o ganso-de-faces-brancas nidifica nas regiões árticas e inverna nas regiões temperadas da Europa.",
     "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
-    "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito."
+    "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito.",
+    "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas."
   ],
-  "proximo_tema": "Archaeopteryx",
-  "ultima_execucao": "2026-12-18T17:47+00:00",
+  "proximo_tema": "Theropoda",
+  "ultima_execucao": "2026-12-18T18:15+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 18,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Dinossauro",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Archaeopteryx",
   "via_do_proximo": {
-    "de": "Dinossauro",
+    "de": "Archaeopteryx",
     "sorteado": false,
     "lang": "pt"
   },
@@ -228,12 +228,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 433,
-        "tipo": "passarinho",
-        "desde": "2026-12-18T14:50:43+00:00",
-        "ate": "2026-12-18T16:11:17+00:00"
-      },
       {
         "id": 434,
         "tipo": "esquilo",
@@ -410,6 +404,6 @@
       }
     ],
     "seq": 435,
-    "agenda_ate": "2026-12-18T19:17:59+00:00"
+    "agenda_ate": "2026-12-18T19:45:45+00:00"
   }
 }

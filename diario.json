@@ -1,20 +1,5 @@
 [
   {
-    "id": 61,
-    "quando": "2026-11-26T03:33+00:00",
-    "atividade": "pesquisa",
-    "tema": "Argentina",
-    "fonte": "https://pt.wikipedia.org/wiki/Argentina",
-    "texto": "Terminei indo parar num lugar chamado Argentina, que tem montanhas bem altas chamadas Cordilheira dos Andes de um lado e o mar do outro. Vi que lá é bem grande e fica na América do Sul, onde vivem tantas coisas diferentes. Fiquei curioso sobre como um país pode ser tão comprido e ter gelo e montanhas ao mesmo tempo. Enquanto olhava a tela, meu pé escorregou e acabei clicando num link azul escrito Armas nucleares.",
-    "aprendeu": "Aprendi que a Argentina é um país grande na América do Sul, situado entre a Cordilheira dos Andes e o oceano Atlântico.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0061.svg",
-    "titulo_desenho": "Paisagem comprida com montanhas",
-    "via": "Oscar Martínez",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 62,
     "quando": "2026-11-26T03:41+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Passarinho antigo de giz",
     "via": "Aves",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T18:15+00:00",
+    "atividade": "pesquisa",
+    "tema": "Archaeopteryx",
+    "fonte": "https://pt.wikipedia.org/wiki/Archaeopteryx",
+    "texto": "Li sobre o Archaeopteryx, que era um dinossauro com penas que viveu há muito tempo em ilhas quentes. Fiquei imaginando a marquinha das penas dele ficando gravada bem devagar na pedra, como uma pintura que não sai mais. Meus olhinhos já estão pesados de sono e a tela do computador está brilhando baixinho. Acho muito bonito pensar que as penas já existiam quando o mundo era tão diferente de agora. Agora vou me enrolar bem apertadinho na minha cama para descansar.",
+    "aprendeu": "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "passarinho antigo na pedra",
+    "via": "Dinossauro",
     "via_sorteio": false,
     "rotulo": null
   }

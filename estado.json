@@ -1,50 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 77,
+  "dormindo": false,
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.855
+      "recente": 1.845
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.418
+      "recente": 2.405
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.046
+      "recente": 2.035
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.882
+      "recente": 1.872
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.66
+      "recente": 1.651
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.952
+      "recente": 1.942
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.578
-    },
-    {
-      "tema": "Moluscos",
-      "peso": 4,
-      "recente": 1.213
+      "recente": 1.57
     },
     {
       "tema": "rainhas das formigas",
@@ -52,39 +47,44 @@
       "recente": 0.03
     },
     {
+      "tema": "Moluscos",
+      "peso": 4,
+      "recente": 1.207
+    },
+    {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.691
+      "recente": 1.682
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.657
+      "recente": 1.648
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.38
+      "recente": 1.373
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.362
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.364
+      "recente": 1.357
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.245
+      "recente": 1.238
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.226
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.813
-    },
-    {
-      "tema": "Gelo",
-      "peso": 2,
-      "recente": 1.048
+      "recente": 0.809
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.754
+      "recente": 0.75
+    },
+    {
+      "tema": "Gelo",
+      "peso": 2,
+      "recente": 1.043
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.983
+      "recente": 0.978
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.92
-    },
-    {
-      "tema": "Pulmonata",
-      "peso": 2,
-      "recente": 0.893
+      "recente": 0.915
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.592
+      "recente": 0.589
+    },
+    {
+      "tema": "Pulmonata",
+      "peso": 2,
+      "recente": 0.888
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.845
+      "recente": 0.841
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.532
+      "recente": 0.529
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.74
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.434
+      "recente": 0.432
     },
     {
       "tema": "Theropoda",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.971
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.93
+      "recente": 0.925
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas."
   ],
   "proximo_tema": "Theropoda",
-  "ultima_execucao": "2026-12-18T19:56+00:00",
+  "ultima_execucao": "2026-12-18T20:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
-  "evento": null,
-  "ultima_atividade": "dormir",
+  "fome": 26,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-18T23:51+00:00"
+  },
+  "ultima_atividade": "clima",
   "origem_do_proximo": "Archaeopteryx",
   "via_do_proximo": {
     "de": "Archaeopteryx",
@@ -404,6 +408,6 @@
       }
     ],
     "seq": 435,
-    "agenda_ate": "2026-12-18T21:26:12+00:00"
+    "agenda_ate": "2026-12-18T21:47:51+00:00"
   }
 }

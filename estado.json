@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 95,
+  "energia": 92,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.37
+      "recente": 1.354
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.463
+      "recente": 2.435
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.169
+      "recente": 2.144
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.065
+      "recente": 2.041
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.586
+      "recente": 1.568
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.617
+      "recente": 1.598
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.782
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.788
+      "recente": 1.768
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.783
+      "recente": 1.763
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.627
+      "recente": 1.608
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.611
+      "recente": 1.593
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.37
+      "recente": 1.354
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.061
+      "recente": 1.049
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.273
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.985
+      "recente": 0.974
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.189
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.154
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.106
+      "recente": 1.093
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.771
+      "recente": 0.762
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.697
+      "recente": 0.689
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.972
+      "recente": 0.961
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.566
+      "recente": 0.56
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.483
+      "recente": 0.477
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.477
+      "recente": 0.472
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 0.932
+      "recente": 0.921
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 0.932
+      "recente": 0.921
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 0.932
+      "recente": 0.921
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.923
+      "recente": 0.912
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-18T01:40+00:00",
+  "ultima_execucao": "2026-12-18T02:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
+  "fome": 30,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Hubert Wilkins",
@@ -223,22 +223,8 @@
     "tema": "Hubert Wilkins",
     "desde": "2026-12-17T20:55+00:00"
   },
-  "tedio": 92,
-  "cena": {
-    "id": 424,
-    "quando": "2026-12-18T01:18:33+00:00",
-    "tipo": "observa",
-    "visitante": "ratinho",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "👀"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 57,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -252,22 +238,26 @@
         "id": 425,
         "tipo": "ratinho",
         "desde": "2026-12-18T03:04:33+00:00",
-        "ate": "2026-12-18T04:31:20+00:00"
+        "ate": "2026-12-18T04:03:30+00:00",
+        "fim": {
+          "quando": "2026-12-18T04:03:24+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 426,
+        "tipo": "aranha",
+        "desde": "2026-12-18T03:45:42+00:00",
+        "ate": "2026-12-18T05:10:25+00:00"
+      },
+      {
+        "id": 427,
+        "tipo": "coruja",
+        "desde": "2026-12-18T03:54:34+00:00",
+        "ate": "2026-12-18T05:42:11+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T02:56:35+00:00",
-        "texto": "Pangolimo brincou na grama"
-      },
-      {
-        "quando": "2026-12-16T07:50:28+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
-      {
-        "quando": "2026-12-16T09:37:20+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-16T10:07:50+00:00",
         "texto": "Pangolimo brincou na grama"
@@ -415,9 +405,25 @@
       {
         "quando": "2026-12-18T03:04:33+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-18T03:45:42+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-18T03:54:34+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-18T04:03:24+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-18T02:27:49+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 425,
-    "agenda_ate": "2026-12-18T03:10:30+00:00"
+    "seq": 427,
+    "agenda_ate": "2026-12-18T03:57:49+00:00"
   }
 }

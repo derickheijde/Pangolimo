@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 19,
+  "energia": 31,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.777
+      "recente": 1.767
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.316
+      "recente": 2.303
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.962
+      "recente": 1.951
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.803
+      "recente": 1.793
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.897
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.591
+      "recente": 1.582
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.87
+      "recente": 1.859
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.513
+      "recente": 1.504
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.163
+      "recente": 1.156
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.622
+      "recente": 1.613
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.588
+      "recente": 1.579
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.322
+      "recente": 1.314
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.311
+      "recente": 1.303
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.306
+      "recente": 1.299
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.192
+      "recente": 1.185
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.174
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.779
+      "recente": 0.775
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.724
+      "recente": 0.72
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.999
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.943
+      "recente": 0.938
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.876
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.568
+      "recente": 0.565
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.85
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.805
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.509
+      "recente": 0.506
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.414
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.714
+      "recente": 0.71
     },
     {
       "tema": "Alan Jack Charig",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão."
   ],
   "proximo_tema": "Asfaltovenator",
-  "ultima_execucao": "2026-12-18T22:49+00:00",
+  "ultima_execucao": "2026-12-18T23:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 54,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -438,6 +438,6 @@
       }
     ],
     "seq": 440,
-    "agenda_ate": "2026-12-19T00:19:39+00:00"
+    "agenda_ate": "2026-12-19T00:42:50+00:00"
   }
 }

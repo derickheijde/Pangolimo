@@ -1,45 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 48,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.265
+      "recente": 2.231
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.496
+      "recente": 2.459
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.299
+      "recente": 2.264
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.025
+      "recente": 1.995
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.928
+      "recente": 1.899
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.48
-    },
-    {
-      "tema": "Ornitologia",
-      "peso": 2,
-      "recente": 1.857
+      "recente": 1.458
     },
     {
       "tema": "rainhas das formigas",
@@ -47,44 +42,44 @@
       "recente": 0.03
     },
     {
+      "tema": "Ornitologia",
+      "peso": 2,
+      "recente": 1.829
+    },
+    {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.683
+      "recente": 1.658
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.645
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.665
+      "recente": 1.64
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.519
+      "recente": 1.496
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.505
+      "recente": 1.482
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.992
+      "recente": 0.977
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.279
-    },
-    {
-      "tema": "Carvão",
-      "peso": 3,
-      "recente": 0.919
+      "recente": 1.26
     },
     {
       "tema": "soldados formigas",
@@ -92,69 +87,74 @@
       "recente": 0.016
     },
     {
+      "tema": "Carvão",
+      "peso": 3,
+      "recente": 0.905
+    },
+    {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.201
+      "recente": 1.183
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.124
+      "recente": 1.107
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.073
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.033
+      "recente": 1.017
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.72
+      "recente": 0.709
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.651
+      "recente": 0.641
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.893
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.53
+      "recente": 0.522
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.45
+      "recente": 0.443
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.445
+      "recente": 0.438
     },
     {
       "tema": "Etologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Instinto",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     },
     {
       "tema": "Ontogenia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.985
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles."
   ],
   "proximo_tema": "Instinto",
-  "ultima_execucao": "2026-12-18T06:21+00:00",
+  "ultima_execucao": "2026-12-18T07:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 15,
+  "fome": 25,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Etologia",
   "via_do_proximo": {
     "de": "Etologia",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-18T04:28+00:00"
   },
-  "tedio": 41,
+  "tedio": 47,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 426,
-        "tipo": "aranha",
-        "desde": "2026-12-18T03:45:42+00:00",
-        "ate": "2026-12-18T05:10:25+00:00"
-      },
       {
         "id": 427,
         "tipo": "coruja",
@@ -426,6 +420,6 @@
       }
     ],
     "seq": 430,
-    "agenda_ate": "2026-12-18T07:51:35+00:00"
+    "agenda_ate": "2026-12-18T08:53:51+00:00"
   }
 }

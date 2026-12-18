@@ -1,25 +1,5 @@
 [
   {
-    "id": 48,
-    "pergunta": "Será que essa lagarta na árvore consegue ver o meu rastro verde brilhante quando eu ando devagarzinho por aqui?",
-    "termo": "visão de lagartas",
-    "origem": "observando uma lagarta",
-    "entrada": 120,
-    "criada": "2026-11-29T16:28+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [
-      {
-        "quando": "2026-12-18T05:25+00:00",
-        "texto": "Como os livros de ornitologia falam que as aves observam bastante ao redor, talvez a lagarta e os passarinhos notem sim um pouquinho do meu rasto verde.",
-        "tipo": "consideracao"
-      }
-    ],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-18T05:25+00:00"
-  },
-  {
     "id": 49,
     "pergunta": "Será que essas plantas antigas das Osmundales já cobriam a terra toda antes dos meus bisavós começarem a cavar os primeiros túneis?",
     "termo": "Permiano Superior",
@@ -2816,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T06:21+00:00"
+  },
+  {
+    "id": 254,
+    "pergunta": "Será que a luz da lua também deixa os bichinhos lá do alto da árvore com vontade de dormir encolhidinhos igual a mim?",
+    "termo": "animais noturnos",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2026-12-18T07:23+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T07:23+00:00"
   }
 ]

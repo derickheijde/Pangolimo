@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
+  "energia": 33,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.982
+      "recente": 1.969
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.583
+      "recente": 2.566
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.186
+      "recente": 2.171
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.011
+      "recente": 1.997
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.774
+      "recente": 1.762
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.686
+      "recente": 1.675
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.297
+      "recente": 1.288
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.806
+      "recente": 1.794
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.77
+      "recente": 1.758
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.474
+      "recente": 1.464
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.462
+      "recente": 1.452
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.457
+      "recente": 1.447
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.33
+      "recente": 1.321
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.317
+      "recente": 1.308
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.868
+      "recente": 0.862
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.112
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.806
+      "recente": 0.801
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.05
+      "recente": 1.043
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.984
+      "recente": 0.977
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.954
+      "recente": 0.948
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.632
+      "recente": 0.628
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.903
+      "recente": 0.897
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.568
+      "recente": 0.564
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.795
+      "recente": 0.79
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.464
+      "recente": 0.461
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.987
     },
     {
       "tema": "Dinossauros",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.987
     },
     {
       "tema": "Extinções",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.987
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito."
   ],
   "proximo_tema": "Archaeopteryx",
-  "ultima_execucao": "2026-12-18T15:24+00:00",
+  "ultima_execucao": "2026-12-18T15:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 50,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Dinossauro",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "terror",
-    "descricao": "uma série de terror",
+    "genero": "desenho",
+    "descricao": "uma animação",
     "tema": null,
-    "desde": "2026-12-18T15:24+00:00"
+    "desde": "2026-12-18T15:52+00:00"
   },
-  "tedio": 96,
+  "tedio": 99,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 433,
-    "agenda_ate": "2026-12-18T16:54:26+00:00"
+    "agenda_ate": "2026-12-18T17:22:13+00:00"
   }
 }

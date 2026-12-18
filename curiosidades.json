@@ -1006,20 +1006,6 @@
     "atualizada": "2026-12-06T00:28+00:00"
   },
   {
-    "id": 120,
-    "pergunta": "Será que essa tal bacia de infiltração parece com as poças de lama que ficam no meu quintal depois da chuva?",
-    "termo": "Bacia de infiltração",
-    "origem": "lendo sobre Temperatura",
-    "entrada": 199,
-    "criada": "2026-12-06T01:33+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T01:33+00:00"
-  },
-  {
     "id": 121,
     "pergunta": "Será que essa água que fica guardada lá no fundo dessas lagoas artificiais consegue chegar até os túneis escondidos do meu formigueiro?",
     "termo": "Água subterrânea",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-17T20:55+00:00"
+  },
+  {
+    "id": 251,
+    "pergunta": "Será que a lama fresquinha do quintal guarda algum segredo antigo igualzinho àquelas rochas lá da Gronelândia?",
+    "termo": "Gronelândia",
+    "origem": "rolando na lama",
+    "entrada": 301,
+    "criada": "2026-12-18T02:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T02:59+00:00"
   }
 ]

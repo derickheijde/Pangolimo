@@ -1,20 +1,5 @@
 [
   {
-    "id": 51,
-    "quando": "2026-11-25T08:17+00:00",
-    "atividade": "pesquisa",
-    "tema": "Nuvem",
-    "fonte": "https://pt.wikipedia.org/wiki/Nuvem",
-    "texto": "Ainda são cinco horas da manhã e o tempo lá fora está bem calmo. Fiquei curioso lendo sobre as nuvens no computador, que são formadas por gotinhas de água ou gelo bem pequenininhas flutuando no ar. Elas mudam de formato por causa do vento e da luz. Fiquei pensando se as nuvens também sentem frio nas noites compridas de inverno. Sem querer, cliquei em outro link e fui parar em frente subtropical.",
-    "aprendeu": "Aprendi que as nuvens são conjuntos visíveis de gotículas de água ou gelo que ficam suspensas na atmosfera.",
-    "humor": "sono",
-    "desenho": "desenhos/0051.svg",
-    "titulo_desenho": "Nuvens no céu",
-    "via": "Inverno",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 52,
     "quando": "2026-11-25T09:32+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T02:59+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "São onze horas da noite e o tempo está tão calmo aqui no quintal. Resolvi rolar um pouquinho na lama perto do cupinzeiro só para espantar o tédio, deixando meu limo verde ainda mais brilhante. Meus olhinhos já estão bem pesados de sono, mas achei tão divertido sentir a terra fresquinha grudando nos meus pezinhos.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Lama no Quintal",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "rolando na lama"
   }
 ]

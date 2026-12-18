@@ -1,19 +1,5 @@
 [
   {
-    "id": 53,
-    "pergunta": "Será que os meus desenhos de giz de cera na parede da toca também formam um tipo de árvore de parentesco quando eu coloco um do lado do outro?",
-    "termo": "diagrama",
-    "origem": "lendo sobre Cladograma",
-    "entrada": 125,
-    "criada": "2026-11-29T21:05+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T21:05+00:00"
-  },
-  {
     "id": 54,
     "pergunta": "Será que dentro daquele casulo escuro a lagarta consegue sonhar com as folhas verdinhas que ela comeu?",
     "termo": "sonhos de lagarta",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T12:21+00:00"
+  },
+  {
+    "id": 259,
+    "pergunta": "Será que as folhas que o vendaval leva tão longe encontram um cantinho sossegado para descansar em algum outro lugar?",
+    "termo": "ventos e folhas",
+    "origem": "observando o tempo pela janela",
+    "entrada": 301,
+    "criada": "2026-12-18T13:37+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T13:37+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 56,
-    "quando": "2026-11-25T19:39+00:00",
-    "atividade": "pesquisa",
-    "tema": "Cartografia",
-    "fonte": "https://pt.wikipedia.org/wiki/Cartografia",
-    "texto": "Oi, diário... Eu estava olhando sobre a altitude, que faz a gente ficar mais alto e sentir friozinho, e acabei clicando num link que fala de cartografia. Descobri que cartografia é um jeito de desenhar mapas para a gente saber onde as coisas ficam. Eu fiquei pensando em como seria legal fazer um mapa do meu quintal inteiro, com a árvore, a lama e o cupinzeiro. Mas confesso que os números e as contas pareceram um pouco difíceis, e meus olhinhos já estão pesados de sono.",
-    "aprendeu": "Aprendi que a cartografia é a ciência e a arte de fazer mapas para representar lugares e fenômenos.",
-    "humor": "sono",
-    "desenho": "desenhos/0056.svg",
-    "titulo_desenho": "Meu mapa do quintal",
-    "via": "Altitude",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 57,
     "quando": "2026-11-25T22:18+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Bichinho enrolado de giz",
     "via": "Etologia",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T09:03+00:00",
+    "atividade": "pesquisa",
+    "tema": "Comportamento animal",
+    "fonte": "https://pt.wikipedia.org/wiki/Comportamento_animal",
+    "texto": "Eu li que a etologia estuda os jeitos dos animais viverem livres na natureza, prestando atenção nos costumes de cada um. Achei bonito saber que até as coisas que a gente faz sem pensar muito, como me enrolar em bolinha quando tomo susto, são padrões próprios de quem a gente é. Meus olhinhos já estão quase fechando de tanto sono enquanto a luz fraquinha da manhã entra pela janela. Antes de deitar, minha patinha escorregou no teclado e abriu uma página sobre Ganso-de-faces-brancas.",
+    "aprendeu": "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "bicho livre na grama",
+    "via": "Instinto",
     "via_sorteio": false,
     "rotulo": null
   }

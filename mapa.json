@@ -2936,7 +2936,7 @@
   {
     "tema": "Comportamento animal",
     "origem": "Instinto",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T07:47+00:00"
   },
   {
@@ -2944,5 +2944,11 @@
     "origem": "Instinto",
     "vezes": 0,
     "desde": "2026-12-18T07:47+00:00"
+  },
+  {
+    "tema": "Konrad Lorenz",
+    "origem": "Comportamento animal",
+    "vezes": 0,
+    "desde": "2026-12-18T09:03+00:00"
   }
 ]

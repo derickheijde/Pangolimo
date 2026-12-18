@@ -1,19 +1,5 @@
 [
   {
-    "id": 50,
-    "pergunta": "Será que essas linhagens de DNA que dividem os bichos em árvores conseguem mostrar o jeitinho exato de como cada ancestral andava pela terra antigamente?",
-    "termo": "filogenia",
-    "origem": "lendo sobre Sistemática molecular",
-    "entrada": 122,
-    "criada": "2026-11-29T17:28+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T17:28+00:00"
-  },
-  {
     "id": 51,
     "pergunta": "Será que esses cientistas sistematas também guardam coleções de pedrinhas brilhantes como eu faço no canto da minha toca?",
     "termo": "Biodiversidade",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T07:47+00:00"
+  },
+  {
+    "id": 256,
+    "pergunta": "Será que os cientistas que estudam etologia ficam bem quietinhos no mato para não assustar os bichos tímidos?",
+    "termo": "etologia observação de campo",
+    "origem": "lendo sobre Comportamento animal",
+    "entrada": 301,
+    "criada": "2026-12-18T09:03+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T09:03+00:00"
   }
 ]

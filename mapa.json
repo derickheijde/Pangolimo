@@ -2950,5 +2950,23 @@
     "origem": "Comportamento animal",
     "vezes": 0,
     "desde": "2026-12-18T09:03+00:00"
+  },
+  {
+    "tema": "Ganso-de-faces-brancas",
+    "origem": "Comportamento animal",
+    "vezes": 1,
+    "desde": "2026-12-18T11:54+00:00"
+  },
+  {
+    "tema": "Aves",
+    "origem": "Ganso-de-faces-brancas",
+    "vezes": 0,
+    "desde": "2026-12-18T11:54+00:00"
+  },
+  {
+    "tema": "BirdLife International",
+    "origem": "Ganso-de-faces-brancas",
+    "vezes": 0,
+    "desde": "2026-12-18T11:54+00:00"
   }
 ]

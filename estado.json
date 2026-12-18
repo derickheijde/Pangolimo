@@ -2,49 +2,49 @@
   "nome": "Pangolimo",
   "especie": "pangolim",
   "energia": 80,
-  "dormindo": true,
-  "acao": "dormindo",
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.105
+      "recente": 2.088
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.32
+      "recente": 2.301
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.135
+      "recente": 2.118
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.882
+      "recente": 1.867
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.791
+      "recente": 1.776
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.376
+      "recente": 1.365
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.917
+      "recente": 1.901
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.878
+      "recente": 1.863
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,32 @@
     {
       "tema": "Ornitologia",
       "peso": 2,
-      "recente": 1.726
+      "recente": 1.712
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.551
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.552
+      "recente": 1.539
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.547
+      "recente": 1.534
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.411
+      "recente": 1.399
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.397
-    },
-    {
-      "tema": "Argilito",
-      "peso": 3,
-      "recente": 0.922
-    },
-    {
-      "tema": "Gelo",
-      "peso": 2,
-      "recente": 1.189
+      "recente": 1.386
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +87,74 @@
       "recente": 0.016
     },
     {
+      "tema": "Argilito",
+      "peso": 3,
+      "recente": 0.914
+    },
+    {
+      "tema": "Gelo",
+      "peso": 2,
+      "recente": 1.179
+    },
+    {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.854
+      "recente": 0.847
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.107
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.036
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.012
-    },
-    {
-      "tema": "Invertebrados",
-      "peso": 2,
-      "recente": 0.96
+      "recente": 1.004
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.67
+      "recente": 0.665
+    },
+    {
+      "tema": "Invertebrados",
+      "peso": 2,
+      "recente": 0.952
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.603
+      "recente": 0.598
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.843
+      "recente": 0.836
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.492
+      "recente": 0.488
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.418
+      "recente": 0.415
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.413
+      "recente": 0.41
     },
     {
-      "tema": "Konrad Lorenz",
+      "tema": "Ganso-de-faces-brancas",
       "peso": 1,
-      "recente": 0.966
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
     "Aprendi que kakirito é uma rocha que fica parecendo uma farinha bem fininha depois de ser moída pela força das falhas da terra.",
     "Aprendi que o argilito é uma rocha sedimentar bem compacta e de granulação tão fininha que é formada por argilas litificadas.",
@@ -203,18 +202,19 @@
     "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
     "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
     "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética.",
-    "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução."
+    "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
+    "Aprendi que o ganso-de-faces-brancas nidifica nas regiões árticas e inverna nas regiões temperadas da Europa."
   ],
-  "proximo_tema": "Ganso-de-faces-brancas",
-  "ultima_execucao": "2026-12-18T11:20+00:00",
+  "proximo_tema": "Aves",
+  "ultima_execucao": "2026-12-18T11:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
+  "fome": 54,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Comportamento animal",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Ganso-de-faces-brancas",
   "via_do_proximo": {
-    "de": "Comportamento animal",
-    "sorteado": true,
+    "de": "Ganso-de-faces-brancas",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-18T08:33+00:00"
   },
-  "tedio": 71,
+  "tedio": 74,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 431,
-    "agenda_ate": "2026-12-18T12:50:20+00:00"
+    "agenda_ate": "2026-12-18T13:24:11+00:00"
   }
 }

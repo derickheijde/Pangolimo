@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 33,
+  "energia": 38,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.969
+      "recente": 1.94
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.566
+      "recente": 2.529
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.171
+      "recente": 2.14
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.997
+      "recente": 1.968
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.762
+      "recente": 1.736
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.675
+      "recente": 1.651
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.288
+      "recente": 1.269
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.794
+      "recente": 1.768
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.758
+      "recente": 1.733
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.443
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.452
+      "recente": 1.431
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.426
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.321
+      "recente": 1.302
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.308
+      "recente": 1.289
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.862
+      "recente": 0.85
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.096
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.801
+      "recente": 0.789
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.043
+      "recente": 1.028
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.977
+      "recente": 0.963
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.948
+      "recente": 0.934
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.628
+      "recente": 0.619
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.884
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.564
+      "recente": 0.556
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.79
+      "recente": 0.779
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.461
+      "recente": 0.454
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.973
     },
     {
       "tema": "Dinossauros",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.973
     },
     {
       "tema": "Extinções",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.973
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito."
   ],
   "proximo_tema": "Archaeopteryx",
-  "ultima_execucao": "2026-12-18T15:52+00:00",
+  "ultima_execucao": "2026-12-18T16:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 4,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Dinossauro",
   "via_do_proximo": {
     "de": "Dinossauro",
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-18T15:52+00:00"
   },
-  "tedio": 99,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 431,
-        "tipo": "passarinho",
-        "desde": "2026-12-18T12:26:39+00:00",
-        "ate": "2026-12-18T13:59:40+00:00"
-      },
       {
         "id": 432,
         "tipo": "borboleta",
@@ -245,13 +239,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-18T14:50:43+00:00",
         "ate": "2026-12-18T16:11:17+00:00"
+      },
+      {
+        "id": 434,
+        "tipo": "esquilo",
+        "desde": "2026-12-18T18:19:38+00:00",
+        "ate": "2026-12-18T19:13:00+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T18:18:02+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-16T18:54:33+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -407,9 +403,13 @@
       {
         "quando": "2026-12-18T14:50:43+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-18T18:19:38+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 433,
-    "agenda_ate": "2026-12-18T17:22:13+00:00"
+    "seq": 434,
+    "agenda_ate": "2026-12-18T18:22:39+00:00"
   }
 }

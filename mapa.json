@@ -2972,7 +2972,13 @@
   {
     "tema": "Dinossauro",
     "origem": "Aves",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T12:21+00:00"
+  },
+  {
+    "tema": "Extinções",
+    "origem": "Dinossauro",
+    "vezes": 0,
+    "desde": "2026-12-18T14:58+00:00"
   }
 ]

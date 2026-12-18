@@ -1,19 +1,5 @@
 [
   {
-    "id": 54,
-    "pergunta": "Será que dentro daquele casulo escuro a lagarta consegue sonhar com as folhas verdinhas que ela comeu?",
-    "termo": "sonhos de lagarta",
-    "origem": "conversando com uma lagarta",
-    "entrada": 126,
-    "criada": "2026-11-30T00:01+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T00:01+00:00"
-  },
-  {
     "id": 55,
     "pergunta": "Será que esses endereços de internet com nomes compridos ficam guardados para sempre numa caixinha invisível lá no fundo da rede igual aos meus desenhos no mural?",
     "termo": "Internet",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T13:37+00:00"
+  },
+  {
+    "id": 260,
+    "pergunta": "Será que aqueles dinossauros com penas sentiam frio igualzinho a mim quando o mundo ficou escuro e gelado?",
+    "termo": "Archaeopteryx",
+    "origem": "lendo sobre Dinossauro",
+    "entrada": 301,
+    "criada": "2026-12-18T14:58+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T14:58+00:00"
   }
 ]

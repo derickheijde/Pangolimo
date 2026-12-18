@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 60,
+  "energia": 74,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.867
+      "recente": 1.855
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.434
+      "recente": 2.418
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.059
+      "recente": 2.046
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.894
+      "recente": 1.882
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.671
+      "recente": 1.66
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.965
+      "recente": 1.952
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.588
+      "recente": 1.578
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.221
+      "recente": 1.213
     },
     {
       "tema": "rainhas das formigas",
@@ -54,37 +54,37 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.702
+      "recente": 1.691
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.668
+      "recente": 1.657
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.389
+      "recente": 1.38
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.378
+      "recente": 1.369
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.364
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.253
+      "recente": 1.245
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.24
+      "recente": 1.232
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.818
+      "recente": 0.813
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.055
+      "recente": 1.048
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.759
+      "recente": 0.754
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.989
+      "recente": 0.983
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.926
+      "recente": 0.92
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.893
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.596
+      "recente": 0.592
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.845
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.535
+      "recente": 0.532
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.744
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.437
+      "recente": 0.434
     },
     {
       "tema": "Theropoda",
       "peso": 1,
-      "recente": 0.982
+      "recente": 0.976
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.936
+      "recente": 0.93
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas."
   ],
   "proximo_tema": "Theropoda",
-  "ultima_execucao": "2026-12-18T19:29+00:00",
+  "ultima_execucao": "2026-12-18T19:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 25,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Archaeopteryx",
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 435,
-    "agenda_ate": "2026-12-18T20:59:03+00:00"
+    "agenda_ate": "2026-12-18T21:26:12+00:00"
   }
 }

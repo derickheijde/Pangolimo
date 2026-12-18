@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 52,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.28
+      "recente": 2.265
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.512
+      "recente": 2.496
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.314
+      "recente": 2.299
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.038
+      "recente": 2.025
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.94
+      "recente": 1.928
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.49
+      "recente": 1.48
     },
     {
       "tema": "Ornitologia",
       "peso": 2,
-      "recente": 1.869
+      "recente": 1.857
     },
     {
       "tema": "rainhas das formigas",
@@ -49,47 +49,42 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.694
+      "recente": 1.683
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.681
+      "recente": 1.67
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.676
+      "recente": 1.665
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.529
+      "recente": 1.519
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.515
+      "recente": 1.505
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.998
+      "recente": 0.992
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.279
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.925
-    },
-    {
-      "tema": "Gondwana",
-      "peso": 2,
-      "recente": 1.209
+      "recente": 0.919
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +92,69 @@
       "recente": 0.016
     },
     {
+      "tema": "Gondwana",
+      "peso": 2,
+      "recente": 1.201
+    },
+    {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.131
+      "recente": 1.124
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.096
+      "recente": 1.089
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.04
+      "recente": 1.033
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.725
+      "recente": 0.72
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.655
+      "recente": 0.651
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.913
+      "recente": 0.907
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.533
+      "recente": 0.53
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.453
+      "recente": 0.45
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.448
+      "recente": 0.445
     },
     {
-      "tema": "Hubert Wilkins",
+      "tema": "Etologia",
       "peso": 1,
-      "recente": 0.876
+      "recente": 1.0
     },
     {
-      "tema": "Cruz Militar",
+      "tema": "Instinto",
       "peso": 1,
-      "recente": 0.876
+      "recente": 1.0
     },
     {
-      "tema": "Knud Rasmussen",
+      "tema": "Ontogenia",
       "peso": 1,
-      "recente": 0.868
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a abertura econômica da China começou em 1978 com mudanças nas terras de cultivo e nas empresas.",
     "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
     "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
@@ -203,17 +202,18 @@
     "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
     "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico.",
-    "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas."
+    "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
+    "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles."
   ],
-  "proximo_tema": "Etologia",
-  "ultima_execucao": "2026-12-18T05:55+00:00",
+  "proximo_tema": "Instinto",
+  "ultima_execucao": "2026-12-18T06:21+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 15,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Ornitologia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Etologia",
   "via_do_proximo": {
-    "de": "Ornitologia",
+    "de": "Etologia",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,21 +223,11 @@
     "tema": null,
     "desde": "2026-12-18T04:28+00:00"
   },
-  "tedio": 38,
+  "tedio": 41,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 425,
-        "tipo": "ratinho",
-        "desde": "2026-12-18T03:04:33+00:00",
-        "ate": "2026-12-18T04:03:30+00:00",
-        "fim": {
-          "quando": "2026-12-18T04:03:24+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 426,
         "tipo": "aranha",
@@ -436,6 +426,6 @@
       }
     ],
     "seq": 430,
-    "agenda_ate": "2026-12-18T07:25:43+00:00"
+    "agenda_ate": "2026-12-18T07:51:35+00:00"
   }
 }

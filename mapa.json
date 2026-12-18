@@ -2914,5 +2914,23 @@
     "origem": "Hubert Wilkins",
     "vezes": 0,
     "desde": "2026-12-17T20:55+00:00"
+  },
+  {
+    "tema": "Etologia",
+    "origem": "Ornitologia",
+    "vezes": 1,
+    "desde": "2026-12-18T06:21+00:00"
+  },
+  {
+    "tema": "Instinto",
+    "origem": "Etologia",
+    "vezes": 0,
+    "desde": "2026-12-18T06:21+00:00"
+  },
+  {
+    "tema": "Ontogenia",
+    "origem": "Etologia",
+    "vezes": 0,
+    "desde": "2026-12-18T06:21+00:00"
   }
 ]

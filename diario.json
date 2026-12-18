@@ -1,20 +1,5 @@
 [
   {
-    "id": 53,
-    "quando": "2026-11-25T09:53+00:00",
-    "atividade": "pesquisa",
-    "tema": "Cumulonimbus",
-    "fonte": "https://pt.wikipedia.org/wiki/Cumulonimbus",
-    "texto": "São seis horas da manhã e meu soninho ainda está aqui, bem pesado. Fiquei olhando pro computador e li sobre uma nuvem grandona chamada Cumulonimbus, que cresce tanto que parece uma bigorna lá no alto. Achei meio de espantar que ela faz raio e vento forte, mas lá fora o tempo está tão calmo que nem parece verdade. De repente, cliquei sem querer num link escrito Altocumulus stratiformis e fui parar lá.",
-    "aprendeu": "Aprendi que a nuvem cumulonimbus cresce muito na vertical e pode ficar com formato de bigorna no topo.",
-    "humor": "sono",
-    "desenho": "desenhos/0053.svg",
-    "titulo_desenho": "Nuvem bigorna",
-    "via": "Frente subtropical",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 54,
     "quando": "2026-11-25T11:41+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Passarinho na árvore",
     "via": "Hubert Wilkins",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T06:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Etologia",
+    "fonte": "https://pt.wikipedia.org/wiki/Etologia",
+    "texto": "São três horas da madrugada e o meu quartinho está bem sossegado, só com a luzinha azul do computador iluminando o limo verde na minha pata. Fui clicando nuns links até chegar numa página sobre etologia, que é um jeito de estudar como os bichos se comportam lá no habitat deles. Achei bonito pensar que cada espécie tem um jeitinho próprio de agir, bem parecido com o que eu faço quando ando devagarzinho pelo quintal. Fiquei um tempão pensando se os meus hábitos noturnos também são estudados por alguém lá longe.",
+    "aprendeu": "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Bicho na noite",
+    "via": "Ornitologia",
     "via_sorteio": false,
     "rotulo": null
   }

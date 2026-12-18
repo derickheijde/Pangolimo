@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 33,
+  "energia": 28,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.218
+      "recente": 2.193
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.445
+      "recente": 2.418
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.251
+      "recente": 2.226
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.983
+      "recente": 1.961
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.888
+      "recente": 1.867
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.45
+      "recente": 1.434
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.979
+      "recente": 1.957
     },
     {
       "tema": "rainhas das formigas",
@@ -49,42 +49,42 @@
     {
       "tema": "Ornitologia",
       "peso": 2,
-      "recente": 1.818
+      "recente": 1.798
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.629
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.635
+      "recente": 1.617
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.63
+      "recente": 1.612
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.487
+      "recente": 1.47
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.473
+      "recente": 1.456
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.971
+      "recente": 0.96
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.253
+      "recente": 1.239
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.9
+      "recente": 0.89
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.176
+      "recente": 1.163
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.101
+      "recente": 1.089
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.067
+      "recente": 1.055
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.011
+      "recente": 1.0
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.705
+      "recente": 0.697
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.637
+      "recente": 0.63
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.878
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.519
+      "recente": 0.513
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.44
+      "recente": 0.435
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.435
+      "recente": 0.43
     },
     {
       "tema": "Comportamento animal",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Ciência",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética."
   ],
   "proximo_tema": "Comportamento animal",
-  "ultima_execucao": "2026-12-18T07:47+00:00",
+  "ultima_execucao": "2026-12-18T08:33+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 37,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Instinto",
   "via_do_proximo": {
     "de": "Instinto",
@@ -218,22 +218,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "esporte",
-    "descricao": "uma partida de vôlei",
+    "genero": "terror",
+    "descricao": "um filme de terror bem antigo",
     "tema": null,
-    "desde": "2026-12-18T04:28+00:00"
+    "desde": "2026-12-18T08:33+00:00"
   },
-  "tedio": 49,
+  "tedio": 54,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 428,
-        "tipo": "aranha",
-        "desde": "2026-12-18T05:17:46+00:00",
-        "ate": "2026-12-18T06:04:26+00:00"
-      },
       {
         "id": 429,
         "tipo": "coruja",
@@ -414,6 +408,6 @@
       }
     ],
     "seq": 430,
-    "agenda_ate": "2026-12-18T09:17:11+00:00"
+    "agenda_ate": "2026-12-18T10:03:58+00:00"
   }
 }

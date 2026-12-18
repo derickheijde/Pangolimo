@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 68,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.133
+      "recente": 2.117
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.352
+      "recente": 2.334
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.165
+      "recente": 2.148
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.908
+      "recente": 1.893
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.816
+      "recente": 1.802
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.395
+      "recente": 1.384
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.943
+      "recente": 1.928
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.904
+      "recente": 1.889
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,42 @@
     {
       "tema": "Ornitologia",
       "peso": 2,
-      "recente": 1.749
+      "recente": 1.736
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.585
+      "recente": 1.573
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.573
+      "recente": 1.561
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.568
+      "recente": 1.556
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.43
+      "recente": 1.419
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.405
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.934
+      "recente": 0.927
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.205
+      "recente": 1.196
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.866
+      "recente": 0.859
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.123
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.051
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.026
+      "recente": 1.018
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.973
+      "recente": 0.966
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.679
+      "recente": 0.674
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.612
+      "recente": 0.607
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.855
+      "recente": 0.848
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.499
+      "recente": 0.495
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.423
+      "recente": 0.42
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.418
+      "recente": 0.415
     },
     {
       "tema": "Konrad Lorenz",
       "peso": 1,
-      "recente": 0.98
+      "recente": 0.972
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução."
   ],
   "proximo_tema": "Ganso-de-faces-brancas",
-  "ultima_execucao": "2026-12-18T10:25+00:00",
+  "ultima_execucao": "2026-12-18T10:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 50,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Comportamento animal",
@@ -223,23 +223,19 @@
     "tema": null,
     "desde": "2026-12-18T08:33+00:00"
   },
-  "tedio": 66,
+  "tedio": 69,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 429,
-        "tipo": "coruja",
-        "desde": "2026-12-18T05:51:05+00:00",
-        "ate": "2026-12-18T08:39:01+00:00"
+        "id": 431,
+        "tipo": "passarinho",
+        "desde": "2026-12-18T12:26:39+00:00",
+        "ate": "2026-12-18T13:59:40+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T14:13:30+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-16T15:20:09+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -395,9 +391,13 @@
       {
         "quando": "2026-12-18T06:53:11+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-18T12:26:39+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 430,
-    "agenda_ate": "2026-12-18T11:55:32+00:00"
+    "seq": 431,
+    "agenda_ate": "2026-12-18T12:26:58+00:00"
   }
 }

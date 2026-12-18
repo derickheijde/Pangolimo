@@ -2960,7 +2960,7 @@
   {
     "tema": "Aves",
     "origem": "Ganso-de-faces-brancas",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T11:54+00:00"
   },
   {
@@ -2968,5 +2968,11 @@
     "origem": "Ganso-de-faces-brancas",
     "vezes": 0,
     "desde": "2026-12-18T11:54+00:00"
+  },
+  {
+    "tema": "Dinossauro",
+    "origem": "Aves",
+    "vezes": 0,
+    "desde": "2026-12-18T12:21+00:00"
   }
 ]

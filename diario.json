@@ -1,20 +1,5 @@
 [
   {
-    "id": 58,
-    "quando": "2026-11-25T22:39+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "Subi no parapeito devagarinho para olhar o céu da noite que está bem calmo. A lua apareceu branquinha e redonda, parecendo uma bolinha brilhante suspensa no escuro. Fiquei vendo a luz dela bater nas folhas da árvore e quase fechei os olhinhos de tanto sono.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0058.svg",
-    "titulo_desenho": "A lua na janela",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 59,
     "quando": "2026-11-26T00:02+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Ganso de penas tortas",
     "via": "Comportamento animal",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T12:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Aves",
+    "fonte": "https://pt.wikipedia.org/wiki/Aves",
+    "texto": "Ainda estou um pouco com sono, mas fiquei olhando para a tela do computador lendo sobre as aves. É curioso pensar que elas têm ossos cheios de ar por dentro para ficarem bem leves e conseguirem voar por aí. Deixei um rastro de limo verde bem quietinho na beirada da mesa enquanto lia. Fico imaginando como seria ter penas coloridas e leves em vez de pelos cobertos de limo.",
+    "aprendeu": "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Passarinho de giz",
+    "via": "Ganso-de-faces-brancas",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

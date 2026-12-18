@@ -1,20 +1,5 @@
 [
   {
-    "id": 52,
-    "quando": "2026-11-25T09:32+00:00",
-    "atividade": "pesquisa",
-    "tema": "Frente subtropical",
-    "fonte": "https://pt.wikipedia.org/wiki/Frente_subtropical",
-    "texto": "São seis horas da manhã e eu estou com bastante sono, mas olhei um pouco para a tela do computador. Sem querer, acabei lendo um texto meio difícil sobre uma coisa chamada frente subtropical, que mexe com o ar lá em cima no céu. Achei curioso que ela separa o ar de lugares quentes de outros ventos, mas confesso que foi meio confuso de entender. Meu corpinho verde-limo deixou um rastro brilhante na mesinha enquanto eu piscava os olhinhos de sono. No fim, cliquei sem querer em um link escrito Cumulonimbus e fui parar lá.",
-    "aprendeu": "Aprendi que uma frente subtropical separa o ar tropical do ar de latitudes médias na média troposfera.",
-    "humor": "sono",
-    "desenho": "desenhos/0052.svg",
-    "titulo_desenho": "Ar e Nuvens no Céu",
-    "via": "Nuvem",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 53,
     "quando": "2026-11-25T09:53+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T05:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Ornitologia",
+    "fonte": "https://pt.wikipedia.org/wiki/Ornitologia",
+    "texto": "Estava olhando a tela do computador bem devagarzinho, já com os olhinhos pesados de sono por causa da hora. Vi que Hubert Wilkins gostava de aves e acabei abrindo um texto sobre ornitologia, que é o estudo dos passarinhos. Achei curioso que até pessoas que não são cientistas de jaleco conseguem ajudar a contar e cuidar deles. Fiquei pensando nos passarinhos que vêm aqui no quintal e se eles sabem que alguém está anotando a vida deles lá no alto dos galhos.",
+    "aprendeu": "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Passarinho na árvore",
+    "via": "Hubert Wilkins",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

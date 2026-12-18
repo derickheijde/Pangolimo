@@ -1,20 +1,5 @@
 [
   {
-    "id": 55,
-    "quando": "2026-11-25T12:50+00:00",
-    "atividade": "pesquisa",
-    "tema": "Altitude",
-    "fonte": "https://pt.wikipedia.org/wiki/Altitude",
-    "texto": "O vento forte sacode a janela lá fora enquanto eu continuo aqui na luz da tela. Fiquei sabendo de uma coisa chamada altitude, que mede a distância lá de baixo do mar até os lugares mais altos. Li que quanto mais a gente sobe, mais a temperatura cai, ficando friozinho como no inverno. Meus olhos estão pesados de sono e acho que vou fechar o computador logo para dormir na minha caminha quentinha.",
-    "aprendeu": "Aprendi que a altitude é a distância vertical até o mar e que quanto mais alto a gente sobe, mais frio fica.",
-    "humor": "sono",
-    "desenho": "desenhos/0055.svg",
-    "titulo_desenho": "Montanha e nuvem",
-    "via": "Altocumulus stratiformis",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 56,
     "quando": "2026-11-25T19:39+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Lua e janela",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T07:47+00:00",
+    "atividade": "pesquisa",
+    "tema": "Instinto",
+    "fonte": "https://pt.wikipedia.org/wiki/Instinto",
+    "texto": "Hum... são quatro horas da manhã e meus olhinhos estão bem pesados. Fiquei um tempinho no computador olhando sobre esse negócio de instinto que vem de dentro dos bichinhos sem ninguém precisar ensinar. Fico pensando se o meu jeito de me enrolar em bola quando tenho medo também já vem guardado lá no fundo da minha cabecinha de pangolim. Achei meio curioso que Darwin já falava dessas coisas há muito tempo atrás. Vou fechar a telinha devagarzinho para tirar um cochilo na minha caminha.",
+    "aprendeu": "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Bichinho enrolado de giz",
+    "via": "Etologia",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 49,
-    "pergunta": "Será que essas plantas antigas das Osmundales já cobriam a terra toda antes dos meus bisavós começarem a cavar os primeiros túneis?",
-    "termo": "Permiano Superior",
-    "origem": "lendo sobre Osmundales",
-    "entrada": 121,
-    "criada": "2026-11-29T17:05+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-29T17:05+00:00"
-  },
-  {
     "id": 50,
     "pergunta": "Será que essas linhagens de DNA que dividem os bichos em árvores conseguem mostrar o jeitinho exato de como cada ancestral andava pela terra antigamente?",
     "termo": "filogenia",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T07:23+00:00"
+  },
+  {
+    "id": 255,
+    "pergunta": "Será que esse monte de instinto que a gente traz lá de dentro também muda de jeitinho quando a gente cresce num lugar diferente?",
+    "termo": "Comportamento animal",
+    "origem": "lendo sobre Instinto",
+    "entrada": 301,
+    "criada": "2026-12-18T07:47+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T07:47+00:00"
   }
 ]

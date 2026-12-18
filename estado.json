@@ -1,40 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 33,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 2.231
+      "recente": 2.218
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.459
+      "recente": 2.445
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.264
+      "recente": 2.251
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.995
+      "recente": 1.983
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.899
+      "recente": 1.888
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.458
+      "recente": 1.45
+    },
+    {
+      "tema": "Instinto",
+      "peso": 2,
+      "recente": 1.979
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +49,42 @@
     {
       "tema": "Ornitologia",
       "peso": 2,
-      "recente": 1.829
+      "recente": 1.818
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.648
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.645
+      "recente": 1.635
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.64
+      "recente": 1.63
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.496
+      "recente": 1.487
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.473
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.26
+      "recente": 1.253
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +94,67 @@
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.905
+      "recente": 0.9
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.176
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.107
+      "recente": 1.101
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.073
+      "recente": 1.067
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.017
+      "recente": 1.011
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.709
+      "recente": 0.705
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.641
+      "recente": 0.637
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.888
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.522
+      "recente": 0.519
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.443
+      "recente": 0.44
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.438
+      "recente": 0.435
     },
     {
-      "tema": "Etologia",
+      "tema": "Comportamento animal",
       "peso": 1,
-      "recente": 0.985
+      "recente": 1.0
     },
     {
-      "tema": "Instinto",
+      "tema": "Ciência",
       "peso": 1,
-      "recente": 0.985
-    },
-    {
-      "tema": "Ontogenia",
-      "peso": 1,
-      "recente": 0.985
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Tianjin é uma enorme metrópole costeira na China com milhões de habitantes e um porto muito importante.",
     "Aprendi que arranha-céus são prédios com mais de 150 metros de altura e que usam modelos tubulares para ficarem fortes e eficientes.",
     "Aprendi que o aço é uma liga de ferro e carbono que é forte e muito flexível para moldar.",
     "Aprendi que o carvão mineral é uma rocha preta formada pelos restos soterrados de plantas bem antigas.",
@@ -203,17 +202,18 @@
     "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico.",
     "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
-    "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles."
+    "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
+    "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética."
   ],
-  "proximo_tema": "Instinto",
-  "ultima_execucao": "2026-12-18T07:23+00:00",
+  "proximo_tema": "Comportamento animal",
+  "ultima_execucao": "2026-12-18T07:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
+  "fome": 29,
   "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Etologia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Instinto",
   "via_do_proximo": {
-    "de": "Etologia",
+    "de": "Instinto",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,17 +223,11 @@
     "tema": null,
     "desde": "2026-12-18T04:28+00:00"
   },
-  "tedio": 47,
+  "tedio": 49,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 427,
-        "tipo": "coruja",
-        "desde": "2026-12-18T03:54:34+00:00",
-        "ate": "2026-12-18T05:42:11+00:00"
-      },
       {
         "id": 428,
         "tipo": "aranha",
@@ -420,6 +414,6 @@
       }
     ],
     "seq": 430,
-    "agenda_ate": "2026-12-18T08:53:51+00:00"
+    "agenda_ate": "2026-12-18T09:17:11+00:00"
   }
 }

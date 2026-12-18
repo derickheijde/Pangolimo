@@ -2924,7 +2924,7 @@
   {
     "tema": "Instinto",
     "origem": "Etologia",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T06:21+00:00"
   },
   {
@@ -2932,5 +2932,17 @@
     "origem": "Etologia",
     "vezes": 0,
     "desde": "2026-12-18T06:21+00:00"
+  },
+  {
+    "tema": "Comportamento animal",
+    "origem": "Instinto",
+    "vezes": 0,
+    "desde": "2026-12-18T07:47+00:00"
+  },
+  {
+    "tema": "Ciência",
+    "origem": "Instinto",
+    "vezes": 0,
+    "desde": "2026-12-18T07:47+00:00"
   }
 ]

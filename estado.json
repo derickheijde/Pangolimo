@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
+  "energia": 78,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.324
+      "recente": 1.315
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.38
+      "recente": 2.363
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.096
+      "recente": 2.081
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.995
+      "recente": 1.981
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.533
+      "recente": 1.522
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.563
+      "recente": 1.552
     },
     {
       "tema": "rainhas das formigas",
@@ -44,47 +44,47 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.742
+      "recente": 1.73
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.728
+      "recente": 1.716
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.723
+      "recente": 1.711
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.572
+      "recente": 1.561
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.558
+      "recente": 1.547
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.324
+      "recente": 1.315
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.026
+      "recente": 1.019
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.952
+      "recente": 0.945
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.244
+      "recente": 1.235
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.155
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.128
+      "recente": 1.12
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.069
+      "recente": 1.062
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.745
+      "recente": 0.74
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.674
+      "recente": 0.669
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.94
+      "recente": 0.933
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.548
+      "recente": 0.544
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.466
+      "recente": 0.463
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.461
+      "recente": 0.458
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 0.901
+      "recente": 0.895
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 0.901
+      "recente": 0.895
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 0.901
+      "recente": 0.895
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.892
+      "recente": 0.886
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-18T04:00+00:00",
+  "ultima_execucao": "2026-12-18T04:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 50,
   "evento": null,
   "ultima_atividade": "tv",
   "origem_do_proximo": "Hubert Wilkins",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "terror",
-    "descricao": "um filme de terror bem antigo",
+    "genero": "esporte",
+    "descricao": "uma partida de vôlei",
     "tema": null,
-    "desde": "2026-12-18T04:00+00:00"
+    "desde": "2026-12-18T04:28+00:00"
   },
-  "tedio": 26,
+  "tedio": 29,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -255,13 +255,15 @@
         "tipo": "aranha",
         "desde": "2026-12-18T05:17:46+00:00",
         "ate": "2026-12-18T06:04:26+00:00"
+      },
+      {
+        "id": 429,
+        "tipo": "coruja",
+        "desde": "2026-12-18T05:51:05+00:00",
+        "ate": "2026-12-18T08:39:01+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T12:09:35+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-16T13:17:10+00:00",
         "texto": "Pangolimo conversou com um passarinho"
@@ -417,9 +419,13 @@
       {
         "quando": "2026-12-18T05:17:46+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-18T05:51:05+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 428,
-    "agenda_ate": "2026-12-18T05:30:39+00:00"
+    "seq": 429,
+    "agenda_ate": "2026-12-18T05:58:59+00:00"
   }
 }

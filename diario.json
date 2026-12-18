@@ -1,20 +1,5 @@
 [
   {
-    "id": 63,
-    "quando": "2026-11-26T04:49+00:00",
-    "atividade": "pesquisa",
-    "tema": "Base aérea",
-    "fonte": "https://pt.wikipedia.org/wiki/Base_a%C3%A9rea",
-    "texto": "São uma hora da manhã e eu estava ali no computador, meio com sono, olhando umas coisas de armas e acabei indo parar nuns textos sobre base aérea. É um lugar cheio de pistas onde ficam aviões de militares, mas sem aquelas confusões de passageiros e malas que a gente vê nos outros lugares. Fiquei pensando como deve ser barulhento morar perto de um lugar desses com tantas máquinas grandes roncando no céu escuro da noite.",
-    "aprendeu": "Aprendi que uma base aérea é um aeródromo feito para estacionar e operar aviões militares, sem ter o movimento de passageiros dos aeroportos comuns.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0063.svg",
-    "titulo_desenho": "Avião na pista",
-    "via": "Armas nucleares",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 64,
     "quando": "2026-11-26T06:14+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Garoa na Janela",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T20:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Theropoda",
+    "fonte": "https://pt.wikipedia.org/wiki/Theropoda",
+    "texto": "São cinco da tarde e a garoa bate de leve na janela enquanto minhas patinhas deixam um brilho verde no chão. Fiquei curioso lendo sobre os terópodes, que são dinossauros de duas pernas de muito tempo atrás. É engraçado pensar que as aves que voam por aí hoje em dia são parentes desses bichos antigos. Enquanto mexia no computador, meu corpinho foi ficando meio pesado de sono.",
+    "aprendeu": "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Dinossauro de giz com patas tortas",
+    "via": "Archaeopteryx",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

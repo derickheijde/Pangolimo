@@ -1,19 +1,5 @@
 [
   {
-    "id": 57,
-    "pergunta": "Será que a lua é feita de uma pedra dura igualzinha à da entrada da minha toca?",
-    "termo": "Lua",
-    "origem": "olhando a lua",
-    "entrada": 129,
-    "criada": "2026-11-30T03:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T03:48+00:00"
-  },
-  {
     "id": 58,
     "pergunta": "Será que o meu formigueiro lá no fundo da toca tem um endereço certinho nessas linhas de graus e meridianos da Terra?",
     "termo": "Coordenadas geográficas",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T20:17+00:00"
+  },
+  {
+    "id": 263,
+    "pergunta": "Será que esses dinossauros antigos também tinham umas marcas brilhantes parecidas com o meu limo verde?",
+    "termo": "Theropoda",
+    "origem": "lendo sobre Theropoda",
+    "entrada": 301,
+    "criada": "2026-12-18T20:52+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T20:52+00:00"
   }
 ]

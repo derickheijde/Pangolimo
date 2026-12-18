@@ -2984,7 +2984,13 @@
   {
     "tema": "Theropoda",
     "origem": "Archaeopteryx",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T18:15+00:00"
+  },
+  {
+    "tema": "Paleontologia",
+    "origem": "Theropoda",
+    "vezes": 0,
+    "desde": "2026-12-18T20:52+00:00"
   }
 ]

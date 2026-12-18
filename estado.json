@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 94,
+  "energia": 99,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.408
+      "recente": 1.399
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.532
+      "recente": 2.516
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.23
+      "recente": 2.216
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.124
+      "recente": 2.11
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.631
+      "recente": 1.621
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.663
+      "recente": 1.652
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.854
+      "recente": 1.842
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.839
+      "recente": 1.827
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.822
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.673
+      "recente": 1.662
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.657
+      "recente": 1.646
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.408
+      "recente": 1.399
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.091
+      "recente": 1.084
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.324
+      "recente": 1.316
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.012
+      "recente": 1.006
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.23
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.2
+      "recente": 1.192
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.137
+      "recente": 1.13
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.793
+      "recente": 0.788
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.717
+      "recente": 0.712
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.999
+      "recente": 0.993
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.582
+      "recente": 0.578
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.497
+      "recente": 0.494
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.491
+      "recente": 0.488
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.952
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.952
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 0.958
+      "recente": 0.952
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.949
+      "recente": 0.943
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-17T23:46+00:00",
+  "ultima_execucao": "2026-12-18T00:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 7,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-18T00:28+00:00"
   },
-  "ultima_atividade": "clima",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Hubert Wilkins",
   "via_do_proximo": {
     "de": "Hubert Wilkins",
@@ -237,12 +237,6 @@
         "tipo": "borboleta",
         "desde": "2026-12-17T20:41:48+00:00",
         "ate": "2026-12-17T22:35:52+00:00"
-      },
-      {
-        "id": 422,
-        "tipo": "esquilo",
-        "desde": "2026-12-17T21:04:49+00:00",
-        "ate": "2026-12-17T21:55:57+00:00"
       },
       {
         "id": 423,
@@ -414,6 +408,6 @@
       }
     ],
     "seq": 423,
-    "agenda_ate": "2026-12-18T01:16:11+00:00"
+    "agenda_ate": "2026-12-18T01:42:34+00:00"
   }
 }

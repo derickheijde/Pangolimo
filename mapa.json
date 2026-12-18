@@ -6,21 +6,9 @@
     "desde": "2026-11-22T04:52+00:00"
   },
   {
-    "tema": "escamas e queratina",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
     "tema": "animais noturnos",
     "origem": null,
     "vezes": 2,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
-    "tema": "tatus",
-    "origem": null,
-    "vezes": 0,
     "desde": "2026-11-22T04:52+00:00"
   },
   {
@@ -2998,5 +2986,17 @@
     "origem": "Neovenator",
     "vezes": 0,
     "desde": "2026-12-18T22:13+00:00"
+  },
+  {
+    "tema": "Alan Jack Charig",
+    "origem": "Neovenator",
+    "vezes": 1,
+    "desde": "2026-12-18T22:49+00:00"
+  },
+  {
+    "tema": "Spinosauridae",
+    "origem": "Alan Jack Charig",
+    "vezes": 0,
+    "desde": "2026-12-18T22:49+00:00"
   }
 ]

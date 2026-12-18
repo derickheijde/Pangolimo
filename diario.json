@@ -1,20 +1,5 @@
 [
   {
-    "id": 66,
-    "quando": "2026-11-26T09:50+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Hoje de manhãzinha brinquei de seguir uma borboleta bem colorida aqui no quintal. A gente voava devagarzinho de flor em flor, sem pressa e sem briga, só fazendo cócegas no ar. Achei tão bonitinho ver as asas dela balançando enquanto eu deixava meu rastro brilhante na grama.",
-    "aprendeu": "Aprendi que dá para conversar com os bichinhos do quintal só fazendo gestos e barulhinhos leves.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0066.svg",
-    "titulo_desenho": "Eu e a borboleta na grama",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "conversando com uma borboleta"
-  },
-  {
     "id": 67,
     "quando": "2026-11-26T11:40+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Dinossauro na chuva",
     "via": "Avetheropoda",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T22:49+00:00",
+    "atividade": "pesquisa",
+    "tema": "Alan Jack Charig",
+    "fonte": "https://pt.wikipedia.org/wiki/Baryonyx",
+    "texto": "São sete horas da noite, a chuva fina cai lá fora na janela e eu estou com bastante sono. Hoje li sobre um dinossauro chamado Alan Jack Charig, que achou um tal de Baryonyx com dentes parecidos com os de jacaré e uma garra enorme nas mãos. Fiquei imaginando se essa garra pesada fazia barulho ao arrastar no chão como o meu limo verde. Acabei clicando sem querer num link chamado Asfaltovenator e fui parar lá, mas acho que vou deixar para ver isso só depois de dormir.",
+    "aprendeu": "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Garra de giz torta",
+    "via": "Neovenator",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

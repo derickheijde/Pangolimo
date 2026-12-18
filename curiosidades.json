@@ -1,25 +1,5 @@
 [
   {
-    "id": 59,
-    "pergunta": "Será que esses ventos e chuvas que aparecem no mapa meteorológico mudam muito o caminho lá no fundo do meu formigueiro?",
-    "termo": "Mapa meteorológico",
-    "origem": "assistindo a um programa sobre Superfície terrestre",
-    "entrada": 132,
-    "criada": "2026-11-30T08:24+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [
-      {
-        "quando": "2026-12-02T12:48+00:00",
-        "texto": "Parece que os ventos vêm de longe, talvez até de ilhas com muralhas de bronze, e não só do mapa meteorológico da telinha.",
-        "tipo": "consideracao"
-      }
-    ],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T12:48+00:00"
-  },
-  {
     "id": 60,
     "pergunta": "Será que essas tempestades fortes de antigamente que estragavam os barcos conseguiam fazer o meu formigueiro balançar lá no fundo?",
     "termo": "Guerra da Crimeia",
@@ -2810,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T21:50+00:00"
+  },
+  {
+    "id": 265,
+    "pergunta": "Será que o barulho das tempestades que derrubam pedras nas praias de lá é parecido com o som da chuva batendo na minha janela?",
+    "termo": "Ilha de Wight",
+    "origem": "lendo sobre Neovenator",
+    "entrada": 301,
+    "criada": "2026-12-18T22:13+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T22:13+00:00"
   }
 ]

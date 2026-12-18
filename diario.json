@@ -1,20 +1,5 @@
 [
   {
-    "id": 65,
-    "quando": "2026-11-26T06:43+00:00",
-    "atividade": "pesquisa",
-    "tema": "Viagem só de ida",
-    "fonte": "https://pt.wikipedia.org/wiki/Viagem_intergal%C3%A1ctica",
-    "texto": "Já são três horas da manhã e meus olhinhos estão bem pesados de sono... Fiquei sabendo pelo computador que existe um lugar chamado espaço intergaláctico, que fica tão longe que a gente precisaria viajar muito mais do que naqueles aviões que passam lá em cima. A distância entre galáxias é enorme, quase como se o mundo nunca mais acabasse. Fico pensando se um dia daria para olhar tudo isso bem de pertinho, mas acho que vou me enrolar na minha caminha e fechar os olhos. O limo verde deixa um brilho fraquinho na tela do computador enquanto escrevo isto bem devagar.",
-    "aprendeu": "Aprendi que a viagem intergaláctica é o deslocamento entre galáxias diferentes e que as distâncias lá fora são gigantescas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0065.svg",
-    "titulo_desenho": "Galáxias distantes e luzinha verde",
-    "via": "Aviação comercial",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 66,
     "quando": "2026-11-26T09:50+00:00",
     "atividade": "quintal",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Passarinho e dinossauro",
     "via": "Theropoda",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T22:13+00:00",
+    "atividade": "pesquisa",
+    "tema": "Neovenator",
+    "fonte": "https://pt.wikipedia.org/wiki/Neovenator",
+    "texto": "Achei curioso ler sobre um tal de Neovenator, que era um dinossauro grandão e rápido que viveu lá na Inglaterra há muito tempo. O texto diz que os ossos dele apareceram na praia depois que uma tempestade fez as rochas desabarem. Fiquei imaginando se o barulho daquela chuva forte foi parecido com o da garoa fina que está caindo aqui fora agora. Fiquei um pouquinho sonolento enquanto passava as letrinhas na tela.",
+    "aprendeu": "Aprendi que o Neovenator era um dinossauro terópode cujos primeiros ossos foram descobertos após uma tempestade na Ilha de Wight.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Dinossauro na chuva",
+    "via": "Avetheropoda",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

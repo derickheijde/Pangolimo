@@ -1,11 +1,5 @@
 [
   {
-    "tema": "cupins",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
     "tema": "tocas e túneis",
     "origem": null,
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Neovenator",
     "origem": "Avetheropoda",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-18T21:50+00:00"
+  },
+  {
+    "tema": "Ilha de Wight",
+    "origem": "Neovenator",
+    "vezes": 0,
+    "desde": "2026-12-18T22:13+00:00"
   }
 ]

@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 99,
+  "energia": 95,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "observando_visita",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 12,
-      "recente": 1.399
+      "recente": 1.377
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 2.516
+      "recente": 2.476
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 2.216
+      "recente": 2.181
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 2.11
+      "recente": 2.076
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.621
+      "recente": 1.595
     },
     {
       "tema": "Fauna",
       "peso": 3,
-      "recente": 1.652
+      "recente": 1.626
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.842
+      "recente": 1.813
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.827
+      "recente": 1.798
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.793
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.662
+      "recente": 1.636
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.646
+      "recente": 1.62
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.399
+      "recente": 1.377
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 1.084
+      "recente": 1.067
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.316
+      "recente": 1.295
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 1.006
+      "recente": 0.99
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 1.23
+      "recente": 1.21
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 1.192
+      "recente": 1.173
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.112
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.788
+      "recente": 0.775
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.712
+      "recente": 0.701
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.993
+      "recente": 0.977
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.578
+      "recente": 0.569
     },
     {
       "tema": "Himalaia",
       "peso": 3,
-      "recente": 0.494
+      "recente": 0.486
     },
     {
       "tema": "Peregrinação",
       "peso": 3,
-      "recente": 0.488
+      "recente": 0.48
     },
     {
       "tema": "Hubert Wilkins",
       "peso": 1,
-      "recente": 0.952
+      "recente": 0.937
     },
     {
       "tema": "Ornitologia",
       "peso": 1,
-      "recente": 0.952
+      "recente": 0.937
     },
     {
       "tema": "Cruz Militar",
       "peso": 1,
-      "recente": 0.952
+      "recente": 0.937
     },
     {
       "tema": "Knud Rasmussen",
       "peso": 1,
-      "recente": 0.943
+      "recente": 0.928
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico."
   ],
   "proximo_tema": "Ornitologia",
-  "ultima_execucao": "2026-12-18T00:12+00:00",
+  "ultima_execucao": "2026-12-18T01:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 7,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-18T00:28+00:00"
-  },
-  "ultima_atividade": "comida",
+  "fome": 18,
+  "evento": null,
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Hubert Wilkins",
   "via_do_proximo": {
     "de": "Hubert Wilkins",
@@ -227,17 +223,25 @@
     "tema": "Hubert Wilkins",
     "desde": "2026-12-17T20:55+00:00"
   },
-  "tedio": 100,
-  "cena": null,
+  "tedio": 90,
+  "cena": {
+    "id": 424,
+    "quando": "2026-12-18T01:18:33+00:00",
+    "tipo": "observa",
+    "visitante": "ratinho",
+    "conversa": [
+      {
+        "q": "p",
+        "e": "👀"
+      }
+    ],
+    "resultado": "observou",
+    "assunto": null,
+    "iniciou": null
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 421,
-        "tipo": "borboleta",
-        "desde": "2026-12-17T20:41:48+00:00",
-        "ate": "2026-12-17T22:35:52+00:00"
-      },
       {
         "id": 423,
         "tipo": "ratinho",
@@ -405,9 +409,13 @@
       {
         "quando": "2026-12-17T23:56:52+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-18T01:18:33+00:00",
+        "texto": "Pangolimo ficou observando um ratinho"
       }
     ],
-    "seq": 423,
-    "agenda_ate": "2026-12-18T01:42:34+00:00"
+    "seq": 424,
+    "agenda_ate": "2026-12-18T02:48:33+00:00"
   }
 }

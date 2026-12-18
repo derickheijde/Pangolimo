@@ -3,43 +3,43 @@
   "especie": "pangolim",
   "energia": 38,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.94
+      "recente": 1.927
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.529
+      "recente": 2.513
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.14
+      "recente": 2.126
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.968
+      "recente": 1.955
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.736
+      "recente": 1.725
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.651
+      "recente": 1.64
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.269
+      "recente": 1.261
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.768
+      "recente": 1.757
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.733
+      "recente": 1.722
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.443
+      "recente": 1.434
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.422
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.417
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.302
+      "recente": 1.294
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.289
+      "recente": 1.281
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.85
+      "recente": 0.845
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.096
+      "recente": 1.089
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.789
+      "recente": 0.784
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 1.028
+      "recente": 1.021
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.963
+      "recente": 0.957
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.934
+      "recente": 0.928
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.619
+      "recente": 0.615
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.878
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.556
+      "recente": 0.552
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.774
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.454
+      "recente": 0.451
     },
     {
       "tema": "Dinossauro",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.967
     },
     {
       "tema": "Dinossauros",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.967
     },
     {
       "tema": "Extinções",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.967
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito."
   ],
   "proximo_tema": "Archaeopteryx",
-  "ultima_execucao": "2026-12-18T16:52+00:00",
+  "ultima_execucao": "2026-12-18T17:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 4,
+  "fome": 8,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Dinossauro",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "uma animação",
-    "tema": null,
-    "desde": "2026-12-18T15:52+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Archaeopteryx",
+    "tema": "Archaeopteryx",
+    "desde": "2026-12-18T17:18+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 434,
-    "agenda_ate": "2026-12-18T18:22:39+00:00"
+    "agenda_ate": "2026-12-18T18:48:55+00:00"
   }
 }

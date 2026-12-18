@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 51,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.829
+      "recente": 1.803
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.384
+      "recente": 2.351
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 2.018
+      "recente": 1.99
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.856
+      "recente": 1.83
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.963
+      "recente": 1.936
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.637
+      "recente": 1.614
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.925
+      "recente": 1.898
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.557
+      "recente": 1.535
     },
     {
       "tema": "rainhas das formigas",
@@ -54,37 +54,32 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.197
+      "recente": 1.18
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.668
+      "recente": 1.645
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.634
+      "recente": 1.611
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.361
+      "recente": 1.342
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.35
+      "recente": 1.331
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.345
-    },
-    {
-      "tema": "Cobaltite",
-      "peso": 2,
-      "recente": 1.227
+      "recente": 1.326
     },
     {
       "tema": "soldados formigas",
@@ -92,67 +87,72 @@
       "recente": 0.016
     },
     {
+      "tema": "Cobaltite",
+      "peso": 2,
+      "recente": 1.21
+    },
+    {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.215
+      "recente": 1.198
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.802
+      "recente": 0.791
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.744
+      "recente": 0.734
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 1.034
+      "recente": 1.02
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.97
+      "recente": 0.956
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.894
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.584
+      "recente": 0.576
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.868
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.834
+      "recente": 0.822
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.524
+      "recente": 0.517
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.734
+      "recente": 0.724
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.428
+      "recente": 0.422
     },
     {
-      "tema": "Dinossauros",
+      "tema": "Avetheropoda",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os moluscos são animais de corpo mole com um pé muscular usado para locomoção e captura de presas.",
     "Aprendi que os Polyplacophora, chamados de quítons, são moluscos marinhos com uma concha dorsal dividida em oito valvas e sem olhos.",
     "Aprendi que a rádula é uma estrutura lingual cheia de dentes quitinosos que os moluscos usam para raspar alimentos e que se renova continuamente.",
     "Aprendi que a coruja dá conselhos balançando a cabeça bem devagar.",
@@ -203,22 +202,23 @@
     "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito.",
     "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas.",
-    "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele."
+    "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
+    "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos."
   ],
-  "proximo_tema": "Avetheropoda",
-  "ultima_execucao": "2026-12-18T20:52+00:00",
+  "proximo_tema": "Neovenator",
+  "ultima_execucao": "2026-12-18T21:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 42,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-18T23:51+00:00"
   },
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Theropoda",
+  "origem_do_proximo": "Avetheropoda",
   "via_do_proximo": {
-    "de": "Theropoda",
-    "sorteado": false,
+    "de": "Avetheropoda",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -232,12 +232,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 434,
-        "tipo": "esquilo",
-        "desde": "2026-12-18T18:19:38+00:00",
-        "ate": "2026-12-18T19:13:00+00:00"
-      },
       {
         "id": 435,
         "tipo": "passarinho",
@@ -254,18 +248,20 @@
         "id": 437,
         "tipo": "ratinho",
         "desde": "2026-12-18T22:02:44+00:00",
-        "ate": "2026-12-18T23:30:27+00:00"
+        "ate": "2026-12-18T23:13:29+00:00",
+        "fim": {
+          "quando": "2026-12-18T23:13:23+00:00",
+          "resultado": "fugiu"
+        }
+      },
+      {
+        "id": 438,
+        "tipo": "coruja",
+        "desde": "2026-12-18T23:10:28+00:00",
+        "ate": "2026-12-19T00:50:15+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-16T22:05:51+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-16T22:14:31+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-17T00:02:59+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -417,9 +413,17 @@
       {
         "quando": "2026-12-18T22:02:44+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-18T23:10:28+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-18T23:13:23+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 437,
-    "agenda_ate": "2026-12-18T22:22:51+00:00"
+    "seq": 438,
+    "agenda_ate": "2026-12-18T23:20:24+00:00"
   }
 }

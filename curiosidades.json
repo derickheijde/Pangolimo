@@ -1,19 +1,5 @@
 [
   {
-    "id": 58,
-    "pergunta": "Será que o meu formigueiro lá no fundo da toca tem um endereço certinho nessas linhas de graus e meridianos da Terra?",
-    "termo": "Coordenadas geográficas",
-    "origem": "assistindo a um programa sobre Coordenadas geográficas",
-    "entrada": 131,
-    "criada": "2026-11-30T07:56+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T07:56+00:00"
-  },
-  {
     "id": 59,
     "pergunta": "Será que esses ventos e chuvas que aparecem no mapa meteorológico mudam muito o caminho lá no fundo do meu formigueiro?",
     "termo": "Mapa meteorológico",
@@ -2810,5 +2796,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-18T20:52+00:00"
+  },
+  {
+    "id": 264,
+    "pergunta": "Será que os rastros que esses dinossauros deixavam na terra pareciam com o meu limo verde?",
+    "termo": "pegadas de terópodes",
+    "origem": "lendo sobre Avetheropoda",
+    "entrada": 301,
+    "criada": "2026-12-18T21:50+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-18T21:50+00:00"
   }
 ]

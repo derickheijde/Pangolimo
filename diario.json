@@ -1,20 +1,5 @@
 [
   {
-    "id": 64,
-    "quando": "2026-11-26T06:14+00:00",
-    "atividade": "pesquisa",
-    "tema": "Aviação comercial",
-    "fonte": "https://pt.wikipedia.org/wiki/Avia%C3%A7%C3%A3o_comercial",
-    "texto": "Estava olhando a telinha do computador bem devagar, já com os olhinhos pesados de sono por causa da hora. Fiquei sabendo que lá em cima tem aviões que levam pessoas e pacotes de um lado para o outro desde antigamente. Me perguntei se esses voos passam muito longe da minha toca e se fazem barulho na janela.",
-    "aprendeu": "Aprendi que a aviação comercial serve para transportar passageiros e cargas em aviões e começou no começo do século passado.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0064.svg",
-    "titulo_desenho": "Aviao de giz",
-    "via": "Base aérea",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 65,
     "quando": "2026-11-26T06:43+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Dinossauro de giz com patas tortas",
     "via": "Archaeopteryx",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-18T21:50+00:00",
+    "atividade": "pesquisa",
+    "tema": "Avetheropoda",
+    "fonte": "https://pt.wikipedia.org/wiki/Avetheropoda",
+    "texto": "A luz da tela estava fraca e meus olhos pesavam de sono, mas continuei olhando para aquelas palavras estranhas sobre dinossauros. Li sobre um grupo chamado Avetheropoda que junta uns bichos grandes com os pássaros de hoje em dia. Fiquei pensando como é curioso que os parentes daqueles monstros antigos ainda voam por aí hoje. Enrolei meu corpinho em bola na cadeira enquanto o som da garoa batia na janela. Sem querer, cliquei em outro link chamado Neovenator.",
+    "aprendeu": "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Passarinho e dinossauro",
+    "via": "Theropoda",
     "via_sorteio": false,
     "rotulo": null
   }

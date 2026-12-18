@@ -1,11 +1,5 @@
 [
   {
-    "tema": "formigas",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
     "tema": "cupins",
     "origem": null,
     "vezes": 0,
@@ -2992,5 +2986,17 @@
     "origem": "Theropoda",
     "vezes": 0,
     "desde": "2026-12-18T20:52+00:00"
+  },
+  {
+    "tema": "Avetheropoda",
+    "origem": "Theropoda",
+    "vezes": 1,
+    "desde": "2026-12-18T21:50+00:00"
+  },
+  {
+    "tema": "Neovenator",
+    "origem": "Avetheropoda",
+    "vezes": 0,
+    "desde": "2026-12-18T21:50+00:00"
   }
 ]

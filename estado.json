@@ -1,45 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 25,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.509
+      "recente": 1.5
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.88
+      "recente": 2.864
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.668
+      "recente": 1.658
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.971
+      "recente": 1.96
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.908
+      "recente": 1.897
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.846
-    },
-    {
-      "tema": "Noruega",
-      "peso": 3,
-      "recente": 1.533
+      "recente": 1.835
     },
     {
       "tema": "rainhas das formigas",
@@ -47,39 +42,44 @@
       "recente": 0.03
     },
     {
+      "tema": "Noruega",
+      "peso": 3,
+      "recente": 1.524
+    },
+    {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.351
+      "recente": 1.343
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.621
-    },
-    {
-      "tema": "Archaeopteryx",
-      "peso": 2,
-      "recente": 1.591
+      "recente": 1.612
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.989
+      "recente": 0.983
+    },
+    {
+      "tema": "Archaeopteryx",
+      "peso": 2,
+      "recente": 1.582
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.286
+      "recente": 1.279
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.371
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.349
+      "recente": 1.341
     },
     {
       "tema": "soldados formigas",
@@ -89,70 +89,70 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.117
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.114
+      "recente": 1.108
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.11
+      "recente": 1.104
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.015
+      "recente": 1.009
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.999
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.664
+      "recente": 0.66
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.615
+      "recente": 0.611
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.852
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.798
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.483
+      "recente": 0.48
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.745
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.431
+      "recente": 0.429
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.722
     },
     {
-      "tema": "Folha (botânica)",
+      "tema": "Floema",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
     "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
     "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida.",
@@ -203,18 +202,19 @@
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
     "Aprendi que os melanossomos são corpúsculos celulares em forma de salsicha ou cigarro que armazenam o pigmento melanina nos bichos.",
     "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
-    "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz."
+    "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz.",
+    "Aprendi que o floema é o tecido vivo que transporta os compostos orgânicos, como o açúcar, pelas plantas."
   ],
-  "proximo_tema": "Floema",
-  "ultima_execucao": "2026-12-19T09:51+00:00",
+  "proximo_tema": "Transpiração",
+  "ultima_execucao": "2026-12-19T10:14+00:00",
   "tipo": "Limo / Terra",
-  "fome": 29,
+  "fome": 33,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Folha (botânica)",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Floema",
   "via_do_proximo": {
-    "de": "Folha (botânica)",
-    "sorteado": false,
+    "de": "Floema",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 3,
+  "tedio": 5,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 449,
-    "agenda_ate": "2026-12-19T11:21:42+00:00"
+    "agenda_ate": "2026-12-19T11:44:48+00:00"
   }
 }

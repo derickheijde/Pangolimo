@@ -30,12 +30,6 @@
     "desde": "2026-11-22T11:28+00:00"
   },
   {
-    "tema": "sapos",
-    "origem": "animais na chuva",
-    "vezes": 0,
-    "desde": "2026-11-22T11:28+00:00"
-  },
-  {
     "tema": "túneis de formigas",
     "origem": null,
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Floema",
     "origem": "Folha (botânica)",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-19T09:51+00:00"
+  },
+  {
+    "tema": "Transpiração vegetal",
+    "origem": "Floema",
+    "vezes": 0,
+    "desde": "2026-12-19T10:14+00:00"
   }
 ]

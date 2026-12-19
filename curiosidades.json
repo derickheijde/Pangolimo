@@ -1,19 +1,5 @@
 [
   {
-    "id": 71,
-    "pergunta": "Será que os sons que os bichinhos fazem na floresta também viram onomatopeias escritas nos livros de lá?",
-    "termo": "Língua japonesa",
-    "origem": "lendo sobre Onomatopeia",
-    "entrada": 144,
-    "criada": "2026-12-01T02:14+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-01T02:14+00:00"
-  },
-  {
     "id": 72,
     "pergunta": "Será que os bichinhos que moram lá no Japão conversam usando essa língua cheia de tracinhos diferentes?",
     "termo": "Kana (escrita)",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T09:51+00:00"
+  },
+  {
+    "id": 276,
+    "pergunta": "Será que esse açúcar que anda pelo floema lá no fundo da planta tem um gostinho doce igualzinho ao das frutinhas?",
+    "termo": "Seiva elaborada",
+    "origem": "lendo sobre Floema",
+    "entrada": 301,
+    "criada": "2026-12-19T10:14+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T10:14+00:00"
   }
 ]

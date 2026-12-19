@@ -72,18 +72,6 @@
     "desde": "2026-11-22T22:27+00:00"
   },
   {
-    "tema": "Isópteros",
-    "origem": "cultivo de fungos",
-    "vezes": 0,
-    "desde": "2026-11-22T22:27+00:00"
-  },
-  {
-    "tema": "Fungos",
-    "origem": "Micélio",
-    "vezes": 0,
-    "desde": "2026-11-22T22:58+00:00"
-  },
-  {
     "tema": "Simbiose",
     "origem": "Micélio",
     "vezes": 1,
@@ -2998,5 +2986,17 @@
     "origem": "Epifitia",
     "vezes": 0,
     "desde": "2026-12-19T15:47+00:00"
+  },
+  {
+    "tema": "Epifitismo",
+    "origem": "Epifitia",
+    "vezes": 1,
+    "desde": "2026-12-19T16:15+00:00"
+  },
+  {
+    "tema": "Bromeliáceas",
+    "origem": "Epifitismo",
+    "vezes": 0,
+    "desde": "2026-12-19T16:15+00:00"
   }
 ]

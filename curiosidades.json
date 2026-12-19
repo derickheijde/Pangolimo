@@ -1,19 +1,5 @@
 [
   {
-    "id": 76,
-    "pergunta": "Será que os bichinhos que moravam na Grécia Antiga andavam por cima das ruínas daquelas cidades chamadas pólis?",
-    "termo": "Grécia",
-    "origem": "lendo sobre Grécia Antiga",
-    "entrada": 150,
-    "criada": "2026-12-01T16:20+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-01T16:20+00:00"
-  },
-  {
     "id": 77,
     "pergunta": "Será que as formigas que andam pelas ilhas da Grécia conseguem ver o mar azul de lá de cima das pedras?",
     "termo": "ilhas",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T15:47+00:00"
+  },
+  {
+    "id": 281,
+    "pergunta": "Será que as plantinhas que moram nos galhos altos conseguem beber a água direto da neblina que passa voando?",
+    "termo": "absorção de água por epífitas",
+    "origem": "lendo sobre Epifitismo",
+    "entrada": 301,
+    "criada": "2026-12-19T16:15+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T16:15+00:00"
   }
 ]

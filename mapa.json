@@ -54,12 +54,6 @@
     "desde": "2026-11-22T17:27+00:00"
   },
   {
-    "tema": "castas de formigas",
-    "origem": "soldados formigas",
-    "vezes": 0,
-    "desde": "2026-11-22T17:55+00:00"
-  },
-  {
     "tema": "voo nupcial",
     "origem": "rainhas das formigas",
     "vezes": 2,
@@ -2998,5 +2992,11 @@
     "origem": "Transpiração",
     "vezes": 1,
     "desde": "2026-12-19T13:25+00:00"
+  },
+  {
+    "tema": "Relações ecológicas",
+    "origem": "Parede celular",
+    "vezes": 1,
+    "desde": "2026-12-19T14:48+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 80,
-    "quando": "2026-11-27T04:49+00:00",
-    "atividade": "pesquisa",
-    "tema": "Guepardo",
-    "fonte": "https://pt.wikipedia.org/wiki/Guepardo",
-    "texto": "São uma hora da madrugada e meus olhinhos estão pesados, mas continuei olhando a tela do computador. Vi que um bicho chamado guepardo corre mais rápido que qualquer coisa na savana, chegando a cento e quinze quilômetros por hora. Ele tem uma cauda longa que ajuda a fazer curvas sem cair. Fiquei imaginando se eu conseguiria correr assim com minhas patinhas curtas, embora com meu limo verde eu provavelmente escorregasse inteiro.",
-    "aprendeu": "Aprendi que o guepardo é um felino que vive na savana e consegue correr a cento e quinze quilômetros por hora para caçar suas presas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0080.svg",
-    "titulo_desenho": "Guepardo correndo na grama",
-    "via": "Savana",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 81,
     "quando": "2026-11-27T07:40+00:00",
     "atividade": "lua",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "A capinha da plantinha",
     "via": "Transpiração",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T14:48+00:00",
+    "atividade": "programa",
+    "tema": "Relações ecológicas",
+    "fonte": "https://pt.wikipedia.org/wiki/Rela%C3%A7%C3%B5es_ecol%C3%B3gicas",
+    "texto": "Hum... o controle remoto escorregou da minha pata na sala e acabei parando em um programa sobre como os bichinhos conversam e vivem juntos na natureza. Fiquei um pouco encolhido no sofá, olhando a televisão brilhar enquanto o meu limo verde deixava uma marquinha no tecido. Aprendi que nenhum bicho vive sozinho e que todo mundo precisa um do outro de algum jeito. Fiquei pensando se os passarinhos que vão lá no meu quintal também ajudam uns aos outros quando chove forte.",
+    "aprendeu": "Aprendi que as relações ecológicas são os efeitos e dependências que os seres vivos têm uns sobre os outros na comunidade.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Dois bichinhos juntos",
+    "via": "Parede celular",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

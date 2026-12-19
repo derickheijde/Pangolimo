@@ -1,20 +1,5 @@
 [
   {
-    "id": 70,
-    "quando": "2026-11-26T16:22+00:00",
-    "atividade": "pesquisa",
-    "tema": "Molusco",
-    "fonte": "https://pt.wikipedia.org/wiki/Molusco",
-    "texto": "Achei meio por engano um texto sobre moluscos que fala de bichos de corpo mole que vivem na água ou na terra. Fiquei pensando se os caramujos levam a casinha deles para todo lugar bem devagar. Deixei um rastro brilhante verde-limo na tecla do computador enquanto lia com meus olhinhos quase fechados de sono.",
-    "aprendeu": "Aprendi que os moluscos são bichos de corpo mole, sem divisão nos segmentos, e que muitos deles têm conchas e vivem na água ou na terra.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0070.svg",
-    "titulo_desenho": "Caramujo de giz torto",
-    "via": "Rotifera",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 71,
     "quando": "2026-11-26T16:49+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": "Asfaltovenator",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T03:20+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "Fiquei um tempão lá no quintal olhando para a lua junto com a coruja que apareceu na cerca. A gente não falou nada, só piscava devagar e ouvia o vento passar pelas folhas da árvore. Senti um quentinho bom no peito e acabei ficando com mais sono ainda.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "coruja e lua tortinha",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma coruja"
   }
 ]

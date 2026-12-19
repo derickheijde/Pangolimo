@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 54,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.673
+      "recente": 1.663
     },
     {
       "tema": "Ornitologia",
-      "peso": 3,
-      "recente": 2.18
+      "peso": 4,
+      "recente": 3.168
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.847
+      "recente": 1.836
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.697
+      "recente": 1.687
     },
     {
       "tema": "rainhas das formigas",
@@ -34,52 +34,52 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.497
+      "recente": 1.488
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.796
+      "recente": 1.786
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.76
+      "recente": 1.75
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.424
+      "recente": 1.416
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.095
+      "recente": 1.089
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.526
+      "recente": 1.517
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.494
+      "recente": 1.485
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.243
+      "recente": 1.236
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.225
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.221
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.122
+      "recente": 1.116
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.111
+      "recente": 1.105
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.734
+      "recente": 0.73
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.682
+      "recente": 0.678
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.947
+      "recente": 0.942
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.883
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.534
+      "recente": 0.531
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.825
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.799
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.479
+      "recente": 0.476
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.758
     },
     {
       "tema": "Guanlong",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "China antiga",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.393
+      "recente": 0.391
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça."
   ],
   "proximo_tema": "Proceratosauridae",
-  "ultima_execucao": "2026-12-19T02:57+00:00",
+  "ultima_execucao": "2026-12-19T03:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Guanlong",
   "via_do_proximo": {
     "de": "Guanlong",
@@ -223,8 +223,34 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 100,
-  "cena": null,
+  "tedio": 80,
+  "cena": {
+    "id": 446,
+    "quando": "2026-12-19T03:20:45+00:00",
+    "tipo": "conversa",
+    "visitante": "coruja",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🌙"
+      },
+      {
+        "q": "p",
+        "e": "😌"
+      },
+      {
+        "q": "v",
+        "e": "🤫"
+      },
+      {
+        "q": "p",
+        "e": "🙂"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "ficaram em silêncio olhando a lua",
+    "iniciou": "pangolimo"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -431,9 +457,13 @@
       {
         "quando": "2026-12-19T04:05:35+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-19T03:20:45+00:00",
+        "texto": "Pangolimo conversou com uma coruja"
       }
     ],
-    "seq": 445,
-    "agenda_ate": "2026-12-19T04:27:06+00:00"
+    "seq": 446,
+    "agenda_ate": "2026-12-19T04:50:45+00:00"
   }
 }

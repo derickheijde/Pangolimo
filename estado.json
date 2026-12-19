@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 48,
+  "energia": 62,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.753
+      "recente": 1.741
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.284
+      "recente": 2.268
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.935
+      "recente": 1.922
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.778
+      "recente": 1.766
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.882
+      "recente": 1.869
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.569
+      "recente": 1.558
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.844
+      "recente": 1.831
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.492
+      "recente": 1.482
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.147
+      "recente": 1.139
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.6
+      "recente": 1.589
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.566
+      "recente": 1.555
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.303
+      "recente": 1.294
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.292
+      "recente": 1.283
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.279
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.175
+      "recente": 1.167
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.164
+      "recente": 1.156
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.769
+      "recente": 0.764
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.714
+      "recente": 0.709
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.991
+      "recente": 0.984
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.93
+      "recente": 0.924
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.863
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.56
+      "recente": 0.556
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.843
+      "recente": 0.837
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.792
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.502
+      "recente": 0.499
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.411
+      "recente": 0.408
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.699
     },
     {
       "tema": "Alan Jack Charig",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.979
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão."
   ],
   "proximo_tema": "Asfaltovenator",
-  "ultima_execucao": "2026-12-18T23:45+00:00",
+  "ultima_execucao": "2026-12-19T00:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-18T23:51+00:00"
-  },
+  "fome": 58,
+  "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Alan Jack Charig",
   "via_do_proximo": {
@@ -438,6 +434,6 @@
       }
     ],
     "seq": 440,
-    "agenda_ate": "2026-12-19T01:15:49+00:00"
+    "agenda_ate": "2026-12-19T01:43:54+00:00"
   }
 }

@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 19,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.637
+      "recente": 1.616
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 3.119
+      "recente": 3.079
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.808
+      "recente": 1.785
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 2.0
+      "recente": 1.974
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.661
+      "recente": 1.64
     },
     {
       "tema": "rainhas das formigas",
@@ -39,42 +39,37 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.465
+      "recente": 1.446
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.758
+      "recente": 1.735
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.724
+      "recente": 1.702
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.395
+      "recente": 1.377
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.072
+      "recente": 1.058
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.494
+      "recente": 1.475
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.462
-    },
-    {
-      "tema": "Dmitry Ovtsyn",
-      "peso": 2,
-      "recente": 1.217
+      "recente": 1.443
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.016
     },
     {
+      "tema": "Dmitry Ovtsyn",
+      "peso": 2,
+      "recente": 1.201
+    },
+    {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.206
+      "recente": 1.191
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.187
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.099
+      "recente": 1.085
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.074
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.719
+      "recente": 0.71
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.668
+      "recente": 0.659
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.928
+      "recente": 0.916
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.858
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.523
+      "recente": 0.516
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.813
+      "recente": 0.803
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.777
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.469
+      "recente": 0.463
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.746
+      "recente": 0.736
     },
     {
-      "tema": "Cúpula geodésica",
-      "peso": 3,
-      "recente": 0.385
-    },
-    {
-      "tema": "Guanlong",
+      "tema": "Sinosauropteryx",
       "peso": 1,
-      "recente": 0.979
+      "recente": 1.0
+    },
+    {
+      "tema": "Melanossomo",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral.",
     "Aprendi que as lesmas são moluscos gastrópodes sem concha externa que andam sobre o abdômen e deixam rastros de muco no chão.",
     "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
@@ -203,17 +202,18 @@
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão.",
     "Aprendi que o Asfaltovenator foi um dinossauro terópode cuja descoberta na Argentina envolveu um bloco de pedra muito duro que demorou cinco anos para ser limpo.",
     "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça.",
-    "Aprendi que os proceratossaurídeos eram tiranossauróides primitivos, geralmente menores que os posteriores e com cristas no crânio."
+    "Aprendi que os proceratossaurídeos eram tiranossauróides primitivos, geralmente menores que os posteriores e com cristas no crânio.",
+    "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis."
   ],
-  "proximo_tema": "Sinosauropteryx",
-  "ultima_execucao": "2026-12-19T04:23+00:00",
+  "proximo_tema": "Melanossomo",
+  "ultima_execucao": "2026-12-19T05:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 43,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Proceratosauridae",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Sinosauropteryx",
   "via_do_proximo": {
-    "de": "Proceratosauridae",
+    "de": "Sinosauropteryx",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,17 +223,11 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 47,
+  "tedio": 52,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 441,
-        "tipo": "ratinho",
-        "desde": "2026-12-19T01:58:53+00:00",
-        "ate": "2026-12-19T03:05:59+00:00"
-      },
       {
         "id": 442,
         "tipo": "coruja",
@@ -446,6 +440,6 @@
       }
     ],
     "seq": 448,
-    "agenda_ate": "2026-12-19T05:53:13+00:00"
+    "agenda_ate": "2026-12-19T06:46:40+00:00"
   }
 }

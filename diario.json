@@ -1,20 +1,5 @@
 [
   {
-    "id": 72,
-    "quando": "2026-11-26T19:20+00:00",
-    "atividade": "pesquisa",
-    "tema": "Eliezer de Carvalho Rios",
-    "fonte": "https://pt.wikipedia.org/wiki/Eliezer_de_Carvalho_Rios",
-    "texto": "São dezesseis horas e eu fui parar num texto sobre um senhor chamado Eliezer que gostava muito de conchas e criou um museu lá no Rio Grande. Ele guardou milhares de conchas diferentes e escreveu livros sobre elas, parecendo cuidar de cada uma com bastante carinho. Achei curioso alguém passar cinquenta anos olhando para essas casquinhas duras que protegem os bichinhos do mar. Deixei um rastro brilhante verdinho no chão da minha casinha enquanto lia tudo isso na tela. Sem querer, cliquei em outro link e fui parar em Nicolas Vilhar.",
-    "aprendeu": "Aprendi que Eliezer de Carvalho Rios fundou um museu oceanográfico e guardou milhares de espécies de conchas ao longo de sua vida.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0072.svg",
-    "titulo_desenho": "Conchas e o senhor do museu",
-    "via": "Berbigão",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 73,
     "quando": "2026-11-26T19:50+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "dinossauro de crista",
     "via": "Guanlong",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T05:16+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sinosauropteryx",
+    "fonte": "https://pt.wikipedia.org/wiki/Sinosauropteryx",
+    "texto": "Meus olhinhos já estão bem pesados de sono, mas continuei olhando o computador e descobri um dinossaurinho com penas chamado Sinosauropteryx. Ele era pequenininho, vivia na China e tinha uma cauda muito comprida com listras. Achei curioso saber que dava até para descobrir as cores das penas dele por causa de umas coisinhas bem pequenininhas nos fósseis. Vou guardar meu desenhinho no mural e deitar na caminha.",
+    "aprendeu": "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Dinossaurinho listrado",
+    "via": "Proceratosauridae",
     "via_sorteio": false,
     "rotulo": null
   }

@@ -18,18 +18,6 @@
     "desde": "2026-11-22T06:12+00:00"
   },
   {
-    "tema": "músicas sobre animais",
-    "origem": "animais que saem de noite",
-    "vezes": 0,
-    "desde": "2026-11-22T06:12+00:00"
-  },
-  {
-    "tema": "compositores noturnos",
-    "origem": "animais que saem de noite",
-    "vezes": 0,
-    "desde": "2026-11-22T06:12+00:00"
-  },
-  {
     "tema": "leões",
     "origem": "animais que saem de noite",
     "vezes": 1,
@@ -2998,5 +2986,17 @@
     "origem": "Guanlong",
     "vezes": 1,
     "desde": "2026-12-19T04:23+00:00"
+  },
+  {
+    "tema": "Sinosauropteryx",
+    "origem": "Proceratosauridae",
+    "vezes": 1,
+    "desde": "2026-12-19T05:16+00:00"
+  },
+  {
+    "tema": "Melanossomo",
+    "origem": "Sinosauropteryx",
+    "vezes": 0,
+    "desde": "2026-12-19T05:16+00:00"
   }
 ]

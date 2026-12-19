@@ -12,18 +12,6 @@
     "desde": "2026-11-22T04:52+00:00"
   },
   {
-    "tema": "conservação de espécies",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
-    "tema": "Xenarthra",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
     "tema": "mamíferos placentários",
     "origem": null,
     "vezes": 0,
@@ -2998,5 +2986,17 @@
     "origem": "Alan Jack Charig",
     "vezes": 1,
     "desde": "2026-12-19T02:25+00:00"
+  },
+  {
+    "tema": "Guanlong",
+    "origem": "Asfaltovenator",
+    "vezes": 1,
+    "desde": "2026-12-19T02:57+00:00"
+  },
+  {
+    "tema": "China antiga",
+    "origem": "Guanlong",
+    "vezes": 0,
+    "desde": "2026-12-19T02:57+00:00"
   }
 ]

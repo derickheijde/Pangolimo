@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
+  "energia": 59,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.686
+      "recente": 1.673
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.197
+      "recente": 2.18
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.861
+      "recente": 1.847
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.71
+      "recente": 1.697
     },
     {
       "tema": "rainhas das formigas",
@@ -32,54 +32,54 @@
       "recente": 0.03
     },
     {
-      "tema": "Theropoda",
-      "peso": 2,
-      "recente": 1.81
-    },
-    {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.509
+      "recente": 1.497
+    },
+    {
+      "tema": "Theropoda",
+      "peso": 2,
+      "recente": 1.796
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.774
+      "recente": 1.76
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.435
+      "recente": 1.424
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.103
+      "recente": 1.095
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.538
+      "recente": 1.526
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.506
+      "recente": 1.494
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.253
+      "recente": 1.243
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.242
+      "recente": 1.232
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.228
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.131
+      "recente": 1.122
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.111
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.74
+      "recente": 0.734
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.687
+      "recente": 0.682
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.954
+      "recente": 0.947
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.895
+      "recente": 0.888
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.538
+      "recente": 0.534
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.83
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.804
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.483
+      "recente": 0.479
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.762
     },
     {
-      "tema": "Asfaltovenator",
+      "tema": "Guanlong",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "China antiga",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.396
-    },
-    {
-      "tema": "Astronomia",
-      "peso": 1,
-      "recente": 0.989
+      "recente": 0.393
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão.",
     "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros.",
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
     "Aprendi que a enorme maioria das espécies de animais descritas não tem coluna vertebral.",
@@ -203,18 +202,19 @@
     "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos.",
     "Aprendi que o Neovenator era um dinossauro terópode cujos primeiros ossos foram descobertos após uma tempestade na Ilha de Wight.",
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão.",
-    "Aprendi que o Asfaltovenator foi um dinossauro terópode cuja descoberta na Argentina envolveu um bloco de pedra muito duro que demorou cinco anos para ser limpo."
+    "Aprendi que o Asfaltovenator foi um dinossauro terópode cuja descoberta na Argentina envolveu um bloco de pedra muito duro que demorou cinco anos para ser limpo.",
+    "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça."
   ],
-  "proximo_tema": "Guanlong",
-  "ultima_execucao": "2026-12-19T02:25+00:00",
+  "proximo_tema": "Proceratosauridae",
+  "ultima_execucao": "2026-12-19T02:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 19,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Asfaltovenator",
+  "origem_do_proximo": "Guanlong",
   "via_do_proximo": {
-    "de": "Asfaltovenator",
-    "sorteado": true,
+    "de": "Guanlong",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -228,18 +228,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 436,
-        "tipo": "lagarta",
-        "desde": "2026-12-18T21:51:15+00:00",
-        "ate": "2026-12-19T00:49:26+00:00"
-      },
-      {
-        "id": 438,
-        "tipo": "coruja",
-        "desde": "2026-12-18T23:10:28+00:00",
-        "ate": "2026-12-19T00:50:15+00:00"
-      },
       {
         "id": 441,
         "tipo": "ratinho",
@@ -271,17 +259,19 @@
           "quando": "2026-12-19T03:44:09+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 445,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T04:02:32+00:00",
+        "ate": "2026-12-19T04:05:41+00:00",
+        "fim": {
+          "quando": "2026-12-19T04:05:35+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T11:08:15+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-17T13:17:28+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-17T14:58:26+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -433,9 +423,17 @@
       {
         "quando": "2026-12-19T03:44:09+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-19T04:02:32+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T04:05:35+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 444,
-    "agenda_ate": "2026-12-19T03:55:02+00:00"
+    "seq": 445,
+    "agenda_ate": "2026-12-19T04:27:06+00:00"
   }
 }

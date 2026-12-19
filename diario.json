@@ -1,20 +1,5 @@
 [
   {
-    "id": 69,
-    "quando": "2026-11-26T12:48+00:00",
-    "atividade": "pesquisa",
-    "tema": "Rotifera",
-    "fonte": "https://pt.wikipedia.org/wiki/Rotifera",
-    "texto": "São nove horas da manhã e o dia está bem calmo lá fora, mas eu continuo sentindo aquele soninho gostoso de quem passou a noite acordado. Fiquei no computador olhando uns bichinhos bem pequenininhos chamados rotíferos que vivem na água e até no musgo das árvores. Eles têm uma coroa de cílios perto da boca que gira igualzinho a uma roda para pegar comida. Achei curioso pensar que eles conseguem viver em poças de chuva e lugares tão pequenininhos perto da minha toca. No fim das contas, acabei clicando sem querer num link que me mandou direto para uma página chamada Molusco.",
-    "aprendeu": "Aprendi que os rotíferos são animais aquáticos microscópicos que têm cílios em volta da boca que parecem rodas a girar.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0069.svg",
-    "titulo_desenho": "Bichinho na agua",
-    "via": "Tardigrada",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 70,
     "quando": "2026-11-26T16:22+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Dinossauro na pedra",
     "via": "Alan Jack Charig",
+    "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T02:57+00:00",
+    "atividade": "pesquisa",
+    "tema": "Guanlong",
+    "fonte": "https://pt.wikipedia.org/wiki/Guanlong",
+    "texto": "São quase onze horas da noite e meus olhinhos estão pesados, mas cliquei sem querer num bichinho chamado Guanlong enquanto olhava o computador. Descobri que ele tinha uma crista na cabeça que parecia uma coroa e viveu na China há muito tempo. Pensei em como devia ser difícil carregar essa coroa pesada enquanto andava pelas pedras coloridas daquela baía. Agora vou me enrolar na minha caminha e deixar um rastro de limo verde brilhando no chão da toca.",
+    "aprendeu": "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Dragão de coroa na lama",
+    "via": "Asfaltovenator",
     "via_sorteio": true,
     "rotulo": null
   }

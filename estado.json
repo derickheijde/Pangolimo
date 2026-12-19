@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 50,
+  "energia": 55,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.422
+      "recente": 1.415
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.716
+      "recente": 2.702
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.572
+      "recente": 1.564
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.85
     },
     {
       "tema": "rainhas das formigas",
@@ -34,52 +34,52 @@
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.799
+      "recente": 1.79
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.446
+      "recente": 1.439
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.74
+      "recente": 1.731
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.274
+      "recente": 1.268
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.933
+      "recente": 0.928
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.528
+      "recente": 1.52
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.213
+      "recente": 1.207
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.5
+      "recente": 1.492
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.299
+      "recente": 1.292
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.266
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.054
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.05
+      "recente": 1.045
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.046
+      "recente": 1.041
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.958
+      "recente": 0.953
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.949
+      "recente": 0.944
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.626
+      "recente": 0.623
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.579
+      "recente": 0.576
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.804
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.757
+      "recente": 0.753
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.455
+      "recente": 0.453
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.702
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.406
+      "recente": 0.404
     },
     {
       "tema": "Parede celular",
       "peso": 1,
-      "recente": 0.993
+      "recente": 0.988
     },
     {
       "tema": "Transpiração",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.983
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta."
   ],
   "proximo_tema": "Relações ecológicas",
-  "ultima_execucao": "2026-12-19T13:52+00:00",
+  "ultima_execucao": "2026-12-19T14:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 7,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Parede celular",
   "via_do_proximo": {
     "de": "Parede celular",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-19T13:52+00:00"
   },
-  "tedio": 28,
+  "tedio": 30,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -245,17 +245,21 @@
         "tipo": "esquilo",
         "desde": "2026-12-19T15:10:25+00:00",
         "ate": "2026-12-19T16:18:59+00:00"
+      },
+      {
+        "id": 453,
+        "tipo": "passarinho",
+        "desde": "2026-12-19T15:25:53+00:00",
+        "ate": "2026-12-19T17:11:34+00:00"
+      },
+      {
+        "id": 454,
+        "tipo": "borboleta",
+        "desde": "2026-12-19T15:41:17+00:00",
+        "ate": "2026-12-19T17:18:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T02:59:07+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-18T03:04:33+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-18T03:45:42+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -407,9 +411,17 @@
       {
         "quando": "2026-12-19T15:10:25+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-19T15:25:53+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-19T15:41:17+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 452,
-    "agenda_ate": "2026-12-19T15:22:07+00:00"
+    "seq": 454,
+    "agenda_ate": "2026-12-19T15:43:09+00:00"
   }
 }

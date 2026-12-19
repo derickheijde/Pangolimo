@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 25,
+  "energia": 42,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,32 +9,32 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.5
+      "recente": 1.488
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.864
+      "recente": 2.841
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.658
+      "recente": 1.645
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.96
+      "recente": 1.944
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.897
+      "recente": 1.882
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.835
+      "recente": 1.82
     },
     {
       "tema": "rainhas das formigas",
@@ -44,42 +44,42 @@
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.524
+      "recente": 1.512
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.343
+      "recente": 1.332
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.599
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.983
+      "recente": 0.975
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.582
+      "recente": 1.569
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.279
+      "recente": 1.269
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.371
+      "recente": 1.36
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.33
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.117
+      "recente": 1.108
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.108
+      "recente": 1.099
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.104
+      "recente": 1.095
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.009
+      "recente": 1.001
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.999
+      "recente": 0.991
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.66
+      "recente": 0.655
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.611
+      "recente": 0.606
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.845
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.792
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.48
+      "recente": 0.476
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.745
+      "recente": 0.739
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.429
+      "recente": 0.426
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.716
     },
     {
       "tema": "Floema",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o floema é o tecido vivo que transporta os compostos orgânicos, como o açúcar, pelas plantas."
   ],
   "proximo_tema": "Transpiração",
-  "ultima_execucao": "2026-12-19T10:14+00:00",
+  "ultima_execucao": "2026-12-19T10:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 35,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Floema",
@@ -223,7 +223,7 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 5,
+  "tedio": 8,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -233,13 +233,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-19T07:36:16+00:00",
         "ate": "2026-12-19T08:55:08+00:00"
+      },
+      {
+        "id": 450,
+        "tipo": "lagarta",
+        "desde": "2026-12-19T11:55:41+00:00",
+        "ate": "2026-12-19T14:23:44+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T23:56:52+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-18T01:18:33+00:00",
         "texto": "Pangolimo ficou observando um ratinho"
@@ -395,9 +397,13 @@
       {
         "quando": "2026-12-19T09:17:42+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-19T11:55:41+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 449,
-    "agenda_ate": "2026-12-19T11:44:48+00:00"
+    "seq": 450,
+    "agenda_ate": "2026-12-19T12:17:37+00:00"
   }
 }

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 54,
+  "energia": 49,
   "dormindo": false,
-  "acao": "conversando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.663
+      "recente": 1.648
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 3.168
+      "recente": 3.14
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.836
+      "recente": 1.82
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.687
+      "recente": 1.672
     },
     {
       "tema": "rainhas das formigas",
@@ -34,52 +34,52 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.488
+      "recente": 1.475
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.786
+      "recente": 1.77
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.75
+      "recente": 1.735
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.416
+      "recente": 1.404
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.089
+      "recente": 1.079
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.517
+      "recente": 1.504
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.485
+      "recente": 1.472
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.236
+      "recente": 1.225
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.225
+      "recente": 1.214
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.221
+      "recente": 1.21
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.106
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.105
+      "recente": 1.095
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.73
+      "recente": 0.724
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.678
+      "recente": 0.672
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.942
+      "recente": 0.934
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.883
+      "recente": 0.875
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.531
+      "recente": 0.526
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.818
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.792
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.476
+      "recente": 0.472
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.751
     },
     {
       "tema": "Guanlong",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.985
     },
     {
       "tema": "China antiga",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.985
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.391
+      "recente": 0.388
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça."
   ],
   "proximo_tema": "Proceratosauridae",
-  "ultima_execucao": "2026-12-19T03:20+00:00",
+  "ultima_execucao": "2026-12-19T03:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 29,
   "evento": null,
   "ultima_atividade": "quintal",
   "origem_do_proximo": "Guanlong",
@@ -223,34 +223,8 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 80,
-  "cena": {
-    "id": 446,
-    "quando": "2026-12-19T03:20:45+00:00",
-    "tipo": "conversa",
-    "visitante": "coruja",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🌙"
-      },
-      {
-        "q": "p",
-        "e": "😌"
-      },
-      {
-        "q": "v",
-        "e": "🤫"
-      },
-      {
-        "q": "p",
-        "e": "🙂"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "ficaram em silêncio olhando a lua",
-    "iniciou": "pangolimo"
-  },
+  "tedio": 44,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -295,17 +269,15 @@
           "quando": "2026-12-19T04:05:35+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 447,
+        "tipo": "coruja",
+        "desde": "2026-12-19T04:56:06+00:00",
+        "ate": "2026-12-19T07:21:24+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T14:58:26+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
-        "quando": "2026-12-17T16:38:22+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-17T16:45:44+00:00",
         "texto": "uma borboleta chegou voando"
@@ -435,6 +407,10 @@
         "texto": "uma coruja pousou num galho"
       },
       {
+        "quando": "2026-12-19T03:20:45+00:00",
+        "texto": "Pangolimo conversou com uma coruja"
+      },
+      {
         "quando": "2026-12-19T03:24:03+00:00",
         "texto": "um ratinho apareceu perto da árvore"
       },
@@ -459,11 +435,15 @@
         "texto": "o ratinho escapou da coruja"
       },
       {
-        "quando": "2026-12-19T03:20:45+00:00",
-        "texto": "Pangolimo conversou com uma coruja"
+        "quando": "2026-12-19T04:56:06+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-19T03:56:49+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 446,
-    "agenda_ate": "2026-12-19T04:50:45+00:00"
+    "seq": 447,
+    "agenda_ate": "2026-12-19T05:26:49+00:00"
   }
 }

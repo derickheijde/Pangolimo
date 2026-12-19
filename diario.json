@@ -1,20 +1,5 @@
 [
   {
-    "id": 85,
-    "quando": "2026-11-27T14:31+00:00",
-    "atividade": "pesquisa",
-    "tema": "Animal",
-    "fonte": "https://pt.wikipedia.org/wiki/Animal",
-    "texto": "Eu cliquei num lugar errado na tela do computador e fui parar num texto bem grandão sobre o que são os animais. Achei meio curioso saber que existem tantas espécies diferentes espalhadas pelo mundo, muito mais do que eu conseguia imaginar. Fiquei pensando se eu e meus amigos do formigueiro fazemos parte desse montão de bichinhos. Dei uma enroladinha de leve na ponta da cama porque meu corpinho verde está pesando de sono.",
-    "aprendeu": "Aprendi que existem milhões de espécies de animais diferentes na Terra, e a maioria delas são insetos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0085.svg",
-    "titulo_desenho": "Muitos bichinhos",
-    "via": "Caracal (género)",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 86,
     "quando": "2026-11-27T15:15+00:00",
     "atividade": "aranha",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Folha de Lança Verde",
     "via": "Bromeliáceas",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T19:47+00:00",
+    "atividade": "programa",
+    "tema": "Aechmea carvalhoi",
+    "fonte": "https://pt.wikipedia.org/wiki/Aechmea",
+    "texto": "Senti o controle remoto escorregar da pata e acabei caindo num programa que falava de novo sobre a Aechmea carvalhoi. Fiquei um tempinho olhando aquela tela da TV enquanto meu limo verde brilhava de leve no sofá. Aprendi que o nome delas vem do grego e quer dizer lança, o que achei meio pontudo para plantas. Fiquei pensando se elas usam essas lanças para se defender dos bichinhos lá nas Américas. A energia está meio baixa porque já são quatro horas e o sono começou a apertar de mansinho.",
+    "aprendeu": "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folhas de lança verde",
+    "via": "Aechmea",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 63,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.313
+      "recente": 1.305
+    },
+    {
+      "tema": "Bromeliáceas",
+      "peso": 3,
+      "recente": 2.938
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.505
+      "recente": 2.49
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.45
-    },
-    {
-      "tema": "Bromeliáceas",
-      "peso": 2,
-      "recente": 1.95
+      "recente": 1.441
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.716
+      "recente": 1.706
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.66
+      "recente": 1.65
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.335
+      "recente": 1.327
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.605
+      "recente": 1.595
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.177
+      "recente": 1.17
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.86
+      "recente": 0.855
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.119
+      "recente": 1.112
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.41
+      "recente": 1.402
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.383
+      "recente": 1.375
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.197
+      "recente": 1.19
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.176
+      "recente": 1.169
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.972
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.963
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.965
+      "recente": 0.959
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.883
+      "recente": 0.878
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.577
+      "recente": 0.574
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.869
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.534
+      "recente": 0.531
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.74
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.419
+      "recente": 0.416
     },
     {
-      "tema": "Aechmea",
+      "tema": "Aechmea carvalhoi",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.699
+      "recente": 0.695
+    },
+    {
+      "tema": "Aechmea",
+      "peso": 1,
+      "recente": 0.994
     },
     {
       "tema": "África",
       "peso": 1,
-      "recente": 0.994
-    },
-    {
-      "tema": "Plantas epífitas",
-      "peso": 1,
-      "recente": 0.994
+      "recente": 0.988
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as línguas esquimó-aleútes são faladas por povos em regiões bem geladas como a Groenlândia e o Alasca.",
     "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
@@ -203,37 +202,32 @@
     "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
     "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
-    "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas."
+    "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
+    "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança."
   ],
-  "proximo_tema": "Aechmea carvalhoi",
-  "ultima_execucao": "2026-12-19T19:22+00:00",
+  "proximo_tema": "Aechmea pernambucentris",
+  "ultima_execucao": "2026-12-19T19:47+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 46,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Aechmea",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Aechmea carvalhoi",
   "via_do_proximo": {
-    "de": "Aechmea",
-    "sorteado": true,
+    "de": "Aechmea carvalhoi",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre Epifitia",
-    "tema": "Epifitia",
-    "desde": "2026-12-19T15:47+00:00"
+    "descricao": "um programa sobre Aechmea carvalhoi",
+    "tema": "Aechmea carvalhoi",
+    "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 63,
+  "tedio": 66,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 455,
-        "tipo": "esquilo",
-        "desde": "2026-12-19T16:34:42+00:00",
-        "ate": "2026-12-19T17:32:59+00:00"
-      },
       {
         "id": 456,
         "tipo": "aranha",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T20:52:06+00:00"
+    "agenda_ate": "2026-12-19T21:17:04+00:00"
   }
 }

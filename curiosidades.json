@@ -1,19 +1,5 @@
 [
   {
-    "id": 78,
-    "pergunta": "Será que os atores daquela tal comédia grega usavam fantasias de bichinhos para fazer o povo rir?",
-    "termo": "Teatro grego",
-    "origem": "lendo sobre Comédia",
-    "entrada": 152,
-    "criada": "2026-12-01T19:34+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-01T19:34+00:00"
-  },
-  {
     "id": 79,
     "pergunta": "Será que aqueles artistas da Grécia Antiga também desenhavam os bichinhos pequenininhos que andavam pelos muros das pólis?",
     "termo": "Literatura grega",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T18:56+00:00"
+  },
+  {
+    "id": 283,
+    "pergunta": "Será que essas plantas com nome de lança conseguem espantar os passarinhos curiosos lá do quintal?",
+    "termo": "Aechmea carvalhoi",
+    "origem": "assistindo a um programa sobre Aechmea carvalhoi",
+    "entrada": 301,
+    "criada": "2026-12-19T19:47+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T19:47+00:00"
   }
 ]

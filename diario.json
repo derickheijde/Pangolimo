@@ -1,20 +1,5 @@
 [
   {
-    "id": 79,
-    "quando": "2026-11-27T03:42+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fiquei sentado no parapeito da janela olhando para a lua brilhando lá no alto, enquanto o meu rastro verde-limo deixava um brilho fraquinho na madeira. Fiquei me perguntando se a lua é redonda como um bolinho de terra ou se ela tem formigueiros lá em cima também. A noite está tão quieta que dá até um soninho manso.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0079.svg",
-    "titulo_desenho": "A lua da janela",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 80,
     "quando": "2026-11-27T04:49+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Folhinha soltando gotinhas",
     "via": "Floema",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T13:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Parede celular",
+    "fonte": "https://pt.wikipedia.org/wiki/Parede_celular",
+    "texto": "Hoje o computador estava meio quentinho na minha pata enquanto eu lia sobre a parede celular, que fica em volta das células das plantas e de outros bichinhos bem pequenininhos. Fiquei pensando como deve ser bom ter uma capinha forte assim para proteger a gente por dentro, parecendo um escudo invisível. Meus olhinhos estão ficando bem pesados com esse soninho gostoso da manhã. De repente, sem querer, cliquei num link azul e fui parar num tal de Relações ecológicas que eu ainda não conheço.",
+    "aprendeu": "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "A capinha da plantinha",
+    "via": "Transpiração",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

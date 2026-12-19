@@ -54,12 +54,6 @@
     "desde": "2026-11-22T17:27+00:00"
   },
   {
-    "tema": "dinergates",
-    "origem": "soldados formigas",
-    "vezes": 0,
-    "desde": "2026-11-22T17:55+00:00"
-  },
-  {
     "tema": "castas de formigas",
     "origem": "soldados formigas",
     "vezes": 0,
@@ -2998,5 +2992,11 @@
     "origem": "Floema",
     "vezes": 1,
     "desde": "2026-12-19T13:02+00:00"
+  },
+  {
+    "tema": "Parede celular",
+    "origem": "Transpiração",
+    "vezes": 1,
+    "desde": "2026-12-19T13:25+00:00"
   }
 ]

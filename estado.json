@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 55,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.439
+      "recente": 1.431
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.749
+      "recente": 2.734
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.591
+      "recente": 1.582
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.871
     },
     {
       "tema": "rainhas das formigas",
@@ -34,52 +34,52 @@
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.821
+      "recente": 1.811
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.463
+      "recente": 1.455
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.761
+      "recente": 1.751
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.289
-    },
-    {
-      "tema": "Theropoda",
-      "peso": 2,
-      "recente": 1.547
+      "recente": 1.282
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.944
+      "recente": 0.939
+    },
+    {
+      "tema": "Theropoda",
+      "peso": 2,
+      "recente": 1.538
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.228
+      "recente": 1.221
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.518
+      "recente": 1.51
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.315
+      "recente": 1.308
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.28
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.072
+      "recente": 1.066
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.063
+      "recente": 1.057
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.059
+      "recente": 1.053
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.964
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.96
+      "recente": 0.955
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.634
+      "recente": 0.63
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.586
+      "recente": 0.583
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.818
+      "recente": 0.813
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.766
+      "recente": 0.762
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.461
+      "recente": 0.458
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.715
+      "recente": 0.711
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.411
+      "recente": 0.409
     },
     {
-      "tema": "Transpiração",
+      "tema": "Parede celular",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Pulmonata",
-      "peso": 2,
-      "recente": 0.693
+      "tema": "Transpiração",
+      "peso": 1,
+      "recente": 0.994
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
     "Aprendi que o Polo Sul fica coberto por um grosso manto de gelo que se desloca lentamente na Antártida.",
     "Aprendi que o sol da meia-noite é um fenômeno onde o sol fica visível por 24 horas perto dos polos da Terra.",
     "Aprendi que a criosfera é a parte da superfície da Terra coberta permanentemente por gelo e neve.",
@@ -203,18 +202,19 @@
     "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
     "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz.",
     "Aprendi que o floema é o tecido vivo que transporta os compostos orgânicos, como o açúcar, pelas plantas.",
-    "Aprendi que a maioria da água absorvida pelas raízes das plantas é evaporada pelas folhas no processo chamado transpiração."
+    "Aprendi que a maioria da água absorvida pelas raízes das plantas é evaporada pelas folhas no processo chamado transpiração.",
+    "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta."
   ],
-  "proximo_tema": "Parede celular",
-  "ultima_execucao": "2026-12-19T13:02+00:00",
+  "proximo_tema": "Relações ecológicas",
+  "ultima_execucao": "2026-12-19T13:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 53,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Transpiração",
+  "origem_do_proximo": "Parede celular",
   "via_do_proximo": {
-    "de": "Transpiração",
-    "sorteado": false,
+    "de": "Parede celular",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-19T12:14+00:00"
   },
-  "tedio": 23,
+  "tedio": 25,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -404,6 +404,6 @@
       }
     ],
     "seq": 451,
-    "agenda_ate": "2026-12-19T14:32:45+00:00"
+    "agenda_ate": "2026-12-19T14:55:04+00:00"
   }
 }

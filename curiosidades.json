@@ -1,19 +1,5 @@
 [
   {
-    "id": 68,
-    "pergunta": "Será que essas pontes grandes que os engenheiros fazem conseguem passar por cima dos meus formigueiros sem acordar as formigas?",
-    "termo": "Ponte",
-    "origem": "lendo sobre Engenharia militar",
-    "entrada": 141,
-    "criada": "2026-11-30T19:49+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T19:49+00:00"
-  },
-  {
     "id": 69,
     "pergunta": "Será que esses barulhos de explosão que os humanos inventam são parecidos com os estrondos que a terra faz lá nas profundezas?",
     "termo": "Onomatopeia",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T08:53+00:00"
+  },
+  {
+    "id": 274,
+    "pergunta": "Será que os bichinhos que moram na lama gostam quando a gente vai brincar pertinho deles?",
+    "termo": "faixa de lama",
+    "origem": "rolando na lama",
+    "entrada": 301,
+    "criada": "2026-12-19T09:17+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T09:17+00:00"
   }
 ]

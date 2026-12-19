@@ -1,19 +1,5 @@
 [
   {
-    "id": 72,
-    "pergunta": "Será que os bichinhos que moram lá no Japão conversam usando essa língua cheia de tracinhos diferentes?",
-    "termo": "Kana (escrita)",
-    "origem": "lendo sobre Língua japonesa",
-    "entrada": 145,
-    "criada": "2026-12-01T02:58+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-01T02:58+00:00"
-  },
-  {
     "id": 73,
     "pergunta": "Será que esses símbolos diferentes dos silabários demoravam muito tempo para serem desenhados nas pedras antigamente?",
     "termo": "História da escrita",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T10:14+00:00"
+  },
+  {
+    "id": 277,
+    "pergunta": "Será que esse bafo de água que sai das folhas das plantas deixa o ar do meu quintal mais molhadinho para os dias de chuva?",
+    "termo": "Parede celular",
+    "origem": "lendo sobre Transpiração",
+    "entrada": 301,
+    "criada": "2026-12-19T13:02+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T13:02+00:00"
   }
 ]

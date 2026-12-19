@@ -36,12 +36,6 @@
     "desde": "2026-11-22T16:28+00:00"
   },
   {
-    "tema": "íngreme",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T16:28+00:00"
-  },
-  {
     "tema": "rainhas das formigas",
     "origem": "túneis de formigas",
     "vezes": 2,
@@ -2998,5 +2992,11 @@
     "origem": "Floema",
     "vezes": 0,
     "desde": "2026-12-19T10:14+00:00"
+  },
+  {
+    "tema": "Transpiração",
+    "origem": "Floema",
+    "vezes": 1,
+    "desde": "2026-12-19T13:02+00:00"
   }
 ]

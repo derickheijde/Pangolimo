@@ -1,19 +1,5 @@
 [
   {
-    "id": 75,
-    "pergunta": "Será que os antigos construtores desse Império Acádio faziam túneis fundos na terra parecidos com o meu formigueiro?",
-    "termo": "Mesopotâmia",
-    "origem": "lendo sobre Império Acádio",
-    "entrada": 149,
-    "criada": "2026-12-01T14:52+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-01T14:52+00:00"
-  },
-  {
     "id": 76,
     "pergunta": "Será que os bichinhos que moravam na Grécia Antiga andavam por cima das ruínas daquelas cidades chamadas pólis?",
     "termo": "Grécia",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T14:48+00:00"
+  },
+  {
+    "id": 280,
+    "pergunta": "Será que o meu limo verde brilhante me protege dessas doenças de plantas chamadas epifitias?",
+    "termo": "Epifitismo",
+    "origem": "assistindo a um programa sobre Epifitia",
+    "entrada": 301,
+    "criada": "2026-12-19T15:47+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T15:47+00:00"
   }
 ]

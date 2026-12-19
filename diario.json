@@ -1,20 +1,5 @@
 [
   {
-    "id": 81,
-    "quando": "2026-11-27T07:40+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "São quatro horas da manhã e tudo está tão quietinho lá fora. Fiquei sentado na janela um tempão, só vendo a lua brilhando no céu escuro e deixando meu limo meio prateado. Minha energia tá bem baixinha e o sono já tá pesando nos meus olhos.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0081.svg",
-    "titulo_desenho": "Lua e janela",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 82,
     "quando": "2026-11-27T09:29+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Dois bichinhos juntos",
     "via": "Parede celular",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T15:47+00:00",
+    "atividade": "programa",
+    "tema": "Epifitia",
+    "fonte": "https://pt.wikipedia.org/wiki/Epifitia",
+    "texto": "Estava deitado aqui no sofá, quietinho, vendo a televisão bem devagar. Passou um programa que falava sobre uma coisa chamada epifitia, que é quando uma doença meio que pega várias plantas ao mesmo tempo, parecendo uma gripe só que das plantinhas lá fora. Fiquei meio pensativo olhando pras patinhas e pro meu limo, pensando se as plantinhas também ficam tristonhas quando pegam essas coisinhas. O som da televisão estava baixinho pra não assustar os passarinhos na árvore.",
+    "aprendeu": "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folhinhas tristes na TV",
+    "via": "Relações ecológicas",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 83,
+  "energia": 70,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.321
+      "recente": 1.313
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.521
+      "recente": 2.505
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.459
+      "recente": 1.45
     },
     {
       "tema": "Bromeliáceas",
       "peso": 2,
-      "recente": 1.962
+      "recente": 1.95
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.727
+      "recente": 1.716
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.66
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.343
+      "recente": 1.335
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.615
+      "recente": 1.605
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.184
+      "recente": 1.177
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.865
+      "recente": 0.86
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.126
+      "recente": 1.119
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.419
+      "recente": 1.41
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.392
+      "recente": 1.383
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.205
+      "recente": 1.197
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.176
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.984
+      "recente": 0.978
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.969
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.889
+      "recente": 0.883
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.581
+      "recente": 0.577
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.874
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.537
+      "recente": 0.534
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.749
+      "recente": 0.744
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.422
+      "recente": 0.419
+    },
+    {
+      "tema": "Aechmea",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.699
     },
     {
       "tema": "África",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Plantas epífitas",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Epifitismo",
-      "peso": 1,
-      "recente": 0.962
+      "recente": 0.994
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os povos circumpolares vivem tradicionalmente nas regiões geladas em torno do Círculo Polar Ártico.",
     "Aprendi que as línguas esquimó-aleútes são faladas por povos em regiões bem geladas como a Groenlândia e o Alasca.",
     "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
@@ -203,18 +202,19 @@
     "Aprendi que as relações ecológicas são os efeitos e dependências que os seres vivos têm uns sobre os outros na comunidade.",
     "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
-    "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África."
+    "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
+    "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas."
   ],
-  "proximo_tema": "Aechmea",
-  "ultima_execucao": "2026-12-19T18:56+00:00",
+  "proximo_tema": "Aechmea carvalhoi",
+  "ultima_execucao": "2026-12-19T19:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 42,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Bromeliáceas",
+  "origem_do_proximo": "Aechmea",
   "via_do_proximo": {
-    "de": "Bromeliáceas",
-    "sorteado": false,
+    "de": "Aechmea",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,23 +223,11 @@
     "tema": "Epifitia",
     "desde": "2026-12-19T15:47+00:00"
   },
-  "tedio": 60,
+  "tedio": 63,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 453,
-        "tipo": "passarinho",
-        "desde": "2026-12-19T15:25:53+00:00",
-        "ate": "2026-12-19T17:11:34+00:00"
-      },
-      {
-        "id": 454,
-        "tipo": "borboleta",
-        "desde": "2026-12-19T15:41:17+00:00",
-        "ate": "2026-12-19T17:18:59+00:00"
-      },
       {
         "id": 455,
         "tipo": "esquilo",
@@ -416,6 +404,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T20:26:09+00:00"
+    "agenda_ate": "2026-12-19T20:52:06+00:00"
   }
 }

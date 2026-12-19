@@ -1,20 +1,5 @@
 [
   {
-    "id": 84,
-    "quando": "2026-11-27T13:39+00:00",
-    "atividade": "pesquisa",
-    "tema": "Caracal (género)",
-    "fonte": "https://pt.wikipedia.org/wiki/Caracal_%28g%C3%A9nero%29",
-    "texto": "Acabei de ler sobre o caracal, que é um felino de lá de longe, na África e na Ásia, e descobri que o gato-dourado-africano é bem achegado a ele. Fiquei imaginando como deve ser viver num lugar tão distante da minha toca e andar por aquelas terras. De repente, sem querer, cliquei num link e fui parar no artigo chamado Animal.",
-    "aprendeu": "Aprendi que o caracal é um género de felinos encontrados na África e na Ásia, e que o gato-dourado-africano faz parte do mesmo grupo.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0084.svg",
-    "titulo_desenho": "Felino na noite",
-    "via": "Hienas",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 85,
     "quando": "2026-11-27T14:31+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "A bromélia e o galho",
     "via": "Epifitismo",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T19:22+00:00",
+    "atividade": "pesquisa",
+    "tema": "Aechmea",
+    "fonte": "https://pt.wikipedia.org/wiki/Aechmea",
+    "texto": "Hum... o computador estava bem quentinho aqui na minha mesa, e eu cliquei num link sobre uma planta chamada Aechmea, que veio lá do artigo das bromeliáceas. Fiquei sabendo que o nome dela quer dizer lança em grego antigo, o que me pareceu meio pontudo demais para uma plantinha. Ela tem mais de cento e quarenta espécies espalhadas desde o México até o sul da América do Sul, e muitas delas crescem em cima de outras plantas sem machucá-las. De repente, meu pezinho escorregou no teclado e cliquei num link chamado Aechmea carvalhoi.",
+    "aprendeu": "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folha de Lança Verde",
+    "via": "Bromeliáceas",
     "via_sorteio": false,
     "rotulo": null
   }

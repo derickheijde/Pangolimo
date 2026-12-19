@@ -78,12 +78,6 @@
     "desde": "2026-11-22T23:26+00:00"
   },
   {
-    "tema": "estrada de formigas",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T23:56+00:00"
-  },
-  {
     "tema": "Evolução da visão em cores em primatas",
     "origem": "Simbiose",
     "vezes": 1,
@@ -2998,5 +2992,11 @@
     "origem": "Bromeliáceas",
     "vezes": 0,
     "desde": "2026-12-19T18:56+00:00"
+  },
+  {
+    "tema": "Aechmea",
+    "origem": "Bromeliáceas",
+    "vezes": 1,
+    "desde": "2026-12-19T19:22+00:00"
   }
 ]

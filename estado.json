@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 62,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 99,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.741
+      "recente": 1.714
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.268
+      "recente": 2.233
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.922
+      "recente": 1.892
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.766
+      "recente": 1.739
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.869
+      "recente": 1.84
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.558
+      "recente": 1.534
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.831
+      "recente": 1.803
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.482
+      "recente": 1.459
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.139
+      "recente": 1.121
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.589
+      "recente": 1.564
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.555
+      "recente": 1.531
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.274
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.283
+      "recente": 1.263
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.279
+      "recente": 1.259
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.167
+      "recente": 1.149
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.156
+      "recente": 1.138
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.764
+      "recente": 0.752
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.709
+      "recente": 0.698
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.984
+      "recente": 0.969
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.924
+      "recente": 0.91
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.85
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.556
+      "recente": 0.547
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.824
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.78
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.499
+      "recente": 0.491
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.408
+      "recente": 0.402
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.699
+      "recente": 0.688
     },
     {
       "tema": "Alan Jack Charig",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.964
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão."
   ],
   "proximo_tema": "Asfaltovenator",
-  "ultima_execucao": "2026-12-19T00:13+00:00",
+  "ultima_execucao": "2026-12-19T01:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 58,
+  "fome": 2,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Alan Jack Charig",
   "via_do_proximo": {
     "de": "Alan Jack Charig",
@@ -233,16 +233,6 @@
         "tipo": "lagarta",
         "desde": "2026-12-18T21:51:15+00:00",
         "ate": "2026-12-19T00:49:26+00:00"
-      },
-      {
-        "id": 437,
-        "tipo": "ratinho",
-        "desde": "2026-12-18T22:02:44+00:00",
-        "ate": "2026-12-18T23:13:29+00:00",
-        "fim": {
-          "quando": "2026-12-18T23:13:23+00:00",
-          "resultado": "fugiu"
-        }
       },
       {
         "id": 438,
@@ -269,13 +259,15 @@
           "quando": "2026-12-18T23:55:05+00:00",
           "resultado": "fugiu"
         }
+      },
+      {
+        "id": 441,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T01:58:53+00:00",
+        "ate": "2026-12-19T03:05:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T06:55:48+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-17T08:15:49+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -431,9 +423,13 @@
       {
         "quando": "2026-12-18T23:55:05+00:00",
         "texto": "o ratinho escapou da coruja"
+      },
+      {
+        "quando": "2026-12-19T01:58:53+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 440,
-    "agenda_ate": "2026-12-19T01:43:54+00:00"
+    "seq": 441,
+    "agenda_ate": "2026-12-19T02:47:59+00:00"
   }
 }

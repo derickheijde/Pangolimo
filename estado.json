@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 37,
+  "energia": 50,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.602
+      "recente": 1.592
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 3.053
+      "recente": 3.034
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.77
+      "recente": 1.759
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.957
+      "recente": 1.945
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.626
+      "recente": 1.616
     },
     {
       "tema": "rainhas das formigas",
@@ -39,37 +39,37 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.434
+      "recente": 1.425
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.709
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.677
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.365
+      "recente": 1.356
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.049
+      "recente": 1.042
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.454
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.431
+      "recente": 1.422
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.191
+      "recente": 1.184
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.181
+      "recente": 1.174
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.177
+      "recente": 1.17
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.076
+      "recente": 1.069
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.058
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.704
+      "recente": 0.7
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.653
+      "recente": 0.649
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.902
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.846
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.512
+      "recente": 0.509
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.796
+      "recente": 0.791
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.459
+      "recente": 0.456
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.725
     },
     {
       "tema": "Sinosauropteryx",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     },
     {
       "tema": "Melanossomo",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.986
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis."
   ],
   "proximo_tema": "Melanossomo",
-  "ultima_execucao": "2026-12-19T05:51+00:00",
+  "ultima_execucao": "2026-12-19T06:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 47,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Sinosauropteryx",
@@ -223,27 +223,11 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 56,
+  "tedio": 59,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 442,
-        "tipo": "coruja",
-        "desde": "2026-12-19T03:02:48+00:00",
-        "ate": "2026-12-19T04:09:51+00:00"
-      },
-      {
-        "id": 445,
-        "tipo": "ratinho",
-        "desde": "2026-12-19T04:02:32+00:00",
-        "ate": "2026-12-19T04:05:41+00:00",
-        "fim": {
-          "quando": "2026-12-19T04:05:35+00:00",
-          "resultado": "fugiu"
-        }
-      },
       {
         "id": 447,
         "tipo": "coruja",
@@ -255,13 +239,15 @@
         "tipo": "cobra",
         "desde": "2026-12-19T05:50:27+00:00",
         "ate": "2026-12-19T07:05:43+00:00"
+      },
+      {
+        "id": 449,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T07:36:16+00:00",
+        "ate": "2026-12-19T08:55:08+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T19:57:38+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-17T20:41:48+00:00",
         "texto": "uma borboleta chegou voando"
@@ -417,9 +403,13 @@
       {
         "quando": "2026-12-19T05:50:27+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-19T07:36:16+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 448,
-    "agenda_ate": "2026-12-19T07:21:01+00:00"
+    "seq": 449,
+    "agenda_ate": "2026-12-19T07:47:10+00:00"
   }
 }

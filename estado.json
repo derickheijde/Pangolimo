@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 55,
+  "energia": 71,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,17 +9,17 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.354
+      "recente": 1.344
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.585
+      "recente": 2.566
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.496
+      "recente": 1.485
     },
     {
       "tema": "rainhas das formigas",
@@ -29,57 +29,57 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.771
+      "recente": 1.758
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.712
+      "recente": 1.699
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.376
+      "recente": 1.366
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.655
+      "recente": 1.643
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.214
+      "recente": 1.205
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.887
+      "recente": 0.88
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.455
+      "recente": 1.444
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.155
+      "recente": 1.146
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.428
+      "recente": 1.417
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.236
+      "recente": 1.227
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.212
+      "recente": 1.203
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.009
+      "recente": 1.001
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.988
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.912
+      "recente": 0.905
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.903
+      "recente": 0.896
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.597
+      "recente": 0.592
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.55
+      "recente": 0.546
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.763
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.433
+      "recente": 0.43
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.715
     },
     {
       "tema": "Epifitismo",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.979
     },
     {
       "tema": "Bromeliáceas",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.979
     },
     {
       "tema": "Epifitia",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.972
     },
     {
       "tema": "Patógeno",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.972
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo."
   ],
   "proximo_tema": "Bromeliáceas",
-  "ultima_execucao": "2026-12-19T17:13+00:00",
+  "ultima_execucao": "2026-12-19T17:44+00:00",
   "tipo": "Limo / Terra",
-  "fome": 31,
+  "fome": 33,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -227,7 +227,7 @@
     "tema": "Epifitia",
     "desde": "2026-12-19T15:47+00:00"
   },
-  "tedio": 49,
+  "tedio": 52,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -426,6 +426,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T18:43:30+00:00"
+    "agenda_ate": "2026-12-19T19:14:27+00:00"
   }
 }

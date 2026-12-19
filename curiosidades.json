@@ -1,19 +1,5 @@
 [
   {
-    "id": 79,
-    "pergunta": "Será que aqueles artistas da Grécia Antiga também desenhavam os bichinhos pequenininhos que andavam pelos muros das pólis?",
-    "termo": "Literatura grega",
-    "origem": "lendo sobre Arte da Grécia Antiga",
-    "entrada": 154,
-    "criada": "2026-12-02T01:20+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T01:20+00:00"
-  },
-  {
     "id": 80,
     "pergunta": "Será que esses livros antigos da Grécia pesam mais do que os meus desenhos de giz de cera quando a gente guarda tudo junto na estante?",
     "termo": "Livros antigos",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T19:47+00:00"
+  },
+  {
+    "id": 284,
+    "pergunta": "Será que essas plantas chamadas Aechmea guardam gotinhas de chuva bem no meio delas para os passarinhos tomarem banho quando eu já estou dormindo na minha caminha?",
+    "termo": "Aechmea fulgens",
+    "origem": "lendo sobre Aechmea pernambucentris",
+    "entrada": 301,
+    "criada": "2026-12-19T20:11+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T20:11+00:00"
   }
 ]

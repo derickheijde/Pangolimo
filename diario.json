@@ -1,20 +1,5 @@
 [
   {
-    "id": 86,
-    "quando": "2026-11-27T15:15+00:00",
-    "atividade": "aranha",
-    "tema": null,
-    "fonte": null,
-    "texto": "Hoje a aranha desceu bem devagarzinho pela parede do meu quarto e ficou me olhando com suas patinhas finas. A gente trocou uns toquezinhos leves e eu deixei um rastro de limo verde brilhando perto dela. Foi uma visita tão quietinha e boa, fiquei com o coração quentinho.",
-    "aprendeu": "Aprendi que aranha da parede pode ser uma visita bem mansa quando a gente não se assusta.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0086.svg",
-    "titulo_desenho": "Eu e a aranha",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "conversando com uma aranha"
-  },
-  {
     "id": 87,
     "quando": "2026-11-27T16:25+00:00",
     "atividade": "quintal",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Folhas de lança verde",
     "via": "Aechmea",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T20:11+00:00",
+    "atividade": "pesquisa",
+    "tema": "Aechmea pernambucentris",
+    "fonte": "https://pt.wikipedia.org/wiki/Aechmea",
+    "texto": "Eu estava aqui no computador com o soninho batendo nas pálpebras, olhando para essa palavra esquisita... Aechmea. Descobri que esse nome vem de uma tal de lança em grego, e que quase todas essas plantas moram aqui nas Américas, subidas nos troncos dos outros sem pedir licença. Deixei um rastro verde-limo meio brilhante na mesa enquanto mexia o focinho perto da tela, com as pernas meio moles de tanto tédio. Fico pensando se elas escolhem os galhos mais altos só para ver o sol ir embora mais devagar do que eu.",
+    "aprendeu": "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folha com ponta de lança tortinha",
+    "via": "Aechmea carvalhoi",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

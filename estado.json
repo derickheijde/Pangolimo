@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 51,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.305
+      "recente": 1.297
     },
     {
       "tema": "Bromeliáceas",
-      "peso": 3,
-      "recente": 2.938
+      "peso": 4,
+      "recente": 3.921
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.49
+      "recente": 2.476
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.441
+      "recente": 1.433
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.706
+      "recente": 1.696
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.65
+      "recente": 1.64
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.327
+      "recente": 1.319
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.586
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.17
+      "recente": 1.163
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.855
+      "recente": 0.85
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.112
+      "recente": 1.106
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.402
+      "recente": 1.394
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.375
+      "recente": 1.367
     },
     {
       "tema": "soldados formigas",
@@ -84,75 +84,75 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.183
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.162
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.972
+      "recente": 0.966
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.963
+      "recente": 0.957
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.953
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.878
+      "recente": 0.873
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.574
+      "recente": 0.571
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.864
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.531
+      "recente": 0.528
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.736
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.414
     },
     {
-      "tema": "Aechmea carvalhoi",
+      "tema": "Aechmea pernambucentris",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Gondwana",
-      "peso": 2,
-      "recente": 0.695
-    },
-    {
-      "tema": "Aechmea",
+      "tema": "Aechmea carvalhoi",
       "peso": 1,
       "recente": 0.994
     },
     {
-      "tema": "África",
+      "tema": "Gondwana",
+      "peso": 2,
+      "recente": 0.691
+    },
+    {
+      "tema": "Aechmea",
       "peso": 1,
       "recente": 0.988
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
     "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
     "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido.",
@@ -203,17 +202,18 @@
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
     "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
     "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
-    "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança."
+    "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
+    "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul."
   ],
-  "proximo_tema": "Aechmea pernambucentris",
-  "ultima_execucao": "2026-12-19T19:47+00:00",
+  "proximo_tema": "Aechmea fulgens",
+  "ultima_execucao": "2026-12-19T20:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Aechmea carvalhoi",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Aechmea pernambucentris",
   "via_do_proximo": {
-    "de": "Aechmea carvalhoi",
+    "de": "Aechmea pernambucentris",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,18 +223,11 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 66,
+  "tedio": 68,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 456,
-        "tipo": "aranha",
-        "desde": "2026-12-19T16:56:45+00:00",
-        "ate": "2026-12-19T18:08:40+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-18T04:03:24+00:00",
@@ -398,6 +391,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T21:17:04+00:00"
+    "agenda_ate": "2026-12-19T21:41:12+00:00"
   }
 }

@@ -90,12 +90,6 @@
     "desde": "2026-11-23T03:42+00:00"
   },
   {
-    "tema": "lêmures",
-    "origem": "Lêmure",
-    "vezes": 0,
-    "desde": "2026-11-23T03:42+00:00"
-  },
-  {
     "tema": "Madagascar",
     "origem": "Lêmure",
     "vezes": 0,
@@ -2998,5 +2992,11 @@
     "origem": "Aechmea",
     "vezes": 1,
     "desde": "2026-12-19T19:47+00:00"
+  },
+  {
+    "tema": "Aechmea pernambucentris",
+    "origem": "Aechmea carvalhoi",
+    "vezes": 1,
+    "desde": "2026-12-19T20:11+00:00"
   }
 ]

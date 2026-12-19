@@ -1,35 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 94,
+  "energia": 74,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.704
+      "recente": 1.686
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.221
+      "recente": 2.197
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.881
+      "recente": 1.861
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.729
-    },
-    {
-      "tema": "Theropoda",
-      "peso": 2,
-      "recente": 1.83
+      "recente": 1.71
     },
     {
       "tema": "rainhas das formigas",
@@ -37,49 +32,54 @@
       "recente": 0.03
     },
     {
+      "tema": "Theropoda",
+      "peso": 2,
+      "recente": 1.81
+    },
+    {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.525
+      "recente": 1.509
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.793
+      "recente": 1.774
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.451
+      "recente": 1.435
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.115
+      "recente": 1.103
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.555
+      "recente": 1.538
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.522
+      "recente": 1.506
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.267
+      "recente": 1.253
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.256
+      "recente": 1.242
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.252
+      "recente": 1.238
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.143
+      "recente": 1.131
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.12
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.748
+      "recente": 0.74
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.694
+      "recente": 0.687
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.954
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.905
-    },
-    {
-      "tema": "Pérmico",
-      "peso": 2,
-      "recente": 0.845
+      "recente": 0.895
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.544
+      "recente": 0.538
+    },
+    {
+      "tema": "Pérmico",
+      "peso": 2,
+      "recente": 0.836
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.819
+      "recente": 0.81
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.488
+      "recente": 0.483
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.776
+      "recente": 0.768
     },
     {
-      "tema": "Astronomia",
+      "tema": "Asfaltovenator",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.4
+      "recente": 0.396
     },
     {
-      "tema": "Gastropoda",
-      "peso": 2,
-      "recente": 0.684
+      "tema": "Astronomia",
+      "peso": 1,
+      "recente": 0.989
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a coruja dá conselhos balançando a cabeça bem devagar.",
     "Aprendi que correr na grama deixa o corpo quentinho e espalha o brilho do limo por todo o chão.",
     "Aprendi que a classe Gastropoda agrupa animais como caracóis, lesmas e búzios, variando de tamanhos microscópicos a várias dezenas de centímetros.",
     "Aprendi que fauna é o termo usado para a vida animal de uma região e que o nome veio de uma deusa romana da terra.",
@@ -203,17 +202,18 @@
     "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
     "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos.",
     "Aprendi que o Neovenator era um dinossauro terópode cujos primeiros ossos foram descobertos após uma tempestade na Ilha de Wight.",
-    "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão."
+    "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão.",
+    "Aprendi que o Asfaltovenator foi um dinossauro terópode cuja descoberta na Argentina envolveu um bloco de pedra muito duro que demorou cinco anos para ser limpo."
   ],
-  "proximo_tema": "Asfaltovenator",
-  "ultima_execucao": "2026-12-19T01:40+00:00",
+  "proximo_tema": "Guanlong",
+  "ultima_execucao": "2026-12-19T02:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 6,
+  "fome": 14,
   "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Alan Jack Charig",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Asfaltovenator",
   "via_do_proximo": {
-    "de": "Alan Jack Charig",
+    "de": "Asfaltovenator",
     "sorteado": true,
     "lang": "pt"
   },
@@ -241,26 +241,6 @@
         "ate": "2026-12-19T00:50:15+00:00"
       },
       {
-        "id": 439,
-        "tipo": "ratinho",
-        "desde": "2026-12-18T23:36:40+00:00",
-        "ate": "2026-12-18T23:41:32+00:00",
-        "fim": {
-          "quando": "2026-12-18T23:41:26+00:00",
-          "resultado": "pegou"
-        }
-      },
-      {
-        "id": 440,
-        "tipo": "ratinho",
-        "desde": "2026-12-18T23:52:45+00:00",
-        "ate": "2026-12-18T23:55:11+00:00",
-        "fim": {
-          "quando": "2026-12-18T23:55:05+00:00",
-          "resultado": "fugiu"
-        }
-      },
-      {
         "id": 441,
         "tipo": "ratinho",
         "desde": "2026-12-19T01:58:53+00:00",
@@ -271,25 +251,29 @@
         "tipo": "coruja",
         "desde": "2026-12-19T03:02:48+00:00",
         "ate": "2026-12-19T04:09:51+00:00"
+      },
+      {
+        "id": 443,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T03:24:03+00:00",
+        "ate": "2026-12-19T03:28:44+00:00",
+        "fim": {
+          "quando": "2026-12-19T03:28:38+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 444,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T03:35:22+00:00",
+        "ate": "2026-12-19T03:44:15+00:00",
+        "fim": {
+          "quando": "2026-12-19T03:44:09+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T08:53:41+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-17T09:00:08+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
-      {
-        "quando": "2026-12-17T09:12:07+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-17T10:01:26+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
       {
         "quando": "2026-12-17T11:08:15+00:00",
         "texto": "uma borboleta chegou voando"
@@ -433,9 +417,25 @@
       {
         "quando": "2026-12-19T03:02:48+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-19T03:24:03+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T03:28:38+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-19T03:35:22+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T03:44:09+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 442,
-    "agenda_ate": "2026-12-19T03:10:18+00:00"
+    "seq": 444,
+    "agenda_ate": "2026-12-19T03:55:02+00:00"
   }
 }

@@ -12,12 +12,6 @@
     "desde": "2026-11-22T04:52+00:00"
   },
   {
-    "tema": "Cingulata",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T04:52+00:00"
-  },
-  {
     "tema": "florestas tropicais",
     "origem": null,
     "vezes": 0,
@@ -2998,5 +2992,11 @@
     "origem": "Alan Jack Charig",
     "vezes": 0,
     "desde": "2026-12-18T22:49+00:00"
+  },
+  {
+    "tema": "Astronomia",
+    "origem": null,
+    "vezes": 0,
+    "desde": "2026-12-19T01:40+00:00"
   }
 ]

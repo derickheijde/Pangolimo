@@ -1,45 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 99,
+  "energia": 94,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.714
+      "recente": 1.704
     },
     {
       "tema": "Ornitologia",
       "peso": 3,
-      "recente": 2.233
+      "recente": 2.221
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.892
+      "recente": 1.881
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.739
+      "recente": 1.729
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.84
-    },
-    {
-      "tema": "Povos circumpolares",
-      "peso": 3,
-      "recente": 1.534
-    },
-    {
-      "tema": "Archaeopteryx",
-      "peso": 2,
-      "recente": 1.803
+      "recente": 1.83
     },
     {
       "tema": "rainhas das formigas",
@@ -47,39 +37,49 @@
       "recente": 0.03
     },
     {
+      "tema": "Povos circumpolares",
+      "peso": 3,
+      "recente": 1.525
+    },
+    {
+      "tema": "Archaeopteryx",
+      "peso": 2,
+      "recente": 1.793
+    },
+    {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.459
+      "recente": 1.451
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.121
+      "recente": 1.115
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.555
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.531
+      "recente": 1.522
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.274
+      "recente": 1.267
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.263
+      "recente": 1.256
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.259
+      "recente": 1.252
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.149
+      "recente": 1.143
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.138
+      "recente": 1.132
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.752
+      "recente": 0.748
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.698
+      "recente": 0.694
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.964
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.91
+      "recente": 0.905
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.85
+      "recente": 0.845
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.547
+      "recente": 0.544
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.824
-    },
-    {
-      "tema": "Invertebrados",
-      "peso": 2,
-      "recente": 0.78
+      "recente": 0.819
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.491
+      "recente": 0.488
+    },
+    {
+      "tema": "Invertebrados",
+      "peso": 2,
+      "recente": 0.776
+    },
+    {
+      "tema": "Astronomia",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Cúpula geodésica",
       "peso": 3,
-      "recente": 0.402
+      "recente": 0.4
     },
     {
       "tema": "Gastropoda",
       "peso": 2,
-      "recente": 0.688
-    },
-    {
-      "tema": "Alan Jack Charig",
-      "peso": 1,
-      "recente": 0.964
+      "recente": 0.684
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão."
   ],
   "proximo_tema": "Asfaltovenator",
-  "ultima_execucao": "2026-12-19T01:17+00:00",
+  "ultima_execucao": "2026-12-19T01:40+00:00",
   "tipo": "Limo / Terra",
-  "fome": 2,
+  "fome": 6,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Alan Jack Charig",
   "via_do_proximo": {
     "de": "Alan Jack Charig",
@@ -265,13 +265,15 @@
         "tipo": "ratinho",
         "desde": "2026-12-19T01:58:53+00:00",
         "ate": "2026-12-19T03:05:59+00:00"
+      },
+      {
+        "id": 442,
+        "tipo": "coruja",
+        "desde": "2026-12-19T03:02:48+00:00",
+        "ate": "2026-12-19T04:09:51+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T08:15:49+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-17T08:53:41+00:00",
         "texto": "uma coruja pousou num galho"
@@ -427,9 +429,13 @@
       {
         "quando": "2026-12-19T01:58:53+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T03:02:48+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 441,
-    "agenda_ate": "2026-12-19T02:47:59+00:00"
+    "seq": 442,
+    "agenda_ate": "2026-12-19T03:10:18+00:00"
   }
 }

@@ -1,20 +1,5 @@
 [
   {
-    "id": 87,
-    "quando": "2026-11-27T16:25+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fui dar uma olhada lá no quintal e encontrei um esquilo simpático perto da árvore. Ele me mostrou onde guarda as nozes dele, fazendo gestos rápidos e barulhinhos baixos. Achei muito legal ver a cauda fofa dele se mexendo com o vento forte.",
-    "aprendeu": "Aprendi que alguns esquilos escondem nozes em buracos na árvore para guardar.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0087.svg",
-    "titulo_desenho": "Esquilo na arvore",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "conversando com um esquilo"
-  },
-  {
     "id": 88,
     "quando": "2026-11-27T18:06+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Folha com ponta de lança tortinha",
     "via": "Aechmea carvalhoi",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T20:49+00:00",
+    "atividade": "pesquisa",
+    "tema": "Aechmea fulgens",
+    "fonte": "https://pt.wikipedia.org/wiki/Aechmea_fulgens",
+    "texto": "Ainda são cinco horas da tarde e o tempo lá fora está bem calmo, mas eu continuo sentindo aquele soninho leve. Continuei olhando para as bromélias no computador e descobri que a tal de Aechmea fulgens gosta de crescer bem bonita lá na Bahia e em Pernambuco. Ela é verdinha e tem uns nomes antigos meio compridos que achei meio difíceis de ler. Enquanto olhava a tela com meu rastro verde brilhante molhando a mesinha, meu pezinho escorregou e eu acabei clicando num link escrito Taxonomia.",
+    "aprendeu": "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Bromélia na Bahia",
+    "via": "Aechmea pernambucentris",
     "via_sorteio": false,
     "rotulo": null
   }

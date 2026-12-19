@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 33,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.297
+      "recente": 1.285
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.921
+      "recente": 3.885
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.476
+      "recente": 2.453
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.433
+      "recente": 1.42
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.696
+      "recente": 1.68
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.64
+      "recente": 1.625
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.319
+      "recente": 1.307
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.586
+      "recente": 1.571
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.163
+      "recente": 1.152
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.85
+      "recente": 0.842
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.106
+      "recente": 1.096
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.381
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.367
+      "recente": 1.354
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.183
+      "recente": 1.172
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.162
+      "recente": 1.151
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.966
+      "recente": 0.957
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.957
+      "recente": 0.948
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.953
-    },
-    {
-      "tema": "Cobaltite",
-      "peso": 2,
-      "recente": 0.873
+      "recente": 0.944
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.571
+      "recente": 0.566
+    },
+    {
+      "tema": "Cobaltite",
+      "peso": 2,
+      "recente": 0.865
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.864
+      "recente": 0.856
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.528
+      "recente": 0.523
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.729
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.414
+      "recente": 0.41
     },
     {
-      "tema": "Aechmea pernambucentris",
+      "tema": "Aechmea fulgens",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Aechmea carvalhoi",
+      "tema": "Bahia",
       "peso": 1,
-      "recente": 0.994
+      "recente": 1.0
     },
     {
-      "tema": "Gondwana",
-      "peso": 2,
-      "recente": 0.691
+      "tema": "Pernambuco",
+      "peso": 1,
+      "recente": 1.0
     },
     {
-      "tema": "Aechmea",
+      "tema": "Aechmea pernambucentris",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.991
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Yukon é o menor dos três territórios federais do Canadá e ganhou esse nome por causa do seu maior rio.",
     "Aprendi que o ouro é um metal amarelo brilhante que é gerado na colisão de estrelas de nêutrons e pode ser encontrado como pepitas nas rochas e na terra.",
     "Aprendi que a pirita é um dissulfeto de ferro que tem cristais em formato de cubo e costuma ser chamada de ouro-dos-tolos por causa do seu brilho parecido.",
     "Aprendi que a cobaltita é um mineral com um nome que veio do alemão Kobold e que se parece estruturalmente com a pirita.",
@@ -203,18 +202,19 @@
     "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
     "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
     "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
-    "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul."
+    "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
+    "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco."
   ],
-  "proximo_tema": "Aechmea fulgens",
-  "ultima_execucao": "2026-12-19T20:11+00:00",
+  "proximo_tema": "Taxonomia",
+  "ultima_execucao": "2026-12-19T20:49+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 56,
   "evento": null,
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Aechmea pernambucentris",
+  "origem_do_proximo": "Aechmea fulgens",
   "via_do_proximo": {
-    "de": "Aechmea pernambucentris",
-    "sorteado": false,
+    "de": "Aechmea fulgens",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,16 +223,19 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 68,
+  "tedio": 72,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-18T04:03:24+00:00",
-        "texto": "a coruja pegou o ratinho"
-      },
+        "id": 457,
+        "tipo": "aranha",
+        "desde": "2026-12-19T21:57:54+00:00",
+        "ate": "2026-12-19T23:07:24+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-18T05:17:46+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -388,9 +391,13 @@
       {
         "quando": "2026-12-19T16:56:45+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-19T21:57:54+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 456,
-    "agenda_ate": "2026-12-19T21:41:12+00:00"
+    "seq": 457,
+    "agenda_ate": "2026-12-19T22:19:23+00:00"
   }
 }

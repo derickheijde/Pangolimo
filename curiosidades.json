@@ -1,19 +1,5 @@
 [
   {
-    "id": 80,
-    "pergunta": "Será que esses livros antigos da Grécia pesam mais do que os meus desenhos de giz de cera quando a gente guarda tudo junto na estante?",
-    "termo": "Livros antigos",
-    "origem": "lendo sobre Literatura grega",
-    "entrada": 155,
-    "criada": "2026-12-02T03:36+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T03:36+00:00"
-  },
-  {
     "id": 81,
     "pergunta": "Será que as sandálias que esse tal de Plutarco usava nas viagens dele para Roma faziam um barulho oco nas pedras da rua?",
     "termo": "Plutarco",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T20:11+00:00"
+  },
+  {
+    "id": 285,
+    "pergunta": "Será que lá na Bahia as formigas conversam com sotaque diferente das formigas que moram aqui no meu quintal?",
+    "termo": "formigas da Bahia",
+    "origem": "lendo sobre Aechmea fulgens",
+    "entrada": 301,
+    "criada": "2026-12-19T20:49+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T20:49+00:00"
   }
 ]

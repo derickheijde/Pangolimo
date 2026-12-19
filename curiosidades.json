@@ -1,19 +1,5 @@
 [
   {
-    "id": 81,
-    "pergunta": "Será que as sandálias que esse tal de Plutarco usava nas viagens dele para Roma faziam um barulho oco nas pedras da rua?",
-    "termo": "Plutarco",
-    "origem": "assistindo a um programa sobre Plutarco",
-    "entrada": 156,
-    "criada": "2026-12-02T03:58+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T03:58+00:00"
-  },
-  {
     "id": 82,
     "pergunta": "Será que aquela serpente Píton de Delfos era parecida com a cobrinha rara que às vezes passa rastejando lá no fundo do meu quintal?",
     "termo": "Píton",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T20:49+00:00"
+  },
+  {
+    "id": 286,
+    "pergunta": "Será que os bichinhos lá do quintal sabem em qual caixinha desses nomes compridos eles foram colocados?",
+    "termo": "Espécie",
+    "origem": "lendo sobre Taxonomia",
+    "entrada": 301,
+    "criada": "2026-12-19T22:12+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T22:12+00:00"
   }
 ]

@@ -102,22 +102,10 @@
     "desde": "2026-11-23T08:49+00:00"
   },
   {
-    "tema": "Cuidados parentais",
-    "origem": "Fanchangia",
-    "vezes": 0,
-    "desde": "2026-11-23T08:49+00:00"
-  },
-  {
     "tema": "Bonobo",
     "origem": "Fanchangia",
     "vezes": 1,
     "desde": "2026-11-23T08:49+00:00"
-  },
-  {
-    "tema": "Bacia do Congo",
-    "origem": "Bonobo",
-    "vezes": 0,
-    "desde": "2026-11-23T09:03+00:00"
   },
   {
     "tema": "primatas",
@@ -2998,5 +2986,17 @@
     "origem": "Aechmea fulgens",
     "vezes": 0,
     "desde": "2026-12-19T20:49+00:00"
+  },
+  {
+    "tema": "Taxonomia",
+    "origem": "Aechmea fulgens",
+    "vezes": 1,
+    "desde": "2026-12-19T22:12+00:00"
+  },
+  {
+    "tema": "Zoologia",
+    "origem": "Taxonomia",
+    "vezes": 0,
+    "desde": "2026-12-19T22:12+00:00"
   }
 ]

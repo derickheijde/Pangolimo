@@ -1,25 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 83,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.336
+      "recente": 1.321
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.55
+      "recente": 2.521
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.476
+      "recente": 1.459
+    },
+    {
+      "tema": "Bromeliáceas",
+      "peso": 2,
+      "recente": 1.962
     },
     {
       "tema": "rainhas das formigas",
@@ -29,57 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.727
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.689
+      "recente": 1.67
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.358
+      "recente": 1.343
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.633
+      "recente": 1.615
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.198
+      "recente": 1.184
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.875
-    },
-    {
-      "tema": "Theropoda",
-      "peso": 2,
-      "recente": 1.435
+      "recente": 0.865
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.139
+      "recente": 1.126
+    },
+    {
+      "tema": "Theropoda",
+      "peso": 2,
+      "recente": 1.419
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.408
-    },
-    {
-      "tema": "Comportamento animal",
-      "peso": 2,
-      "recente": 1.219
-    },
-    {
-      "tema": "Instinto",
-      "peso": 2,
-      "recente": 1.196
+      "recente": 1.392
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +82,79 @@
       "recente": 0.016
     },
     {
+      "tema": "Comportamento animal",
+      "peso": 2,
+      "recente": 1.205
+    },
+    {
+      "tema": "Instinto",
+      "peso": 2,
+      "recente": 1.183
+    },
+    {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.995
+      "recente": 0.984
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.986
+      "recente": 0.975
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.982
+      "recente": 0.971
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.899
-    },
-    {
-      "tema": "Pirita",
-      "peso": 2,
-      "recente": 0.89
+      "recente": 0.889
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.588
+      "recente": 0.581
+    },
+    {
+      "tema": "Pirita",
+      "peso": 2,
+      "recente": 0.88
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.543
+      "recente": 0.537
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.758
+      "recente": 0.749
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.427
+      "recente": 0.422
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.703
+    },
+    {
+      "tema": "África",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Plantas epífitas",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Epifitismo",
       "peso": 1,
-      "recente": 0.973
-    },
-    {
-      "tema": "Bromeliáceas",
-      "peso": 1,
-      "recente": 0.973
-    },
-    {
-      "tema": "Epifitia",
-      "peso": 1,
-      "recente": 0.966
-    },
-    {
-      "tema": "Patógeno",
-      "peso": 1,
-      "recente": 0.966
+      "recente": 0.962
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que no Círculo Polar Ártico existem dias do ano em que o sol não se põe e outros em que ele não nasce.",
     "Aprendi que os povos circumpolares vivem tradicionalmente nas regiões geladas em torno do Círculo Polar Ártico.",
     "Aprendi que as línguas esquimó-aleútes são faladas por povos em regiões bem geladas como a Groenlândia e o Alasca.",
     "Aprendi que o inuctitute é uma das principais línguas inuítes falada no norte do Canadá, em lugares bem gelados.",
@@ -203,21 +202,18 @@
     "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta.",
     "Aprendi que as relações ecológicas são os efeitos e dependências que os seres vivos têm uns sobre os outros na comunidade.",
     "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
-    "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo."
+    "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
+    "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África."
   ],
-  "proximo_tema": "Bromeliáceas",
-  "ultima_execucao": "2026-12-19T18:09+00:00",
+  "proximo_tema": "Aechmea",
+  "ultima_execucao": "2026-12-19T18:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-19T18:22+00:00"
-  },
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Epifitismo",
+  "fome": 38,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Bromeliáceas",
   "via_do_proximo": {
-    "de": "Epifitismo",
+    "de": "Bromeliáceas",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,17 +223,11 @@
     "tema": "Epifitia",
     "desde": "2026-12-19T15:47+00:00"
   },
-  "tedio": 55,
+  "tedio": 60,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 452,
-        "tipo": "esquilo",
-        "desde": "2026-12-19T15:10:25+00:00",
-        "ate": "2026-12-19T16:18:59+00:00"
-      },
       {
         "id": 453,
         "tipo": "passarinho",
@@ -426,6 +416,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T19:39:44+00:00"
+    "agenda_ate": "2026-12-19T20:26:09+00:00"
   }
 }

@@ -78,18 +78,6 @@
     "desde": "2026-11-22T23:26+00:00"
   },
   {
-    "tema": "liquens",
-    "origem": "Simbiose",
-    "vezes": 0,
-    "desde": "2026-11-22T23:26+00:00"
-  },
-  {
-    "tema": "filas de formigas",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T23:56+00:00"
-  },
-  {
     "tema": "estrada de formigas",
     "origem": null,
     "vezes": 0,
@@ -2996,7 +2984,19 @@
   {
     "tema": "Bromeliáceas",
     "origem": "Epifitismo",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-19T16:15+00:00"
+  },
+  {
+    "tema": "África",
+    "origem": "Bromeliáceas",
+    "vezes": 0,
+    "desde": "2026-12-19T18:56+00:00"
+  },
+  {
+    "tema": "Plantas epífitas",
+    "origem": "Bromeliáceas",
+    "vezes": 0,
+    "desde": "2026-12-19T18:56+00:00"
   }
 ]

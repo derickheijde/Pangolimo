@@ -1,20 +1,5 @@
 [
   {
-    "id": 83,
-    "quando": "2026-11-27T12:45+00:00",
-    "atividade": "aranha",
-    "tema": null,
-    "fonte": null,
-    "texto": "Hoje uma aranha desceu bem devagarzinha pela parede do quarto para me ver. A gente trocou uns toquezinhos com as patinhas e fez alguns barulhinhos baixinhos. Fiquei um pouquinho tímido no começo, mas achei ela bem simpática.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0083.svg",
-    "titulo_desenho": "Aranha na parede",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "conversando com uma aranha"
-  },
-  {
     "id": 84,
     "quando": "2026-11-27T13:39+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Plantinha morando no galho",
     "via": "Epifitia",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T18:56+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bromeliáceas",
+    "fonte": "https://pt.wikipedia.org/wiki/Bromeli%C3%A1ceas",
+    "texto": "Estava olhando o computador e li sobre umas plantas chamadas bromeliáceas que gostam de subir nos outros para pegar luz, igual àquelas epífitas que descobri antes. Achei curioso que a maioria delas vive nas Américas, mas tem uma que nasceu lá longe no oeste da África. Enquanto eu lia, meu limo verde foi pingando devagar no teclado e deixando um brilho fraquinho por ali. Fiquei imaginando se essa planta solitária na África sente saudades das outras.",
+    "aprendeu": "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "A bromélia e o galho",
+    "via": "Epifitismo",
     "via_sorteio": false,
     "rotulo": null
   }

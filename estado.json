@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 81,
+  "dormindo": false,
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.572
+      "recente": 1.562
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.997
+      "recente": 2.979
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.737
+      "recente": 1.726
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.921
+      "recente": 1.909
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.596
+      "recente": 1.586
     },
     {
       "tema": "rainhas das formigas",
@@ -39,37 +39,37 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.407
+      "recente": 1.398
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.678
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.656
+      "recente": 1.646
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.339
+      "recente": 1.331
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 1.029
+      "recente": 1.023
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.436
+      "recente": 1.427
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.404
+      "recente": 1.395
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +79,82 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.162
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.16
+      "recente": 1.153
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.156
+      "recente": 1.149
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.056
+      "recente": 1.05
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.039
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.691
+      "recente": 0.687
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.641
+      "recente": 0.637
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.891
+      "recente": 0.886
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.831
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.503
+      "recente": 0.5
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.781
+      "recente": 0.776
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.756
+      "recente": 0.751
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.45
+      "recente": 0.447
     },
     {
       "tema": "Invertebrados",
       "peso": 2,
-      "recente": 0.716
+      "recente": 0.712
     },
     {
       "tema": "Sinosauropteryx",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     },
     {
       "tema": "Melanossomo",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis."
   ],
   "proximo_tema": "Melanossomo",
-  "ultima_execucao": "2026-12-19T07:08+00:00",
+  "ultima_execucao": "2026-12-19T07:33+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 52,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Sinosauropteryx",
   "via_do_proximo": {
     "de": "Sinosauropteryx",
@@ -223,7 +223,7 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 64,
+  "tedio": 27,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -407,9 +407,13 @@
       {
         "quando": "2026-12-19T07:36:16+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T07:33:17+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 449,
-    "agenda_ate": "2026-12-19T08:38:34+00:00"
+    "agenda_ate": "2026-12-19T09:03:17+00:00"
   }
 }

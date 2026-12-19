@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 38,
+  "energia": 31,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.278
+      "recente": 1.267
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.863
+      "recente": 3.831
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.439
+      "recente": 2.419
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.412
+      "recente": 1.4
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.67
+      "recente": 1.656
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.616
+      "recente": 1.603
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.3
+      "recente": 1.289
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.562
+      "recente": 1.549
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.145
+      "recente": 1.136
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.837
+      "recente": 0.83
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.09
+      "recente": 1.081
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.362
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.346
+      "recente": 1.335
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.165
+      "recente": 1.155
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.144
+      "recente": 1.135
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.952
+      "recente": 0.944
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.943
+      "recente": 0.935
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.939
+      "recente": 0.931
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.563
+      "recente": 0.558
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.86
+      "recente": 0.853
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.851
+      "recente": 0.844
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.52
+      "recente": 0.516
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.725
+      "recente": 0.719
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.408
+      "recente": 0.405
     },
     {
       "tema": "Aechmea fulgens",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Bahia",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Pernambuco",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.986
     },
     {
       "tema": "Aechmea pernambucentris",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.977
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco."
   ],
   "proximo_tema": "Taxonomia",
-  "ultima_execucao": "2026-12-19T21:12+00:00",
+  "ultima_execucao": "2026-12-19T21:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 17,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Aechmea fulgens",
   "via_do_proximo": {
     "de": "Aechmea fulgens",
@@ -223,7 +223,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 74,
+  "tedio": 37,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -233,13 +233,15 @@
         "tipo": "aranha",
         "desde": "2026-12-19T21:57:54+00:00",
         "ate": "2026-12-19T23:07:24+00:00"
+      },
+      {
+        "id": 458,
+        "tipo": "ratinho",
+        "desde": "2026-12-19T23:03:45+00:00",
+        "ate": "2026-12-19T23:59:00+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T05:17:46+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
       {
         "quando": "2026-12-18T05:51:05+00:00",
         "texto": "uma coruja pousou num galho"
@@ -395,9 +397,17 @@
       {
         "quando": "2026-12-19T21:57:54+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-19T23:03:45+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-19T21:46:30+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 457,
-    "agenda_ate": "2026-12-19T22:42:45+00:00"
+    "seq": 458,
+    "agenda_ate": "2026-12-19T23:16:30+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 67,
-    "pergunta": "Será que essas armas compridas pesam mais do que a minha pilha de pedrinhas brilhantes no canto da toca?",
-    "termo": "Engenharia militar",
-    "origem": "lendo sobre Fuzil",
-    "entrada": 140,
-    "criada": "2026-11-30T19:25+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T19:25+00:00"
-  },
-  {
     "id": 68,
     "pergunta": "Será que essas pontes grandes que os engenheiros fazem conseguem passar por cima dos meus formigueiros sem acordar as formigas?",
     "termo": "Ponte",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T07:57+00:00"
+  },
+  {
+    "id": 273,
+    "pergunta": "Será que essas coisinhas verdes chamadas cloroplastos que moram nas folhas também gostam de brilhar no escuro igual ao meu limo?",
+    "termo": "Folha (botânica)",
+    "origem": "lendo sobre Cloroplasto",
+    "entrada": 301,
+    "criada": "2026-12-19T08:53+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T08:53+00:00"
   }
 ]

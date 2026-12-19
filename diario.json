@@ -1,20 +1,5 @@
 [
   {
-    "id": 74,
-    "quando": "2026-11-26T21:09+00:00",
-    "atividade": "pesquisa",
-    "tema": "Rio Grande do Sul",
-    "fonte": "https://pt.wikipedia.org/wiki/Rio_Grande_do_Sul",
-    "texto": "A garoa batia na janela enquanto eu lia sobre um lugar chamado Rio Grande do Sul, que fica bem comprido lá embaixo e tem até montanhas de gelo e oceano. Descobri que lá eles plantam milho e criam gado numa área enorme cheia de rios importantes. Fiquei imaginando se esse estado comprido é tão grande quanto parece no mapa do computador. De repente, cliquei num link sem querer e fui parar numa tal de Fronteira Brasil-Guiana.",
-    "aprendeu": "Aprendi que o Rio Grande do Sul é um estado brasileiro grande com clima subtropical, muitas cidades e rios importantes.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0074.svg",
-    "titulo_desenho": "Estado comprido e rios",
-    "via": "Nicolas Vilhar",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 75,
     "quando": "2026-11-26T22:13+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Salsichinhas de cor do dinossauro",
     "via": "Sinosauropteryx",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T08:53+00:00",
+    "atividade": "pesquisa",
+    "tema": "Cloroplasto",
+    "fonte": "https://pt.wikipedia.org/wiki/Cloroplasto",
+    "texto": "Olhei para a tela do computador bem devagar, ainda com os olhinhos pesados de sono por causa da hora. Sem querer, cliquei numa palavra estranha que falava de cloroplastos e descobri que são pequenininhas partes dentro das plantas que deixam elas verdinhas, igualzinho ao meu limo. Fiquei pensando se o meu brilho lá no chão do quintal tem alguma parecença com essas coisinhas que guardam cor nas folhas. Meus pezinhos estão tão cansados que acho que vou me enrolar na cama logo, logo.",
+    "aprendeu": "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folha verde e redondinha",
+    "via": "Melanossomo",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

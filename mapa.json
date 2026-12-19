@@ -24,18 +24,6 @@
     "desde": "2026-11-22T07:56+00:00"
   },
   {
-    "tema": "toupeiras",
-    "origem": "tocas e túneis",
-    "vezes": 0,
-    "desde": "2026-11-22T09:43+00:00"
-  },
-  {
-    "tema": "tempestades",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-22T10:02+00:00"
-  },
-  {
     "tema": "som da chuva",
     "origem": null,
     "vezes": 0,
@@ -2998,5 +2986,17 @@
     "origem": "Melanossomo",
     "vezes": 0,
     "desde": "2026-12-19T07:57+00:00"
+  },
+  {
+    "tema": "Cloroplasto",
+    "origem": "Melanossomo",
+    "vezes": 1,
+    "desde": "2026-12-19T08:53+00:00"
+  },
+  {
+    "tema": "Fotossíntese",
+    "origem": "Cloroplasto",
+    "vezes": 0,
+    "desde": "2026-12-19T08:53+00:00"
   }
 ]

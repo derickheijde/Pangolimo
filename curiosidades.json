@@ -1,19 +1,5 @@
 [
   {
-    "id": 66,
-    "pergunta": "Será que esse fuzil comprido fazia um barulho tão forte que assustava os bichinhos lá embaixo da terra?",
-    "termo": "Fuzil",
-    "origem": "assistindo a um programa sobre Fuzil antitanque",
-    "entrada": 139,
-    "criada": "2026-11-30T17:21+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T17:21+00:00"
-  },
-  {
     "id": 67,
     "pergunta": "Será que essas armas compridas pesam mais do que a minha pilha de pedrinhas brilhantes no canto da toca?",
     "termo": "Engenharia militar",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T05:16+00:00"
+  },
+  {
+    "id": 272,
+    "pergunta": "Será que essas caixinhas de cor em forma de salsicha dentro dos bichos conseguem mudar de tom quando a gente dorme de dia?",
+    "termo": "Melanossomo",
+    "origem": "lendo sobre Melanossomo",
+    "entrada": 301,
+    "criada": "2026-12-19T07:57+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T07:57+00:00"
   }
 ]

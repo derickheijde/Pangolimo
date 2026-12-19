@@ -24,18 +24,6 @@
     "desde": "2026-11-22T07:56+00:00"
   },
   {
-    "tema": "grandes felinos",
-    "origem": "leões",
-    "vezes": 0,
-    "desde": "2026-11-22T07:56+00:00"
-  },
-  {
-    "tema": "animais que fazem tocas",
-    "origem": "tocas e túneis",
-    "vezes": 0,
-    "desde": "2026-11-22T09:43+00:00"
-  },
-  {
     "tema": "toupeiras",
     "origem": "tocas e túneis",
     "vezes": 0,
@@ -2996,7 +2984,19 @@
   {
     "tema": "Melanossomo",
     "origem": "Sinosauropteryx",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-19T05:16+00:00"
+  },
+  {
+    "tema": "Citologia",
+    "origem": "Melanossomo",
+    "vezes": 0,
+    "desde": "2026-12-19T07:57+00:00"
+  },
+  {
+    "tema": "Pigmentos animais",
+    "origem": "Melanossomo",
+    "vezes": 0,
+    "desde": "2026-12-19T07:57+00:00"
   }
 ]

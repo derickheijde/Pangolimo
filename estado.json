@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 44,
+  "energia": 55,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,17 +9,17 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.361
+      "recente": 1.354
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.598
+      "recente": 2.585
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.504
+      "recente": 1.496
     },
     {
       "tema": "rainhas das formigas",
@@ -29,57 +29,57 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.78
+      "recente": 1.771
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.721
+      "recente": 1.712
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.383
+      "recente": 1.376
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.664
+      "recente": 1.655
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.22
+      "recente": 1.214
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.463
+      "recente": 1.455
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.161
+      "recente": 1.155
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.428
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.242
+      "recente": 1.236
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.218
+      "recente": 1.212
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.014
+      "recente": 1.009
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.005
+      "recente": 1.0
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.001
+      "recente": 0.996
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.917
+      "recente": 0.912
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.908
+      "recente": 0.903
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.6
+      "recente": 0.597
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.553
+      "recente": 0.55
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.769
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.435
+      "recente": 0.433
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.72
     },
     {
       "tema": "Epifitismo",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.986
     },
     {
       "tema": "Bromeliáceas",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.986
     },
     {
       "tema": "Epifitia",
       "peso": 1,
-      "recente": 0.984
+      "recente": 0.979
     },
     {
       "tema": "Patógeno",
       "peso": 1,
-      "recente": 0.984
+      "recente": 0.979
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo."
   ],
   "proximo_tema": "Bromeliáceas",
-  "ultima_execucao": "2026-12-19T16:52+00:00",
+  "ultima_execucao": "2026-12-19T17:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
-  "evento": null,
+  "fome": 31,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-19T18:22+00:00"
+  },
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Epifitismo",
   "via_do_proximo": {
@@ -223,7 +227,7 @@
     "tema": "Epifitia",
     "desde": "2026-12-19T15:47+00:00"
   },
-  "tedio": 47,
+  "tedio": 49,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -422,6 +426,6 @@
       }
     ],
     "seq": 456,
-    "agenda_ate": "2026-12-19T18:22:25+00:00"
+    "agenda_ate": "2026-12-19T18:43:30+00:00"
   }
 }

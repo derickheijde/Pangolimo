@@ -1,19 +1,5 @@
 [
   {
-    "id": 69,
-    "pergunta": "Será que esses barulhos de explosão que os humanos inventam são parecidos com os estrondos que a terra faz lá nas profundezas?",
-    "termo": "Onomatopeia",
-    "origem": "lendo sobre Bomba",
-    "entrada": 142,
-    "criada": "2026-11-30T22:21+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-11-30T22:21+00:00"
-  },
-  {
     "id": 71,
     "pergunta": "Será que os sons que os bichinhos fazem na floresta também viram onomatopeias escritas nos livros de lá?",
     "termo": "Língua japonesa",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T09:17+00:00"
+  },
+  {
+    "id": 275,
+    "pergunta": "Será que o brilho do meu limo verde consegue ajudar a fazer fotossíntese igualzinho a essas folhas das plantas?",
+    "termo": "Fotossíntese",
+    "origem": "lendo sobre Folha (botânica)",
+    "entrada": 301,
+    "criada": "2026-12-19T09:51+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-19T09:51+00:00"
   }
 ]

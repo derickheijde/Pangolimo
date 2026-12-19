@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 38,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.522
+      "recente": 1.509
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.904
+      "recente": 2.88
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.682
+      "recente": 1.668
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.988
+      "recente": 1.971
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.924
+      "recente": 1.908
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.861
+      "recente": 1.846
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.546
+      "recente": 1.533
     },
     {
       "tema": "rainhas das formigas",
@@ -49,37 +49,37 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.362
+      "recente": 1.351
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.635
+      "recente": 1.621
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.604
-    },
-    {
-      "tema": "Criosfera",
-      "peso": 3,
-      "recente": 1.297
+      "recente": 1.591
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.997
+      "recente": 0.989
+    },
+    {
+      "tema": "Criosfera",
+      "peso": 3,
+      "recente": 1.286
     },
     {
       "tema": "Comportamento animal",
       "peso": 2,
-      "recente": 1.391
+      "recente": 1.379
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.36
+      "recente": 1.349
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 1.132
+      "recente": 1.123
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.114
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 1.119
+      "recente": 1.11
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 1.024
+      "recente": 1.015
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 1.013
+      "recente": 1.005
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.67
+      "recente": 0.664
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.62
+      "recente": 0.615
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.864
+      "recente": 0.857
     },
     {
       "tema": "Gondwana",
       "peso": 2,
-      "recente": 0.81
+      "recente": 0.803
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.487
+      "recente": 0.483
     },
     {
       "tema": "Pérmico",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.749
     },
     {
       "tema": "George Evelyn Hutchinson",
       "peso": 3,
-      "recente": 0.435
+      "recente": 0.431
     },
     {
       "tema": "Pulmonata",
       "peso": 2,
-      "recente": 0.732
+      "recente": 0.726
     },
     {
-      "tema": "Fotossíntese",
+      "tema": "Folha (botânica)",
       "peso": 1,
-      "recente": 0.994
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a gente pode conversar com os passarinhos só trocando sons e gestos bem devagar.",
     "Aprendi que a ordem Pulmonata inclui caracóis e lesmas terrestres que respiram o ar graças a uma cavidade do manto modificada em pulmão.",
     "Aprendi que no período Pérmico a Terra tinha um único supercontinente chamado Pangeia cercado pelo oceano Pantalassa.",
     "Aprendi que Gondwana foi um supercontinente do sul que juntava várias terras que hoje estão separadas, como a Antártida, a África e a América do Sul.",
@@ -203,17 +202,18 @@
     "Aprendi que os proceratossaurídeos eram tiranossauróides primitivos, geralmente menores que os posteriores e com cristas no crânio.",
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
     "Aprendi que os melanossomos são corpúsculos celulares em forma de salsicha ou cigarro que armazenam o pigmento melanina nos bichos.",
-    "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas."
+    "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
+    "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz."
   ],
-  "proximo_tema": "Folha (botânica)",
-  "ultima_execucao": "2026-12-19T09:17+00:00",
+  "proximo_tema": "Floema",
+  "ultima_execucao": "2026-12-19T09:51+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 29,
   "evento": null,
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Cloroplasto",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Folha (botânica)",
   "via_do_proximo": {
-    "de": "Cloroplasto",
+    "de": "Folha (botânica)",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,17 +223,11 @@
     "tema": "Archaeopteryx",
     "desde": "2026-12-18T17:18+00:00"
   },
-  "tedio": 0,
+  "tedio": 3,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 447,
-        "tipo": "coruja",
-        "desde": "2026-12-19T04:56:06+00:00",
-        "ate": "2026-12-19T07:21:24+00:00"
-      },
       {
         "id": 449,
         "tipo": "ratinho",
@@ -242,10 +236,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-17T21:04:49+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-17T23:56:52+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -408,6 +398,6 @@
       }
     ],
     "seq": 449,
-    "agenda_ate": "2026-12-19T10:47:42+00:00"
+    "agenda_ate": "2026-12-19T11:21:42+00:00"
   }
 }

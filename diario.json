@@ -1,20 +1,5 @@
 [
   {
-    "id": 76,
-    "quando": "2026-11-26T22:38+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fiquei quietinho na grama úmida olhando para a coruja lá no alto da árvore do quintal. Ela piscava os olhos grandes e redondos enquanto a garoa caía bem de leve. Fiquei com um pouquinho de medo e quase me enrolei em bola, mas achei tão bonito o jeito dela cuidar da noite.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0076.svg",
-    "titulo_desenho": "coruja na chuva",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "observando uma coruja"
-  },
-  {
     "id": 77,
     "quando": "2026-11-27T01:44+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-19T09:51+00:00",
+    "atividade": "pesquisa",
+    "tema": "Folha (botânica)",
+    "fonte": "https://pt.wikipedia.org/wiki/Folha_%28bot%C3%A2nica%29",
+    "texto": "A luz já está clareando lá fora, e eu continuo aqui na frente da tela, com meus olhinhos quase fechando de sono. Fiquei sabendo que a parte da folha que se chama limbo é justamente a mais aberta para pegar a luz, assim como o meu corpo verde que deixa rastro brilhante. Achei curioso que até as pétalas das flores são um tipo de folha com outro jeito. Dei umas piscadas bem lentas enquanto lia, porque a noite foi longa e a minha energia está baixinha.",
+    "aprendeu": "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Folha verde no escuro",
+    "via": "Cloroplasto",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

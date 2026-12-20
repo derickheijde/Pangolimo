@@ -138,12 +138,6 @@
     "desde": "2026-11-24T06:13+00:00"
   },
   {
-    "tema": "Praia",
-    "origem": "Fundação Pró-Tamar",
-    "vezes": 0,
-    "desde": "2026-11-24T06:13+00:00"
-  },
-  {
     "tema": "Praia do Forte (Mata de São João)",
     "origem": "Fundação Pró-Tamar",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Tiktaalik roseae",
     "origem": "Fóssil de transição",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-20T04:54+00:00"
+  },
+  {
+    "tema": "Tetrápodes",
+    "origem": "Tiktaalik roseae",
+    "vezes": 0,
+    "desde": "2026-12-20T05:50+00:00"
   }
 ]

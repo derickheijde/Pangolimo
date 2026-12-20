@@ -1,19 +1,5 @@
 [
   {
-    "id": 88,
-    "pergunta": "Será que essa aranha que desceu na minha parede tem muitos filhotinhos morando lá em cima no teto?",
-    "termo": "aranhas caseiras",
-    "origem": "conversando com uma aranha",
-    "entrada": 163,
-    "criada": "2026-12-02T20:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T20:48+00:00"
-  },
-  {
     "id": 89,
     "pergunta": "Será que a luz da Lua cheia deixa o meu rastro brilhante de limo ainda mais verde e brilhante lá no quintal?",
     "termo": "Luz cinérea",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T04:54+00:00"
+  },
+  {
+    "id": 293,
+    "pergunta": "Será que o Tiktaalik conseguia virar a cabecinha de lado para olhar as plantinhas da margem sem mexer o resto do corpo?",
+    "termo": "pescoço Tiktaalik articulação",
+    "origem": "lendo sobre Tiktaalik roseae",
+    "entrada": 301,
+    "criada": "2026-12-20T05:50+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T05:50+00:00"
   }
 ]

@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 63,
   "dormindo": false,
-  "acao": "brincando_grama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.789
+      "recente": 3.77
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.075
+      "recente": 1.07
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.252
+      "recente": 3.236
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.054
+      "recente": 2.044
+    },
+    {
+      "tema": "Edenopteron",
+      "peso": 2,
+      "recente": 2.0
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.898
+      "recente": 1.888
     },
     {
       "tema": "rainhas das formigas",
@@ -39,57 +44,52 @@
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.827
+      "recente": 1.818
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.803
+      "recente": 1.794
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.187
+      "recente": 1.181
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.753
+      "recente": 1.744
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.4
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.094
+      "recente": 1.088
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.363
+      "recente": 1.356
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.313
+      "recente": 1.306
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.704
+      "recente": 0.7
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.965
-    },
-    {
-      "tema": "Criosfera",
-      "peso": 3,
-      "recente": 0.918
+      "recente": 0.96
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +97,64 @@
       "recente": 0.016
     },
     {
+      "tema": "Criosfera",
+      "peso": 3,
+      "recente": 0.913
+    },
+    {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.157
+      "recente": 1.151
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.133
+      "recente": 1.127
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.964
+      "recente": 0.959
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.796
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.789
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.789
+      "recente": 0.785
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.472
+      "recente": 0.47
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.437
+      "recente": 0.435
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.722
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.713
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 0.955
-    },
-    {
-      "tema": "Fóssil de transição",
-      "peso": 1,
-      "recente": 0.943
+      "recente": 0.95
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico.",
     "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
     "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
     "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética.",
@@ -203,31 +202,28 @@
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar.",
-    "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama."
+    "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama.",
+    "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T08:56+00:00",
+  "ultima_execucao": "2026-12-20T09:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 53,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T10:17+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Tiktaalik roseae",
-  "via_do_proximo": {
-    "de": "Tiktaalik roseae",
-    "sorteado": false,
-    "lang": "pt"
-  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Edenopteron",
+  "via_do_proximo": null,
   "tv": {
     "genero": "documentario",
     "descricao": "um documentário de história",
     "tema": null,
     "desde": "2026-12-20T08:25+00:00"
   },
-  "tedio": 40,
+  "tedio": 42,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -266,10 +262,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T01:58:53+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-19T03:02:48+00:00",
         "texto": "uma coruja pousou num galho"
@@ -432,6 +424,6 @@
       }
     ],
     "seq": 469,
-    "agenda_ate": "2026-12-20T10:26:10+00:00"
+    "agenda_ate": "2026-12-20T10:47:01+00:00"
   }
 }

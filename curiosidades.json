@@ -1,19 +1,5 @@
 [
   {
-    "id": 90,
-    "pergunta": "Será que o lodo de onde nasceu aquela serpente antiga é parecido com a lama verdinha que fica no fundo do meu quintal?",
-    "termo": "lodo e lama",
-    "origem": "comendo",
-    "entrada": 166,
-    "criada": "2026-12-03T12:35+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-03T12:35+00:00"
-  },
-  {
     "id": 91,
     "pergunta": "Será que a deusa Selene viaja pelo céu escuro bem devagarzinha do mesmo jeito que a lua faz?",
     "termo": "Selene",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T08:56+00:00"
+  },
+  {
+    "id": 295,
+    "pergunta": "Será que os peixes antigos sentiam cócegas nos pulsos novos quando andavam pelas águas rasas?",
+    "termo": "Edenopteron",
+    "origem": "lendo sobre Edenopteron",
+    "entrada": 301,
+    "criada": "2026-12-20T09:17+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T09:17+00:00"
   }
 ]

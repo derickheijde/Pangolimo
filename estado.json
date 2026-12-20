@@ -3,48 +3,48 @@
   "especie": "pangolim",
   "energia": 45,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "olhando_lua",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.157
+      "recente": 1.149
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.499
+      "recente": 3.476
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 3.002
+      "recente": 2.982
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.21
+      "recente": 2.196
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.967
+      "recente": 1.954
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.942
+      "recente": 1.929
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.885
+      "recente": 1.873
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.278
+      "recente": 1.27
     },
     {
       "tema": "rainhas das formigas",
@@ -54,47 +54,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.513
+      "recente": 1.503
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.177
+      "recente": 1.169
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.466
+      "recente": 1.456
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.414
+      "recente": 1.405
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.758
+      "recente": 0.753
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.039
+      "recente": 1.032
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.986
+      "recente": 0.98
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.245
+      "recente": 1.237
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.22
+      "recente": 1.212
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.038
+      "recente": 1.031
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.856
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.853
+      "recente": 0.847
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.843
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.509
+      "recente": 0.506
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.775
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.766
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.472
+      "recente": 0.469
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 0.991
+      "recente": 0.985
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.371
+      "recente": 0.369
     },
     {
       "tema": "Corujas",
       "peso": 1,
-      "recente": 0.961
+      "recente": 0.955
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não."
   ],
   "proximo_tema": "Fóssil de transição",
-  "ultima_execucao": "2026-12-20T03:56+00:00",
+  "ultima_execucao": "2026-12-20T04:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-20T04:09+00:00"
-  },
+  "fome": 18,
+  "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "História da paleontologia",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 30,
+  "tedio": 33,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -438,6 +434,6 @@
       }
     ],
     "seq": 464,
-    "agenda_ate": "2026-12-20T05:26:15+00:00"
+    "agenda_ate": "2026-12-20T05:53:05+00:00"
   }
 }

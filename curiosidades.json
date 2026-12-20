@@ -1,19 +1,5 @@
 [
   {
-    "id": 85,
-    "pergunta": "Será que os bichinhos que moram em ilhas tão pequenas conseguem ouvir o som do mar batendo nas pedras o dia inteiro?",
-    "termo": "Míconos",
-    "origem": "lendo sobre Delos",
-    "entrada": 160,
-    "criada": "2026-12-02T15:32+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T15:32+00:00"
-  },
-  {
     "id": 86,
     "pergunta": "Será que esses ventos fortes de Míconos conseguiriam bagunçar o meu pelo verde do mesmo jeito que espalham as folhas lá fora?",
     "termo": "ventos em Míconos",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T02:19+00:00"
+  },
+  {
+    "id": 290,
+    "pergunta": "Será que essa cobra que passou pelo meu quintal tem medo da garoa fina molhando a pele dela?",
+    "termo": "cobras na chuva",
+    "origem": "brigando com uma cobra",
+    "entrada": 301,
+    "criada": "2026-12-20T02:55+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T02:55+00:00"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 102,
-    "pergunta": "Será que essas estantes de livros feitos de luz cabem dentro de uma caixinha pequena igual ao meu computador?",
-    "termo": "Bases de dados",
-    "origem": "lendo sobre Biblioteca digital",
-    "entrada": 179,
-    "criada": "2026-12-05T01:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T01:48+00:00"
-  },
-  {
     "id": 103,
     "pergunta": "Será que essas caixas de dados que ficam guardadas nos computadores também conseguem ouvir o barulho da chuva batendo lá no telhado como eu ouço daqui?",
     "termo": "RAID",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T21:28+00:00"
+  },
+  {
+    "id": 305,
+    "pergunta": "Será que a luz da lua também serve de lanterna para os outros bichinhos que passeiam no quintal de noite?",
+    "termo": "animais noturnos luar",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2026-12-20T22:23+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T22:23+00:00"
   }
 ]

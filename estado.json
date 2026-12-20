@@ -1,50 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 40,
+  "energia": 45,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.167
+      "recente": 1.157
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.531
+      "recente": 3.499
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 3.029
+      "recente": 3.002
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.23
+      "recente": 2.21
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.985
+      "recente": 1.967
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.959
+      "recente": 1.942
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.902
+      "recente": 1.885
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.29
+      "recente": 1.278
     },
     {
       "tema": "rainhas das formigas",
@@ -54,47 +54,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.527
+      "recente": 1.513
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.188
+      "recente": 1.177
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.479
+      "recente": 1.466
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.427
+      "recente": 1.414
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.765
+      "recente": 0.758
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.048
+      "recente": 1.039
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.995
+      "recente": 0.986
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.256
+      "recente": 1.245
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.231
+      "recente": 1.22
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.047
+      "recente": 1.038
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.87
+      "recente": 0.862
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.861
+      "recente": 0.853
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.857
+      "recente": 0.849
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.514
+      "recente": 0.509
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.787
+      "recente": 0.78
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.778
+      "recente": 0.771
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.476
+      "recente": 0.472
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.991
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.374
+      "recente": 0.371
     },
     {
       "tema": "Corujas",
       "peso": 1,
-      "recente": 0.97
+      "recente": 0.961
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não."
   ],
   "proximo_tema": "Fóssil de transição",
-  "ultima_execucao": "2026-12-20T03:19+00:00",
+  "ultima_execucao": "2026-12-20T03:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 54,
+  "fome": 13,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T04:09+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "História da paleontologia",
   "via_do_proximo": {
     "de": "História da paleontologia",
@@ -227,7 +227,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 26,
+  "tedio": 30,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -267,13 +267,15 @@
         "tipo": "cobra",
         "desde": "2026-12-20T02:00:25+00:00",
         "ate": "2026-12-20T02:55:53+00:00"
+      },
+      {
+        "id": 464,
+        "tipo": "aranha",
+        "desde": "2026-12-20T05:25:10+00:00",
+        "ate": "2026-12-20T06:13:29+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T19:12:52+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-18T21:51:15+00:00",
         "texto": "uma lagarta subiu no tronco"
@@ -429,9 +431,13 @@
       {
         "quando": "2026-12-20T02:55:53+00:00",
         "texto": "Pangolimo brigou com uma cobra e ganhou: o visitante foi embora"
+      },
+      {
+        "quando": "2026-12-20T05:25:10+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 463,
-    "agenda_ate": "2026-12-20T04:49:44+00:00"
+    "seq": 464,
+    "agenda_ate": "2026-12-20T05:26:15+00:00"
   }
 }

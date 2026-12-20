@@ -1,45 +1,45 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 34,
+  "energia": 39,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.892
+      "recente": 0.885
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.149
+      "recente": 3.126
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.703
+      "recente": 2.683
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.707
+      "recente": 1.694
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.984
+      "recente": 1.969
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.927
+      "recente": 1.913
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.907
+      "recente": 1.893
     },
     {
       "tema": "rainhas das formigas",
@@ -49,32 +49,32 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.659
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.99
+      "recente": 0.983
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.578
+      "recente": 1.566
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.52
+      "recente": 1.509
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.499
+      "recente": 1.488
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.457
+      "recente": 1.446
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.907
+      "recente": 0.9
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.584
+      "recente": 0.58
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.162
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.135
+      "recente": 1.127
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.803
+      "recente": 0.797
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.081
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.762
+      "recente": 0.756
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.962
+      "recente": 0.955
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.94
+      "recente": 0.933
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.796
     },
     {
       "tema": "Eletricidade estática",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Rede elétrica",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.392
+      "recente": 0.389
     },
     {
       "tema": "Fluxo (física)",
       "peso": 1,
-      "recente": 0.984
+      "recente": 0.977
     },
     {
       "tema": "Indução eletromagnética",
       "peso": 1,
-      "recente": 0.984
+      "recente": 0.977
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a corrente elétrica é o fluxo ordenado de cargas elétricas se movendo juntas por um condutor."
   ],
   "proximo_tema": "Eletricidade estática",
-  "ultima_execucao": "2026-12-20T21:28+00:00",
+  "ultima_execucao": "2026-12-20T21:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 59,
+  "fome": 9,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-20T22:05+00:00"
   },
-  "ultima_atividade": "programa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Corrente elétrica",
   "via_do_proximo": {
     "de": "Corrente elétrica",
@@ -227,7 +227,7 @@
     "tema": "Corrente elétrica",
     "desde": "2026-12-20T21:28+00:00"
   },
-  "tedio": 2,
+  "tedio": 5,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -412,6 +412,6 @@
       }
     ],
     "seq": 477,
-    "agenda_ate": "2026-12-20T22:58:31+00:00"
+    "agenda_ate": "2026-12-20T23:28:56+00:00"
   }
 }

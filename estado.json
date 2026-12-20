@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 65,
+  "energia": 77,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,47 +9,47 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.096
+      "recente": 1.09
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.316
+      "recente": 3.297
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 2.844
+      "recente": 2.828
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.094
+      "recente": 2.082
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.935
+      "recente": 1.924
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.864
+      "recente": 1.853
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.84
+      "recente": 1.829
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.211
+      "recente": 1.204
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.787
+      "recente": 1.777
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.427
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.115
+      "recente": 1.109
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.39
+      "recente": 1.382
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.339
+      "recente": 1.331
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.718
+      "recente": 0.714
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.984
+      "recente": 0.978
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.936
+      "recente": 0.931
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.18
+      "recente": 1.173
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.156
+      "recente": 1.149
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.983
+      "recente": 0.977
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.811
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.809
+      "recente": 0.804
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.805
+      "recente": 0.8
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.482
+      "recente": 0.479
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.736
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.446
+      "recente": 0.443
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.731
+      "recente": 0.727
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 0.974
+      "recente": 0.968
     },
     {
       "tema": "Fóssil de transição",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.956
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T07:36+00:00",
+  "ultima_execucao": "2026-12-20T07:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 40,
+  "fome": 42,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-20T05:18+00:00"
   },
-  "tedio": 52,
+  "tedio": 54,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -474,6 +474,6 @@
       }
     ],
     "seq": 469,
-    "agenda_ate": "2026-12-20T09:06:25+00:00"
+    "agenda_ate": "2026-12-20T09:29:57+00:00"
   }
 }

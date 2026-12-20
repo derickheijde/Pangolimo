@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 47,
+  "energia": 62,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.445
+      "recente": 3.419
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.977
+      "recente": 0.97
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.957
+      "recente": 2.935
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.869
+      "recente": 1.855
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.828
+      "recente": 1.814
     },
     {
       "tema": "rainhas das formigas",
@@ -39,52 +39,52 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.726
+      "recente": 1.713
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.081
+      "recente": 1.073
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.662
+      "recente": 1.65
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.639
+      "recente": 1.627
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.583
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.994
+      "recente": 0.987
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.28
+      "recente": 1.271
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.241
+      "recente": 1.232
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.64
+      "recente": 0.635
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.184
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.877
+      "recente": 0.871
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.835
+      "recente": 0.829
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.052
+      "recente": 1.044
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.029
+      "recente": 1.021
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.87
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.726
+      "recente": 0.721
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.715
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.428
+      "recente": 0.425
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.712
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.396
+      "recente": 0.393
     },
     {
       "tema": "Carga",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.966
     },
     {
       "tema": "Física matemática",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.966
     },
     {
       "tema": "Número quântico",
       "peso": 1,
-      "recente": 0.973
+      "recente": 0.966
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema."
   ],
   "proximo_tema": "Número quântico",
-  "ultima_execucao": "2026-12-20T15:22+00:00",
+  "ultima_execucao": "2026-12-20T15:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 57,
+  "fome": 59,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Carga",
@@ -223,23 +223,11 @@
     "tema": "buraco negro",
     "desde": "2026-12-20T13:06+00:00"
   },
-  "tedio": 39,
+  "tedio": 42,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 470,
-        "tipo": "passarinho",
-        "desde": "2026-12-20T12:13:45+00:00",
-        "ate": "2026-12-20T13:47:28+00:00"
-      },
-      {
-        "id": 471,
-        "tipo": "aranha",
-        "desde": "2026-12-20T13:19:57+00:00",
-        "ate": "2026-12-20T13:52:49+00:00"
-      },
       {
         "id": 472,
         "tipo": "passarinho",
@@ -422,6 +410,6 @@
       }
     ],
     "seq": 474,
-    "agenda_ate": "2026-12-20T16:52:50+00:00"
+    "agenda_ate": "2026-12-20T17:22:52+00:00"
   }
 }

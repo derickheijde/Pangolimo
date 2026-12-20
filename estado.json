@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 11,
+  "energia": 24,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,47 +9,47 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.124
+      "recente": 1.117
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.403
+      "recente": 3.381
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 2.919
+      "recente": 2.9
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.149
+      "recente": 2.135
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.986
+      "recente": 1.973
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.913
+      "recente": 1.901
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.888
+      "recente": 1.876
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.243
+      "recente": 1.235
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.822
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.463
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.144
+      "recente": 1.137
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.426
+      "recente": 1.417
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.375
+      "recente": 1.366
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.737
+      "recente": 0.732
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.01
+      "recente": 1.004
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.96
+      "recente": 0.954
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.212
+      "recente": 1.204
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.179
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.009
+      "recente": 1.003
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.832
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.83
+      "recente": 0.825
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.826
+      "recente": 0.821
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.495
+      "recente": 0.492
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.754
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.458
+      "recente": 0.455
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.75
+      "recente": 0.745
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Fóssil de transição",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.98
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T05:50+00:00",
+  "ultima_execucao": "2026-12-20T06:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 34,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Tiktaalik roseae",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-20T05:18+00:00"
   },
-  "tedio": 41,
+  "tedio": 44,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -279,17 +279,19 @@
         "tipo": "coruja",
         "desde": "2026-12-20T06:30:08+00:00",
         "ate": "2026-12-20T08:26:50+00:00"
+      },
+      {
+        "id": 467,
+        "tipo": "ratinho",
+        "desde": "2026-12-20T07:43:26+00:00",
+        "ate": "2026-12-20T07:49:12+00:00",
+        "fim": {
+          "quando": "2026-12-20T07:49:06+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T23:13:23+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
-      {
-        "quando": "2026-12-18T23:36:40+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-18T23:41:26+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -441,9 +443,17 @@
       {
         "quando": "2026-12-20T06:39:02+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-20T07:43:26+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-20T07:49:06+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 466,
-    "agenda_ate": "2026-12-20T07:20:14+00:00"
+    "seq": 467,
+    "agenda_ate": "2026-12-20T07:46:48+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 92,
-    "pergunta": "Será que Hécate consegue ver o brilho do meu limo verde quando passo pelas encruzilhadas à noite?",
-    "termo": "Hécate",
-    "origem": "lendo sobre Hécate",
-    "entrada": 168,
-    "criada": "2026-12-04T03:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T03:48+00:00"
-  },
-  {
     "id": 93,
     "pergunta": "Será que os poemas desse tal de Hesíodo falavam dos bichinhos pequenininhos que andam pela grama na Grécia antiga?",
     "termo": "Poesia",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T13:06+00:00"
+  },
+  {
+    "id": 297,
+    "pergunta": "Será que essas cargas invisíveis da física também deixam um rastro brilhantinho no escuro igualzinho ao meu limo verde?",
+    "termo": "Número quântico",
+    "origem": "lendo sobre Carga",
+    "entrada": 301,
+    "criada": "2026-12-20T13:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T13:32+00:00"
   }
 ]

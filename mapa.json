@@ -174,27 +174,9 @@
     "desde": "2026-11-25T00:03+00:00"
   },
   {
-    "tema": "Biologia vegetal",
-    "origem": "Botânica",
-    "vezes": 0,
-    "desde": "2026-11-25T01:38+00:00"
-  },
-  {
-    "tema": "Algas",
-    "origem": "Botânica",
-    "vezes": 0,
-    "desde": "2026-11-25T01:38+00:00"
-  },
-  {
     "tema": "Fisiologia vegetal",
     "origem": "Botânica",
     "vezes": 1,
-    "desde": "2026-11-25T02:05+00:00"
-  },
-  {
-    "tema": "Dormencia",
-    "origem": "Fisiologia vegetal",
-    "vezes": 0,
     "desde": "2026-11-25T02:05+00:00"
   },
   {
@@ -2998,5 +2980,23 @@
     "origem": "buraco negro",
     "vezes": 0,
     "desde": "2026-12-20T13:06+00:00"
+  },
+  {
+    "tema": "Carga",
+    "origem": "buraco negro",
+    "vezes": 1,
+    "desde": "2026-12-20T13:32+00:00"
+  },
+  {
+    "tema": "Física matemática",
+    "origem": "Carga",
+    "vezes": 0,
+    "desde": "2026-12-20T13:32+00:00"
+  },
+  {
+    "tema": "Número quântico",
+    "origem": "Carga",
+    "vezes": 0,
+    "desde": "2026-12-20T13:32+00:00"
   }
 ]

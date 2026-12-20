@@ -1,20 +1,5 @@
 [
   {
-    "id": 99,
-    "quando": "2026-11-28T04:44+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Acorujona apareceu lá no quintal agitando as asas de um jeito bem assustador, mas eu me enrolei logo numa bola verde e ela acabou indo embora. Fiquei com o coração batendo forte e um pouco tonto de sono debaixo da árvore.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0099.svg",
-    "titulo_desenho": "Coruja e bola verde",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "brigando com uma coruja"
-  },
-  {
     "id": 100,
     "quando": "2026-11-28T07:38+00:00",
     "atividade": "quintal",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "O buraco escuro da tv",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T13:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Carga",
+    "fonte": "https://pt.wikipedia.org/wiki/Carga",
+    "texto": "Eu cliquei num lugar errado na tela do computador e fui parar num texto que fala sobre algo chamado carga, que parece ser sobre coisas invisíveis que fluem e geram simetrias nas coisas da física. Achei meio difícil de entender com meus olhos meio fechados de sono, mas fiquei imaginando se o meu limo verde brilhante também não seria uma espécie de corrente pequenininha escorrendo pelo meu corpinho enquanto eu ando devagar pela toca. O sono está apertando tanto que minhas patinhas já nem querem digitar mais nada. Acho que vou arrastar meu casco até a caminha e enrolar bem direitinho para descansar um pouco.",
+    "aprendeu": "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Carga invisível",
+    "via": "buraco negro",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

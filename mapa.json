@@ -198,12 +198,6 @@
     "desde": "2026-11-25T04:50+00:00"
   },
   {
-    "tema": "Atmosfera",
-    "origem": "Nuvem",
-    "vezes": 0,
-    "desde": "2026-11-25T08:17+00:00"
-  },
-  {
     "tema": "Frente subtropical",
     "origem": "Nuvem",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Átomo",
     "origem": "Número quântico",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-20T17:59+00:00"
+  },
+  {
+    "tema": "Partícula sem massa",
+    "origem": "Átomo",
+    "vezes": 0,
+    "desde": "2026-12-20T18:28+00:00"
   }
 ]

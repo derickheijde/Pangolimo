@@ -1,30 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 92,
+  "energia": 80,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.94
+      "recente": 0.933
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.314
+      "recente": 3.291
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.846
+      "recente": 2.826
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.798
+      "recente": 1.785
+    },
+    {
+      "tema": "Átomo",
+      "peso": 2,
+      "recente": 1.993
     },
     {
       "tema": "rainhas das formigas",
@@ -34,42 +39,42 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.759
+      "recente": 1.747
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.661
+      "recente": 1.649
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.041
+      "recente": 1.034
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.6
+      "recente": 1.589
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.578
+      "recente": 1.567
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.523
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.956
+      "recente": 0.949
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.232
+      "recente": 1.223
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +84,77 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.615
+      "recente": 0.611
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.195
+      "recente": 1.187
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.147
+      "recente": 1.139
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.845
+      "recente": 0.839
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.803
+      "recente": 0.797
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.012
+      "recente": 1.005
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.99
+      "recente": 0.983
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.844
+      "recente": 0.838
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.412
+      "recente": 0.409
+    },
+    {
+      "tema": "Partícula sem massa",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Número quântico",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Mecânica quântica",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Átomo",
-      "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.698
-    },
-    {
-      "tema": "Aranhas",
-      "peso": 1,
-      "recente": 0.994
+      "recente": 0.693
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.688
     },
     {
-      "tema": "Scoresby Sund",
-      "peso": 2,
-      "recente": 0.69
+      "tema": "Aranhas",
+      "peso": 1,
+      "recente": 0.987
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
     "Aprendi que o ganso-de-faces-brancas nidifica nas regiões árticas e inverna nas regiões temperadas da Europa.",
     "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito.",
@@ -203,18 +202,19 @@
     "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes.",
     "Aprendi que um buraco negro é um objeto tão pesado que nem a luz consegue escapar dele.",
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema.",
-    "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos."
+    "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos.",
+    "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor."
   ],
-  "proximo_tema": "Átomo",
-  "ultima_execucao": "2026-12-20T17:59+00:00",
+  "proximo_tema": "Partícula sem massa",
+  "ultima_execucao": "2026-12-20T18:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 28,
   "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Número quântico",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Átomo",
   "via_do_proximo": {
-    "de": "Número quântico",
-    "sorteado": false,
+    "de": "Átomo",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,7 +223,7 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 34,
+  "tedio": 37,
   "cena": {
     "id": 475,
     "quando": "2026-12-20T17:35:43+00:00",
@@ -436,6 +436,6 @@
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T19:29:31+00:00"
+    "agenda_ate": "2026-12-20T19:58:27+00:00"
   }
 }

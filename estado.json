@@ -1,55 +1,55 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 86,
+  "dormindo": false,
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.09
+      "recente": 1.083
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.297
+      "recente": 3.276
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 2.828
+      "recente": 2.81
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.082
+      "recente": 2.069
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.924
+      "recente": 1.912
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.853
+      "recente": 1.841
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.829
+      "recente": 1.817
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.204
+      "recente": 1.196
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.777
+      "recente": 1.766
     },
     {
       "tema": "rainhas das formigas",
@@ -59,37 +59,37 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.427
+      "recente": 1.418
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.109
+      "recente": 1.102
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.382
+      "recente": 1.373
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.331
+      "recente": 1.323
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.714
+      "recente": 0.709
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.978
+      "recente": 0.972
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.931
+      "recente": 0.925
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.173
+      "recente": 1.166
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.149
+      "recente": 1.142
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.977
+      "recente": 0.971
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.806
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.804
+      "recente": 0.799
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.8
+      "recente": 0.795
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.479
+      "recente": 0.476
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.736
+      "recente": 0.731
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.443
+      "recente": 0.44
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.727
+      "recente": 0.722
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 0.968
+      "recente": 0.962
     },
     {
       "tema": "Fóssil de transição",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.95
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T07:59+00:00",
+  "ultima_execucao": "2026-12-20T08:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 44,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T10:17+00:00"
   },
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Tiktaalik roseae",
   "via_do_proximo": {
     "de": "Tiktaalik roseae",
@@ -222,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um show de música",
+    "genero": "documentario",
+    "descricao": "um documentário de história",
     "tema": null,
-    "desde": "2026-12-20T05:18+00:00"
+    "desde": "2026-12-20T08:25+00:00"
   },
-  "tedio": 54,
+  "tedio": 57,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -262,12 +262,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 464,
-        "tipo": "aranha",
-        "desde": "2026-12-20T05:25:10+00:00",
-        "ate": "2026-12-20T06:13:29+00:00"
-      },
       {
         "id": 465,
         "tipo": "ratinho",
@@ -474,6 +468,6 @@
       }
     ],
     "seq": 469,
-    "agenda_ate": "2026-12-20T09:29:57+00:00"
+    "agenda_ate": "2026-12-20T09:55:31+00:00"
   }
 }

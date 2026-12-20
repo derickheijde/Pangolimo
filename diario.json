@@ -1,20 +1,5 @@
 [
   {
-    "id": 101,
-    "quando": "2026-11-28T10:08+00:00",
-    "atividade": "pesquisa",
-    "tema": "Zoólogo",
-    "fonte": "https://pt.wikipedia.org/wiki/Zo%C3%B3logo",
-    "texto": "Hum... acabei de ver que tem gente que estuda os bichos de verdade, igualzinho aquele senhor Charles Hose. Achei bonito pensar que existem pessoas que passam o tempo todo olhando para os animais para entender como eles vivem. Deixei um rastro de limo verdinho bem de leve perto do teclado, enquanto piscava os olhinhos de sono. Acho que vou deitar um pouquinho na cama, com a barriguinha quentinha, antes que o sol suba mais.",
-    "aprendeu": "Aprendi que a zoologia é o ramo da ciência que estuda os animais e quem faz isso se chama zoólogo.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0101.svg",
-    "titulo_desenho": "Livro e bicho",
-    "via": "Richard Bowdler Sharpe",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 102,
     "quando": "2026-11-28T10:37+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma aranha"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T17:59+00:00",
+    "atividade": "programa",
+    "tema": "Número quântico",
+    "fonte": "https://pt.wikipedia.org/wiki/N%C3%BAmero_qu%C3%A2ntico",
+    "texto": "Eu estava deitado no sofá da sala, bem quietinho com meu rastro brilhante de limo verde, vendo a televisão. Passou um programa sobre uns tais de números quânticos, que parecem ser jeitos de achar onde os elétrons andam escondidos nos átomos. Fiquei pensando se esses números são compridos que nem os meus passos lentos até o formigueiro. Dá um pouco de sono tentar imaginar coisas tão pequenininhas que a gente nem consegue ver com os olhos.",
+    "aprendeu": "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Elétrons no sofá",
+    "via": "Carga",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

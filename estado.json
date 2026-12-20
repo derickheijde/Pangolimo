@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 97,
+  "energia": 92,
   "dormindo": false,
-  "acao": "conversando_toca",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.946
+      "recente": 0.94
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.334
+      "recente": 3.314
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.863
+      "recente": 2.846
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.809
+      "recente": 1.798
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,42 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.769
+      "recente": 1.759
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.661
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.047
+      "recente": 1.041
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.609
+      "recente": 1.6
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.587
+      "recente": 1.578
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.543
+      "recente": 1.534
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.962
+      "recente": 0.956
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.239
-    },
-    {
-      "tema": "Moluscos",
-      "peso": 4,
-      "recente": 0.619
+      "recente": 1.232
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.016
     },
     {
+      "tema": "Moluscos",
+      "peso": 4,
+      "recente": 0.615
+    },
+    {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.195
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.147
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.85
+      "recente": 0.845
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.808
+      "recente": 0.803
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.018
+      "recente": 1.012
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.996
+      "recente": 0.99
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.414
+      "recente": 0.412
     },
     {
-      "tema": "Dmitry Ovtsyn",
-      "peso": 2,
-      "recente": 0.702
-    },
-    {
-      "tema": "Aranhas",
+      "tema": "Número quântico",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Mecânica quântica",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Átomo",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Dmitry Ovtsyn",
+      "peso": 2,
+      "recente": 0.698
+    },
+    {
+      "tema": "Aranhas",
+      "peso": 1,
+      "recente": 0.994
+    },
+    {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.697
+      "recente": 0.693
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.694
-    },
-    {
-      "tema": "Carvão",
-      "peso": 3,
-      "recente": 0.383
-    },
-    {
-      "tema": "Carga",
-      "peso": 1,
-      "recente": 0.942
-    },
-    {
-      "tema": "Física matemática",
-      "peso": 1,
-      "recente": 0.942
+      "recente": 0.69
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética.",
     "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
     "Aprendi que o ganso-de-faces-brancas nidifica nas regiões árticas e inverna nas regiões temperadas da Europa.",
     "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
@@ -203,27 +202,28 @@
     "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama.",
     "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes.",
     "Aprendi que um buraco negro é um objeto tão pesado que nem a luz consegue escapar dele.",
-    "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema."
+    "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema.",
+    "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos."
   ],
-  "proximo_tema": "Número quântico",
-  "ultima_execucao": "2026-12-20T17:35+00:00",
+  "proximo_tema": "Átomo",
+  "ultima_execucao": "2026-12-20T17:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "aranha",
-  "origem_do_proximo": "Carga",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Número quântico",
   "via_do_proximo": {
-    "de": "Carga",
+    "de": "Número quântico",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
     "genero": "documentario",
-    "descricao": "um programa sobre buraco negro",
-    "tema": "buraco negro",
-    "desde": "2026-12-20T13:06+00:00"
+    "descricao": "um programa sobre Número quântico",
+    "tema": "Número quântico",
+    "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 32,
+  "tedio": 34,
   "cena": {
     "id": 475,
     "quando": "2026-12-20T17:35:43+00:00",
@@ -274,10 +274,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T03:56:49+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-19T04:02:32+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -440,6 +436,6 @@
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T19:05:43+00:00"
+    "agenda_ate": "2026-12-20T19:29:31+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 94,
-    "pergunta": "Será que os poemas que os poetas escrevem também deixam um rastro brilhante de limo verde nas folhas de papel?",
-    "termo": "Verso livre",
-    "origem": "lendo sobre Poesia",
-    "entrada": 171,
-    "criada": "2026-12-04T09:52+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T09:52+00:00"
-  },
-  {
     "id": 97,
     "pergunta": "Será que dá para medir os passos de um pangolim sonolento e transformar num poema com essa métrica certinha?",
     "termo": "Métrica",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T17:35+00:00"
+  },
+  {
+    "id": 299,
+    "pergunta": "Será que os elétrons com esses quatro números quânticos também deixam um rastro brilhante quando dão voltas nos átomos?",
+    "termo": "Orbitais atômicos",
+    "origem": "assistindo a um programa sobre Número quântico",
+    "entrada": 301,
+    "criada": "2026-12-20T17:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T17:59+00:00"
   }
 ]

@@ -1,45 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 31,
-  "dormindo": false,
-  "acao": "olhando_lua",
+  "energia": 17,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.88
+      "recente": 0.873
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.107
+      "recente": 3.081
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.667
+      "recente": 2.644
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.684
+      "recente": 1.67
+    },
+    {
+      "tema": "Eletricidade estática",
+      "peso": 2,
+      "recente": 1.979
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.957
+      "recente": 1.94
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.901
+      "recente": 1.885
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.881
+      "recente": 1.865
     },
     {
       "tema": "rainhas das formigas",
@@ -49,32 +54,32 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.649
+      "recente": 1.635
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.977
+      "recente": 0.969
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.556
+      "recente": 1.543
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.5
+      "recente": 1.487
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.479
+      "recente": 1.466
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.437
+      "recente": 1.425
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +89,72 @@
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.894
+      "recente": 0.886
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.576
+      "recente": 0.571
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.155
+      "recente": 1.145
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.11
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.792
+      "recente": 0.785
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.074
+      "recente": 1.065
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.751
+      "recente": 0.745
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.949
+      "recente": 0.941
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.927
+      "recente": 0.919
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.784
     },
     {
-      "tema": "Eletricidade estática",
+      "tema": "Eletrostática",
       "peso": 1,
-      "recente": 0.987
-    },
-    {
-      "tema": "Rede elétrica",
-      "peso": 1,
-      "recente": 0.987
+      "recente": 1.0
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.387
+      "recente": 0.384
+    },
+    {
+      "tema": "Rede elétrica",
+      "peso": 1,
+      "recente": 0.979
     },
     {
       "tema": "Fluxo (física)",
       "peso": 1,
-      "recente": 0.971
-    },
-    {
-      "tema": "Indução eletromagnética",
-      "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas.",
     "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
     "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos.",
     "Aprendi que o Neovenator era um dinossauro terópode cujos primeiros ossos foram descobertos após uma tempestade na Ilha de Wight.",
@@ -203,17 +202,18 @@
     "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor.",
     "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero.",
     "Aprendi que o fluxo de uma grandeza pode ser um número escalar no eletromagnetismo ou um vetor que mostra a direção de uma substância nos fenômenos de transporte.",
-    "Aprendi que a corrente elétrica é o fluxo ordenado de cargas elétricas se movendo juntas por um condutor."
+    "Aprendi que a corrente elétrica é o fluxo ordenado de cargas elétricas se movendo juntas por um condutor.",
+    "Aprendi que a eletricidade estática é um desequilíbrio de cargas elétricas que se acumulam na superfície de um material até que possam se afastar."
   ],
-  "proximo_tema": "Eletricidade estática",
-  "ultima_execucao": "2026-12-20T22:23+00:00",
+  "proximo_tema": "Eletrostática",
+  "ultima_execucao": "2026-12-20T22:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "lua",
-  "origem_do_proximo": "Corrente elétrica",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Eletricidade estática",
   "via_do_proximo": {
-    "de": "Corrente elétrica",
+    "de": "Eletricidade estática",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Corrente elétrica",
     "desde": "2026-12-20T21:28+00:00"
   },
-  "tedio": 8,
+  "tedio": 12,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -408,6 +408,6 @@
       }
     ],
     "seq": 477,
-    "agenda_ate": "2026-12-20T23:53:35+00:00"
+    "agenda_ate": "2026-12-21T00:28:26+00:00"
   }
 }

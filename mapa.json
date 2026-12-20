@@ -234,12 +234,6 @@
     "desde": "2026-11-25T22:18+00:00"
   },
   {
-    "tema": "premiações",
-    "origem": "2016 no cinema",
-    "vezes": 0,
-    "desde": "2026-11-26T00:02+00:00"
-  },
-  {
     "tema": "Oscar Martínez",
     "origem": "2016 no cinema",
     "vezes": 1,
@@ -2990,7 +2984,7 @@
   {
     "tema": "Eletricidade estática",
     "origem": "Corrente elétrica",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-20T21:28+00:00"
   },
   {
@@ -2998,5 +2992,11 @@
     "origem": "Corrente elétrica",
     "vezes": 0,
     "desde": "2026-12-20T21:28+00:00"
+  },
+  {
+    "tema": "Eletrostática",
+    "origem": "Eletricidade estática",
+    "vezes": 0,
+    "desde": "2026-12-20T22:58+00:00"
   }
 ]

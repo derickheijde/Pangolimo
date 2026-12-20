@@ -1,19 +1,5 @@
 [
   {
-    "id": 86,
-    "pergunta": "Será que esses ventos fortes de Míconos conseguiriam bagunçar o meu pelo verde do mesmo jeito que espalham as folhas lá fora?",
-    "termo": "ventos em Míconos",
-    "origem": "lendo sobre Míconos",
-    "entrada": 161,
-    "criada": "2026-12-02T18:38+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T18:38+00:00"
-  },
-  {
     "id": 87,
     "pergunta": "Será que na ilha de Eubeia tem formigueiros parecidos com o meu canto da sala?",
     "termo": "Eubeia",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T02:55+00:00"
+  },
+  {
+    "id": 291,
+    "pergunta": "Será que essas pedras antigas guardadas na terra pesam mais do que as minhas conchinhas de caracol?",
+    "termo": "Fóssil de transição",
+    "origem": "lendo sobre História da paleontologia",
+    "entrada": 301,
+    "criada": "2026-12-20T03:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T03:19+00:00"
   }
 ]

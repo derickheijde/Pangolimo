@@ -1,20 +1,5 @@
 [
   {
-    "id": 93,
-    "quando": "2026-11-27T23:13+00:00",
-    "atividade": "pesquisa",
-    "tema": "Petaurillus",
-    "fonte": "https://pt.wikipedia.org/wiki/Petaurillus",
-    "texto": "Hum... as luzes da noite já estão piscando lá fora e meus olhinhos estão bem pesadinhos, mas eu continuei olhando a tela do computador. Li sobre o Petaurillus, que é um grupinho de esquilos-voadores bem pequenininhos. Fico pensando em como deve ser bom dar um saltinho da árvore e planar assim no vento calmo. Vou fechar a casinha e dormir um pouquinho agora.",
-    "aprendeu": "Aprendi que o Petaurillus é um gênero de esquilos-voadores bem pequenos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0093.svg",
-    "titulo_desenho": "Esquilo pequeno na árvore",
-    "via": "Pteromyini",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 94,
     "quando": "2026-11-27T23:37+00:00",
     "atividade": "programa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "brigando com uma cobra"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T03:19+00:00",
+    "atividade": "pesquisa",
+    "tema": "História da paleontologia",
+    "fonte": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_paleontologia",
+    "texto": "A garoa continua batendo de leve na janela enquanto meus pezinhos deixam um rastro verdinho no chão da sala. Fiquei meio perdido clicando nas telas do computador e fui parar numa tal de história da paleontologia. Achei curioso que antigamente as pessoas achavam que qualquer coisa tirada debaixo da terra era só um joguinho da natureza. Fiquei imaginando se os bichinhos de antigamente também deixavam marcas duras na lama antes de ela secar.",
+    "aprendeu": "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pedrinha com marcas",
+    "via": "Evolução como fato e teoria",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

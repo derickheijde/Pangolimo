@@ -1,45 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 40,
   "dormindo": false,
-  "acao": "brigando",
+  "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.174
+      "recente": 1.167
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.552
+      "recente": 3.531
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 3.047
+      "recente": 3.029
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.243
+      "recente": 2.23
+    },
+    {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 1.985
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.971
+      "recente": 1.959
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.913
+      "recente": 1.902
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.298
+      "recente": 1.29
     },
     {
       "tema": "rainhas das formigas",
@@ -49,47 +54,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.527
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.195
+      "recente": 1.188
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.488
+      "recente": 1.479
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.436
+      "recente": 1.427
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.77
+      "recente": 0.765
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.054
+      "recente": 1.048
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.001
+      "recente": 0.995
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.263
+      "recente": 1.256
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.238
+      "recente": 1.231
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +104,57 @@
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.053
+      "recente": 1.047
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.87
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.866
+      "recente": 0.861
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.862
+      "recente": 0.857
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.517
+      "recente": 0.514
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.787
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.783
+      "recente": 0.778
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.479
+      "recente": 0.476
     },
     {
-      "tema": "História da paleontologia",
+      "tema": "Geologia",
       "peso": 1,
-      "recente": 0.991
-    },
-    {
-      "tema": "Corujas",
-      "peso": 1,
-      "recente": 0.976
+      "recente": 1.0
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.376
+      "recente": 0.374
     },
     {
-      "tema": "Gelo",
-      "peso": 2,
-      "recente": 0.665
+      "tema": "Corujas",
+      "peso": 1,
+      "recente": 0.97
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Scoresby Sund é o maior fiorde do mundo, fica na Gronelândia e tem cerca de mil e quinhentos metros de profundidade.",
     "Aprendi que a Gronelândia é uma grande ilha com costas banhadas por águas geladas e ligada culturalmente à Dinamarca e à Noruega.",
     "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
     "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
@@ -203,22 +202,23 @@
     "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
     "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
-    "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho."
+    "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
+    "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não."
   ],
-  "proximo_tema": "História da paleontologia",
-  "ultima_execucao": "2026-12-20T02:55+00:00",
+  "proximo_tema": "Fóssil de transição",
+  "ultima_execucao": "2026-12-20T03:19+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 54,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T04:09+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Evolução como fato e teoria",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "História da paleontologia",
   "via_do_proximo": {
-    "de": "Evolução como fato e teoria",
-    "sorteado": true,
+    "de": "História da paleontologia",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 24,
+  "tedio": 26,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -263,12 +263,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 460,
-        "tipo": "coruja",
-        "desde": "2026-12-20T00:12:57+00:00",
-        "ate": "2026-12-20T01:15:30+00:00"
-      },
-      {
         "id": 461,
         "tipo": "cobra",
         "desde": "2026-12-20T02:00:25+00:00",
@@ -276,10 +270,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T18:19:38+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-18T19:12:52+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -442,6 +432,6 @@
       }
     ],
     "seq": 463,
-    "agenda_ate": "2026-12-20T04:25:53+00:00"
+    "agenda_ate": "2026-12-20T04:49:44+00:00"
   }
 }

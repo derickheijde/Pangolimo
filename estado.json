@@ -1,50 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 30,
+  "energia": 26,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_tv",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.14
+      "recente": 1.133
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.45
+      "recente": 3.43
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 2.959
+      "recente": 2.942
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.179
+      "recente": 2.166
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.939
+      "recente": 1.928
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.914
+      "recente": 1.903
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.26
+      "recente": 1.253
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.859
+      "recente": 1.848
     },
     {
       "tema": "rainhas das formigas",
@@ -54,42 +54,42 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.492
+      "recente": 1.483
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.16
+      "recente": 1.153
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.445
+      "recente": 1.437
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.386
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.747
+      "recente": 0.743
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.024
+      "recente": 1.018
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.973
+      "recente": 0.967
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.228
+      "recente": 1.221
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.196
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.017
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.844
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.836
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.837
+      "recente": 0.832
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.502
+      "recente": 0.499
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.765
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.465
+      "recente": 0.462
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.756
     },
     {
       "tema": "Fóssil de transição",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 0.978
+      "recente": 0.972
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente."
   ],
   "proximo_tema": "Tiktaalik roseae",
-  "ultima_execucao": "2026-12-20T04:54+00:00",
+  "ultima_execucao": "2026-12-20T05:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 27,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Fóssil de transição",
   "via_do_proximo": {
     "de": "Fóssil de transição",
@@ -218,12 +218,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Aechmea carvalhoi",
-    "tema": "Aechmea carvalhoi",
-    "desde": "2026-12-19T19:47+00:00"
+    "genero": "musical",
+    "descricao": "um show de música",
+    "tema": null,
+    "desde": "2026-12-20T05:18+00:00"
   },
-  "tedio": 36,
+  "tedio": 38,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -259,12 +259,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 461,
-        "tipo": "cobra",
-        "desde": "2026-12-20T02:00:25+00:00",
-        "ate": "2026-12-20T02:55:53+00:00"
-      },
-      {
         "id": 464,
         "tipo": "aranha",
         "desde": "2026-12-20T05:25:10+00:00",
@@ -274,18 +268,20 @@
         "id": 465,
         "tipo": "ratinho",
         "desde": "2026-12-20T06:24:32+00:00",
-        "ate": "2026-12-20T07:43:59+00:00"
+        "ate": "2026-12-20T06:39:08+00:00",
+        "fim": {
+          "quando": "2026-12-20T06:39:02+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 466,
+        "tipo": "coruja",
+        "desde": "2026-12-20T06:30:08+00:00",
+        "ate": "2026-12-20T08:26:50+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T22:02:44+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-18T23:10:28+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-18T23:13:23+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -437,9 +433,17 @@
       {
         "quando": "2026-12-20T06:24:32+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-20T06:30:08+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-20T06:39:02+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 465,
-    "agenda_ate": "2026-12-20T06:24:43+00:00"
+    "seq": 466,
+    "agenda_ate": "2026-12-20T06:48:11+00:00"
   }
 }

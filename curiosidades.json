@@ -1,19 +1,5 @@
 [
   {
-    "id": 99,
-    "pergunta": "Será que esse monte de gente espalhada pelo mundo constrói um saber tão grande quanto um formigueiro subterrâneo?",
-    "termo": "Enciclopédia online",
-    "origem": "lendo sobre Wikimedia",
-    "entrada": 176,
-    "criada": "2026-12-04T22:39+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T22:39+00:00"
-  },
-  {
     "id": 100,
     "pergunta": "Será que a luz da lua ajuda os bichinhos noturnos a enxergarem melhor os caminhos na mata?",
     "termo": "animais noturnos luar",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T19:01+00:00"
+  },
+  {
+    "id": 302,
+    "pergunta": "Será que essas partículazinhas sem massa conseguem passar voando pelo meu limo verde sem deixar nenhuma marquinha?",
+    "termo": "Fluxo (física)",
+    "origem": "lendo sobre Partícula sem massa",
+    "entrada": 301,
+    "criada": "2026-12-20T19:25+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T19:25+00:00"
   }
 ]

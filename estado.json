@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 76,
+  "energia": 64,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.925
+      "recente": 0.92
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.264
+      "recente": 3.245
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.803
+      "recente": 2.786
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.77
+      "recente": 1.76
+    },
+    {
+      "tema": "Partícula sem massa",
+      "peso": 2,
+      "recente": 1.986
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.977
+      "recente": 1.965
     },
     {
       "tema": "rainhas das formigas",
@@ -39,37 +44,37 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.733
+      "recente": 1.723
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.636
+      "recente": 1.626
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.026
+      "recente": 1.02
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.576
+      "recente": 1.567
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.554
+      "recente": 1.545
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.511
+      "recente": 1.502
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.941
+      "recente": 0.935
     },
     {
       "tema": "soldados formigas",
@@ -79,82 +84,77 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.213
+      "recente": 1.206
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.606
+      "recente": 0.602
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.177
+      "recente": 1.17
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.832
+      "recente": 0.827
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.123
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.791
+      "recente": 0.786
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.997
+      "recente": 0.991
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.975
+      "recente": 0.969
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.831
+      "recente": 0.826
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.406
+      "recente": 0.404
     },
     {
-      "tema": "Partícula sem massa",
+      "tema": "Física de partículas",
       "peso": 1,
-      "recente": 0.992
+      "recente": 1.0
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.687
+      "recente": 0.683
     },
     {
       "tema": "Número quântico",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.979
     },
     {
       "tema": "Mecânica quântica",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.979
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.682
-    },
-    {
-      "tema": "Aranhas",
-      "peso": 1,
-      "recente": 0.979
+      "recente": 0.678
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o ganso-de-faces-brancas nidifica nas regiões árticas e inverna nas regiões temperadas da Europa.",
     "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito.",
     "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas.",
@@ -203,22 +202,23 @@
     "Aprendi que um buraco negro é um objeto tão pesado que nem a luz consegue escapar dele.",
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema.",
     "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos.",
-    "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor."
+    "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor.",
+    "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero."
   ],
-  "proximo_tema": "Partícula sem massa",
-  "ultima_execucao": "2026-12-20T19:01+00:00",
+  "proximo_tema": "Fluxo (física)",
+  "ultima_execucao": "2026-12-20T19:25+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 38,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-20T22:05+00:00"
   },
-  "ultima_atividade": "clima",
-  "origem_do_proximo": "Átomo",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Partícula sem massa",
   "via_do_proximo": {
-    "de": "Átomo",
-    "sorteado": true,
+    "de": "Partícula sem massa",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -227,7 +227,7 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 40,
+  "tedio": 42,
   "cena": {
     "id": 475,
     "quando": "2026-12-20T17:35:43+00:00",
@@ -263,12 +263,6 @@
         "tipo": "passarinho",
         "desde": "2026-12-20T16:02:15+00:00",
         "ate": "2026-12-20T17:43:37+00:00"
-      },
-      {
-        "id": 473,
-        "tipo": "borboleta",
-        "desde": "2026-12-20T16:05:55+00:00",
-        "ate": "2026-12-20T17:09:27+00:00"
       },
       {
         "id": 474,
@@ -440,6 +434,6 @@
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T20:31:55+00:00"
+    "agenda_ate": "2026-12-20T20:55:39+00:00"
   }
 }

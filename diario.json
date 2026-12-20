@@ -1,20 +1,5 @@
 [
   {
-    "id": 104,
-    "quando": "2026-11-28T15:03+00:00",
-    "atividade": "programa",
-    "tema": "Aranha",
-    "fonte": "https://pt.wikipedia.org/wiki/Aranha",
-    "texto": "Estava deitado aqui no sofá, olhando meio de soninho pra televisão. O canal passou direto pra um programa sobre aranha, e fiquei prestando atenção quietinho. Aprendi que elas são artrópodes que têm oito perninhas e espalham seda pelas fieiras. Fiquei pensando na aranha que às vezes desce pela minha parede e se ela também faz parte disso tudo.",
-    "aprendeu": "Aprendi que as aranhas são artrópodes com oito membros, quelíceras com veneno e fieiras que produzem seda.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0104.svg",
-    "titulo_desenho": "Aranha na parede",
-    "via": "Filo",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 105,
     "quando": "2026-11-28T17:58+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Chuva na janela",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T19:25+00:00",
+    "atividade": "pesquisa",
+    "tema": "Partícula sem massa",
+    "fonte": "https://pt.wikipedia.org/wiki/Part%C3%ADcula_sem_massa",
+    "texto": "A chuva lá fora continua batendo na janela enquanto dou uma olhadinha nesse computador. Vim parar numa página sobre partícula sem massa por um clique meio torto, sem querer querendo. Li que existem partículas que não têm massa nenhuma, o que me deixa pensando como é que um negócio pode existir sem pesar nadinha. Meu rastro de limo verde deixa um peso leve no chão, mas essas coisinhas parecem flutuar ainda mais longe. Fiquei meio com sono com esse barulhinho de chuva, mas achei curioso.",
+    "aprendeu": "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Partícula sem peso na chuva",
+    "via": "Átomo",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

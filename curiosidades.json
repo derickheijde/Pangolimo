@@ -1,19 +1,5 @@
 [
   {
-    "id": 98,
-    "pergunta": "Será que as palavras compridinhas como a minha têm mais sílabas do que os passos que dou até o formigueiro?",
-    "termo": "Sílaba",
-    "origem": "lendo sobre Sílaba",
-    "entrada": 175,
-    "criada": "2026-12-04T19:27+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T19:27+00:00"
-  },
-  {
     "id": 99,
     "pergunta": "Será que esse monte de gente espalhada pelo mundo constrói um saber tão grande quanto um formigueiro subterrâneo?",
     "termo": "Enciclopédia online",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T18:28+00:00"
+  },
+  {
+    "id": 301,
+    "pergunta": "Será que o barulho da chuva forte faz os bichinhos da mata dormirem mais cedo na toca?",
+    "termo": "sono dos animais na chuva",
+    "origem": "observando o tempo pela janela",
+    "entrada": 301,
+    "criada": "2026-12-20T19:01+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T19:01+00:00"
   }
 ]

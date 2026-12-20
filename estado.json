@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 80,
+  "energia": 76,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.933
+      "recente": 0.925
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.291
+      "recente": 3.264
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.826
+      "recente": 2.803
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.785
+      "recente": 1.77
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.993
+      "recente": 1.977
     },
     {
       "tema": "rainhas das formigas",
@@ -39,42 +39,37 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.733
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.649
+      "recente": 1.636
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.034
+      "recente": 1.026
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.589
+      "recente": 1.576
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.567
+      "recente": 1.554
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.523
+      "recente": 1.511
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.949
-    },
-    {
-      "tema": "Cloroplasto",
-      "peso": 2,
-      "recente": 1.223
+      "recente": 0.941
     },
     {
       "tema": "soldados formigas",
@@ -82,79 +77,84 @@
       "recente": 0.016
     },
     {
+      "tema": "Cloroplasto",
+      "peso": 2,
+      "recente": 1.213
+    },
+    {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.611
+      "recente": 0.606
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.187
-    },
-    {
-      "tema": "Proceratosauridae",
-      "peso": 2,
-      "recente": 1.139
+      "recente": 1.177
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.839
+      "recente": 0.832
+    },
+    {
+      "tema": "Proceratosauridae",
+      "peso": 2,
+      "recente": 1.13
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.797
+      "recente": 0.791
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.005
+      "recente": 0.997
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.983
+      "recente": 0.975
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.831
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.409
+      "recente": 0.406
     },
     {
       "tema": "Partícula sem massa",
       "peso": 1,
-      "recente": 1.0
-    },
-    {
-      "tema": "Número quântico",
-      "peso": 1,
-      "recente": 0.993
-    },
-    {
-      "tema": "Mecânica quântica",
-      "peso": 1,
-      "recente": 0.993
+      "recente": 0.992
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.693
+      "recente": 0.687
+    },
+    {
+      "tema": "Número quântico",
+      "peso": 1,
+      "recente": 0.985
+    },
+    {
+      "tema": "Mecânica quântica",
+      "peso": 1,
+      "recente": 0.985
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.688
+      "recente": 0.682
     },
     {
       "tema": "Aranhas",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.979
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor."
   ],
   "proximo_tema": "Partícula sem massa",
-  "ultima_execucao": "2026-12-20T18:28+00:00",
+  "ultima_execucao": "2026-12-20T19:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 34,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-20T22:05+00:00"
+  },
+  "ultima_atividade": "clima",
   "origem_do_proximo": "Átomo",
   "via_do_proximo": {
     "de": "Átomo",
@@ -223,7 +227,7 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 37,
+  "tedio": 40,
   "cena": {
     "id": 475,
     "quando": "2026-12-20T17:35:43+00:00",
@@ -436,6 +440,6 @@
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T19:58:27+00:00"
+    "agenda_ate": "2026-12-20T20:31:55+00:00"
   }
 }

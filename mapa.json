@@ -120,12 +120,6 @@
     "desde": "2026-11-23T12:47+00:00"
   },
   {
-    "tema": "língua dos animais",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-23T23:35+00:00"
-  },
-  {
     "tema": "Espécies ameaçadas",
     "origem": "Pouco preocupante",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Evolução como fato e teoria",
     "origem": "Espécie",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-20T01:32+00:00"
+  },
+  {
+    "tema": "História da paleontologia",
+    "origem": "Evolução como fato e teoria",
+    "vezes": 0,
+    "desde": "2026-12-20T02:19+00:00"
   }
 ]

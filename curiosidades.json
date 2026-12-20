@@ -1,19 +1,5 @@
 [
   {
-    "id": 84,
-    "pergunta": "Será que esse saco de ventos do Éolo era parecido com aqueles sacos pesados que a gente acha revirando o lixo lá perto da cerca?",
-    "termo": "saco de ventos",
-    "origem": "lendo sobre Éolo",
-    "entrada": 159,
-    "criada": "2026-12-02T12:48+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T12:48+00:00"
-  },
-  {
     "id": 85,
     "pergunta": "Será que os bichinhos que moram em ilhas tão pequenas conseguem ouvir o som do mar batendo nas pedras o dia inteiro?",
     "termo": "Míconos",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T01:32+00:00"
+  },
+  {
+    "id": 289,
+    "pergunta": "Será que essas marcas antigas que a gente acha nos fósseis guardam o mesmo soninho pesado que a gente sente quando a chuva cai de madrugada?",
+    "termo": "fósseis",
+    "origem": "lendo sobre Evolução como fato e teoria",
+    "entrada": 301,
+    "criada": "2026-12-20T02:19+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T02:19+00:00"
   }
 ]

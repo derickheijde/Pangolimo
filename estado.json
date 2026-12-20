@@ -3,38 +3,38 @@
   "especie": "pangolim",
   "energia": 80,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.198
+      "recente": 1.191
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.626
+      "recente": 3.604
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.29
+      "recente": 2.276
     },
     {
       "tema": "Comportamento animal",
       "peso": 3,
-      "recente": 2.089
+      "recente": 2.076
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.953
+      "recente": 1.941
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.325
+      "recente": 1.317
     },
     {
       "tema": "rainhas das formigas",
@@ -44,47 +44,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.568
+      "recente": 1.559
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.22
+      "recente": 1.213
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.518
+      "recente": 1.509
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.466
+      "recente": 1.457
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.076
+      "recente": 1.069
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.022
+      "recente": 1.016
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.289
+      "recente": 1.281
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.264
+      "recente": 1.256
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.075
+      "recente": 1.068
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.893
+      "recente": 0.888
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.879
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.875
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.528
+      "recente": 0.525
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.803
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.794
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.489
+      "recente": 0.486
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Corujas",
       "peso": 1,
-      "recente": 0.996
+      "recente": 0.99
     },
     {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.383
+      "recente": 0.381
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.679
+      "recente": 0.675
     },
     {
       "tema": "Taxonomia",
       "peso": 1,
-      "recente": 0.953
+      "recente": 0.947
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis."
   ],
   "proximo_tema": "Evolução como fato e teoria",
-  "ultima_execucao": "2026-12-20T01:32+00:00",
+  "ultima_execucao": "2026-12-20T01:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 40,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -227,7 +227,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 40,
+  "tedio": 43,
   "cena": {
     "id": 462,
     "quando": "2026-12-20T01:15:30+00:00",
@@ -450,6 +450,6 @@
       }
     ],
     "seq": 462,
-    "agenda_ate": "2026-12-20T03:02:08+00:00"
+    "agenda_ate": "2026-12-20T03:27:14+00:00"
   }
 }

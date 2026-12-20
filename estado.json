@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 84,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 100,
+  "dormindo": false,
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.383
+      "recente": 3.351
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.96
+      "recente": 0.951
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.904
+      "recente": 2.877
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.835
+      "recente": 1.818
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.795
+      "recente": 1.778
     },
     {
       "tema": "rainhas das formigas",
@@ -39,52 +39,52 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.695
+      "recente": 1.679
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.062
+      "recente": 1.052
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.632
+      "recente": 1.617
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.61
+      "recente": 1.595
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.566
+      "recente": 1.551
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.976
+      "recente": 0.967
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.245
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.219
+      "recente": 1.208
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.628
+      "recente": 0.622
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.16
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.862
+      "recente": 0.854
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.82
+      "recente": 0.812
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.033
+      "recente": 1.023
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.01
+      "recente": 1.001
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.861
+      "recente": 0.853
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.713
+      "recente": 0.706
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.7
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.42
+      "recente": 0.416
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.704
+      "recente": 0.697
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.389
+      "recente": 0.385
     },
     {
       "tema": "Carga",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.947
     },
     {
       "tema": "Física matemática",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.947
     },
     {
       "tema": "Número quântico",
       "peso": 1,
-      "recente": 0.956
+      "recente": 0.947
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema."
   ],
   "proximo_tema": "Número quântico",
-  "ultima_execucao": "2026-12-20T16:36+00:00",
+  "ultima_execucao": "2026-12-20T17:15+00:00",
   "tipo": "Limo / Terra",
-  "fome": 62,
+  "fome": 16,
   "evento": null,
-  "ultima_atividade": "dormir",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Carga",
   "via_do_proximo": {
     "de": "Carga",
@@ -223,7 +223,7 @@
     "tema": "buraco negro",
     "desde": "2026-12-20T13:06+00:00"
   },
-  "tedio": 46,
+  "tedio": 50,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 474,
-    "agenda_ate": "2026-12-20T18:06:33+00:00"
+    "agenda_ate": "2026-12-20T18:45:12+00:00"
   }
 }

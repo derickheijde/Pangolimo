@@ -1,19 +1,5 @@
 [
   {
-    "id": 83,
-    "pergunta": "Será que o lodo de onde nasceu essa serpente gigante é parecido com a lama fresca que fica no fundo do meu quintal?",
-    "termo": "lodo",
-    "origem": "lendo sobre Píton (mitologia)",
-    "entrada": 158,
-    "criada": "2026-12-02T09:50+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T09:50+00:00"
-  },
-  {
     "id": 84,
     "pergunta": "Será que esse saco de ventos do Éolo era parecido com aqueles sacos pesados que a gente acha revirando o lixo lá perto da cerca?",
     "termo": "saco de ventos",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T01:15+00:00"
+  },
+  {
+    "id": 288,
+    "pergunta": "Será que os bichinhos lá da floresta sabem em qual caixinha de espécie cada um deles mora, ou eles só andam juntos porque gostam?",
+    "termo": "Evolução como fato e teoria",
+    "origem": "lendo sobre Espécie",
+    "entrada": 301,
+    "criada": "2026-12-20T01:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T01:32+00:00"
   }
 ]

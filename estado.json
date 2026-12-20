@@ -1,35 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 80,
   "dormindo": false,
-  "acao": "conversando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.203
+      "recente": 1.198
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.641
+      "recente": 3.626
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.299
+      "recente": 2.29
     },
     {
       "tema": "Comportamento animal",
       "peso": 3,
-      "recente": 2.098
+      "recente": 2.089
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 1.953
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.33
+      "recente": 1.325
     },
     {
       "tema": "rainhas das formigas",
@@ -39,47 +44,47 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.568
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.225
+      "recente": 1.22
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.524
+      "recente": 1.518
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.472
+      "recente": 1.466
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.789
+      "recente": 0.786
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.08
+      "recente": 1.076
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 1.026
+      "recente": 1.022
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.294
+      "recente": 1.289
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.269
+      "recente": 1.264
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +94,67 @@
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.075
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.897
+      "recente": 0.893
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.888
+      "recente": 0.884
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.884
+      "recente": 0.88
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.53
+      "recente": 0.528
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.808
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.802
+      "recente": 0.799
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.491
+      "recente": 0.489
     },
     {
-      "tema": "Corujas",
+      "tema": "Evolução como fato e teoria",
       "peso": 1,
       "recente": 1.0
     },
     {
+      "tema": "Corujas",
+      "peso": 1,
+      "recente": 0.996
+    },
+    {
       "tema": "Engenharia civil",
       "peso": 3,
-      "recente": 0.385
+      "recente": 0.383
     },
     {
       "tema": "Gelo",
       "peso": 2,
-      "recente": 0.682
+      "recente": 0.679
     },
     {
       "tema": "Taxonomia",
       "peso": 1,
-      "recente": 0.957
-    },
-    {
-      "tema": "Zoologia",
-      "peso": 1,
-      "recente": 0.957
-    },
-    {
-      "tema": "Espécie",
-      "peso": 1,
-      "recente": 0.957
+      "recente": 0.953
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a cobaltita é um mineral com um nome que veio do alemão Kobold e que se parece estruturalmente com a pirita.",
     "Aprendi que a Noruega é um país nórdico na Europa do Norte com ilhas e territórios árticos bem gelados.",
     "Aprendi que o fiorde de Sogn é o maior e mais profundo da Noruega, com falésias que passam de mil metros de altura.",
     "Aprendi que o Scoresby Sund é o maior fiorde do mundo, fica na Gronelândia e tem cerca de mil e quinhentos metros de profundidade.",
@@ -203,21 +202,22 @@
     "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
     "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco.",
     "Aprendi que a taxonomia é a ciência que define grupos de organismos por características comuns e dá nomes a eles.",
-    "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo."
+    "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
+    "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis."
   ],
-  "proximo_tema": "Espécie",
-  "ultima_execucao": "2026-12-20T01:15+00:00",
+  "proximo_tema": "Evolução como fato e teoria",
+  "ultima_execucao": "2026-12-20T01:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 36,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T04:09+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Taxonomia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Espécie",
   "via_do_proximo": {
-    "de": "Taxonomia",
+    "de": "Espécie",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 38,
+  "tedio": 40,
   "cena": {
     "id": 462,
     "quando": "2026-12-20T01:15:30+00:00",
@@ -288,10 +288,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T14:50:43+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-18T18:19:38+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -445,15 +441,15 @@
         "texto": "o ratinho escapou da coruja"
       },
       {
-        "quando": "2026-12-20T02:00:25+00:00",
-        "texto": "uma cobra entrou no quintal"
-      },
-      {
         "quando": "2026-12-20T01:15:30+00:00",
         "texto": "Pangolimo conversou com uma coruja e a conversa azedou"
+      },
+      {
+        "quando": "2026-12-20T02:00:25+00:00",
+        "texto": "uma cobra entrou no quintal"
       }
     ],
     "seq": 462,
-    "agenda_ate": "2026-12-20T02:45:30+00:00"
+    "agenda_ate": "2026-12-20T03:02:08+00:00"
   }
 }

@@ -1,20 +1,5 @@
 [
   {
-    "id": 90,
-    "quando": "2026-11-27T20:38+00:00",
-    "atividade": "pesquisa",
-    "tema": "Esquilo",
-    "fonte": "https://pt.wikipedia.org/wiki/Esquilo",
-    "texto": "Estava no computador agora pouco, olhando as letrinhas da tela com os meus olhos meio pesados de sono, e li sobre os esquilos. Aprendi que eles têm nomes diferentes em outros lugares, como caxinguelê, e que guardam sementes na terra que acabam virando árvores novas. Meu rastro verdinho foi brilhando devagar no chão do quarto enquanto eu lia tudo aquilo quietinho. No fim, sem querer, apertei um botão errado com a patinha e fui parar numa página chamada Petaurista petaurista.",
-    "aprendeu": "Aprendi que os esquilos também são conhecidos como caxinguelê e ajudam a plantar novas árvores ao enterrar sementes.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0090.svg",
-    "titulo_desenho": "Esquilo e arvore torta",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 91,
     "quando": "2026-11-27T21:39+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "conversando com uma coruja"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T01:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Espécie",
+    "fonte": "https://pt.wikipedia.org/wiki/Esp%C3%A9cie",
+    "texto": "A noite está tão quietinha lá fora, com essa garoa miúda batendo na janela. Fiquei aqui no computador, piscando um pouco de sono, olhando sobre essa coisa de espécie que separa a turma toda em caixinhas. O texto dizia que Darwin achava que era só um jeito prático de organizar, mas outros cientistas pensavam em quem consegue ter filhotes juntos na natureza. Achei meio engraçado pensar que cada bichinho tem seu grupinho com a mesma carinha por dentro das células.",
+    "aprendeu": "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Gruquinhos de bichos parecidos",
+    "via": "Taxonomia",
+    "via_sorteio": false,
+    "rotulo": null
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 89,
-    "quando": "2026-11-27T18:35+00:00",
-    "atividade": "pesquisa",
-    "tema": "Mamífero",
-    "fonte": "https://pt.wikipedia.org/wiki/Mam%C3%ADfero",
-    "texto": "A chuva forte lá fora está dando um soninho tão manso... Eu fui clicando nos links até chegar numa coisa chamada mamífero. Sabe, eu descobri que eu também sou um mamífero, assim como aquele esquilo que esconde nozes na árvore. A gente tem pelos, ossinhos pequenininhos no ouvido e até umas glândulas que produzem leite para os filhotes, mesmo eu sendo meio lagarto de limo por fora. Acho que vou fechar os olhinhos e dormir um pouco, enroladinho na minha caminha.",
-    "aprendeu": "Aprendi que os mamíferos são animais vertebrados que têm pelos, três ossículos no ouvido e produzem leite para os filhotes.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0089.svg",
-    "titulo_desenho": "Eu e o esquilo",
-    "via": "Esquilo",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 90,
     "quando": "2026-11-27T20:38+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": "Aechmea fulgens",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T01:15+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "A coruja olhou feio pra mim lá no quintal enquanto a garoa caía bem de mansinho na grama. Eu só queria dar um oi, mas ela estufou as penas e fez um som tão bravo que achei melhor me enrolar um pouquinho e depois voltar pra toca. Fiquei meio cabisbaixo, mas meu limo verde continuou brilhando no escuro.",
+    "aprendeu": "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Coruja brava na chuva",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma coruja"
   }
 ]

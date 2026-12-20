@@ -1,19 +1,5 @@
 [
   {
-    "id": 82,
-    "pergunta": "Será que aquela serpente Píton de Delfos era parecida com a cobrinha rara que às vezes passa rastejando lá no fundo do meu quintal?",
-    "termo": "Píton",
-    "origem": "lendo sobre Delfos",
-    "entrada": 157,
-    "criada": "2026-12-02T06:53+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-02T06:53+00:00"
-  },
-  {
     "id": 83,
     "pergunta": "Será que o lodo de onde nasceu essa serpente gigante é parecido com a lama fresca que fica no fundo do meu quintal?",
     "termo": "lodo",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-19T22:12+00:00"
+  },
+  {
+    "id": 287,
+    "pergunta": "Será que as corujas bicam o chão com força quando ficam zangadas com o meu limo?",
+    "termo": "comportamento das corujas",
+    "origem": "conversando com uma coruja",
+    "entrada": 301,
+    "criada": "2026-12-20T01:15+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T01:15+00:00"
   }
 ]

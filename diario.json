@@ -1,20 +1,5 @@
 [
   {
-    "id": 96,
-    "quando": "2026-11-28T03:10+00:00",
-    "atividade": "clima",
-    "tema": null,
-    "fonte": null,
-    "texto": "Estou aqui sentado na janela vendo a chuva forte cair e o vento balançar os galhos da árvore lá fora. Deixo um rastro de limo verde brilhante no parapeito enquanto olho para a escuridão da noite. Me sinto meio sonolento com esse barulho de água batendo na madeira.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0096.svg",
-    "titulo_desenho": "Chuva na janela",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 97,
     "quando": "2026-11-28T03:39+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": "Fóssil de transição",
     "via_sorteio": false,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T08:56+00:00",
+    "atividade": "quintal",
+    "tema": null,
+    "fonte": null,
+    "texto": "A garoa fina caía no quintal e eu corri um pouco pela grama molhada, deixando meu rastro de limo verde brilhando no escuro. Logo encontrei um pequeno esquilo curioso perto da árvore, e nós trocamos olhares meio tímidos antes de ele subir correndo para o buraco no tronco.",
+    "aprendeu": "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "esquilo na chuva",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "brincando na grama"
   }
 ]

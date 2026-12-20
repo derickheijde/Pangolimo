@@ -1,55 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 78,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "brincando_grama",
   "humor": "sonolento",
   "interesses": [
     {
+      "tema": "Comportamento animal",
+      "peso": 5,
+      "recente": 3.789
+    },
+    {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.083
+      "recente": 1.075
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.276
-    },
-    {
-      "tema": "Comportamento animal",
-      "peso": 4,
-      "recente": 2.81
+      "recente": 3.252
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.069
+      "recente": 2.054
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.912
-    },
-    {
-      "tema": "História da paleontologia",
-      "peso": 2,
-      "recente": 1.841
-    },
-    {
-      "tema": "Evolução como fato e teoria",
-      "peso": 2,
-      "recente": 1.817
-    },
-    {
-      "tema": "Fauna",
-      "peso": 4,
-      "recente": 1.196
-    },
-    {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 1.766
+      "recente": 1.898
     },
     {
       "tema": "rainhas das formigas",
@@ -57,39 +37,59 @@
       "recente": 0.029
     },
     {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 1.827
+    },
+    {
+      "tema": "Evolução como fato e teoria",
+      "peso": 2,
+      "recente": 1.803
+    },
+    {
+      "tema": "Fauna",
+      "peso": 4,
+      "recente": 1.187
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 1.753
+    },
+    {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.418
+      "recente": 1.407
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.102
+      "recente": 1.094
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.373
+      "recente": 1.363
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.323
+      "recente": 1.313
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.709
+      "recente": 0.704
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.972
+      "recente": 0.965
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.925
+      "recente": 0.918
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.166
+      "recente": 1.157
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.142
+      "recente": 1.133
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.964
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.806
+      "recente": 0.8
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.799
+      "recente": 0.793
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.795
+      "recente": 0.789
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.476
-    },
-    {
-      "tema": "Cobaltite",
-      "peso": 2,
-      "recente": 0.731
+      "recente": 0.472
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.44
+      "recente": 0.437
+    },
+    {
+      "tema": "Cobaltite",
+      "peso": 2,
+      "recente": 0.726
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.717
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 0.962
+      "recente": 0.955
     },
     {
       "tema": "Fóssil de transição",
       "peso": 1,
-      "recente": 0.95
+      "recente": 0.943
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico.",
     "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
     "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
@@ -203,18 +202,19 @@
     "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
-    "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar."
+    "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar.",
+    "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T08:25+00:00",
+  "ultima_execucao": "2026-12-20T08:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 49,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-20T10:17+00:00"
   },
-  "ultima_atividade": "tv",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Tiktaalik roseae",
   "via_do_proximo": {
     "de": "Tiktaalik roseae",
@@ -227,51 +227,11 @@
     "tema": null,
     "desde": "2026-12-20T08:25+00:00"
   },
-  "tedio": 57,
-  "cena": {
-    "id": 463,
-    "quando": "2026-12-20T02:55:53+00:00",
-    "tipo": "briga",
-    "visitante": "cobra",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🐍"
-      },
-      {
-        "q": "p",
-        "e": "😠"
-      },
-      {
-        "q": "v",
-        "e": "💢"
-      },
-      {
-        "q": "p",
-        "e": "😡"
-      },
-      {
-        "q": "p",
-        "e": "😎"
-      }
-    ],
-    "resultado": "venceu",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 40,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 465,
-        "tipo": "ratinho",
-        "desde": "2026-12-20T06:24:32+00:00",
-        "ate": "2026-12-20T06:39:08+00:00",
-        "fim": {
-          "quando": "2026-12-20T06:39:02+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 466,
         "tipo": "coruja",
@@ -465,9 +425,13 @@
       {
         "quando": "2026-12-20T08:17:24+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2026-12-20T08:56:10+00:00",
+        "texto": "Pangolimo brincou na grama"
       }
     ],
     "seq": 469,
-    "agenda_ate": "2026-12-20T09:55:31+00:00"
+    "agenda_ate": "2026-12-20T10:26:10+00:00"
   }
 }

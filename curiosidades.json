@@ -1,19 +1,5 @@
 [
   {
-    "id": 89,
-    "pergunta": "Será que a luz da Lua cheia deixa o meu rastro brilhante de limo ainda mais verde e brilhante lá no quintal?",
-    "termo": "Luz cinérea",
-    "origem": "lendo sobre crateras da lua",
-    "entrada": 165,
-    "criada": "2026-12-03T04:18+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-03T04:18+00:00"
-  },
-  {
     "id": 90,
     "pergunta": "Será que o lodo de onde nasceu aquela serpente antiga é parecido com a lama verdinha que fica no fundo do meu quintal?",
     "termo": "lodo e lama",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T05:50+00:00"
+  },
+  {
+    "id": 294,
+    "pergunta": "Será que o esquilo da árvore grande guarda comidinhas no oco do tronco bem quentinhas igualzinho à minha cama?",
+    "termo": "esquilos",
+    "origem": "brincando na grama",
+    "entrada": 301,
+    "criada": "2026-12-20T08:56+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T08:56+00:00"
   }
 ]

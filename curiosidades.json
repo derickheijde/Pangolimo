@@ -1,19 +1,5 @@
 [
   {
-    "id": 91,
-    "pergunta": "Será que a deusa Selene viaja pelo céu escuro bem devagarzinha do mesmo jeito que a lua faz?",
-    "termo": "Selene",
-    "origem": "assistindo a um programa sobre Selene",
-    "entrada": 167,
-    "criada": "2026-12-04T01:45+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T01:45+00:00"
-  },
-  {
     "id": 92,
     "pergunta": "Será que Hécate consegue ver o brilho do meu limo verde quando passo pelas encruzilhadas à noite?",
     "termo": "Hécate",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T09:17+00:00"
+  },
+  {
+    "id": 296,
+    "pergunta": "Será que o buraco negro é escuro do mesmo jeito que a noite lá fora quando a lua some?",
+    "termo": "buraco negro",
+    "origem": "assistindo a um programa sobre buraco negro",
+    "entrada": 301,
+    "criada": "2026-12-20T13:06+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T13:06+00:00"
   }
 ]

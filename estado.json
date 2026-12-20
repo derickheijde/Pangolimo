@@ -1,40 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 52,
+  "energia": 45,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.61
+      "recente": 3.564
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.024
+      "recente": 1.011
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.098
+      "recente": 3.059
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.957
+      "recente": 1.932
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.914
-    },
-    {
-      "tema": "Tiktaalik roseae",
-      "peso": 2,
-      "recente": 1.807
+      "recente": 1.89
     },
     {
       "tema": "rainhas das formigas",
@@ -42,54 +37,54 @@
       "recente": 0.029
     },
     {
-      "tema": "História da paleontologia",
+      "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.741
+      "recente": 1.784
     },
     {
-      "tema": "Evolução como fato e teoria",
+      "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.718
+      "recente": 1.719
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.131
+      "recente": 1.117
+    },
+    {
+      "tema": "Evolução como fato e teoria",
+      "peso": 2,
+      "recente": 1.696
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.671
-    },
-    {
-      "tema": "Cloroplasto",
-      "peso": 2,
-      "recente": 1.341
+      "recente": 1.65
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.042
+      "recente": 1.029
+    },
+    {
+      "tema": "Cloroplasto",
+      "peso": 2,
+      "recente": 1.324
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.299
-    },
-    {
-      "tema": "Proceratosauridae",
-      "peso": 2,
-      "recente": 1.25
+      "recente": 1.283
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.67
+      "recente": 0.662
     },
     {
-      "tema": "Povos circumpolares",
-      "peso": 3,
-      "recente": 0.919
+      "tema": "Proceratosauridae",
+      "peso": 2,
+      "recente": 1.234
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +92,69 @@
       "recente": 0.016
     },
     {
+      "tema": "Povos circumpolares",
+      "peso": 3,
+      "recente": 0.907
+    },
+    {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.874
+      "recente": 0.863
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.102
+      "recente": 1.088
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.065
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.918
+      "recente": 0.906
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.761
+      "recente": 0.751
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.755
-    },
-    {
-      "tema": "Scoresby Sund",
-      "peso": 2,
-      "recente": 0.752
+      "recente": 0.745
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.449
+      "recente": 0.443
+    },
+    {
+      "tema": "Scoresby Sund",
+      "peso": 2,
+      "recente": 0.742
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.415
+      "recente": 0.41
     },
     {
-      "tema": "Cobaltite",
-      "peso": 2,
-      "recente": 0.691
-    },
-    {
-      "tema": "Pirita",
-      "peso": 2,
-      "recente": 0.683
-    },
-    {
-      "tema": "Tetrápodes",
+      "tema": "buraco negro",
       "peso": 1,
-      "recente": 0.909
+      "recente": 1.0
+    },
+    {
+      "tema": "Astronomia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Buracos negros",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a ornitologia é o estudo das aves e que muitas pessoas comuns ajudam a observar e cuidar delas.",
     "Aprendi que a etologia é a ciência que estuda o comportamento dos animais no ambiente natural deles.",
     "Aprendi que o instinto é uma predisposição inata e padronizada para realizar certas ações, com forte base genética.",
     "Aprendi que a etologia observa como cada espécie tem seus próprios padrões naturais de comportamento moldados pela evolução.",
@@ -203,23 +202,28 @@
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar.",
     "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama.",
-    "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes."
+    "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes.",
+    "Aprendi que um buraco negro é um objeto tão pesado que nem a luz consegue escapar dele."
   ],
-  "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T12:14+00:00",
+  "proximo_tema": "Carga",
+  "ultima_execucao": "2026-12-20T13:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 30,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "tv",
-  "origem_do_proximo": "Edenopteron",
-  "via_do_proximo": null,
-  "tv": {
-    "genero": "terror",
-    "descricao": "um filme de terror",
-    "tema": null,
-    "desde": "2026-12-20T11:47+00:00"
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "buraco negro",
+  "via_do_proximo": {
+    "de": "buraco negro",
+    "sorteado": true,
+    "lang": "pt"
   },
-  "tedio": 60,
+  "tv": {
+    "genero": "documentario",
+    "descricao": "um programa sobre buraco negro",
+    "tema": "buraco negro",
+    "desde": "2026-12-20T13:06+00:00"
+  },
+  "tedio": 65,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -400,6 +404,6 @@
       }
     ],
     "seq": 471,
-    "agenda_ate": "2026-12-20T13:44:05+00:00"
+    "agenda_ate": "2026-12-20T14:36:59+00:00"
   }
 }

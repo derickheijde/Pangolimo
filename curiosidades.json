@@ -1,19 +1,5 @@
 [
   {
-    "id": 101,
-    "pergunta": "Será que esse monte de dados e palavrinhas da internet pesa um tantinho na terra e faz cócegas no meu formigueiro?",
-    "termo": "Internet",
-    "origem": "lendo sobre Enciclopédia online",
-    "entrada": 178,
-    "criada": "2026-12-05T00:45+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T00:45+00:00"
-  },
-  {
     "id": 102,
     "pergunta": "Será que essas estantes de livros feitos de luz cabem dentro de uma caixinha pequena igual ao meu computador?",
     "termo": "Bases de dados",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T20:20+00:00"
+  },
+  {
+    "id": 304,
+    "pergunta": "Será que os raios que cortam o céu na chuva sentem cócegas quando passam correndo pelo ar até a terra?",
+    "termo": "raios na atmosfera",
+    "origem": "assistindo a um programa sobre Corrente elétrica",
+    "entrada": 301,
+    "criada": "2026-12-20T21:28+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T21:28+00:00"
   }
 ]

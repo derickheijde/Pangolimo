@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 64,
+  "energia": 59,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.92
+      "recente": 0.914
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.245
+      "recente": 3.225
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.786
+      "recente": 2.769
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.76
+      "recente": 1.749
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.986
+      "recente": 1.974
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.965
+      "recente": 1.953
     },
     {
       "tema": "rainhas das formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.723
+      "recente": 1.712
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.626
+      "recente": 1.616
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.02
+      "recente": 1.014
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.567
+      "recente": 1.557
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.535
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.493
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.935
+      "recente": 0.929
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.206
+      "recente": 1.199
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.602
+      "recente": 0.598
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.17
+      "recente": 1.163
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.827
+      "recente": 0.822
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.123
+      "recente": 1.116
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.786
+      "recente": 0.781
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.991
+      "recente": 0.985
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.969
+      "recente": 0.963
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.826
+      "recente": 0.821
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.404
+      "recente": 0.402
     },
     {
       "tema": "Física de partículas",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.679
     },
     {
       "tema": "Número quântico",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Mecânica quântica",
       "peso": 1,
-      "recente": 0.979
+      "recente": 0.973
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.678
+      "recente": 0.674
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero."
   ],
   "proximo_tema": "Fluxo (física)",
-  "ultima_execucao": "2026-12-20T19:25+00:00",
+  "ultima_execucao": "2026-12-20T19:50+00:00",
   "tipo": "Limo / Terra",
-  "fome": 38,
+  "fome": 42,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-20T22:05+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Partícula sem massa",
   "via_do_proximo": {
     "de": "Partícula sem massa",
@@ -227,43 +227,11 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 42,
-  "cena": {
-    "id": 475,
-    "quando": "2026-12-20T17:35:43+00:00",
-    "tipo": "conversa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "👀"
-      },
-      {
-        "q": "p",
-        "e": "🙂"
-      },
-      {
-        "q": "v",
-        "e": "🕷️"
-      },
-      {
-        "q": "p",
-        "e": "😊"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "a aranha desceu para espiar o que ele fazia",
-    "iniciou": "visitante"
-  },
+  "tedio": 5,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 472,
-        "tipo": "passarinho",
-        "desde": "2026-12-20T16:02:15+00:00",
-        "ate": "2026-12-20T17:43:37+00:00"
-      },
       {
         "id": 474,
         "tipo": "aranha",
@@ -431,9 +399,13 @@
       {
         "quando": "2026-12-20T17:35:43+00:00",
         "texto": "Pangolimo conversou com uma aranha"
+      },
+      {
+        "quando": "2026-12-20T19:50:37+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T20:55:39+00:00"
+    "agenda_ate": "2026-12-20T21:20:37+00:00"
   }
 }

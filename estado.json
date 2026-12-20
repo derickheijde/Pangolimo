@@ -1,50 +1,50 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 30,
   "dormindo": false,
-  "acao": "olhando_lua",
+  "acao": "desenhando",
   "humor": "aliviado",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.149
+      "recente": 1.14
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.476
+      "recente": 3.45
     },
     {
       "tema": "Comportamento animal",
       "peso": 4,
-      "recente": 2.982
+      "recente": 2.959
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.196
+      "recente": 2.179
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.954
+      "recente": 1.939
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.929
-    },
-    {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 1.873
+      "recente": 1.914
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.27
+      "recente": 1.26
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 1.859
     },
     {
       "tema": "rainhas das formigas",
@@ -54,47 +54,42 @@
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.503
+      "recente": 1.492
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.169
+      "recente": 1.16
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.456
+      "recente": 1.445
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.405
+      "recente": 1.394
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.753
+      "recente": 0.747
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 1.032
+      "recente": 1.024
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.98
+      "recente": 0.973
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.237
-    },
-    {
-      "tema": "Archaeopteryx",
-      "peso": 2,
-      "recente": 1.212
+      "recente": 1.228
     },
     {
       "tema": "soldados formigas",
@@ -102,59 +97,64 @@
       "recente": 0.016
     },
     {
+      "tema": "Archaeopteryx",
+      "peso": 2,
+      "recente": 1.203
+    },
+    {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 1.031
+      "recente": 1.023
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.856
+      "recente": 0.849
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.841
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.843
+      "recente": 0.837
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.506
+      "recente": 0.502
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.775
-    },
-    {
-      "tema": "Pirita",
-      "peso": 2,
-      "recente": 0.766
+      "recente": 0.769
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.469
+      "recente": 0.465
+    },
+    {
+      "tema": "Pirita",
+      "peso": 2,
+      "recente": 0.76
+    },
+    {
+      "tema": "Fóssil de transição",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Tiktaalik roseae",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Geologia",
       "peso": 1,
-      "recente": 0.985
-    },
-    {
-      "tema": "Engenharia civil",
-      "peso": 3,
-      "recente": 0.369
-    },
-    {
-      "tema": "Corujas",
-      "peso": 1,
-      "recente": 0.955
+      "recente": 0.978
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a Gronelândia é uma grande ilha com costas banhadas por águas geladas e ligada culturalmente à Dinamarca e à Noruega.",
     "Aprendi que Dmitry Ovtsyn foi um explorador que fez descrições hidrográficas na costa siberiana e participou da viagem de Vitus Bering.",
     "Aprendi que Knud Rasmussen foi um explorador e antropólogo gronelandês que liderou expedições para estudar a cultura Inuit.",
     "Aprendi que Hubert Wilkins foi um explorador polar, ornitólogo e fotógrafo australiano que escreveu livros sobre o Ártico.",
@@ -203,17 +202,18 @@
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
     "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
     "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
-    "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não."
+    "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
+    "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente."
   ],
-  "proximo_tema": "Fóssil de transição",
-  "ultima_execucao": "2026-12-20T04:23+00:00",
+  "proximo_tema": "Tiktaalik roseae",
+  "ultima_execucao": "2026-12-20T04:54+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "História da paleontologia",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Fóssil de transição",
   "via_do_proximo": {
-    "de": "História da paleontologia",
+    "de": "Fóssil de transição",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Aechmea carvalhoi",
     "desde": "2026-12-19T19:47+00:00"
   },
-  "tedio": 33,
+  "tedio": 36,
   "cena": {
     "id": 463,
     "quando": "2026-12-20T02:55:53+00:00",
@@ -269,13 +269,15 @@
         "tipo": "aranha",
         "desde": "2026-12-20T05:25:10+00:00",
         "ate": "2026-12-20T06:13:29+00:00"
+      },
+      {
+        "id": 465,
+        "tipo": "ratinho",
+        "desde": "2026-12-20T06:24:32+00:00",
+        "ate": "2026-12-20T07:43:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-18T21:51:15+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-18T22:02:44+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -431,9 +433,13 @@
       {
         "quando": "2026-12-20T05:25:10+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-20T06:24:32+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 464,
-    "agenda_ate": "2026-12-20T05:53:05+00:00"
+    "seq": 465,
+    "agenda_ate": "2026-12-20T06:24:43+00:00"
   }
 }

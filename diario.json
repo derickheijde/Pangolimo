@@ -1,20 +1,5 @@
 [
   {
-    "id": 94,
-    "quando": "2026-11-27T23:37+00:00",
-    "atividade": "programa",
-    "tema": "Petaurillus hosei",
-    "fonte": "https://pt.wikipedia.org/wiki/Petaurillus_hosei",
-    "texto": "Estava aqui no sofá, olhando a TV com meus olhinhos bem pesados de sono, e passou um bichinho chamado Petaurillus hosei. Aprendi que ele é um tipo de esquilo pequenininho lá da Malásia, nomeado por um tal de Charles Hose. Deixei um rastro de limo verde no sofá enquanto assistia, mas agora a minha energia tá bem baixinha, só 28. Acho que vou enrolar meu corpinho em bola aqui mesmo na sala e tirar um cochilo bem gostoso.",
-    "aprendeu": "Aprendi que o Petaurillus hosei é uma espécie de roedor da família dos esquilos que vive lá na Malásia.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0094.svg",
-    "titulo_desenho": "Esquilo pequeno da Malásia",
-    "via": "Petaurillus",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 95,
     "quando": "2026-11-28T02:02+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Pedrinha com marcas",
     "via": "Evolução como fato e teoria",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T04:54+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fóssil de transição",
+    "fonte": "https://pt.wikipedia.org/wiki/F%C3%B3ssil_de_transi%C3%A7%C3%A3o",
+    "texto": "Fiquei olhando pro computador com os olhinhos meio pesados de sono, lendo sobre uns bichos bem antigos que deixaram pedacinhos duros na terra. O texto dizia que eles mostram como um grupo de bichos foi mudando e virando outro com o tempo. Achei curioso pensar que a gente divide tudo em caixinhas, mas na verdade a vida vai mudando devagarzinho. Agora o meu rastro verde tá brilhando fraquinho no chão porque já é uma hora da manhã e eu preciso ir pra caminha.",
+    "aprendeu": "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
+    "humor": "aliviado",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Bicho antigo na terra",
+    "via": "História da paleontologia",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

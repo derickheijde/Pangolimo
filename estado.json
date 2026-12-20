@@ -1,35 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 97,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "conversando_toca",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "Comportamento animal",
-      "peso": 5,
-      "recente": 3.351
-    },
-    {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.951
+      "recente": 0.946
+    },
+    {
+      "tema": "Comportamento animal",
+      "peso": 5,
+      "recente": 3.334
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.877
+      "recente": 2.863
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.818
-    },
-    {
-      "tema": "Edenopteron",
-      "peso": 2,
-      "recente": 1.778
+      "recente": 1.809
     },
     {
       "tema": "rainhas das formigas",
@@ -37,54 +32,49 @@
       "recente": 0.029
     },
     {
+      "tema": "Edenopteron",
+      "peso": 2,
+      "recente": 1.769
+    },
+    {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.671
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.052
+      "recente": 1.047
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.617
+      "recente": 1.609
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.595
+      "recente": 1.587
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.551
+      "recente": 1.543
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.967
+      "recente": 0.962
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.245
-    },
-    {
-      "tema": "Melanossomo",
-      "peso": 2,
-      "recente": 1.208
+      "recente": 1.239
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.622
-    },
-    {
-      "tema": "Proceratosauridae",
-      "peso": 2,
-      "recente": 1.16
+      "recente": 0.619
     },
     {
       "tema": "soldados formigas",
@@ -92,69 +82,79 @@
       "recente": 0.016
     },
     {
+      "tema": "Melanossomo",
+      "peso": 2,
+      "recente": 1.202
+    },
+    {
+      "tema": "Proceratosauridae",
+      "peso": 2,
+      "recente": 1.154
+    },
+    {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.854
+      "recente": 0.85
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.812
+      "recente": 0.808
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.018
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.001
+      "recente": 0.996
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.853
-    },
-    {
-      "tema": "Dmitry Ovtsyn",
-      "peso": 2,
-      "recente": 0.706
-    },
-    {
-      "tema": "Gronelândia",
-      "peso": 2,
-      "recente": 0.7
+      "recente": 0.849
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.416
+      "recente": 0.414
     },
     {
-      "tema": "Scoresby Sund",
+      "tema": "Dmitry Ovtsyn",
+      "peso": 2,
+      "recente": 0.702
+    },
+    {
+      "tema": "Aranhas",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Gronelândia",
       "peso": 2,
       "recente": 0.697
     },
     {
+      "tema": "Scoresby Sund",
+      "peso": 2,
+      "recente": 0.694
+    },
+    {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.385
+      "recente": 0.383
     },
     {
       "tema": "Carga",
       "peso": 1,
-      "recente": 0.947
+      "recente": 0.942
     },
     {
       "tema": "Física matemática",
       "peso": 1,
-      "recente": 0.947
-    },
-    {
-      "tema": "Número quântico",
-      "peso": 1,
-      "recente": 0.947
+      "recente": 0.942
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema."
   ],
   "proximo_tema": "Número quântico",
-  "ultima_execucao": "2026-12-20T17:15+00:00",
+  "ultima_execucao": "2026-12-20T17:35+00:00",
   "tipo": "Limo / Terra",
-  "fome": 16,
+  "fome": 19,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "aranha",
   "origem_do_proximo": "Carga",
   "via_do_proximo": {
     "de": "Carga",
@@ -223,8 +223,34 @@
     "tema": "buraco negro",
     "desde": "2026-12-20T13:06+00:00"
   },
-  "tedio": 50,
-  "cena": null,
+  "tedio": 32,
+  "cena": {
+    "id": 475,
+    "quando": "2026-12-20T17:35:43+00:00",
+    "tipo": "conversa",
+    "visitante": "aranha",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "👀"
+      },
+      {
+        "q": "p",
+        "e": "🙂"
+      },
+      {
+        "q": "v",
+        "e": "🕷️"
+      },
+      {
+        "q": "p",
+        "e": "😊"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "a aranha desceu para espiar o que ele fazia",
+    "iniciou": "visitante"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -407,9 +433,13 @@
       {
         "quando": "2026-12-20T16:35:06+00:00",
         "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-20T17:35:43+00:00",
+        "texto": "Pangolimo conversou com uma aranha"
       }
     ],
-    "seq": 474,
-    "agenda_ate": "2026-12-20T18:45:12+00:00"
+    "seq": 475,
+    "agenda_ate": "2026-12-20T19:05:43+00:00"
   }
 }

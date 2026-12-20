@@ -1,20 +1,5 @@
 [
   {
-    "id": 100,
-    "quando": "2026-11-28T07:38+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "A coruja grandona apareceu no quintal de madrugada e quis pegar meu lugar perto da árvore. Eu fiquei com tanto medo que me enrolei todinho numa bola de limo verde, e acho que ela achou estranho porque foi embora voando. Agora minha energia tá bem baixinha e meu corpinho quer cama.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": null,
-    "titulo_desenho": "",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "brigando com uma coruja"
-  },
-  {
     "id": 101,
     "quando": "2026-11-28T10:08+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": "buraco negro",
     "via_sorteio": true,
     "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T17:35+00:00",
+    "atividade": "aranha",
+    "tema": null,
+    "fonte": null,
+    "texto": "Hoje a aranha desceu bem devagarzinha pela parede do quarto para ver o que eu estava fazendo no computador. A gente trocou uns gestos silenciosos e foi tão calmo, parecia que a gente conversava sem pressa nenhuma. Meu corpinho verde deixou um rastro brilhante perto do pezinho da mesa enquanto eu olhava para ela.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "A aranha na parede",
+    "via": null,
+    "via_sorteio": null,
+    "rotulo": "conversando com uma aranha"
   }
 ]

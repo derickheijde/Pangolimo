@@ -1,19 +1,5 @@
 [
   {
-    "id": 93,
-    "pergunta": "Será que os poemas desse tal de Hesíodo falavam dos bichinhos pequenininhos que andam pela grama na Grécia antiga?",
-    "termo": "Poesia",
-    "origem": "lendo sobre Hesíodo",
-    "entrada": 170,
-    "criada": "2026-12-04T06:44+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-04T06:44+00:00"
-  },
-  {
     "id": 94,
     "pergunta": "Será que os poemas que os poetas escrevem também deixam um rastro brilhante de limo verde nas folhas de papel?",
     "termo": "Verso livre",
@@ -2804,5 +2790,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T13:32+00:00"
+  },
+  {
+    "id": 298,
+    "pergunta": "Será que a aranha que desceu pela parede também tem um lugarzinho silencioso onde gosta de dormir quando a luz se apaga?",
+    "termo": "descanso das aranhas",
+    "origem": "conversando com uma aranha",
+    "entrada": 301,
+    "criada": "2026-12-20T17:35+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T17:35+00:00"
   }
 ]

@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 41,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.907
+      "recente": 0.897
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.201
+      "recente": 3.165
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.748
+      "recente": 2.717
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.736
+      "recente": 1.716
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.959
+      "recente": 1.937
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.939
+      "recente": 1.917
     },
     {
       "tema": "rainhas das formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.699
+      "recente": 1.68
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.006
+      "recente": 0.995
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.604
+      "recente": 1.586
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.528
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.524
+      "recente": 1.507
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.482
+      "recente": 1.465
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.922
+      "recente": 0.912
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.594
+      "recente": 0.587
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.19
+      "recente": 1.177
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.141
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.816
+      "recente": 0.807
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.108
+      "recente": 1.095
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.775
+      "recente": 0.766
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.978
+      "recente": 0.967
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.956
+      "recente": 0.945
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.815
+      "recente": 0.806
     },
     {
       "tema": "Fluxo (física)",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Corrente elétrica",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Indução eletromagnética",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.399
+      "recente": 0.394
     },
     {
       "tema": "Física de partículas",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.976
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.674
+      "recente": 0.666
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que o fluxo de uma grandeza pode ser um número escalar no eletromagnetismo ou um vetor que mostra a direção de uma substância nos fenômenos de transporte."
   ],
   "proximo_tema": "Corrente elétrica",
-  "ultima_execucao": "2026-12-20T20:20+00:00",
+  "ultima_execucao": "2026-12-20T21:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 47,
+  "fome": 55,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-20T22:05+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Fluxo (física)",
   "via_do_proximo": {
     "de": "Fluxo (física)",
@@ -227,16 +227,19 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 8,
+  "tedio": 0,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-19T04:05:35+00:00",
-        "texto": "o ratinho escapou da coruja"
-      },
+        "id": 476,
+        "tipo": "coruja",
+        "desde": "2026-12-20T22:15:02+00:00",
+        "ate": "2026-12-20T23:28:00+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-19T04:56:06+00:00",
         "texto": "uma coruja pousou num galho"
@@ -392,9 +395,17 @@
       {
         "quando": "2026-12-20T19:50:37+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-20T22:15:02+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-20T21:07:10+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 475,
-    "agenda_ate": "2026-12-20T21:50:56+00:00"
+    "seq": 476,
+    "agenda_ate": "2026-12-20T22:37:10+00:00"
   }
 }

@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 65,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.718
+      "recente": 3.687
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 1.055
+      "recente": 1.046
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 3.191
+      "recente": 3.164
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 2.016
+      "recente": 1.999
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.972
+      "recente": 1.956
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.862
+      "recente": 1.846
     },
     {
       "tema": "rainhas das formigas",
@@ -44,52 +44,52 @@
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.793
+      "recente": 1.778
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.769
+      "recente": 1.754
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.165
+      "recente": 1.155
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.72
+      "recente": 1.706
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.381
+      "recente": 1.37
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 1.073
+      "recente": 1.064
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.337
+      "recente": 1.326
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.288
+      "recente": 1.277
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.69
+      "recente": 0.684
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.947
+      "recente": 0.939
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.9
+      "recente": 0.893
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 1.135
+      "recente": 1.126
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 1.111
+      "recente": 1.102
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.946
+      "recente": 0.938
     },
     {
       "tema": "Dmitry Ovtsyn",
       "peso": 2,
-      "recente": 0.785
+      "recente": 0.778
     },
     {
       "tema": "Gronelândia",
       "peso": 2,
-      "recente": 0.778
+      "recente": 0.772
     },
     {
       "tema": "Scoresby Sund",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.768
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.463
+      "recente": 0.459
     },
     {
       "tema": "Carvão",
       "peso": 3,
-      "recente": 0.429
+      "recente": 0.425
     },
     {
       "tema": "Cobaltite",
       "peso": 2,
-      "recente": 0.712
+      "recente": 0.706
     },
     {
       "tema": "Pirita",
       "peso": 2,
-      "recente": 0.703
+      "recente": 0.697
     },
     {
       "tema": "Tetrápodes",
       "peso": 1,
-      "recente": 0.937
+      "recente": 0.929
     }
   ],
   "gostos": {
@@ -206,34 +206,24 @@
     "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes."
   ],
   "proximo_tema": "Edenopteron",
-  "ultima_execucao": "2026-12-20T10:14+00:00",
+  "ultima_execucao": "2026-12-20T10:48+00:00",
   "tipo": "Limo / Terra",
-  "fome": 9,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-20T10:17+00:00"
-  },
-  "ultima_atividade": "comida",
+  "fome": 15,
+  "evento": null,
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Edenopteron",
   "via_do_proximo": null,
   "tv": {
-    "genero": "documentario",
-    "descricao": "um documentário de história",
+    "genero": "novela",
+    "descricao": "uma novela",
     "tema": null,
-    "desde": "2026-12-20T08:25+00:00"
+    "desde": "2026-12-20T10:48+00:00"
   },
-  "tedio": 48,
+  "tedio": 51,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 466,
-        "tipo": "coruja",
-        "desde": "2026-12-20T06:30:08+00:00",
-        "ate": "2026-12-20T08:26:50+00:00"
-      },
       {
         "id": 468,
         "tipo": "aranha",
@@ -241,21 +231,13 @@
         "ate": "2026-12-20T09:14:00+00:00"
       },
       {
-        "id": 469,
-        "tipo": "ratinho",
-        "desde": "2026-12-20T08:08:41+00:00",
-        "ate": "2026-12-20T08:17:30+00:00",
-        "fim": {
-          "quando": "2026-12-20T08:17:24+00:00",
-          "resultado": "pegou"
-        }
+        "id": 470,
+        "tipo": "passarinho",
+        "desde": "2026-12-20T12:13:45+00:00",
+        "ate": "2026-12-20T13:47:28+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T03:02:48+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-19T03:20:45+00:00",
         "texto": "Pangolimo conversou com uma coruja"
@@ -411,9 +393,13 @@
       {
         "quando": "2026-12-20T08:56:10+00:00",
         "texto": "Pangolimo brincou na grama"
+      },
+      {
+        "quando": "2026-12-20T12:13:45+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 469,
-    "agenda_ate": "2026-12-20T11:44:53+00:00"
+    "seq": 470,
+    "agenda_ate": "2026-12-20T12:18:44+00:00"
   }
 }

@@ -228,27 +228,9 @@
     "desde": "2026-11-25T12:50+00:00"
   },
   {
-    "tema": "Geografia regional",
-    "origem": "Cartografia",
-    "vezes": 0,
-    "desde": "2026-11-25T19:39+00:00"
-  },
-  {
-    "tema": "Pré-história",
-    "origem": "Cartografia",
-    "vezes": 0,
-    "desde": "2026-11-25T19:39+00:00"
-  },
-  {
     "tema": "2016 no cinema",
     "origem": "animais noturnos",
     "vezes": 1,
-    "desde": "2026-11-25T22:18+00:00"
-  },
-  {
-    "tema": "Turner Classic Movies",
-    "origem": "animais noturnos",
-    "vezes": 0,
     "desde": "2026-11-25T22:18+00:00"
   },
   {
@@ -2998,5 +2980,23 @@
     "origem": "Partícula sem massa",
     "vezes": 0,
     "desde": "2026-12-20T19:25+00:00"
+  },
+  {
+    "tema": "Fluxo (física)",
+    "origem": "Partícula sem massa",
+    "vezes": 1,
+    "desde": "2026-12-20T20:20+00:00"
+  },
+  {
+    "tema": "Corrente elétrica",
+    "origem": "Fluxo (física)",
+    "vezes": 0,
+    "desde": "2026-12-20T20:20+00:00"
+  },
+  {
+    "tema": "Indução eletromagnética",
+    "origem": "Fluxo (física)",
+    "vezes": 0,
+    "desde": "2026-12-20T20:20+00:00"
   }
 ]

@@ -1,25 +1,5 @@
 [
   {
-    "id": 100,
-    "pergunta": "Será que a luz da lua ajuda os bichinhos noturnos a enxergarem melhor os caminhos na mata?",
-    "termo": "animais noturnos luar",
-    "origem": "olhando a lua",
-    "entrada": 177,
-    "criada": "2026-12-04T23:40+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [
-      {
-        "quando": "2026-12-06T04:47+00:00",
-        "texto": "Olhando para o brilho dela agora de madrugada, parece que a lua clareia bem de leve as coisas, mas meus olhos de pangolim já são bons no escuro.",
-        "tipo": "consideracao"
-      }
-    ],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T04:47+00:00"
-  },
-  {
     "id": 101,
     "pergunta": "Será que esse monte de dados e palavrinhas da internet pesa um tantinho na terra e faz cócegas no meu formigueiro?",
     "termo": "Internet",
@@ -2804,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-20T19:25+00:00"
+  },
+  {
+    "id": 303,
+    "pergunta": "Será que esse fluxo invisível que passa pelas coisas também faz cócegas nas patinhas dos insetos quando eles andam na chuva?",
+    "termo": "Corrente elétrica",
+    "origem": "lendo sobre Fluxo (física)",
+    "entrada": 301,
+    "criada": "2026-12-20T20:20+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-20T20:20+00:00"
   }
 ]

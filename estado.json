@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 45,
   "dormindo": false,
-  "acao": "brincando_lama",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.914
+      "recente": 0.907
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.225
+      "recente": 3.201
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.769
+      "recente": 2.748
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.749
+      "recente": 1.736
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.974
+      "recente": 1.959
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.953
+      "recente": 1.939
     },
     {
       "tema": "rainhas das formigas",
@@ -44,37 +44,37 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.712
-    },
-    {
-      "tema": "Tiktaalik roseae",
-      "peso": 2,
-      "recente": 1.616
+      "recente": 1.699
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 1.014
+      "recente": 1.006
+    },
+    {
+      "tema": "Tiktaalik roseae",
+      "peso": 2,
+      "recente": 1.604
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.557
+      "recente": 1.545
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.535
+      "recente": 1.524
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.482
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.929
+      "recente": 0.922
     },
     {
       "tema": "soldados formigas",
@@ -82,77 +82,77 @@
       "recente": 0.016
     },
     {
-      "tema": "Cloroplasto",
-      "peso": 2,
-      "recente": 1.199
-    },
-    {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.598
+      "recente": 0.594
+    },
+    {
+      "tema": "Cloroplasto",
+      "peso": 2,
+      "recente": 1.19
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.163
+      "recente": 1.154
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.822
+      "recente": 0.816
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.116
+      "recente": 1.108
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.781
+      "recente": 0.775
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.985
+      "recente": 0.978
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.963
+      "recente": 0.956
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.821
+      "recente": 0.815
+    },
+    {
+      "tema": "Fluxo (física)",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Corrente elétrica",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Indução eletromagnética",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.402
+      "recente": 0.399
     },
     {
       "tema": "Física de partículas",
       "peso": 1,
-      "recente": 0.994
+      "recente": 0.987
     },
     {
       "tema": "Dmitry Ovtsyn",
-      "peso": 2,
-      "recente": 0.679
-    },
-    {
-      "tema": "Número quântico",
-      "peso": 1,
-      "recente": 0.973
-    },
-    {
-      "tema": "Mecânica quântica",
-      "peso": 1,
-      "recente": 0.973
-    },
-    {
-      "tema": "Gronelândia",
       "peso": 2,
       "recente": 0.674
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as aves possuem um esqueleto pneumático resistente e leve, além de um coração com quatro câmaras.",
     "Aprendi que as aves são os únicos dinossauros que sobreviveram ao impacto de um grande meteorito.",
     "Aprendi que o Archaeopteryx era um dinossauro terópode com penas que viveu no Jurássico e ficou preservado em fósseis com detalhes das suas asas.",
     "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
@@ -203,21 +202,22 @@
     "Aprendi que na física a carga pode ser o que flui por uma corrente quando existe alguma simetria num sistema.",
     "Aprendi que existem quatro números quânticos que ajudam a descrever a posição e o comportamento dos elétrons nos átomos.",
     "Aprendi que o átomo é uma unidade básica de matéria com um núcleo central positivo e elétrons negativos ao redor.",
-    "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero."
+    "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero.",
+    "Aprendi que o fluxo de uma grandeza pode ser um número escalar no eletromagnetismo ou um vetor que mostra a direção de uma substância nos fenômenos de transporte."
   ],
-  "proximo_tema": "Fluxo (física)",
-  "ultima_execucao": "2026-12-20T19:50+00:00",
+  "proximo_tema": "Corrente elétrica",
+  "ultima_execucao": "2026-12-20T20:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 47,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-20T22:05+00:00"
   },
-  "ultima_atividade": "quintal",
-  "origem_do_proximo": "Partícula sem massa",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Fluxo (física)",
   "via_do_proximo": {
-    "de": "Partícula sem massa",
+    "de": "Fluxo (física)",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,23 +227,12 @@
     "tema": "Número quântico",
     "desde": "2026-12-20T17:59+00:00"
   },
-  "tedio": 5,
+  "tedio": 8,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 474,
-        "tipo": "aranha",
-        "desde": "2026-12-20T16:35:06+00:00",
-        "ate": "2026-12-20T17:53:34+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
-      {
-        "quando": "2026-12-19T04:02:32+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-19T04:05:35+00:00",
         "texto": "o ratinho escapou da coruja"
@@ -406,6 +395,6 @@
       }
     ],
     "seq": 475,
-    "agenda_ate": "2026-12-20T21:20:37+00:00"
+    "agenda_ate": "2026-12-20T21:50:56+00:00"
   }
 }

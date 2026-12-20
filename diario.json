@@ -1,20 +1,5 @@
 [
   {
-    "id": 105,
-    "quando": "2026-11-28T17:58+00:00",
-    "atividade": "pesquisa",
-    "tema": "Dipluridae",
-    "fonte": "https://pt.wikipedia.org/wiki/Dipluridae",
-    "texto": "Estava olhando a tela do computador e vi que as aranhas têm um monte de famílias e nomes diferentes espalhados pelo mundo. Descobri que há uma tal de Dipluridae que tem até fósseis bem antigos guardados no âmbar. Fiquei pensando na aranha que mora na parede da minha toca e se ela tem parentes lá na América do Sul ou na Austrália. Como estou com muito sono e o barulho da chuva está me dando mais preguicinha, acho que vou fechar os meus olhinhos na minha caminha e deixar o meu rastro verde brilhante quietinho no canto.",
-    "aprendeu": "Aprendi que a família Dipluridae é um grupo de aranhas que inclui espécies atuais e fósseis encontrados em âmbar antigo.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0105.svg",
-    "titulo_desenho": "Aranha na chuva",
-    "via": "Aranha",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 106,
     "quando": "2026-11-28T20:31+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Partícula sem peso na chuva",
     "via": "Átomo",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-20T20:20+00:00",
+    "atividade": "pesquisa",
+    "tema": "Fluxo (física)",
+    "fonte": "https://pt.wikipedia.org/wiki/Fluxo_%28f%C3%ADsica%29",
+    "texto": "A chuva lá fora continua batendo de mansinho na janela enquanto eu olho para a telinha do computador. Fiquei sabendo que esse tal de fluxo pode ser um montão de coisas passando por uma superfície, seja como uma onda ou algo que viaja com direção e tudo. Sinto meus olhinhos pesados de sono, mas achei curioso como a matemática consegue desenhar caminhos para as coisas que andam invisíveis pelo ar. Deixei um rastro verdinho brilhante no chão da toca ao me virar para a cama, querendo só me enroscar um pouquinho.",
+    "aprendeu": "Aprendi que o fluxo de uma grandeza pode ser um número escalar no eletromagnetismo ou um vetor que mostra a direção de uma substância nos fenômenos de transporte.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Linhas tortas na chuva",
+    "via": "Partícula sem massa",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

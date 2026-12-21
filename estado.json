@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 68,
+  "energia": 63,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 2.968
+      "recente": 2.947
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.623
+      "recente": 0.619
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.888
+      "recente": 1.875
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.942
+      "recente": 1.929
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.193
+      "recente": 1.185
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.58
+      "recente": 1.569
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.529
+      "recente": 1.518
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.458
+      "recente": 1.448
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.417
+      "recente": 1.407
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.384
+      "recente": 1.374
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.347
+      "recente": 1.338
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.333
+      "recente": 1.324
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.694
+      "recente": 0.689
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.172
+      "recente": 1.164
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.103
+      "recente": 1.095
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.064
+      "recente": 1.057
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.047
+      "recente": 1.04
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.02
+      "recente": 1.013
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.409
+      "recente": 0.406
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.633
+      "recente": 0.629
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.562
+      "recente": 0.558
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.534
+      "recente": 0.53
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.814
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.793
+      "recente": 0.787
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.762
+      "recente": 0.757
     },
     {
       "tema": "Bandoneón",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Aerofone",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Instrumentos musicais antigos",
       "peso": 1,
-      "recente": 0.992
+      "recente": 0.985
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que o bandoneon é um instrumento de palhetas livres inventado por Heinrich Band que usa o ar para vibrar chapas de metal e fazer som."
   ],
   "proximo_tema": "Aerofone",
-  "ultima_execucao": "2026-12-21T21:54+00:00",
+  "ultima_execucao": "2026-12-21T22:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 41,
+  "fome": 46,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Bandoneón",
   "via_do_proximo": {
     "de": "Bandoneón",
@@ -223,7 +223,7 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 50,
+  "tedio": 13,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -401,9 +401,13 @@
       {
         "quando": "2026-12-21T21:07:09+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-21T22:22:56+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 489,
-    "agenda_ate": "2026-12-21T23:24:37+00:00"
+    "agenda_ate": "2026-12-21T23:52:56+00:00"
   }
 }

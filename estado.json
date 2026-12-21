@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 49,
   "dormindo": false,
   "acao": "assistindo_tv",
   "humor": "sonolento",
@@ -9,82 +9,82 @@
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.343
+      "recente": 3.278
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.703
+      "recente": 0.689
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.129
+      "recente": 2.088
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.344
+      "recente": 1.318
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.027
+      "recente": 0.026
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.779
+      "recente": 1.745
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.722
+      "recente": 1.689
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.642
+      "recente": 1.61
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.596
+      "recente": 1.565
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.56
+      "recente": 1.53
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.516
+      "recente": 1.487
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.473
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.781
+      "recente": 0.766
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.293
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.242
+      "recente": 1.218
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.199
+      "recente": 1.176
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.18
+      "recente": 1.157
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.148
+      "recente": 1.126
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.461
+      "recente": 0.452
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.714
+      "recente": 0.7
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.634
+      "recente": 0.622
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.923
+      "recente": 0.905
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.601
+      "recente": 0.589
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.877
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.841
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.759
+      "recente": 0.744
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.726
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.962
     },
     {
       "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.962
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T13:45+00:00",
+  "ultima_execucao": "2026-12-21T15:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 46,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -222,42 +222,42 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "uma comédia",
+    "genero": "jornal",
+    "descricao": "um debate político",
     "tema": null,
-    "desde": "2026-12-21T13:45+00:00"
+    "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 61,
+  "tedio": 69,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 480,
-        "tipo": "esquilo",
-        "desde": "2026-12-21T11:23:04+00:00",
-        "ate": "2026-12-21T12:30:13+00:00"
-      },
-      {
         "id": 481,
         "tipo": "borboleta",
         "desde": "2026-12-21T14:56:08+00:00",
         "ate": "2026-12-21T16:24:08+00:00"
+      },
+      {
+        "id": 482,
+        "tipo": "passarinho",
+        "desde": "2026-12-21T15:28:58+00:00",
+        "ate": "2026-12-21T17:09:21+00:00"
+      },
+      {
+        "id": 483,
+        "tipo": "lagarta",
+        "desde": "2026-12-21T15:45:11+00:00",
+        "ate": "2026-12-21T18:24:48+00:00"
+      },
+      {
+        "id": 484,
+        "tipo": "aranha",
+        "desde": "2026-12-21T16:20:13+00:00",
+        "ate": "2026-12-21T16:52:13+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T15:25:53+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-19T15:41:17+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
-      {
-        "quando": "2026-12-19T16:34:42+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-19T16:56:45+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -405,9 +405,21 @@
       {
         "quando": "2026-12-21T14:56:08+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-21T15:28:58+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-21T15:45:11+00:00",
+        "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-21T16:20:13+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 481,
-    "agenda_ate": "2026-12-21T15:15:16+00:00"
+    "seq": 484,
+    "agenda_ate": "2026-12-21T16:36:06+00:00"
   }
 }

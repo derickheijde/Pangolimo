@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 78,
+  "energia": 75,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
-      "tema": "animais noturnos",
-      "peso": 13,
-      "recente": 0.821
+      "tema": "Comportamento animal",
+      "peso": 6,
+      "recente": 3.879
     },
     {
-      "tema": "Comportamento animal",
-      "peso": 5,
-      "recente": 2.9
+      "tema": "animais noturnos",
+      "peso": 13,
+      "recente": 0.815
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.489
+      "recente": 2.471
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.572
+      "recente": 1.56
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.921
+      "recente": 1.907
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.864
+      "recente": 1.85
     },
     {
       "tema": "rainhas das formigas",
@@ -44,47 +44,47 @@
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.826
+      "recente": 1.812
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.775
+      "recente": 1.762
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.757
+      "recente": 1.744
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.539
+      "recente": 1.528
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.913
+      "recente": 0.906
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.452
+      "recente": 1.441
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.401
+      "recente": 1.391
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.381
+      "recente": 1.371
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.341
+      "recente": 1.331
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.538
+      "recente": 0.534
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.834
+      "recente": 0.828
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.078
+      "recente": 1.07
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.037
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.741
-    },
-    {
-      "tema": "Proceratosauridae",
-      "peso": 2,
-      "recente": 1.002
+      "recente": 0.736
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.701
+      "recente": 0.696
+    },
+    {
+      "tema": "Proceratosauridae",
+      "peso": 2,
+      "recente": 0.995
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.886
+      "recente": 0.879
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.865
+      "recente": 0.859
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.735
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Michael Faraday",
       "peso": 1,
-      "recente": 0.981
+      "recente": 0.974
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.361
+      "recente": 0.358
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que a eletrostática é o estudo das cargas elétricas paradas, que começou a ser observado lá na Antiguidade com o atrito no âmbar."
   ],
   "proximo_tema": "Michael Faraday",
-  "ultima_execucao": "2026-12-21T03:06+00:00",
+  "ultima_execucao": "2026-12-21T03:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 49,
   "evento": {
     "nome": "clima",
     "tipo": "vendaval",
     "ate": "2026-12-21T04:16+00:00"
   },
-  "ultima_atividade": "clima",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Eletrostática",
   "via_do_proximo": {
     "de": "Eletrostática",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-21T02:03+00:00"
   },
-  "tedio": 36,
+  "tedio": 0,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -399,9 +399,13 @@
       {
         "quando": "2026-12-21T01:00:39+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-21T03:36:52+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
     "seq": 478,
-    "agenda_ate": "2026-12-21T04:36:39+00:00"
+    "agenda_ate": "2026-12-21T05:06:52+00:00"
   }
 }

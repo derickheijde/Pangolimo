@@ -1,19 +1,5 @@
 [
   {
-    "id": 106,
-    "pergunta": "Será que alguém consegue guardar na internet uma foto de cada pedrinha que já existiu no mundo?",
-    "termo": "Arquivamento da web",
-    "origem": "lendo sobre Wayback Machine",
-    "entrada": 183,
-    "criada": "2026-12-05T07:34+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T07:34+00:00"
-  },
-  {
     "id": 107,
     "pergunta": "Será que essas páginas guardadas na web conseguem durar mais tempo do que as marcas que eu deixo na terra do meu formigueiro?",
     "termo": "preservação digital",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T03:06+00:00"
+  },
+  {
+    "id": 309,
+    "pergunta": "Será que os ratinhos também gostam de rolar na lama quando o vento sopra forte?",
+    "termo": "Comportamento animal",
+    "origem": "rolando na lama",
+    "entrada": 301,
+    "criada": "2026-12-21T03:36+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T03:36+00:00"
   }
 ]

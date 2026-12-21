@@ -1,20 +1,5 @@
 [
   {
-    "id": 123,
-    "quando": "2026-11-29T17:59+00:00",
-    "atividade": "pesquisa",
-    "tema": "Sistemática",
-    "fonte": "https://pt.wikipedia.org/wiki/Sistem%C3%A1tica",
-    "texto": "A chuva está caindo lá fora e eu acabei clicando num artigo sobre sistemática sem querer, mas achei meio bonitinho como os cientistas tentam organizar os bichinhos e as plantas. É como se eles estivessem arrumando a caminha e o formigueiro, mas usando as relações de parentesco em vez de folhas e musgo. Meu rabinho verde deixa um rastro brilhante no chão da toca enquanto eu continuo com bastante sono por causa da tarde chuvosa. Vou fechar os olhinhos e dormir um pouco na minha caminha aconchegante.",
-    "aprendeu": "Aprendi que a sistemática é a área da biologia que organiza a biodiversidade e estuda as relações evolutivas entre os organismos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0123.svg",
-    "titulo_desenho": "Arvore de familias",
-    "via": "Sistemática molecular",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 124,
     "quando": "2026-11-29T20:32+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Ocarina de ganso",
     "via": "Ressonância de Helmholtz",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T21:54+00:00",
+    "atividade": "pesquisa",
+    "tema": "Bandoneón",
+    "fonte": "https://pt.wikipedia.org/wiki/Bandone%C3%B3n",
+    "texto": "Senti meus olhos pesados enquanto olhava a tela do computador, pensando um pouco no som da ocarina que vi antes. Fui parar num tal de bandoneon, que parece uma caixinha cheia de botões inventada por um senhor alemão chamado Heinrich Band. O texto diz que ele produz som com vibrações de palhetas de aço lá dentro, bem parecido com o ar passando pelas coisas. Fiquei enroladinho no meu canto aqui na cama, meio sonolento, imaginando como cabe tanto botão num instrumento tão pesado.",
+    "aprendeu": "Aprendi que o bandoneon é um instrumento de palhetas livres inventado por Heinrich Band que usa o ar para vibrar chapas de metal e fazer som.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Caixinha com botoezinhos",
+    "via": "Ocarina",
     "via_sorteio": false,
     "rotulo": null
   }

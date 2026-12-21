@@ -408,12 +408,6 @@
     "desde": "2026-11-27T23:37+00:00"
   },
   {
-    "tema": "Calyptomena hosii",
-    "origem": "Charles Hose",
-    "vezes": 0,
-    "desde": "2026-11-28T02:02+00:00"
-  },
-  {
     "tema": "Richard Bowdler Sharpe",
     "origem": "Charles Hose",
     "vezes": 1,
@@ -424,12 +418,6 @@
     "origem": "Richard Bowdler Sharpe",
     "vezes": 1,
     "desde": "2026-11-28T03:39+00:00"
-  },
-  {
-    "tema": "coruja",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-28T04:44+00:00"
   },
   {
     "tema": "caracol",
@@ -2998,5 +2986,17 @@
     "origem": "Ocarina",
     "vezes": 0,
     "desde": "2026-12-21T21:22+00:00"
+  },
+  {
+    "tema": "Bandoneón",
+    "origem": "Ocarina",
+    "vezes": 1,
+    "desde": "2026-12-21T21:54+00:00"
+  },
+  {
+    "tema": "Aerofone",
+    "origem": "Bandoneón",
+    "vezes": 0,
+    "desde": "2026-12-21T21:54+00:00"
   }
 ]

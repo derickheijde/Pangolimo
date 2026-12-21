@@ -3,28 +3,28 @@
   "especie": "pangolim",
   "energia": 51,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.213
+      "recente": 3.188
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.675
+      "recente": 0.67
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.046
+      "recente": 2.03
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.292
+      "recente": 1.282
     },
     {
       "tema": "rainhas das formigas",
@@ -34,57 +34,57 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.711
+      "recente": 1.698
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.655
+      "recente": 1.642
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.578
+      "recente": 1.566
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.534
+      "recente": 1.522
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.499
+      "recente": 1.487
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.458
+      "recente": 1.447
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.444
+      "recente": 1.433
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.751
+      "recente": 0.745
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.268
+      "recente": 1.258
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.194
+      "recente": 1.185
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.152
+      "recente": 1.143
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.133
+      "recente": 1.124
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.104
+      "recente": 1.095
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.443
+      "recente": 0.44
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.686
+      "recente": 0.681
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.609
+      "recente": 0.604
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.88
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.577
+      "recente": 0.573
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.859
+      "recente": 0.852
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.825
+      "recente": 0.819
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.729
+      "recente": 0.723
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.711
+      "recente": 0.705
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.937
     },
     {
       "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 0.944
+      "recente": 0.937
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T16:28+00:00",
+  "ultima_execucao": "2026-12-21T17:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 0,
+  "fome": 5,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 57,
+  "tedio": 60,
   "cena": {
     "id": 486,
     "quando": "2026-12-21T16:01:13+00:00",
@@ -296,10 +296,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T23:03:45+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-20T00:08:39+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -449,19 +445,19 @@
         "texto": "uma aranha desceu pela parede da toca"
       },
       {
+        "quando": "2026-12-21T16:28:35+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-21T16:49:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
       },
       {
         "quando": "2026-12-21T17:33:25+00:00",
         "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-21T16:28:35+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
     "seq": 487,
-    "agenda_ate": "2026-12-21T17:58:35+00:00"
+    "agenda_ate": "2026-12-21T18:30:20+00:00"
   }
 }

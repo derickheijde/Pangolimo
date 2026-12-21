@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 45,
+  "energia": 62,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,42 +9,42 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.861
+      "recente": 0.854
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.04
+      "recente": 3.015
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.609
+      "recente": 2.587
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.648
+      "recente": 1.634
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.953
+      "recente": 1.937
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.914
+      "recente": 1.898
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.86
+      "recente": 1.845
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.841
+      "recente": 1.826
     },
     {
       "tema": "rainhas das formigas",
@@ -54,32 +54,32 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.613
+      "recente": 1.6
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.957
+      "recente": 0.949
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.522
+      "recente": 1.509
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.468
+      "recente": 1.456
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.435
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.394
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.874
+      "recente": 0.867
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.564
+      "recente": 0.559
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.13
+      "recente": 1.121
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.086
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.775
+      "recente": 0.769
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.051
+      "recente": 1.042
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.735
+      "recente": 0.729
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.929
+      "recente": 0.921
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.907
+      "recente": 0.899
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.774
+      "recente": 0.768
     },
     {
       "tema": "Eletrostática",
       "peso": 1,
-      "recente": 0.986
+      "recente": 0.978
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.379
+      "recente": 0.376
     },
     {
       "tema": "Rede elétrica",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.958
     },
     {
       "tema": "Fluxo (física)",
       "peso": 1,
-      "recente": 0.951
+      "recente": 0.943
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a eletricidade estática é um desequilíbrio de cargas elétricas que se acumulam na superfície de um material até que possam se afastar."
   ],
   "proximo_tema": "Eletrostática",
-  "ultima_execucao": "2026-12-20T23:53+00:00",
+  "ultima_execucao": "2026-12-21T00:27+00:00",
   "tipo": "Limo / Terra",
-  "fome": 23,
+  "fome": 25,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Eletricidade estática",
@@ -223,7 +223,7 @@
     "tema": "Corrente elétrica",
     "desde": "2026-12-20T21:28+00:00"
   },
-  "tedio": 17,
+  "tedio": 20,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 478,
-    "agenda_ate": "2026-12-21T01:23:25+00:00"
+    "agenda_ate": "2026-12-21T01:57:33+00:00"
   }
 }

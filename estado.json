@@ -3,33 +3,33 @@
   "especie": "pangolim",
   "energia": 61,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.475
+      "recente": 3.456
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.73
+      "recente": 0.726
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.212
+      "recente": 2.2
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.398
+      "recente": 1.39
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.849
+      "recente": 1.839
     },
     {
       "tema": "rainhas das formigas",
@@ -39,57 +39,57 @@
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.79
+      "recente": 1.78
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.708
+      "recente": 1.698
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.658
+      "recente": 1.649
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.622
+      "recente": 1.613
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.577
+      "recente": 1.568
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.561
+      "recente": 1.552
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.812
+      "recente": 0.807
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.369
+      "recente": 1.361
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.291
+      "recente": 1.284
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.247
+      "recente": 1.24
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.227
+      "recente": 1.22
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.193
+      "recente": 1.186
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.48
+      "recente": 0.477
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.741
+      "recente": 0.737
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.66
+      "recente": 0.656
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.959
+      "recente": 0.954
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.929
+      "recente": 0.924
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.624
+      "recente": 0.621
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.892
+      "recente": 0.887
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.788
+      "recente": 0.784
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.769
+      "recente": 0.765
     },
     {
       "tema": "Pieter Zeeman",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     },
     {
       "tema": "Radiação eletromagnética",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.994
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Pieter Zeeman foi um físico neerlandês que ganhou o Nobel de Física por estudar radiações eletromagnéticas e o desdobramento de linhas espectrais."
   ],
   "proximo_tema": "Oscilação",
-  "ultima_execucao": "2026-12-21T11:07+00:00",
+  "ultima_execucao": "2026-12-21T11:30+00:00",
   "tipo": "Limo / Terra",
-  "fome": 53,
+  "fome": 57,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
@@ -222,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "desenho",
-    "descricao": "uma animação",
-    "tema": null,
-    "desde": "2026-12-21T09:39+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Oscilação",
+    "tema": "Oscilação",
+    "desde": "2026-12-21T11:30+00:00"
   },
-  "tedio": 46,
+  "tedio": 48,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 480,
-    "agenda_ate": "2026-12-21T12:37:51+00:00"
+    "agenda_ate": "2026-12-21T13:00:19+00:00"
   }
 }

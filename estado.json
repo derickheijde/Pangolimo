@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 49,
+  "energia": 46,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "conversando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.259
+      "recente": 3.234
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.685
+      "recente": 0.68
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.076
+      "recente": 2.06
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.311
+      "recente": 1.301
     },
     {
       "tema": "rainhas das formigas",
@@ -34,57 +34,57 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.735
+      "recente": 1.722
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.679
+      "recente": 1.666
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.601
+      "recente": 1.589
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.556
+      "recente": 1.544
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.521
+      "recente": 1.509
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.479
+      "recente": 1.468
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.465
+      "recente": 1.454
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.762
+      "recente": 0.756
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.286
+      "recente": 1.276
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.211
+      "recente": 1.202
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.16
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.15
+      "recente": 1.141
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.12
+      "recente": 1.111
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.449
+      "recente": 0.446
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.696
+      "recente": 0.691
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.618
+      "recente": 0.613
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.9
+      "recente": 0.893
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.586
+      "recente": 0.581
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.865
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.83
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.74
+      "recente": 0.734
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.722
+      "recente": 0.716
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.957
+      "recente": 0.95
     },
     {
       "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 0.957
+      "recente": 0.95
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T15:29+00:00",
+  "ultima_execucao": "2026-12-21T16:01+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
+  "fome": 55,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-21T17:25+00:00"
   },
-  "ultima_atividade": "tv",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
     "de": "Oscilação",
@@ -227,8 +227,34 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 71,
-  "cena": null,
+  "tedio": 54,
+  "cena": {
+    "id": 486,
+    "quando": "2026-12-21T16:01:13+00:00",
+    "tipo": "conversa",
+    "visitante": "borboleta",
+    "conversa": [
+      {
+        "q": "v",
+        "e": "🌼"
+      },
+      {
+        "q": "p",
+        "e": "🤔"
+      },
+      {
+        "q": "v",
+        "e": "🦋"
+      },
+      {
+        "q": "p",
+        "e": "😄"
+      }
+    ],
+    "resultado": "amizade",
+    "assunto": "brincaram de seguir flores",
+    "iniciou": "pangolimo"
+  },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
@@ -423,9 +449,13 @@
       {
         "quando": "2026-12-21T16:49:44+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-21T16:01:13+00:00",
+        "texto": "Pangolimo conversou com uma borboleta"
       }
     ],
-    "seq": 485,
-    "agenda_ate": "2026-12-21T16:59:32+00:00"
+    "seq": 486,
+    "agenda_ate": "2026-12-21T17:31:13+00:00"
   }
 }

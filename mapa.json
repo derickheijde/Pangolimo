@@ -306,12 +306,6 @@
     "desde": "2026-11-26T16:49+00:00"
   },
   {
-    "tema": "Molusco bivalve",
-    "origem": "Berbigão",
-    "vezes": 0,
-    "desde": "2026-11-26T16:49+00:00"
-  },
-  {
     "tema": "Eliezer de Carvalho Rios",
     "origem": "Berbigão",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Alfred Des Cloizeaux",
     "origem": "Michael Faraday",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-21T05:16+00:00"
+  },
+  {
+    "tema": "Mineralogia",
+    "origem": "Alfred Des Cloizeaux",
+    "vezes": 0,
+    "desde": "2026-12-21T06:17+00:00"
   }
 ]

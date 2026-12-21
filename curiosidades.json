@@ -1,19 +1,5 @@
 [
   {
-    "id": 109,
-    "pergunta": "Será que essas asas que caem da rainha das formigas viram alguma coisa útil lá no fundo da terra?",
-    "termo": "Formiga-alada",
-    "origem": "assistindo a um programa sobre rainhas das formigas",
-    "entrada": 186,
-    "criada": "2026-12-05T11:38+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T11:38+00:00"
-  },
-  {
     "id": 110,
     "pergunta": "Será que essas formigas-aladas conseguem enxergar a minha casinha e o meu rastro verde brilhante lá de cima enquanto voam nas alturas?",
     "termo": "Voo nupcial",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T05:43+00:00"
+  },
+  {
+    "id": 312,
+    "pergunta": "Será que esses cristais brilhantes que o senhor Des Cloizeaux estudava conseguem crescer no escuro igualzinho aos cogumelos lá do meu quintal?",
+    "termo": "Cristais",
+    "origem": "lendo sobre Alfred Des Cloizeaux",
+    "entrada": 301,
+    "criada": "2026-12-21T06:17+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T06:17+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 114,
-    "quando": "2026-11-29T04:48+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "A lua tá redondinha e brilhante lá em cima, iluminando de leve a grama do meu quintal. Deixei um rastro de limo verde no parapeito enquanto olhava o céu tão quieto da uma da manhã. Fiquei pensando se os esquilos também gostam de olhar a noite assim, enroladinhos na caminha deles.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0114.svg",
-    "titulo_desenho": "Lua e o rastro de limo",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 115,
     "quando": "2026-11-29T06:37+00:00",
     "atividade": "programa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Lua e janela",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T06:17+00:00",
+    "atividade": "pesquisa",
+    "tema": "Alfred Des Cloizeaux",
+    "fonte": "https://pt.wikipedia.org/wiki/Alfred_Des_Cloizeaux",
+    "texto": "São três horas da manhã e a minha energia está um pouco baixa, com cinquenta e três, então estou com bastante sono. Fiquei meio perdido clicando nas coisas e acabei lendo sobre Alfred Des Cloizeaux, que estudava minerais e cristais e a luz. Ele mexia com umas pedras que faziam a luz girar de um jeito curioso, igualzinho quando o brilho do meu limo reflete na parede escura da casinha. No fim das contas, sem querer, cliquei num link que me levou para Frank Philip Bowden.",
+    "aprendeu": "Aprendi que Alfred Des Cloizeaux foi um mineralogista francês que estudou as propriedades ópticas dos cristais e a polarização da luz.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Cristal brilhante",
+    "via": "Michael Faraday",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

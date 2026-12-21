@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 61,
   "dormindo": false,
   "acao": "desenhando",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.503
+      "recente": 3.475
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.736
+      "recente": 0.73
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.23
+      "recente": 2.212
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.409
+      "recente": 1.398
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.864
+      "recente": 1.849
     },
     {
       "tema": "rainhas das formigas",
@@ -39,57 +39,57 @@
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.804
+      "recente": 1.79
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.722
+      "recente": 1.708
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.671
+      "recente": 1.658
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.635
+      "recente": 1.622
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.59
+      "recente": 1.577
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.573
+      "recente": 1.561
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.818
+      "recente": 0.812
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.38
+      "recente": 1.369
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.291
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.257
+      "recente": 1.247
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.237
+      "recente": 1.227
     },
     {
       "tema": "soldados formigas",
@@ -99,60 +99,60 @@
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.202
+      "recente": 1.193
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.484
+      "recente": 0.48
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.747
-    },
-    {
-      "tema": "Cloroplasto",
-      "peso": 2,
-      "recente": 0.967
+      "recente": 0.741
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.665
+      "recente": 0.66
+    },
+    {
+      "tema": "Cloroplasto",
+      "peso": 2,
+      "recente": 0.959
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.936
+      "recente": 0.929
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.629
+      "recente": 0.624
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.892
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.794
+      "recente": 0.788
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.775
+      "recente": 0.769
     },
     {
-      "tema": "William Huggins",
+      "tema": "Pieter Zeeman",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Astronomia",
+      "tema": "Radiação eletromagnética",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Guanlong foi um dinossauro tiranossauróide da China que tinha uma crista parecida com uma coroa na cabeça.",
     "Aprendi que os proceratossaurídeos eram tiranossauróides primitivos, geralmente menores que os posteriores e com cristas no crânio.",
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
     "Aprendi que os melanossomos são corpúsculos celulares em forma de salsicha ou cigarro que armazenam o pigmento melanina nos bichos.",
@@ -203,21 +202,22 @@
     "Aprendi que Michael Faraday foi um químico e físico inglês que descobriu a indução eletromagnética e estudou o eletromagnetismo sem ter muita educação formal.",
     "Aprendi que Alfred Des Cloizeaux foi um mineralogista francês que estudou as propriedades ópticas dos cristais e a polarização da luz.",
     "Aprendi que Frank Philip Bowden foi um físico australiano que estudou na Tasmânia e em Cambridge.",
-    "Aprendi que William Huggins foi um astrônomo que usou a luz das estrelas e das nebulosas para descobrir do que elas são feitas."
+    "Aprendi que William Huggins foi um astrônomo que usou a luz das estrelas e das nebulosas para descobrir do que elas são feitas.",
+    "Aprendi que Pieter Zeeman foi um físico neerlandês que ganhou o Nobel de Física por estudar radiações eletromagnéticas e o desdobramento de linhas espectrais."
   ],
-  "proximo_tema": "Pieter Zeeman",
-  "ultima_execucao": "2026-12-21T10:35+00:00",
+  "proximo_tema": "Oscilação",
+  "ultima_execucao": "2026-12-21T11:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
+  "fome": 53,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-21T12:32+00:00"
   },
   "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "William Huggins",
+  "origem_do_proximo": "Pieter Zeeman",
   "via_do_proximo": {
-    "de": "William Huggins",
+    "de": "Pieter Zeeman",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,17 +227,11 @@
     "tema": null,
     "desde": "2026-12-21T09:39+00:00"
   },
-  "tedio": 43,
+  "tedio": 46,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 479,
-        "tipo": "aranha",
-        "desde": "2026-12-21T08:26:43+00:00",
-        "ate": "2026-12-21T09:01:53+00:00"
-      },
       {
         "id": 480,
         "tipo": "esquilo",
@@ -408,6 +402,6 @@
       }
     ],
     "seq": 480,
-    "agenda_ate": "2026-12-21T12:05:15+00:00"
+    "agenda_ate": "2026-12-21T12:37:51+00:00"
   }
 }

@@ -3,28 +3,28 @@
   "especie": "pangolim",
   "energia": 47,
   "dormindo": false,
-  "acao": "observando_clima",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.17
+      "recente": 3.146
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.666
+      "recente": 0.661
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.018
+      "recente": 2.003
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.275
+      "recente": 1.265
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.688
+      "recente": 1.675
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.633
+      "recente": 1.621
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.557
+      "recente": 1.545
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.513
+      "recente": 1.502
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.478
+      "recente": 1.467
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.439
+      "recente": 1.428
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.425
+      "recente": 1.414
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.741
+      "recente": 0.735
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.251
+      "recente": 1.242
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.178
+      "recente": 1.169
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.136
+      "recente": 1.127
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.118
+      "recente": 1.11
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.089
+      "recente": 1.081
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.437
+      "recente": 0.434
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.677
+      "recente": 0.672
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.601
+      "recente": 0.596
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.875
+      "recente": 0.868
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.57
+      "recente": 0.566
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.847
+      "recente": 0.841
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.814
+      "recente": 0.808
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.719
+      "recente": 0.714
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.701
+      "recente": 0.696
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.992
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.932
+      "recente": 0.925
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T17:24+00:00",
+  "ultima_execucao": "2026-12-21T17:55+00:00",
   "tipo": "Limo / Terra",
-  "fome": 9,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-21T17:25+00:00"
-  },
+  "fome": 14,
+  "evento": null,
   "ultima_atividade": "clima",
   "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 62,
+  "tedio": 65,
   "cena": {
     "id": 486,
     "quando": "2026-12-21T16:01:13+00:00",
@@ -458,6 +454,6 @@
       }
     ],
     "seq": 487,
-    "agenda_ate": "2026-12-21T18:54:05+00:00"
+    "agenda_ate": "2026-12-21T19:25:20+00:00"
   }
 }

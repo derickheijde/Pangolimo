@@ -360,22 +360,10 @@
     "desde": "2026-11-27T13:39+00:00"
   },
   {
-    "tema": "Gato-dourado-africano",
-    "origem": "Caracal (género)",
-    "vezes": 0,
-    "desde": "2026-11-27T13:39+00:00"
-  },
-  {
     "tema": "Animal",
     "origem": "Caracal (género)",
     "vezes": 1,
     "desde": "2026-11-27T14:31+00:00"
-  },
-  {
-    "tema": "Aranhas",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-27T15:15+00:00"
   },
   {
     "tema": "Teias",
@@ -2998,5 +2986,17 @@
     "origem": "Pieter Zeeman",
     "vezes": 0,
     "desde": "2026-12-21T11:07+00:00"
+  },
+  {
+    "tema": "Oscilação",
+    "origem": "Pieter Zeeman",
+    "vezes": 1,
+    "desde": "2026-12-21T12:29+00:00"
+  },
+  {
+    "tema": "Sistema dinâmico não linear",
+    "origem": "Oscilação",
+    "vezes": 0,
+    "desde": "2026-12-21T12:29+00:00"
   }
 ]

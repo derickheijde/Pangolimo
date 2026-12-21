@@ -1,35 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 66,
+  "energia": 53,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.432
+      "recente": 3.406
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.721
+      "recente": 0.716
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.185
+      "recente": 2.169
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.38
-    },
-    {
-      "tema": "Alfred Des Cloizeaux",
-      "peso": 2,
-      "recente": 1.826
+      "recente": 1.37
     },
     {
       "tema": "rainhas das formigas",
@@ -37,59 +32,59 @@
       "recente": 0.027
     },
     {
+      "tema": "Alfred Des Cloizeaux",
+      "peso": 2,
+      "recente": 1.812
+    },
+    {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.768
+      "recente": 1.755
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.673
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.638
+      "recente": 1.626
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.602
+      "recente": 1.59
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.557
+      "recente": 1.545
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.541
+      "recente": 1.53
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.801
+      "recente": 0.795
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.352
+      "recente": 1.342
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.275
+      "recente": 1.265
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.231
-    },
-    {
-      "tema": "Evolução como fato e teoria",
-      "peso": 2,
-      "recente": 1.212
+      "recente": 1.222
     },
     {
       "tema": "soldados formigas",
@@ -97,64 +92,69 @@
       "recente": 0.016
     },
     {
+      "tema": "Evolução como fato e teoria",
+      "peso": 2,
+      "recente": 1.203
+    },
+    {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.178
+      "recente": 1.169
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.474
+      "recente": 0.47
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.732
+      "recente": 0.727
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.651
+      "recente": 0.646
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.947
-    },
-    {
-      "tema": "Melanossomo",
-      "peso": 2,
-      "recente": 0.918
+      "recente": 0.94
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.617
+      "recente": 0.612
+    },
+    {
+      "tema": "Melanossomo",
+      "peso": 2,
+      "recente": 0.911
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.881
+      "recente": 0.874
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.779
+      "recente": 0.773
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.754
     },
     {
-      "tema": "Pieter Zeeman",
+      "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.987
+      "recente": 1.0
     },
     {
-      "tema": "Radiação eletromagnética",
+      "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 0.987
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que os proceratossaurídeos eram tiranossauróides primitivos, geralmente menores que os posteriores e com cristas no crânio.",
     "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
     "Aprendi que os melanossomos são corpúsculos celulares em forma de salsicha ou cigarro que armazenam o pigmento melanina nos bichos.",
     "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
@@ -203,21 +202,22 @@
     "Aprendi que Alfred Des Cloizeaux foi um mineralogista francês que estudou as propriedades ópticas dos cristais e a polarização da luz.",
     "Aprendi que Frank Philip Bowden foi um físico australiano que estudou na Tasmânia e em Cambridge.",
     "Aprendi que William Huggins foi um astrônomo que usou a luz das estrelas e das nebulosas para descobrir do que elas são feitas.",
-    "Aprendi que Pieter Zeeman foi um físico neerlandês que ganhou o Nobel de Física por estudar radiações eletromagnéticas e o desdobramento de linhas espectrais."
+    "Aprendi que Pieter Zeeman foi um físico neerlandês que ganhou o Nobel de Física por estudar radiações eletromagnéticas e o desdobramento de linhas espectrais.",
+    "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
-  "proximo_tema": "Oscilação",
-  "ultima_execucao": "2026-12-21T11:58+00:00",
+  "proximo_tema": "Ressonância de Helmholtz",
+  "ultima_execucao": "2026-12-21T12:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 19,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-21T12:32+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Pieter Zeeman",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
-    "de": "Pieter Zeeman",
+    "de": "Oscilação",
     "sorteado": false,
     "lang": "pt"
   },
@@ -227,7 +227,7 @@
     "tema": "Oscilação",
     "desde": "2026-12-21T11:30+00:00"
   },
-  "tedio": 51,
+  "tedio": 54,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 480,
-    "agenda_ate": "2026-12-21T13:28:50+00:00"
+    "agenda_ate": "2026-12-21T13:59:04+00:00"
   }
 }

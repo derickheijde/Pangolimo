@@ -1,19 +1,5 @@
 [
   {
-    "id": 114,
-    "pergunta": "Será que esse núcleo pequenininho lá no fundo da célula também dorme um soninho pesado igualzinho ao meu quando o dia amanhece?",
-    "termo": "Célula vegetal",
-    "origem": "lendo sobre Núcleo celular",
-    "entrada": 193,
-    "criada": "2026-12-05T19:40+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T19:40+00:00"
-  },
-  {
     "id": 115,
     "pergunta": "Será que essa aranha da parede gosta de ficar pendurada só olhando a luz do meu computador?",
     "termo": "comportamento de aranhas",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T11:07+00:00"
+  },
+  {
+    "id": 317,
+    "pergunta": "Será que o coraçãozinho dos passarinhos lá fora bate oscilando no mesmo ritmo da minha respiração quando estou enrolado em bola?",
+    "termo": "Batimento cardíaco",
+    "origem": "lendo sobre Oscilação",
+    "entrada": 301,
+    "criada": "2026-12-21T12:29+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T12:29+00:00"
   }
 ]

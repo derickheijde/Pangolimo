@@ -1,20 +1,5 @@
 [
   {
-    "id": 124,
-    "quando": "2026-11-29T20:32+00:00",
-    "atividade": "pesquisa",
-    "tema": "Filogenia",
-    "fonte": "https://pt.wikipedia.org/wiki/Filogenia",
-    "texto": "Ainda são 17h e o sol tá baixando devagar enquanto eu continuo aqui na luz do computador. Fiquei sabendo que essa tal de filogenia mexe com dados e historinhas de parentesco desde o nascimento das raças. Sinto um pouco de sono, mas achei curioso como tudo na natureza parece ramificar igual aos galhos daquela árvore velha lá fora. Meu limo verde brilha fraquinho na mesa enquanto eu penso em como os bichos todos se ligam.",
-    "aprendeu": "Aprendi que a filogenia estuda a relação evolutiva entre grupos de organismos por meio de dados moleculares e morfológicos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0124.svg",
-    "titulo_desenho": "Galhos da evolucao",
-    "via": "Sistemática",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 125,
     "quando": "2026-11-29T21:05+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Caixinha com botoezinhos",
     "via": "Ocarina",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T23:18+00:00",
+    "atividade": "pesquisa",
+    "tema": "Aerofone",
+    "fonte": "https://pt.wikipedia.org/wiki/Aerofone",
+    "texto": "São umas oito da noite e o quintal está bem calmo, com o meu corpinho coberto de um limo verde que brilha fraquinho no escuro. Fiquei curioso lendo no computador sobre aerofones, que são instrumentos onde o som nasce só com a vibração do ar, como a ocarina que eu gosto tanto. Descobri que eles podem ter uma coluna de ar num tubo ou funcionar de um jeito livre, sem precisar de cordas ou membranas. Fiquei imaginando o vento passando por dentro dessas coisas e fazendo barulhinhos de sopro no silêncio da noite. Sem querer, cliquei num link e fui parar numa tal de Calíope, mas ainda não sei o que é.",
+    "aprendeu": "Aprendi que um aerofone é qualquer instrumento musical em que o som é produzido pela vibração do ar sem cordas ou membranas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "O vento na ocarina",
+    "via": "Bandoneón",
     "via_sorteio": false,
     "rotulo": null
   }

@@ -420,22 +420,10 @@
     "desde": "2026-11-28T03:39+00:00"
   },
   {
-    "tema": "caracol",
-    "origem": "Moluscos",
-    "vezes": 0,
-    "desde": "2026-11-28T10:37+00:00"
-  },
-  {
     "tema": "filo",
     "origem": "Moluscos",
     "vezes": 1,
     "desde": "2026-11-28T10:37+00:00"
-  },
-  {
-    "tema": "classificação científica",
-    "origem": "Filo",
-    "vezes": 0,
-    "desde": "2026-11-28T13:51+00:00"
   },
   {
     "tema": "Aranha",
@@ -2996,7 +2984,19 @@
   {
     "tema": "Aerofone",
     "origem": "Bandoneón",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-21T21:54+00:00"
+  },
+  {
+    "tema": "Instrumentos de sopro",
+    "origem": "Aerofone",
+    "vezes": 0,
+    "desde": "2026-12-21T23:18+00:00"
+  },
+  {
+    "tema": "Acústica",
+    "origem": "Aerofone",
+    "vezes": 0,
+    "desde": "2026-12-21T23:18+00:00"
   }
 ]

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 20,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.128
+      "recente": 3.092
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.657
+      "recente": 0.649
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.991
+      "recente": 1.968
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.258
+      "recente": 1.243
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.665
+      "recente": 1.646
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.612
+      "recente": 1.593
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.536
+      "recente": 1.518
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.493
+      "recente": 1.476
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.459
+      "recente": 1.442
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.42
+      "recente": 1.404
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.406
+      "recente": 1.39
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.731
+      "recente": 0.723
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.235
+      "recente": 1.221
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.162
+      "recente": 1.149
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.121
+      "recente": 1.108
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.104
+      "recente": 1.091
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.075
+      "recente": 1.063
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.432
+      "recente": 0.427
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.668
+      "recente": 0.66
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.593
+      "recente": 0.586
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.853
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.563
+      "recente": 0.556
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.836
+      "recente": 0.826
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.803
+      "recente": 0.794
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.71
+      "recente": 0.702
     },
     {
       "tema": "Ressonância de Helmholtz",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.988
     },
     {
       "tema": "Hermann von Helmholtz",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.988
     },
     {
       "tema": "Ocarina",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.988
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que a ressonância de Helmholtz acontece quando o ar passa por uma cavidade e ressoa, produzindo som como ao soprar uma garrafa vazia."
   ],
   "proximo_tema": "Ocarina",
-  "ultima_execucao": "2026-12-21T18:18+00:00",
+  "ultima_execucao": "2026-12-21T19:06+00:00",
   "tipo": "Limo / Terra",
-  "fome": 18,
+  "fome": 26,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "dormir",
   "origem_do_proximo": "Ressonância de Helmholtz",
   "via_do_proximo": {
     "de": "Ressonância de Helmholtz",
@@ -223,43 +223,11 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 67,
-  "cena": {
-    "id": 486,
-    "quando": "2026-12-21T16:01:13+00:00",
-    "tipo": "conversa",
-    "visitante": "borboleta",
-    "conversa": [
-      {
-        "q": "v",
-        "e": "🌼"
-      },
-      {
-        "q": "p",
-        "e": "🤔"
-      },
-      {
-        "q": "v",
-        "e": "🦋"
-      },
-      {
-        "q": "p",
-        "e": "😄"
-      }
-    ],
-    "resultado": "amizade",
-    "assunto": "brincaram de seguir flores",
-    "iniciou": "pangolimo"
-  },
+  "tedio": 32,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 481,
-        "tipo": "borboleta",
-        "desde": "2026-12-21T14:56:08+00:00",
-        "ate": "2026-12-21T16:24:08+00:00"
-      },
       {
         "id": 482,
         "tipo": "passarinho",
@@ -273,12 +241,6 @@
         "ate": "2026-12-21T18:24:48+00:00"
       },
       {
-        "id": 484,
-        "tipo": "aranha",
-        "desde": "2026-12-21T16:20:13+00:00",
-        "ate": "2026-12-21T16:52:13+00:00"
-      },
-      {
         "id": 485,
         "tipo": "esquilo",
         "desde": "2026-12-21T16:49:44+00:00",
@@ -289,13 +251,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-21T17:33:25+00:00",
         "ate": "2026-12-21T18:45:38+00:00"
+      },
+      {
+        "id": 488,
+        "tipo": "passarinho",
+        "desde": "2026-12-21T20:26:12+00:00",
+        "ate": "2026-12-21T22:23:31+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-20T00:08:39+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-20T00:12:57+00:00",
         "texto": "uma coruja pousou num galho"
@@ -451,9 +415,17 @@
       {
         "quando": "2026-12-21T17:33:25+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-21T20:26:12+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-21T19:06:16+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 487,
-    "agenda_ate": "2026-12-21T19:48:59+00:00"
+    "seq": 488,
+    "agenda_ate": "2026-12-21T20:36:16+00:00"
   }
 }

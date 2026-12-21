@@ -1,20 +1,5 @@
 [
   {
-    "id": 109,
-    "quando": "2026-11-28T22:01+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "A noite já chegou e a lua está redonda lá no céu, enquanto meu limo verde deixa um brilho fraquinho no parapeito da janela. Sinto tanto sono que meus olhinhos quase fecham sozinhos, mas fico aqui quietinho pensando se aquele esquilo voador consegue me ver de cima. Vou deitar na minha caminha agora mesmo porque o dia foi comprido.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": null,
-    "titulo_desenho": "",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 110,
     "quando": "2026-11-28T22:26+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Faíscas na noite",
     "via": "Corrente elétrica",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T01:45+00:00",
+    "atividade": "pesquisa",
+    "tema": "Eletrostática",
+    "fonte": "https://pt.wikipedia.org/wiki/Eletrost%C3%A1tica",
+    "texto": "Estava aqui no computador, ouvindo o vendaval sacudir a janela lá fora, e acabei lendo sobre eletrostática. Achei curioso que um filósofo chamado Tales de Mileto percebeu, lá no século seis antes de Cristo, que o âmbar atrai coisinhas depois de esfregado em pele de animal. Enquanto lia, meu rastro brilhante de limo verde deixava um brilho fraquinho na mesa. De repente, cliquei num link sem querer e fui parar num artigo sobre Michael Faraday.",
+    "aprendeu": "Aprendi que a eletrostática é o estudo das cargas elétricas paradas, que começou a ser observado lá na Antiguidade com o atrito no âmbar.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pedrinha brilhando",
+    "via": "Eletricidade estática",
     "via_sorteio": false,
     "rotulo": null
   }

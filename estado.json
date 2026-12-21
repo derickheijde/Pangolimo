@@ -1,85 +1,90 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 62,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 88,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.854
+      "recente": 0.838
     },
     {
       "tema": "Comportamento animal",
       "peso": 5,
-      "recente": 3.015
+      "recente": 2.958
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.587
+      "recente": 2.538
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.634
+      "recente": 1.603
+    },
+    {
+      "tema": "Eletrostática",
+      "peso": 2,
+      "recente": 1.96
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.937
+      "recente": 1.901
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.898
-    },
-    {
-      "tema": "Partícula sem massa",
-      "peso": 2,
-      "recente": 1.845
-    },
-    {
-      "tema": "Átomo",
-      "peso": 2,
-      "recente": 1.826
+      "recente": 1.862
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.029
+      "recente": 0.028
+    },
+    {
+      "tema": "Partícula sem massa",
+      "peso": 2,
+      "recente": 1.81
+    },
+    {
+      "tema": "Átomo",
+      "peso": 2,
+      "recente": 1.792
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.6
+      "recente": 1.57
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.949
+      "recente": 0.931
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.509
+      "recente": 1.481
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.456
+      "recente": 1.429
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.435
+      "recente": 1.408
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.394
+      "recente": 1.368
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +94,67 @@
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.867
+      "recente": 0.851
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.559
+      "recente": 0.548
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.121
+      "recente": 1.1
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.086
+      "recente": 1.066
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.769
+      "recente": 0.755
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 1.042
+      "recente": 1.022
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.729
+      "recente": 0.715
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.921
+      "recente": 0.904
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.882
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.768
+      "recente": 0.754
     },
     {
-      "tema": "Eletrostática",
+      "tema": "Michael Faraday",
       "peso": 1,
-      "recente": 0.978
+      "recente": 1.0
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.376
+      "recente": 0.369
     },
     {
       "tema": "Rede elétrica",
       "peso": 1,
-      "recente": 0.958
-    },
-    {
-      "tema": "Fluxo (física)",
-      "peso": 1,
-      "recente": 0.943
+      "recente": 0.94
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o grupo dos terópodes surgiu há cerca de 230 milhões de anos e que as aves fazem parte dele.",
     "Aprendi que Avetheropoda é o grupo que junta alguns dinossauros carnívoros e os pássaros modernos.",
     "Aprendi que o Neovenator era um dinossauro terópode cujos primeiros ossos foram descobertos após uma tempestade na Ilha de Wight.",
     "Aprendi que o Baryonyx era um dinossauro terópode com dentes de crocodilo e uma garra grande em cada mão.",
@@ -203,18 +202,23 @@
     "Aprendi que partícula sem massa é uma partícula elementar cuja massa invariante é zero.",
     "Aprendi que o fluxo de uma grandeza pode ser um número escalar no eletromagnetismo ou um vetor que mostra a direção de uma substância nos fenômenos de transporte.",
     "Aprendi que a corrente elétrica é o fluxo ordenado de cargas elétricas se movendo juntas por um condutor.",
-    "Aprendi que a eletricidade estática é um desequilíbrio de cargas elétricas que se acumulam na superfície de um material até que possam se afastar."
+    "Aprendi que a eletricidade estática é um desequilíbrio de cargas elétricas que se acumulam na superfície de um material até que possam se afastar.",
+    "Aprendi que a eletrostática é o estudo das cargas elétricas paradas, que começou a ser observado lá na Antiguidade com o atrito no âmbar."
   ],
-  "proximo_tema": "Eletrostática",
-  "ultima_execucao": "2026-12-21T00:27+00:00",
+  "proximo_tema": "Michael Faraday",
+  "ultima_execucao": "2026-12-21T01:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 25,
-  "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Eletricidade estática",
+  "fome": 30,
+  "evento": {
+    "nome": "clima",
+    "tipo": "vendaval",
+    "ate": "2026-12-21T04:16+00:00"
+  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Eletrostática",
   "via_do_proximo": {
-    "de": "Eletricidade estática",
-    "sorteado": false,
+    "de": "Eletrostática",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -223,27 +227,11 @@
     "tema": "Corrente elétrica",
     "desde": "2026-12-20T21:28+00:00"
   },
-  "tedio": 20,
+  "tedio": 28,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 476,
-        "tipo": "coruja",
-        "desde": "2026-12-20T22:15:02+00:00",
-        "ate": "2026-12-20T23:28:00+00:00"
-      },
-      {
-        "id": 477,
-        "tipo": "ratinho",
-        "desde": "2026-12-20T22:47:18+00:00",
-        "ate": "2026-12-20T22:52:04+00:00",
-        "fim": {
-          "quando": "2026-12-20T22:51:58+00:00",
-          "resultado": "pegou"
-        }
-      },
       {
         "id": 478,
         "tipo": "coruja",
@@ -414,6 +402,6 @@
       }
     ],
     "seq": 478,
-    "agenda_ate": "2026-12-21T01:57:33+00:00"
+    "agenda_ate": "2026-12-21T03:15:51+00:00"
   }
 }

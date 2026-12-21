@@ -3,28 +3,28 @@
   "especie": "pangolim",
   "energia": 53,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.406
+      "recente": 3.362
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.716
+      "recente": 0.707
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.169
+      "recente": 2.141
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.37
+      "recente": 1.352
     },
     {
       "tema": "rainhas das formigas",
@@ -34,57 +34,57 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.812
+      "recente": 1.789
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.755
+      "recente": 1.732
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.673
+      "recente": 1.651
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.626
+      "recente": 1.605
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.59
+      "recente": 1.569
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.525
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.53
+      "recente": 1.51
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.795
+      "recente": 0.785
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.342
+      "recente": 1.325
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.265
+      "recente": 1.249
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.222
+      "recente": 1.206
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.203
+      "recente": 1.187
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.154
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.47
+      "recente": 0.464
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.727
+      "recente": 0.718
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.646
+      "recente": 0.638
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.94
+      "recente": 0.928
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.612
+      "recente": 0.604
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.911
+      "recente": 0.899
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.874
+      "recente": 0.863
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.773
+      "recente": 0.763
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.754
+      "recente": 0.744
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.987
     },
     {
       "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.987
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T12:29+00:00",
+  "ultima_execucao": "2026-12-21T13:22+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-21T12:32+00:00"
-  },
+  "fome": 28,
+  "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
@@ -227,7 +223,7 @@
     "tema": "Oscilação",
     "desde": "2026-12-21T11:30+00:00"
   },
-  "tedio": 54,
+  "tedio": 59,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -402,6 +398,6 @@
       }
     ],
     "seq": 480,
-    "agenda_ate": "2026-12-21T13:59:04+00:00"
+    "agenda_ate": "2026-12-21T14:52:56+00:00"
   }
 }

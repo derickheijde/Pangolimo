@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 20,
+  "energia": 61,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,92 +9,92 @@
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.706
+      "recente": 3.633
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.779
+      "recente": 0.764
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.361
+      "recente": 2.314
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.491
+      "recente": 1.462
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.972
+      "recente": 1.933
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.909
+      "recente": 1.871
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.028
+      "recente": 0.027
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.822
+      "recente": 1.786
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.768
+      "recente": 1.733
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.697
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.683
+      "recente": 1.65
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.666
+      "recente": 1.633
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.865
+      "recente": 0.848
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.46
+      "recente": 1.431
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.377
+      "recente": 1.35
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.329
+      "recente": 1.303
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.309
+      "recente": 1.283
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.272
+      "recente": 1.247
     },
     {
       "tema": "soldados formigas",
@@ -104,57 +104,57 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.511
+      "recente": 0.501
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.792
+      "recente": 0.776
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.003
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.703
+      "recente": 0.689
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.991
+      "recente": 0.971
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.666
+      "recente": 0.653
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.951
+      "recente": 0.932
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.84
+      "recente": 0.823
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.82
+      "recente": 0.804
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.702
+      "recente": 0.688
     },
     {
       "tema": "Frank Philip Bowden",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.98
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Frank Philip Bowden foi um físico australiano que estudou na Tasmânia e em Cambridge."
   ],
   "proximo_tema": "William Huggins",
-  "ultima_execucao": "2026-12-21T06:43+00:00",
+  "ultima_execucao": "2026-12-21T08:05+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 32,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Frank Philip Bowden",
@@ -223,16 +223,19 @@
     "tema": null,
     "desde": "2026-12-21T04:11+00:00"
   },
-  "tedio": 19,
+  "tedio": 27,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-19T11:55:41+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
+        "id": 479,
+        "tipo": "aranha",
+        "desde": "2026-12-21T08:26:43+00:00",
+        "ate": "2026-12-21T09:01:53+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-19T12:22:40+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -388,9 +391,13 @@
       {
         "quando": "2026-12-21T03:36:52+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-21T08:26:43+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
-    "seq": 478,
-    "agenda_ate": "2026-12-21T08:13:19+00:00"
+    "seq": 479,
+    "agenda_ate": "2026-12-21T09:35:48+00:00"
   }
 }

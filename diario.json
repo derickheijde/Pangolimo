@@ -1,20 +1,5 @@
 [
   {
-    "id": 115,
-    "quando": "2026-11-29T06:37+00:00",
-    "atividade": "programa",
-    "tema": "Cavalinha (planta)",
-    "fonte": "https://pt.wikipedia.org/wiki/Cavalinha_%28planta%29",
-    "texto": "A televisão estava ligada na sala com uma luz meio fraca, enquanto meus olhos piscavam devagar de sono. Vi um programa sobre uma plantinha chamada cavalinha, que tem uns nomes engraçados como rabo de cavalo e milho de cobra. Aprendi que ela faz parte de um grupo bem antigo que já existia lá no tempo do período Carbônico, junto com aquelas florestas grandonas. Fiquei imaginando se essas plantinhas espalhadas por aí lembram de como a terra era antigamente.",
-    "aprendeu": "Aprendi que as cavalinhas são plantas que já existiam no período Carbônico, quando a Terra era cheia de pântanos e grandes florestas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0115.svg",
-    "titulo_desenho": "Plantinha da TV",
-    "via": "Carbónico",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 116,
     "quando": "2026-11-29T09:07+00:00",
     "atividade": "programa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Cristal brilhante",
     "via": "Michael Faraday",
+    "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T06:43+00:00",
+    "atividade": "pesquisa",
+    "tema": "Frank Philip Bowden",
+    "fonte": "https://pt.wikipedia.org/wiki/Frank_Philip_Bowden",
+    "texto": "São três horas da madrugada e o meu corpinho verde-limo está pesando de tanto sono, mas ainda fiquei olhando para a tela do computador. Cliquei sem querer num lugar que falava de um tal de Frank Philip Bowden, um físico australiano que estudou longe, lá na Tasmânia e em Cambridge. Ele tirou vários graus de estudo e cientistas estudavam coisas bem sérias por lá. Deixei um rastro brilhante no chão da casinha enquanto andava devagar até a minha caminha. Só queria fechar os olhinhos e me enrolar bem direitinho na minha bola.",
+    "aprendeu": "Aprendi que Frank Philip Bowden foi um físico australiano que estudou na Tasmânia e em Cambridge.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Físico e Tasmânia",
+    "via": "Alfred Des Cloizeaux",
     "via_sorteio": true,
     "rotulo": null
   }

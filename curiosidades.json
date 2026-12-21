@@ -1,19 +1,5 @@
 [
   {
-    "id": 110,
-    "pergunta": "Será que essas formigas-aladas conseguem enxergar a minha casinha e o meu rastro verde brilhante lá de cima enquanto voam nas alturas?",
-    "termo": "Voo nupcial",
-    "origem": "lendo sobre Formiga-alada",
-    "entrada": 187,
-    "criada": "2026-12-05T12:41+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T12:41+00:00"
-  },
-  {
     "id": 111,
     "pergunta": "Será que esse fungo que as saúvas cultivam no escuro cresce parecido com os cogumelos que nascem perto da árvore do meu quintal?",
     "termo": "Fungo",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T06:17+00:00"
+  },
+  {
+    "id": 313,
+    "pergunta": "Será que esse físico Frank Philip Bowden também gostava de caminhar no escuro da noite que nem eu faço?",
+    "termo": "Frank Philip Bowden",
+    "origem": "lendo sobre Frank Philip Bowden",
+    "entrada": 301,
+    "criada": "2026-12-21T06:43+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T06:43+00:00"
   }
 ]

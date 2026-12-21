@@ -312,18 +312,6 @@
     "desde": "2026-11-26T19:20+00:00"
   },
   {
-    "tema": "Malacologia",
-    "origem": "Eliezer de Carvalho Rios",
-    "vezes": 0,
-    "desde": "2026-11-26T19:20+00:00"
-  },
-  {
-    "tema": "Museu Oceanográfico",
-    "origem": "Eliezer de Carvalho Rios",
-    "vezes": 0,
-    "desde": "2026-11-26T19:20+00:00"
-  },
-  {
     "tema": "Nicolas Vilhar",
     "origem": "Eliezer de Carvalho Rios",
     "vezes": 1,
@@ -334,12 +322,6 @@
     "origem": "Nicolas Vilhar",
     "vezes": 1,
     "desde": "2026-11-26T19:50+00:00"
-  },
-  {
-    "tema": "Fronteira Brasil-Guiana",
-    "origem": "Rio Grande do Sul",
-    "vezes": 0,
-    "desde": "2026-11-26T21:09+00:00"
   },
   {
     "tema": "Fronteira Brasil–Guiana",
@@ -2998,5 +2980,23 @@
     "origem": "Alfred Des Cloizeaux",
     "vezes": 0,
     "desde": "2026-12-21T06:17+00:00"
+  },
+  {
+    "tema": "Frank Philip Bowden",
+    "origem": "Alfred Des Cloizeaux",
+    "vezes": 1,
+    "desde": "2026-12-21T06:43+00:00"
+  },
+  {
+    "tema": "Física",
+    "origem": "Frank Philip Bowden",
+    "vezes": 0,
+    "desde": "2026-12-21T06:43+00:00"
+  },
+  {
+    "tema": "Universidade de Cambridge",
+    "origem": "Frank Philip Bowden",
+    "vezes": 0,
+    "desde": "2026-12-21T06:43+00:00"
   }
 ]

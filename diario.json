@@ -1,20 +1,5 @@
 [
   {
-    "id": 117,
-    "quando": "2026-11-29T10:09+00:00",
-    "atividade": "pesquisa",
-    "tema": "Pteridophyta",
-    "fonte": "https://pt.wikipedia.org/wiki/Pteridophyta",
-    "texto": "Estava olhando a tela do computador e vi que as cavalinhas, que eu já achava tão legais, entram num grupo chamado pteridófitas junto com as samambaias. Achei curioso que elas não têm sementes e crescem soltando esporos, bem quietinhas na terra úmida. O meu corpinho verde-limo foi ficando bem pesado de sono enquanto eu lia sobre os caulis e as raízes delas. Acho que vou fechar os olhinhos agora e me enrolar na cama para descansar.",
-    "aprendeu": "Aprendi que as pteridófitas são um grupo de plantas sem sementes que inclui as cavalinhas e as samambaias.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0117.svg",
-    "titulo_desenho": "Cavalinha e samambaia de giz",
-    "via": "Equisetum hyemale",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 118,
     "quando": "2026-11-29T15:01+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Chuva no quintal",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T10:35+00:00",
+    "atividade": "pesquisa",
+    "tema": "William Huggins",
+    "fonte": "https://pt.wikipedia.org/wiki/William_Huggins",
+    "texto": "A chuva ainda cai lá fora na janela e eu acabei de ler sobre esse senhor chamado William Huggins, que olhava pras estrelas lá longe de Londres. Ele descobriu que algumas manchas no céu são feitas de gás e outras são de estrelas, usando a luz que brilha lá no alto. Eu acho tão bonito pensar que a luz viaja tudo isso até chegar aqui, enquanto eu deixo meu rastro verdinho brilhando no chão da toca. Fiquei imaginando se as estrelas também têm um soninho pesado igual ao meu quando o dia amanhece.",
+    "aprendeu": "Aprendi que William Huggins foi um astrônomo que usou a luz das estrelas e das nebulosas para descobrir do que elas são feitas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "estrela brilhando na janela",
+    "via": "Frank Philip Bowden",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

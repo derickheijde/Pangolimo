@@ -330,12 +330,6 @@
     "desde": "2026-11-26T22:13+00:00"
   },
   {
-    "tema": "Monte Roraima",
-    "origem": "Fronteira Brasil–Guiana",
-    "vezes": 0,
-    "desde": "2026-11-26T22:13+00:00"
-  },
-  {
     "tema": "Rio Rupunúni",
     "origem": "Fronteira Brasil–Guiana",
     "vezes": 1,
@@ -345,12 +339,6 @@
     "tema": "Savana",
     "origem": "Rio Rupunúni",
     "vezes": 1,
-    "desde": "2026-11-27T01:44+00:00"
-  },
-  {
-    "tema": "Guiana",
-    "origem": "Rio Rupunúni",
-    "vezes": 0,
     "desde": "2026-11-27T01:44+00:00"
   },
   {
@@ -2998,5 +2986,17 @@
     "origem": "Frank Philip Bowden",
     "vezes": 0,
     "desde": "2026-12-21T06:43+00:00"
+  },
+  {
+    "tema": "William Huggins",
+    "origem": "Frank Philip Bowden",
+    "vezes": 1,
+    "desde": "2026-12-21T10:35+00:00"
+  },
+  {
+    "tema": "Estrelas",
+    "origem": "William Huggins",
+    "vezes": 0,
+    "desde": "2026-12-21T10:35+00:00"
   }
 ]

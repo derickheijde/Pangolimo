@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 56,
+  "energia": 53,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "olhando_lua",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.786
+      "recente": 3.761
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.796
+      "recente": 0.791
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.412
+      "recente": 2.396
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.523
+      "recente": 1.513
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.95
+      "recente": 1.937
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.861
+      "recente": 1.849
     },
     {
       "tema": "rainhas das formigas",
@@ -44,52 +44,52 @@
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.806
+      "recente": 1.794
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.769
+      "recente": 1.757
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.719
+      "recente": 1.708
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.702
+      "recente": 1.691
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.491
+      "recente": 1.481
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.884
+      "recente": 0.878
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.398
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.357
+      "recente": 1.348
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.337
+      "recente": 1.328
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.3
+      "recente": 1.291
     },
     {
       "tema": "soldados formigas",
@@ -99,62 +99,62 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.521
+      "recente": 0.518
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.809
+      "recente": 0.804
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.045
+      "recente": 1.038
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.718
+      "recente": 0.713
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.012
+      "recente": 1.005
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.68
+      "recente": 0.676
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.858
+      "recente": 0.852
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.832
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.717
+      "recente": 0.712
     },
     {
       "tema": "Eletromagnetismo",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Michael Faraday foi um químico e físico inglês que descobriu a indução eletromagnética e estudou o eletromagnetismo sem ter muita educação formal."
   ],
   "proximo_tema": "Alfred Des Cloizeaux",
-  "ultima_execucao": "2026-12-21T05:16+00:00",
+  "ultima_execucao": "2026-12-21T05:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 16,
   "evento": null,
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "lua",
   "origem_do_proximo": "Michael Faraday",
   "via_do_proximo": {
     "de": "Michael Faraday",
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-21T04:11+00:00"
   },
-  "tedio": 10,
+  "tedio": 13,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -391,6 +391,6 @@
       }
     ],
     "seq": 478,
-    "agenda_ate": "2026-12-21T06:46:09+00:00"
+    "agenda_ate": "2026-12-21T07:13:28+00:00"
   }
 }

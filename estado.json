@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 77,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.036
+      "recente": 3.01
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.637
+      "recente": 0.632
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.932
+      "recente": 1.915
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.221
+      "recente": 1.21
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.616
+      "recente": 1.602
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.564
+      "recente": 1.551
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.491
+      "recente": 1.478
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.449
+      "recente": 1.437
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.404
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.367
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.365
+      "recente": 1.353
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.71
+      "recente": 0.704
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.199
+      "recente": 1.189
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.129
+      "recente": 1.119
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.088
+      "recente": 1.079
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.071
+      "recente": 1.062
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.044
+      "recente": 1.035
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.419
+      "recente": 0.415
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.648
+      "recente": 0.642
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.575
+      "recente": 0.57
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.838
+      "recente": 0.831
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.546
+      "recente": 0.541
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.811
+      "recente": 0.804
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.78
+      "recente": 0.773
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.683
     },
     {
       "tema": "Ressonância de Helmholtz",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     },
     {
       "tema": "Hermann von Helmholtz",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     },
     {
       "tema": "Ocarina",
       "peso": 1,
-      "recente": 0.971
+      "recente": 0.963
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a ressonância de Helmholtz acontece quando o ar passa por uma cavidade e ressoa, produzindo som como ao soprar uma garrafa vazia."
   ],
   "proximo_tema": "Ocarina",
-  "ultima_execucao": "2026-12-21T20:21+00:00",
+  "ultima_execucao": "2026-12-21T20:56+00:00",
   "tipo": "Limo / Terra",
-  "fome": 32,
+  "fome": 34,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Ressonância de Helmholtz",
@@ -223,23 +223,11 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 40,
+  "tedio": 44,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 483,
-        "tipo": "lagarta",
-        "desde": "2026-12-21T15:45:11+00:00",
-        "ate": "2026-12-21T18:24:48+00:00"
-      },
-      {
-        "id": 487,
-        "tipo": "passarinho",
-        "desde": "2026-12-21T17:33:25+00:00",
-        "ate": "2026-12-21T18:45:38+00:00"
-      },
       {
         "id": 488,
         "tipo": "passarinho",
@@ -416,6 +404,6 @@
       }
     ],
     "seq": 489,
-    "agenda_ate": "2026-12-21T21:51:16+00:00"
+    "agenda_ate": "2026-12-21T22:26:57+00:00"
   }
 }

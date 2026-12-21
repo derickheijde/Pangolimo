@@ -1,19 +1,5 @@
 [
   {
-    "id": 115,
-    "pergunta": "Será que essa aranha da parede gosta de ficar pendurada só olhando a luz do meu computador?",
-    "termo": "comportamento de aranhas",
-    "origem": "conversando com uma aranha",
-    "entrada": 194,
-    "criada": "2026-12-05T20:12+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T20:12+00:00"
-  },
-  {
     "id": 116,
     "pergunta": "Será que essas correntes de aminoácidos das proteínas brilham no escuro igualzinho ao meu limo verde?",
     "termo": "Aminoácidos",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T12:29+00:00"
+  },
+  {
+    "id": 318,
+    "pergunta": "Será que essas gotinhas de chuva que caem na garoa carregam alguma carga elétrica pequenininha até a grama do quintal?",
+    "termo": "eletricidade na chuva",
+    "origem": "observando o tempo pela janela",
+    "entrada": 301,
+    "criada": "2026-12-21T17:24+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T17:24+00:00"
   }
 ]

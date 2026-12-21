@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 51,
+  "energia": 47,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.188
+      "recente": 3.17
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.67
+      "recente": 0.666
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.03
+      "recente": 2.018
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.282
+      "recente": 1.275
     },
     {
       "tema": "rainhas das formigas",
@@ -34,57 +34,47 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.698
+      "recente": 1.688
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.642
+      "recente": 1.633
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.566
+      "recente": 1.557
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.522
+      "recente": 1.513
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.487
+      "recente": 1.478
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.447
+      "recente": 1.439
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.433
+      "recente": 1.425
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.745
+      "recente": 0.741
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.258
-    },
-    {
-      "tema": "Tiktaalik roseae",
-      "peso": 2,
-      "recente": 1.185
-    },
-    {
-      "tema": "História da paleontologia",
-      "peso": 2,
-      "recente": 1.143
+      "recente": 1.251
     },
     {
       "tema": "soldados formigas",
@@ -92,69 +82,79 @@
       "recente": 0.016
     },
     {
+      "tema": "Tiktaalik roseae",
+      "peso": 2,
+      "recente": 1.178
+    },
+    {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 1.136
+    },
+    {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.124
+      "recente": 1.118
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.095
+      "recente": 1.089
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.44
+      "recente": 0.437
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.681
+      "recente": 0.677
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.604
+      "recente": 0.601
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.88
+      "recente": 0.875
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.573
+      "recente": 0.57
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.847
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.819
+      "recente": 0.814
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.723
+      "recente": 0.719
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.705
+      "recente": 0.701
+    },
+    {
+      "tema": "Meteorologia",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.937
-    },
-    {
-      "tema": "Sistema dinâmico não linear",
-      "peso": 1,
-      "recente": 0.937
+      "recente": 0.932
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T17:00+00:00",
+  "ultima_execucao": "2026-12-21T17:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 5,
+  "fome": 9,
   "evento": {
     "nome": "clima",
     "tipo": "garoa",
     "ate": "2026-12-21T17:25+00:00"
   },
-  "ultima_atividade": "cupinzeiro",
+  "ultima_atividade": "clima",
   "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
     "de": "Oscilação",
@@ -227,7 +227,7 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 60,
+  "tedio": 62,
   "cena": {
     "id": 486,
     "quando": "2026-12-21T16:01:13+00:00",
@@ -458,6 +458,6 @@
       }
     ],
     "seq": 487,
-    "agenda_ate": "2026-12-21T18:30:20+00:00"
+    "agenda_ate": "2026-12-21T18:54:05+00:00"
   }
 }

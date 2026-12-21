@@ -1,20 +1,5 @@
 [
   {
-    "id": 120,
-    "quando": "2026-11-29T16:28+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fiquei ali no quintal olhando para uma lagarta que andava bem devagarzinho na casca da árvore. Minhas patinhas estavam meio pesadas de sono e eu só queria ficar enroladinho na lama, mas fiquei curioso com os passinhos dela. Ela parecia nem ligar para o meu rastro verde brilhante que passava por perto.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": null,
-    "titulo_desenho": "",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "observando uma lagarta"
-  },
-  {
     "id": 121,
     "quando": "2026-11-29T17:05+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Vai e vem tortinho",
     "via": "Pieter Zeeman",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T17:24+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "Estou aqui sentado na janela vendo a garoa cair bem fina lá no quintal enquanto o meu corpinho verde-limo deixa um brilho fraquinho na madeira. A energia de hoje está meio baixa e eu sinto um soninho manso descendo, mas fico olhando as gotinhas caírem na grama molhada. Fico me perguntando se essa água fria que cai do céu tem alguma ligação com a eletricidade estática que eu aprendi antes.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Garoa verde no quintal",
+    "via": null,
+    "via_sorteio": null,
     "rotulo": null
   }
 ]

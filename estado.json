@@ -1,40 +1,40 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 76,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.846
+      "recente": 3.816
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.808
+      "recente": 0.802
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.45
+      "recente": 2.431
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.547
+      "recente": 1.535
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.891
+      "recente": 1.876
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.834
+      "recente": 1.82
     },
     {
       "tema": "rainhas das formigas",
@@ -44,47 +44,47 @@
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.797
+      "recente": 1.783
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.747
+      "recente": 1.733
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.729
+      "recente": 1.716
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.515
+      "recente": 1.503
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.898
+      "recente": 0.891
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.429
+      "recente": 1.418
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.379
+      "recente": 1.368
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.359
+      "recente": 1.348
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.32
+      "recente": 1.31
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.529
+      "recente": 0.525
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.821
+      "recente": 0.815
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 1.061
+      "recente": 1.053
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 1.028
+      "recente": 1.02
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.73
+      "recente": 0.724
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.69
+      "recente": 0.685
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.987
+      "recente": 0.979
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.872
+      "recente": 0.865
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.852
+      "recente": 0.845
     },
     {
       "tema": "Instinto",
       "peso": 2,
-      "recente": 0.729
+      "recente": 0.723
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.985
+      "recente": 0.977
     },
     {
       "tema": "Michael Faraday",
       "peso": 1,
-      "recente": 0.966
+      "recente": 0.958
     },
     {
       "tema": "Argilito",
       "peso": 3,
-      "recente": 0.355
+      "recente": 0.352
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que a eletrostática é o estudo das cargas elétricas paradas, que começou a ser observado lá na Antiguidade com o atrito no âmbar."
   ],
   "proximo_tema": "Michael Faraday",
-  "ultima_execucao": "2026-12-21T04:11+00:00",
+  "ultima_execucao": "2026-12-21T04:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 55,
-  "evento": {
-    "nome": "clima",
-    "tipo": "vendaval",
-    "ate": "2026-12-21T04:16+00:00"
-  },
-  "ultima_atividade": "tv",
+  "fome": 5,
+  "evento": null,
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Eletrostática",
   "via_do_proximo": {
     "de": "Eletrostática",
@@ -227,18 +223,11 @@
     "tema": null,
     "desde": "2026-12-21T04:11+00:00"
   },
-  "tedio": 4,
+  "tedio": 7,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 478,
-        "tipo": "coruja",
-        "desde": "2026-12-21T01:00:39+00:00",
-        "ate": "2026-12-21T02:36:21+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-19T11:55:41+00:00",
@@ -402,6 +391,6 @@
       }
     ],
     "seq": 478,
-    "agenda_ate": "2026-12-21T05:41:21+00:00"
+    "agenda_ate": "2026-12-21T06:13:24+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 107,
-    "pergunta": "Será que essas páginas guardadas na web conseguem durar mais tempo do que as marcas que eu deixo na terra do meu formigueiro?",
-    "termo": "preservação digital",
-    "origem": "lendo sobre Arquivamento da web",
-    "entrada": 184,
-    "criada": "2026-12-05T07:59+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T07:59+00:00"
-  },
-  {
     "id": 108,
     "pergunta": "Será que os desenhos que eu faço com giz de cera e prego no mural já passam a ser protegidos como obras minhas?",
     "termo": "Proteção de direitos autorais de desenhos",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T03:36+00:00"
+  },
+  {
+    "id": 310,
+    "pergunta": "Será que esse tal de Michael Faraday também gostava de ficar quietinho no escuro da noite para pensar nas coisas?",
+    "termo": "Michael Faraday",
+    "origem": "lendo sobre Michael Faraday",
+    "entrada": 301,
+    "criada": "2026-12-21T05:16+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T05:16+00:00"
   }
 ]

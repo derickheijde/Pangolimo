@@ -276,18 +276,6 @@
     "desde": "2026-11-26T06:43+00:00"
   },
   {
-    "tema": "Borboletas",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-26T09:50+00:00"
-  },
-  {
-    "tema": "Voo de insetos",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-26T09:50+00:00"
-  },
-  {
     "tema": "Tardigrada",
     "origem": "Animais no espaço",
     "vezes": 1,
@@ -2990,7 +2978,7 @@
   {
     "tema": "Michael Faraday",
     "origem": "Eletrostática",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-21T01:45+00:00"
   },
   {
@@ -2998,5 +2986,17 @@
     "origem": null,
     "vezes": 0,
     "desde": "2026-12-21T03:06+00:00"
+  },
+  {
+    "tema": "Eletromagnetismo",
+    "origem": "Michael Faraday",
+    "vezes": 0,
+    "desde": "2026-12-21T05:16+00:00"
+  },
+  {
+    "tema": "Alfred Des Cloizeaux",
+    "origem": "Michael Faraday",
+    "vezes": 0,
+    "desde": "2026-12-21T05:16+00:00"
   }
 ]

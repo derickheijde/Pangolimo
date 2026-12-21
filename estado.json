@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 53,
+  "energia": 51,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.362
+      "recente": 3.343
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.707
+      "recente": 0.703
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.141
+      "recente": 2.129
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.352
+      "recente": 1.344
     },
     {
       "tema": "rainhas das formigas",
@@ -34,57 +34,57 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.789
+      "recente": 1.779
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.732
+      "recente": 1.722
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.651
+      "recente": 1.642
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.605
+      "recente": 1.596
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.569
+      "recente": 1.56
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.525
+      "recente": 1.516
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.51
+      "recente": 1.502
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.785
+      "recente": 0.781
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.325
+      "recente": 1.318
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.249
+      "recente": 1.242
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.206
+      "recente": 1.199
     },
     {
       "tema": "soldados formigas",
@@ -94,67 +94,67 @@
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.187
+      "recente": 1.18
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.154
+      "recente": 1.148
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.464
+      "recente": 0.461
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.718
+      "recente": 0.714
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.638
+      "recente": 0.634
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.928
+      "recente": 0.923
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.604
+      "recente": 0.601
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.899
+      "recente": 0.894
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.863
+      "recente": 0.858
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.763
+      "recente": 0.759
     },
     {
       "tema": "Archaeopteryx",
       "peso": 2,
-      "recente": 0.744
+      "recente": 0.74
     },
     {
       "tema": "Oscilação",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.981
     },
     {
       "tema": "Sistema dinâmico não linear",
       "peso": 1,
-      "recente": 0.987
+      "recente": 0.981
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
   ],
   "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T13:22+00:00",
+  "ultima_execucao": "2026-12-21T13:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 32,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-21T17:25+00:00"
+  },
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Oscilação",
   "via_do_proximo": {
     "de": "Oscilação",
@@ -218,12 +222,12 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Oscilação",
-    "tema": "Oscilação",
-    "desde": "2026-12-21T11:30+00:00"
+    "genero": "comedia",
+    "descricao": "uma comédia",
+    "tema": null,
+    "desde": "2026-12-21T13:45+00:00"
   },
-  "tedio": 59,
+  "tedio": 61,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -233,13 +237,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-21T11:23:04+00:00",
         "ate": "2026-12-21T12:30:13+00:00"
+      },
+      {
+        "id": 481,
+        "tipo": "borboleta",
+        "desde": "2026-12-21T14:56:08+00:00",
+        "ate": "2026-12-21T16:24:08+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-19T15:10:25+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-19T15:25:53+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -395,9 +401,13 @@
       {
         "quando": "2026-12-21T11:23:04+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-21T14:56:08+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 480,
-    "agenda_ate": "2026-12-21T14:52:56+00:00"
+    "seq": 481,
+    "agenda_ate": "2026-12-21T15:15:16+00:00"
   }
 }

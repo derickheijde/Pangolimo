@@ -270,12 +270,6 @@
     "desde": "2026-11-26T06:14+00:00"
   },
   {
-    "tema": "Espaço intergaláctico",
-    "origem": "Viagem só de ida",
-    "vezes": 0,
-    "desde": "2026-11-26T06:43+00:00"
-  },
-  {
     "tema": "Animais no espaço",
     "origem": "Viagem só de ida",
     "vezes": 1,
@@ -2998,5 +2992,11 @@
     "origem": "Eletrostática",
     "vezes": 0,
     "desde": "2026-12-21T01:45+00:00"
+  },
+  {
+    "tema": "Meteorologia",
+    "origem": null,
+    "vezes": 0,
+    "desde": "2026-12-21T03:06+00:00"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 105,
-    "pergunta": "Será que essas caixas de disco rígido pesam tanto quanto o meu formigueiro cheio de terra?",
-    "termo": "Disco rígido",
-    "origem": "assistindo a um programa sobre Disco rígido",
-    "entrada": 182,
-    "criada": "2026-12-05T06:40+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T06:40+00:00"
-  },
-  {
     "id": 106,
     "pergunta": "Será que alguém consegue guardar na internet uma foto de cada pedrinha que já existiu no mundo?",
     "termo": "Arquivamento da web",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T01:45+00:00"
+  },
+  {
+    "id": 308,
+    "pergunta": "Será que esse vendaval lá fora consegue carregar folhas e poeira para cima das nuvens mais altas?",
+    "termo": "vento forte",
+    "origem": "observando o tempo pela janela",
+    "entrada": 301,
+    "criada": "2026-12-21T03:06+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T03:06+00:00"
   }
 ]

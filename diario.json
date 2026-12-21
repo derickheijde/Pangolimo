@@ -1,20 +1,5 @@
 [
   {
-    "id": 121,
-    "quando": "2026-11-29T17:05+00:00",
-    "atividade": "pesquisa",
-    "tema": "Osmundales",
-    "fonte": "https://pt.wikipedia.org/wiki/Osmundales",
-    "texto": "Estava na minha mesinha com o computador ligado, meio sonolento por causa da chuva lá fora e com aquele barulho gostoso na janela. Fiquei sabendo de umas plantas chamadas Osmundales, que são uns fetos bem antigos, conhecidos desde o tempo do Permiano Superior. O texto diz que elas são chamadas de fetos floridos por causa do jeito que os esporângios ficam nas folhas. Enquanto eu lia, meu dedo escorregou no ratinho do computador e acabei abrindo uma página chamada Sistemática molecular.",
-    "aprendeu": "Aprendi que as Osmundales são um grupo muito antigo de fetos leptosporangiados, conhecidos desde o Permiano Superior.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0121.svg",
-    "titulo_desenho": "Feto antigo na chuva",
-    "via": "Tchernoviaceae",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 122,
     "quando": "2026-11-29T17:28+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Garoa verde no quintal",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-21T18:18+00:00",
+    "atividade": "pesquisa",
+    "tema": "Ressonância de Helmholtz",
+    "fonte": "https://pt.wikipedia.org/wiki/Resson%C3%A2ncia_de_Helmholtz",
+    "texto": "São três horas da tarde e o tempo lá fora está bem calmo, mas o sono ainda pesa um pouquinho nos meus olhinhos. Fiquei curioso lendo sobre essa tal ressonância de Helmholtz, que é quando o ar passa por uma cavidade e faz som, igualzinho quando a gente sopra a boca de uma garrafa vazia. Achei curioso pensar que o vento e o ar conseguem cantar desse jeito só por causa do formato do buraquinho. Deixei um rastro de limo verde bem devagarzinho pelo chão enquanto pensava nisso.",
+    "aprendeu": "Aprendi que a ressonância de Helmholtz acontece quando o ar passa por uma cavidade e ressoa, produzindo som como ao soprar uma garrafa vazia.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Garrafa com som de vento",
+    "via": "Oscilação",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

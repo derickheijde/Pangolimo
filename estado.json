@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 47,
+  "energia": 27,
   "dormindo": false,
-  "acao": "pesquisando",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 3.146
+      "recente": 3.128
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.661
+      "recente": 0.657
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 2.003
+      "recente": 1.991
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.265
+      "recente": 1.258
     },
     {
       "tema": "rainhas das formigas",
@@ -34,47 +34,47 @@
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.675
+      "recente": 1.665
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.621
+      "recente": 1.612
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.536
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.502
+      "recente": 1.493
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.467
+      "recente": 1.459
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.428
+      "recente": 1.42
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.414
+      "recente": 1.406
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.735
+      "recente": 0.731
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.242
+      "recente": 1.235
     },
     {
       "tema": "soldados formigas",
@@ -84,77 +84,77 @@
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.162
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.127
+      "recente": 1.121
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.11
+      "recente": 1.104
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.075
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.434
+      "recente": 0.432
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.672
+      "recente": 0.668
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.596
+      "recente": 0.593
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.868
+      "recente": 0.863
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.566
+      "recente": 0.563
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.836
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.808
+      "recente": 0.803
     },
     {
       "tema": "Theropoda",
       "peso": 2,
-      "recente": 0.714
+      "recente": 0.71
     },
     {
-      "tema": "Archaeopteryx",
-      "peso": 2,
-      "recente": 0.696
-    },
-    {
-      "tema": "Meteorologia",
+      "tema": "Ressonância de Helmholtz",
       "peso": 1,
-      "recente": 0.992
+      "recente": 1.0
     },
     {
-      "tema": "Oscilação",
+      "tema": "Hermann von Helmholtz",
       "peso": 1,
-      "recente": 0.925
+      "recente": 1.0
+    },
+    {
+      "tema": "Ocarina",
+      "peso": 1,
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o Sinosauropteryx era um dinossauro com penas que tinha a cauda listrada e cujas cores puderam ser descobertas através de fósseis.",
     "Aprendi que os melanossomos são corpúsculos celulares em forma de salsicha ou cigarro que armazenam o pigmento melanina nos bichos.",
     "Aprendi que os cloroplastos são organelas nas plantas que possuem clorofila e dão a cor verde a elas.",
     "Aprendi que o limbo é a parte laminar e mais evidenciada da folha, especializada em captar luz.",
@@ -203,17 +202,18 @@
     "Aprendi que Frank Philip Bowden foi um físico australiano que estudou na Tasmânia e em Cambridge.",
     "Aprendi que William Huggins foi um astrônomo que usou a luz das estrelas e das nebulosas para descobrir do que elas são feitas.",
     "Aprendi que Pieter Zeeman foi um físico neerlandês que ganhou o Nobel de Física por estudar radiações eletromagnéticas e o desdobramento de linhas espectrais.",
-    "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio."
+    "Aprendi que oscilação é a variação repetitiva de uma grandeza em torno de um ponto de equilíbrio.",
+    "Aprendi que a ressonância de Helmholtz acontece quando o ar passa por uma cavidade e ressoa, produzindo som como ao soprar uma garrafa vazia."
   ],
-  "proximo_tema": "Ressonância de Helmholtz",
-  "ultima_execucao": "2026-12-21T17:55+00:00",
+  "proximo_tema": "Ocarina",
+  "ultima_execucao": "2026-12-21T18:18+00:00",
   "tipo": "Limo / Terra",
-  "fome": 14,
+  "fome": 18,
   "evento": null,
-  "ultima_atividade": "clima",
-  "origem_do_proximo": "Oscilação",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Ressonância de Helmholtz",
   "via_do_proximo": {
-    "de": "Oscilação",
+    "de": "Ressonância de Helmholtz",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-21T15:06+00:00"
   },
-  "tedio": 65,
+  "tedio": 67,
   "cena": {
     "id": 486,
     "quando": "2026-12-21T16:01:13+00:00",
@@ -454,6 +454,6 @@
       }
     ],
     "seq": 487,
-    "agenda_ate": "2026-12-21T19:25:20+00:00"
+    "agenda_ate": "2026-12-21T19:48:59+00:00"
   }
 }

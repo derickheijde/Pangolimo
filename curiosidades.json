@@ -1,19 +1,5 @@
 [
   {
-    "id": 116,
-    "pergunta": "Será que essas correntes de aminoácidos das proteínas brilham no escuro igualzinho ao meu limo verde?",
-    "termo": "Aminoácidos",
-    "origem": "lendo sobre Proteína",
-    "entrada": 195,
-    "criada": "2026-12-05T20:32+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-05T20:32+00:00"
-  },
-  {
     "id": 117,
     "pergunta": "Será que o meu corpinho de pangolim guarda essa tal de energia do glicogênio lá no fundo quando eu durro o dia inteiro na cama?",
     "termo": "Glicogênio",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-21T17:24+00:00"
+  },
+  {
+    "id": 319,
+    "pergunta": "Será que o buraquinho da árvore lá no quintal também faz esse som de ressonância quando o vento passa soprando de noite?",
+    "termo": "Ocarina",
+    "origem": "lendo sobre Ressonância de Helmholtz",
+    "entrada": 301,
+    "criada": "2026-12-21T18:18+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-21T18:18+00:00"
   }
 ]

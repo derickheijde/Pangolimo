@@ -366,12 +366,6 @@
     "desde": "2026-11-27T14:31+00:00"
   },
   {
-    "tema": "Teias",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-27T15:15+00:00"
-  },
-  {
     "tema": "Esquilo",
     "origem": null,
     "vezes": 2,
@@ -384,22 +378,10 @@
     "desde": "2026-11-27T18:06+00:00"
   },
   {
-    "tema": "Fruta",
-    "origem": "Esquilo",
-    "vezes": 0,
-    "desde": "2026-11-27T18:06+00:00"
-  },
-  {
     "tema": "Petaurista petaurista",
     "origem": "Esquilo",
     "vezes": 1,
     "desde": "2026-11-27T20:38+00:00"
-  },
-  {
-    "tema": "Sciuridae",
-    "origem": "Petaurista petaurista",
-    "vezes": 0,
-    "desde": "2026-11-27T21:39+00:00"
   },
   {
     "tema": "Pteromyini",
@@ -2998,5 +2980,23 @@
     "origem": "Oscilação",
     "vezes": 0,
     "desde": "2026-12-21T12:29+00:00"
+  },
+  {
+    "tema": "Ressonância de Helmholtz",
+    "origem": "Oscilação",
+    "vezes": 1,
+    "desde": "2026-12-21T18:18+00:00"
+  },
+  {
+    "tema": "Hermann von Helmholtz",
+    "origem": "Ressonância de Helmholtz",
+    "vezes": 0,
+    "desde": "2026-12-21T18:18+00:00"
+  },
+  {
+    "tema": "Ocarina",
+    "origem": "Ressonância de Helmholtz",
+    "vezes": 0,
+    "desde": "2026-12-21T18:18+00:00"
   }
 ]

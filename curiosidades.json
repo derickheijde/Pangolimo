@@ -1,19 +1,5 @@
 [
   {
-    "id": 124,
-    "pergunta": "Será que a aranha que desce na parede vê a minha casinha e o meu rastro verde do mesmo jeito torto e brilhante que eu vejo?",
-    "termo": "Representação mental",
-    "origem": "lendo sobre Subjetivismo",
-    "entrada": 206,
-    "criada": "2026-12-06T10:38+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T10:38+00:00"
-  },
-  {
     "id": 125,
     "pergunta": "Será que os bichinhos lá de fora pensam que são os sujeitos da floresta e que eu sou só o objeto brilhante deles?",
     "termo": "Objeto",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-22T01:24+00:00"
+  },
+  {
+    "id": 325,
+    "pergunta": "Será que os grãos de areia que a Sibila segurava lembravam das formigas que andam por cima deles quando ela fechava os olhos para descansar?",
+    "termo": "Areia",
+    "origem": "lendo sobre Sibila de Cumas",
+    "entrada": 301,
+    "criada": "2026-12-22T04:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-22T04:32+00:00"
   }
 ]

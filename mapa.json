@@ -486,12 +486,6 @@
     "desde": "2026-11-29T03:07+00:00"
   },
   {
-    "tema": "Carvão mineral",
-    "origem": "Carbónico",
-    "vezes": 0,
-    "desde": "2026-11-29T03:41+00:00"
-  },
-  {
     "tema": "Cavalinha (planta)",
     "origem": "Carbónico",
     "vezes": 1,
@@ -508,12 +502,6 @@
     "origem": "Equisetum hyemale",
     "vezes": 1,
     "desde": "2026-11-29T09:07+00:00"
-  },
-  {
-    "tema": "Samambaia",
-    "origem": "Pteridophyta",
-    "vezes": 0,
-    "desde": "2026-11-29T10:09+00:00"
   },
   {
     "tema": "Esporo",
@@ -2998,5 +2986,17 @@
     "origem": "Tritão",
     "vezes": 0,
     "desde": "2026-12-22T01:24+00:00"
+  },
+  {
+    "tema": "Sibila de Cumas",
+    "origem": "Tritão",
+    "vezes": 1,
+    "desde": "2026-12-22T04:32+00:00"
+  },
+  {
+    "tema": "Grutas",
+    "origem": "Sibila de Cumas",
+    "vezes": 0,
+    "desde": "2026-12-22T04:32+00:00"
   }
 ]

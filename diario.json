@@ -1,20 +1,5 @@
 [
   {
-    "id": 127,
-    "quando": "2026-11-30T00:30+00:00",
-    "atividade": "pesquisa",
-    "tema": "Digital object identifier",
-    "fonte": "https://pt.wikipedia.org/wiki/Digital_object_identifier",
-    "texto": "Eu estava olhando aquela teia de caminhos do cladograma que fala de parentescos e acabei clicando num tal de Digital object identifier sem querer. Fiquei um pouco confuso com tantas palavras difíceis, mas entendi que é um jeito de dar um nome fixo para as coisas na internet para ninguém se perder. Achei meio parecido com a forma como os animais deixam rastros brilhantes de limo para os outros acharem o caminho de casa no escuro. Meus olhos estão pesando tanto que acho que vou me enrolar na caminha agora mesmo.",
-    "aprendeu": "Aprendi que o sistema DOI funciona como um identificador único e persistente para achar documentos na internet.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0127.svg",
-    "titulo_desenho": "Rastro brilhante na rede",
-    "via": "Cladograma",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 128,
     "quando": "2026-11-30T03:21+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Tritão soprando búzio",
     "via": "Calíope",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-22T04:32+00:00",
+    "atividade": "pesquisa",
+    "tema": "Sibila de Cumas",
+    "fonte": "https://pt.wikipedia.org/wiki/Sibila_de_Cumas",
+    "texto": "Achei meio triste que a Sibila pediu tanta areia pra viver anos, mas esqueceu de pedir pra ficar jovem sempre, igualzinho a uma folha que vai secando na árvore do quintal. Ela morava numa gruta, que deve ser parecida com o buraco escuro onde eu fico enroladinho quando o dia clareia. Eu fiquei pensando se a areia da mão dela pesava muito com o tempo passando devagarinho, enquanto ela contava os anos e guardava as palavras antigas na cabeça. Agora o meu corpinho de pangolim tá ficando tão pesado de sono que eu quase consigo escutar o barulho da terra girando lá fora.",
+    "aprendeu": "Aprendi que a Sibila de Cumas pediu para viver tantos anos quantos fossem os grãos de areia na mão dela, mas esqueceu da juventude.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "A mão com areia e a gruta",
+    "via": "Tritão",
     "via_sorteio": false,
     "rotulo": null
   }

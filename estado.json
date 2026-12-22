@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
-  "dormindo": true,
-  "acao": "dormindo",
+  "energia": 83,
+  "dormindo": false,
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 2.732
+      "recente": 2.692
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.573
+      "recente": 0.565
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.74
+      "recente": 1.714
+    },
+    {
+      "tema": "Mitologia",
+      "peso": 2,
+      "recente": 1.956
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.862
-    },
-    {
-      "tema": "Ocarina",
-      "peso": 2,
-      "recente": 1.788
+      "recente": 1.835
     },
     {
       "tema": "rainhas das formigas",
@@ -37,49 +37,49 @@
       "recente": 0.026
     },
     {
+      "tema": "Ocarina",
+      "peso": 2,
+      "recente": 1.762
+    },
+    {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.098
+      "recente": 1.082
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.455
+      "recente": 1.434
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.386
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.343
+      "recente": 1.323
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.305
+      "recente": 1.286
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.276
-    },
-    {
-      "tema": "Partícula sem massa",
-      "peso": 2,
-      "recente": 1.24
-    },
-    {
-      "tema": "Átomo",
-      "peso": 2,
-      "recente": 1.228
+      "recente": 1.257
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.639
+      "recente": 0.63
+    },
+    {
+      "tema": "Partícula sem massa",
+      "peso": 2,
+      "recente": 1.222
     },
     {
       "tema": "soldados formigas",
@@ -87,74 +87,74 @@
       "recente": 0.016
     },
     {
+      "tema": "Átomo",
+      "peso": 2,
+      "recente": 1.21
+    },
+    {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.079
+      "recente": 1.063
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.017
-    },
-    {
-      "tema": "História da paleontologia",
-      "peso": 2,
-      "recente": 0.98
-    },
-    {
-      "tema": "Evolução como fato e teoria",
-      "peso": 2,
-      "recente": 0.965
+      "recente": 1.002
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.378
+      "recente": 0.372
+    },
+    {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 0.966
+    },
+    {
+      "tema": "Evolução como fato e teoria",
+      "peso": 2,
+      "recente": 0.951
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.938
+      "recente": 0.924
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.582
+      "recente": 0.573
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.518
+      "recente": 0.51
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.492
+      "recente": 0.485
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.755
+      "recente": 0.744
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.719
     },
     {
-      "tema": "Proceratosauridae",
-      "peso": 2,
-      "recente": 0.702
-    },
-    {
-      "tema": "Tritão",
+      "tema": "Sibila de Cumas",
       "peso": 1,
-      "recente": 0.97
+      "recente": 1.0
     },
     {
-      "tema": "Mitologia",
+      "tema": "Grutas",
       "peso": 1,
-      "recente": 0.97
+      "recente": 1.0
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta.",
     "Aprendi que as relações ecológicas são os efeitos e dependências que os seres vivos têm uns sobre os outros na comunidade.",
     "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
@@ -203,17 +202,18 @@
     "Aprendi que o bandoneon é um instrumento de palhetas livres inventado por Heinrich Band que usa o ar para vibrar chapas de metal e fazer som.",
     "Aprendi que um aerofone é qualquer instrumento musical em que o som é produzido pela vibração do ar sem cordas ou membranas.",
     "Calíope foi a primeira das musas da mitologia grega, considerada a mais sábia e associada à poesia épica.",
-    "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas."
+    "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas.",
+    "Aprendi que a Sibila de Cumas pediu para viver tantos anos quantos fossem os grãos de areia na mão dela, mas esqueceu da juventude."
   ],
-  "proximo_tema": "Sibila de Cumas",
-  "ultima_execucao": "2026-12-22T03:31+00:00",
+  "proximo_tema": "Ilítia",
+  "ultima_execucao": "2026-12-22T04:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 36,
+  "fome": 40,
   "evento": null,
-  "ultima_atividade": "dormir",
-  "origem_do_proximo": "Tritão",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Sibila de Cumas",
   "via_do_proximo": {
-    "de": "Tritão",
+    "de": "Sibila de Cumas",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,7 +223,7 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 29,
+  "tedio": 35,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 492,
-    "agenda_ate": "2026-12-22T05:01:04+00:00"
+    "agenda_ate": "2026-12-22T06:02:23+00:00"
   }
 }

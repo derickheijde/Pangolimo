@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 82,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.5
+      "recente": 0.465
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 2.382
+      "recente": 2.216
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.516
+      "recente": 1.41
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 1.731
+      "recente": 1.61
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.023
+      "recente": 0.021
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.624
+      "recente": 1.511
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.559
+      "recente": 1.45
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.957
+      "recente": 0.89
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.268
+      "recente": 1.179
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.226
+      "recente": 1.14
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.171
+      "recente": 1.089
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.138
+      "recente": 1.059
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.112
+      "recente": 1.034
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.558
+      "recente": 0.519
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.014
+      "recente": 0.013
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.081
+      "recente": 1.005
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.071
+      "recente": 0.996
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.941
+      "recente": 0.875
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.887
+      "recente": 0.825
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.329
+      "recente": 0.306
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.854
+      "recente": 0.794
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.841
+      "recente": 0.782
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.818
+      "recente": 0.761
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.508
+      "recente": 0.473
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.452
+      "recente": 0.42
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.43
+      "recente": 0.4
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.658
+      "recente": 0.612
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.637
+      "recente": 0.593
     },
     {
       "tema": "Ilítia",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.835
     },
     {
       "tema": "Mitologia romana",
       "peso": 1,
-      "recente": 0.898
+      "recente": 0.835
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças."
   ],
   "proximo_tema": "Mitologia romana",
-  "ultima_execucao": "2026-12-22T12:59+00:00",
+  "ultima_execucao": "2026-12-22T17:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 24,
+  "fome": 28,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Ilítia",
@@ -223,24 +223,11 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 86,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 494,
-        "tipo": "aranha",
-        "desde": "2026-12-22T13:33:52+00:00",
-        "ate": "2026-12-22T14:13:21+00:00"
-      },
-      {
-        "id": 495,
-        "tipo": "passarinho",
-        "desde": "2026-12-22T13:47:38+00:00",
-        "ate": "2026-12-22T14:53:28+00:00"
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-20T07:57:45+00:00",
@@ -404,6 +391,6 @@
       }
     ],
     "seq": 495,
-    "agenda_ate": "2026-12-22T14:29:25+00:00"
+    "agenda_ate": "2026-12-22T19:29:52+00:00"
   }
 }

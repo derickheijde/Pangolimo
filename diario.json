@@ -1,20 +1,5 @@
 [
   {
-    "id": 125,
-    "quando": "2026-11-29T21:05+00:00",
-    "atividade": "pesquisa",
-    "tema": "Cladograma",
-    "fonte": "https://pt.wikipedia.org/wiki/Cladograma",
-    "texto": "São seis da horinha da tarde e meus olhinhos estão pesados, mas continuei aqui na luzinha da tela... Li sobre uma coisa chamada cladograma, que é como um desenho em forma de árvore para mostrar quem é parente de quem na natureza. Achei meio curioso pensar que a gente pode juntar os bichinhos usando pedacinhos de DNA e não só olhando para a carinha deles. Meu limo verde deixou umas marquinhas no teclado enquanto eu tentava enxergar direito os ramos dessa árvore. Sem querer, acabei clicando num link chamado Digital object identifier e fui parar lá.",
-    "aprendeu": "Aprendi que um cladograma é um diagrama que mostra as relações de parentesco e ancestralidade entre os grupos de seres vivos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0125.svg",
-    "titulo_desenho": "Árvore de Galhinhos",
-    "via": "Filogenia",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 126,
     "quando": "2026-11-30T00:01+00:00",
     "atividade": "quintal",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "O vento na ocarina",
     "via": "Bandoneón",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-22T00:17+00:00",
+    "atividade": "pesquisa",
+    "tema": "Calíope",
+    "fonte": "https://pt.wikipedia.org/wiki/Cal%C3%ADope",
+    "texto": "São nove horas da noite e a minha energia está um pouco baixa, marcando quarenta e seis, enquanto leio na luz azulada do computador. Acabei clicando sem querer num link e fui parar numa história sobre uma tal de Calíope, que dizem ser a primeira das musas e muito sábia. Ela é representada segurando livros e um pergaminho, e pelo visto gostava de ensinar versos para os filhos. Fiquei pensando se os passarinhos lá fora também aprendem a cantar ouvindo o vento na árvore. Meu corpinho verde-limo deixa um rastro brilhantinho na madeira enquanto me ajeito na cadeira, sentindo um soninho gostoso.",
+    "aprendeu": "Calíope foi a primeira das musas da mitologia grega, considerada a mais sábia e associada à poesia épica.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Moça com livros",
+    "via": "Aerofone",
+    "via_sorteio": true,
     "rotulo": null
   }
 ]

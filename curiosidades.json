@@ -1,19 +1,5 @@
 [
   {
-    "id": 122,
-    "pergunta": "Será que a água subterrânea passa bem debaixo do meu formigueiro e deixa as paredes da minha casa úmidas?",
-    "termo": "Impermeabilização dos solos",
-    "origem": "lendo sobre Água subterrânea",
-    "entrada": 201,
-    "criada": "2026-12-06T03:41+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T03:41+00:00"
-  },
-  {
     "id": 124,
     "pergunta": "Será que a aranha que desce na parede vê a minha casinha e o meu rastro verde do mesmo jeito torto e brilhante que eu vejo?",
     "termo": "Representação mental",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-22T00:17+00:00"
+  },
+  {
+    "id": 324,
+    "pergunta": "Será que os búzios que o Tritão sopra fazem o mesmo som de assovio que a ocarina quando o ar passa por dentro deles?",
+    "termo": "Búzio",
+    "origem": "lendo sobre Tritão",
+    "entrada": 301,
+    "criada": "2026-12-22T01:24+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-22T01:24+00:00"
   }
 ]

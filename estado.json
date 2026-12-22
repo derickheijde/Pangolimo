@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 27,
-  "dormindo": false,
-  "acao": "desenhando",
+  "energia": 8,
+  "dormindo": true,
+  "acao": "dormindo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 2.864
+      "recente": 2.818
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.601
+      "recente": 0.591
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.824
+      "recente": 1.795
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.951
+      "recente": 1.92
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.874
+      "recente": 1.844
     },
     {
       "tema": "rainhas das formigas",
@@ -39,47 +39,47 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.152
+      "recente": 1.133
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.526
+      "recente": 1.501
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.476
+      "recente": 1.452
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.407
+      "recente": 1.384
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.368
+      "recente": 1.346
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.337
+      "recente": 1.316
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.301
+      "recente": 1.28
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.287
+      "recente": 1.266
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.67
+      "recente": 0.659
     },
     {
       "tema": "soldados formigas",
@@ -89,70 +89,70 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.131
+      "recente": 1.113
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.065
+      "recente": 1.048
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 1.028
+      "recente": 1.011
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 1.011
+      "recente": 0.995
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.395
+      "recente": 0.389
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.984
+      "recente": 0.968
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.611
+      "recente": 0.601
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.543
+      "recente": 0.534
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.515
+      "recente": 0.507
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.792
+      "recente": 0.779
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.753
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.723
     },
     {
-      "tema": "Calíope",
+      "tema": "Tritão",
       "peso": 1,
       "recente": 1.0
     },
     {
-      "tema": "Mitologia grega",
+      "tema": "Mitologia",
       "peso": 1,
       "recente": 1.0
     }
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a maioria da água absorvida pelas raízes das plantas é evaporada pelas folhas no processo chamado transpiração.",
     "Aprendi que a parede celular é uma camada resistente que envolve a membrana das células vegetais e ajuda a proteger a planta.",
     "Aprendi que as relações ecológicas são os efeitos e dependências que os seres vivos têm uns sobre os outros na comunidade.",
     "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
@@ -203,17 +202,18 @@
     "Aprendi que a ocarina é um instrumento de sopro antigo com formato oval e furos para os dedos, cujo nome vem de ganso pequeno.",
     "Aprendi que o bandoneon é um instrumento de palhetas livres inventado por Heinrich Band que usa o ar para vibrar chapas de metal e fazer som.",
     "Aprendi que um aerofone é qualquer instrumento musical em que o som é produzido pela vibração do ar sem cordas ou membranas.",
-    "Calíope foi a primeira das musas da mitologia grega, considerada a mais sábia e associada à poesia épica."
+    "Calíope foi a primeira das musas da mitologia grega, considerada a mais sábia e associada à poesia épica.",
+    "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas."
   ],
-  "proximo_tema": "Tritão",
-  "ultima_execucao": "2026-12-22T00:17+00:00",
+  "proximo_tema": "Sibila de Cumas",
+  "ultima_execucao": "2026-12-22T01:24+00:00",
   "tipo": "Limo / Terra",
-  "fome": 16,
+  "fome": 27,
   "evento": null,
-  "ultima_atividade": "pesquisa",
-  "origem_do_proximo": "Calíope",
+  "ultima_atividade": "dormir",
+  "origem_do_proximo": "Tritão",
   "via_do_proximo": {
-    "de": "Calíope",
+    "de": "Tritão",
     "sorteado": false,
     "lang": "pt"
   },
@@ -223,35 +223,35 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 9,
+  "tedio": 16,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
       {
-        "id": 488,
-        "tipo": "passarinho",
-        "desde": "2026-12-21T20:26:12+00:00",
-        "ate": "2026-12-21T22:23:31+00:00"
+        "id": 490,
+        "tipo": "aranha",
+        "desde": "2026-12-22T01:54:16+00:00",
+        "ate": "2026-12-22T03:18:33+00:00"
+      },
+      {
+        "id": 491,
+        "tipo": "coruja",
+        "desde": "2026-12-22T02:10:21+00:00",
+        "ate": "2026-12-22T04:53:04+00:00"
+      },
+      {
+        "id": 492,
+        "tipo": "ratinho",
+        "desde": "2026-12-22T02:45:12+00:00",
+        "ate": "2026-12-22T02:47:51+00:00",
+        "fim": {
+          "quando": "2026-12-22T02:47:45+00:00",
+          "resultado": "fugiu"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-20T02:55:53+00:00",
-        "texto": "Pangolimo brigou com uma cobra e ganhou: o visitante foi embora"
-      },
-      {
-        "quando": "2026-12-20T05:25:10+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-20T06:24:32+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-20T06:30:08+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-20T06:39:02+00:00",
         "texto": "a coruja pegou o ratinho"
@@ -395,9 +395,25 @@
       {
         "quando": "2026-12-21T22:53:51+00:00",
         "texto": "Pangolimo rolou na lama"
+      },
+      {
+        "quando": "2026-12-22T01:54:16+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-22T02:10:21+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-22T02:45:12+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-22T02:47:45+00:00",
+        "texto": "o ratinho escapou da coruja"
       }
     ],
-    "seq": 489,
-    "agenda_ate": "2026-12-22T01:47:21+00:00"
+    "seq": 492,
+    "agenda_ate": "2026-12-22T02:54:19+00:00"
   }
 }

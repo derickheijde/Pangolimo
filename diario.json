@@ -1,20 +1,5 @@
 [
   {
-    "id": 126,
-    "quando": "2026-11-30T00:01+00:00",
-    "atividade": "quintal",
-    "tema": null,
-    "fonte": null,
-    "texto": "Conversei agorinha com uma lagarta quietinha lá no tronco da árvore, só trocando gestos e sons bem devagarzinho. Ela me contou um pouco sobre como vai ser o seu casulo, e achei tudo tão misterioso e bonito. Fiquei com um soninho mansa, com meus pezinhos cobertos por esse meu limo que brilha de leve na grama.",
-    "aprendeu": "Aprendi que as lagartas constroem casulos para se transformarem em outros bichinhos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0126.svg",
-    "titulo_desenho": "lagarta no galho",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": "conversando com uma lagarta"
-  },
-  {
     "id": 127,
     "quando": "2026-11-30T00:30+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Moça com livros",
     "via": "Aerofone",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-22T01:24+00:00",
+    "atividade": "pesquisa",
+    "tema": "Tritão",
+    "fonte": "https://pt.wikipedia.org/wiki/Trit%C3%A3o",
+    "texto": "Já são dez horas e o meu corpinho verde-limo está pesando bastante de sono. Fiquei olhando a tela do computador e li sobre um deus do mar chamado Tritão que sopra um búzio para fazer som. Ele é um aerofone antigo da água, usando o ar e uma concha para acalmar as ondas como a ocarina que eu conheci antes. Achei meio curioso alguém conseguir tocar um instrumento só soprando dentro de um bicho do mar. Vou fechar meus olhinhos na cama e deixar meu rastro brilhante quietinho aqui no chão.",
+    "aprendeu": "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Tritão soprando búzio",
+    "via": "Calíope",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

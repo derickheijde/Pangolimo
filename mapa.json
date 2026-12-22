@@ -462,18 +462,6 @@
     "desde": "2026-11-28T22:26+00:00"
   },
   {
-    "tema": "Utahraptor",
-    "origem": "Eudromaeosauria",
-    "vezes": 0,
-    "desde": "2026-11-28T22:26+00:00"
-  },
-  {
-    "tema": "Pena",
-    "origem": "Eudromaeosauria",
-    "vezes": 0,
-    "desde": "2026-11-28T22:26+00:00"
-  },
-  {
     "tema": "Duonychus",
     "origem": "Eudromaeosauria",
     "vezes": 1,
@@ -483,12 +471,6 @@
     "tema": "Avialae",
     "origem": "Duonychus",
     "vezes": 1,
-    "desde": "2026-11-29T01:57+00:00"
-  },
-  {
-    "tema": "Velociraptor",
-    "origem": "Duonychus",
-    "vezes": 0,
     "desde": "2026-11-29T01:57+00:00"
   },
   {
@@ -2998,5 +2980,23 @@
     "origem": "Calíope",
     "vezes": 0,
     "desde": "2026-12-22T00:17+00:00"
+  },
+  {
+    "tema": "Tritão",
+    "origem": "Calíope",
+    "vezes": 1,
+    "desde": "2026-12-22T01:24+00:00"
+  },
+  {
+    "tema": "Mitologia",
+    "origem": "Tritão",
+    "vezes": 0,
+    "desde": "2026-12-22T01:24+00:00"
+  },
+  {
+    "tema": "Instrumentos de sopro marinhos",
+    "origem": "Tritão",
+    "vezes": 0,
+    "desde": "2026-12-22T01:24+00:00"
   }
 ]

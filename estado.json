@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 59,
+  "energia": 72,
   "dormindo": true,
   "acao": "dormindo",
   "humor": "sonolento",
@@ -9,27 +9,27 @@
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 2.749
+      "recente": 2.732
     },
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.577
+      "recente": 0.573
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.751
+      "recente": 1.74
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.874
+      "recente": 1.862
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.799
+      "recente": 1.788
     },
     {
       "tema": "rainhas das formigas",
@@ -39,47 +39,47 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 1.105
+      "recente": 1.098
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.464
+      "recente": 1.455
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 1.416
+      "recente": 1.407
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 1.351
+      "recente": 1.343
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 1.313
+      "recente": 1.305
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 1.284
+      "recente": 1.276
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 1.248
+      "recente": 1.24
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 1.236
+      "recente": 1.228
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.643
+      "recente": 0.639
     },
     {
       "tema": "soldados formigas",
@@ -89,72 +89,72 @@
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 1.086
+      "recente": 1.079
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 1.023
+      "recente": 1.017
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.986
+      "recente": 0.98
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.971
+      "recente": 0.965
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.38
+      "recente": 0.378
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.944
+      "recente": 0.938
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.586
+      "recente": 0.582
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.521
+      "recente": 0.518
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.495
+      "recente": 0.492
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.76
+      "recente": 0.755
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.73
     },
     {
       "tema": "Proceratosauridae",
       "peso": 2,
-      "recente": 0.706
+      "recente": 0.702
     },
     {
       "tema": "Tritão",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.97
     },
     {
       "tema": "Mitologia",
       "peso": 1,
-      "recente": 0.976
+      "recente": 0.97
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas."
   ],
   "proximo_tema": "Sibila de Cumas",
-  "ultima_execucao": "2026-12-22T03:05+00:00",
+  "ultima_execucao": "2026-12-22T03:31+00:00",
   "tipo": "Limo / Terra",
-  "fome": 34,
+  "fome": 36,
   "evento": null,
   "ultima_atividade": "dormir",
   "origem_do_proximo": "Tritão",
@@ -223,7 +223,7 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 26,
+  "tedio": 29,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -414,6 +414,6 @@
       }
     ],
     "seq": 492,
-    "agenda_ate": "2026-12-22T04:35:36+00:00"
+    "agenda_ate": "2026-12-22T05:01:04+00:00"
   }
 }

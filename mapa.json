@@ -504,12 +504,6 @@
     "desde": "2026-11-29T09:07+00:00"
   },
   {
-    "tema": "Esporo",
-    "origem": "Pteridophyta",
-    "vezes": 0,
-    "desde": "2026-11-29T10:09+00:00"
-  },
-  {
     "tema": "Polypodiidae",
     "origem": "Pteridophyta",
     "vezes": 1,
@@ -520,12 +514,6 @@
     "origem": "Polypodiidae",
     "vezes": 1,
     "desde": "2026-11-29T15:01+00:00"
-  },
-  {
-    "tema": "Devoniano",
-    "origem": "Tchernoviaceae",
-    "vezes": 0,
-    "desde": "2026-11-29T15:27+00:00"
   },
   {
     "tema": "esporos",
@@ -2998,5 +2986,17 @@
     "origem": "Sibila de Cumas",
     "vezes": 0,
     "desde": "2026-12-22T04:32+00:00"
+  },
+  {
+    "tema": "Ilítia",
+    "origem": "Sibila de Cumas",
+    "vezes": 1,
+    "desde": "2026-12-22T05:32+00:00"
+  },
+  {
+    "tema": "Mitologia romana",
+    "origem": "Ilítia",
+    "vezes": 0,
+    "desde": "2026-12-22T05:32+00:00"
   }
 ]

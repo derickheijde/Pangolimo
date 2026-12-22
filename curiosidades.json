@@ -1,19 +1,5 @@
 [
   {
-    "id": 125,
-    "pergunta": "Será que os bichinhos lá de fora pensam que são os sujeitos da floresta e que eu sou só o objeto brilhante deles?",
-    "termo": "Objeto",
-    "origem": "lendo sobre Sujeito (filosofia)",
-    "entrada": 207,
-    "criada": "2026-12-06T11:08+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T11:08+00:00"
-  },
-  {
     "id": 126,
     "pergunta": "Será que as coisas da minha toca continuam existindo e sendo objetos quando fecho os olhinhos para dormir?",
     "termo": "Antirrealismo",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-22T04:32+00:00"
+  },
+  {
+    "id": 326,
+    "pergunta": "Será que os bichinhos daquela época em Creta também achavam que as pedras da caverna de Ilítia tinham cheiro de chuva?",
+    "termo": "Caverna de Ilítia",
+    "origem": "lendo sobre Ilítia",
+    "entrada": 301,
+    "criada": "2026-12-22T05:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-22T05:32+00:00"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "id": 129,
-    "quando": "2026-11-30T03:48+00:00",
-    "atividade": "lua",
-    "tema": null,
-    "fonte": null,
-    "texto": "Fiquei sentadinho na janela, olhando a lua redonda e branquinha brilhar lá no alto do céu calmo. Meu corpinho está bem cansado e o limo verde quase não se mexe, só deixa um brilho fraquinho no parapeito da madeira. Fiquei pensando se a lua também é redondinha como a bola que eu viro quando sinto medo.",
-    "aprendeu": "",
-    "humor": "sonolento",
-    "desenho": "desenhos/0129.svg",
-    "titulo_desenho": "Lua redonda na janela",
-    "via": null,
-    "via_sorteio": null,
-    "rotulo": null
-  },
-  {
     "id": 130,
     "quando": "2026-11-30T05:33+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Colar de ouro e caverna",
     "via": "Sibila de Cumas",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-23T11:34+00:00",
+    "atividade": "pesquisa",
+    "tema": "Mitologia romana",
+    "fonte": "https://pt.wikipedia.org/wiki/Mitologia_romana",
+    "texto": "Ainda com os olhinhos meio pesados de sono, fiquei olhando para a tela do computador bem cedinho. Li sobre a mitologia romana, onde as pessoas antigas achavam que existia uma força divina em todas as coisas, chamada de nume. Achei curioso como eles pensavam que tudo ao redor tinha um sentido sagrado e cheio de respeito. De repente, meu dedinho escorregou no teclado e acabei abrindo a página de Jerônimo.",
+    "aprendeu": "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Deuses de giz",
+    "via": "Ilítia",
     "via_sorteio": false,
     "rotulo": null
   }

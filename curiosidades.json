@@ -1,19 +1,5 @@
 [
   {
-    "id": 126,
-    "pergunta": "Será que as coisas da minha toca continuam existindo e sendo objetos quando fecho os olhinhos para dormir?",
-    "termo": "Antirrealismo",
-    "origem": "lendo sobre Objeto",
-    "entrada": 208,
-    "criada": "2026-12-06T11:35+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T11:35+00:00"
-  },
-  {
     "id": 127,
     "pergunta": "Será que as coisas da minha casinha continuam de verdade ali quando eu fecho os olhos e vou dormir?",
     "termo": "Antirrealismo",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-22T05:32+00:00"
+  },
+  {
+    "id": 327,
+    "pergunta": "Será que essas forças invisíveis chamadas numes ainda andam escondidas pelas paredes da minha casinha quando está tudo escuro?",
+    "termo": "Nume",
+    "origem": "lendo sobre Mitologia romana",
+    "entrada": 301,
+    "criada": "2026-12-23T11:34+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-23T11:34+00:00"
   }
 ]

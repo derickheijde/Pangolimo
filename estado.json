@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 85,
+  "energia": 67,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.379
+      "recente": 0.359
+    },
+    {
+      "tema": "Mitologia romana",
+      "peso": 3,
+      "recente": 2.647
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.812
-    },
-    {
-      "tema": "Bromeliáceas",
-      "peso": 4,
-      "recente": 1.153
-    },
-    {
-      "tema": "Mitologia",
-      "peso": 2,
-      "recente": 1.315
+      "recente": 1.718
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
-      "tema": "Aerofone",
-      "peso": 2,
-      "recente": 1.235
-    },
-    {
-      "tema": "Ocarina",
-      "peso": 2,
-      "recente": 1.184
+      "tema": "Bromeliáceas",
+      "peso": 4,
+      "recente": 1.093
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.727
+      "recente": 0.689
     },
     {
-      "tema": "Alfred Des Cloizeaux",
+      "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.963
-    },
-    {
-      "tema": "Michael Faraday",
-      "peso": 2,
-      "recente": 0.932
-    },
-    {
-      "tema": "Eletrostática",
-      "peso": 2,
-      "recente": 0.89
-    },
-    {
-      "tema": "Eletricidade estática",
-      "peso": 2,
-      "recente": 0.867
-    },
-    {
-      "tema": "Corrente elétrica",
-      "peso": 2,
-      "recente": 0.845
-    },
-    {
-      "tema": "Fauna",
-      "peso": 4,
-      "recente": 0.424
+      "recente": 1.247
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.011
+      "recente": 0.01
     },
     {
-      "tema": "Partícula sem massa",
+      "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.821
+      "recente": 1.171
     },
     {
-      "tema": "Átomo",
+      "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.814
+      "recente": 1.123
     },
     {
-      "tema": "Edenopteron",
-      "peso": 2,
-      "recente": 0.716
+      "tema": "Fauna",
+      "peso": 4,
+      "recente": 0.402
     },
     {
-      "tema": "Tiktaalik roseae",
+      "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.675
+      "recente": 0.913
+    },
+    {
+      "tema": "Michael Faraday",
+      "peso": 2,
+      "recente": 0.884
+    },
+    {
+      "tema": "Eletrostática",
+      "peso": 2,
+      "recente": 0.844
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.251
+      "recente": 0.238
     },
     {
-      "tema": "História da paleontologia",
+      "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.648
+      "recente": 0.822
     },
     {
-      "tema": "Evolução como fato e teoria",
+      "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.64
+      "recente": 0.801
     },
     {
-      "tema": "Espécie",
+      "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.623
+      "recente": 0.778
+    },
+    {
+      "tema": "Átomo",
+      "peso": 2,
+      "recente": 0.772
+    },
+    {
+      "tema": "Edenopteron",
+      "peso": 2,
+      "recente": 0.679
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.386
+      "recente": 0.366
+    },
+    {
+      "tema": "Tiktaalik roseae",
+      "peso": 2,
+      "recente": 0.64
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.344
+      "recente": 0.326
+    },
+    {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 0.614
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.327
+      "recente": 0.31
+    },
+    {
+      "tema": "Evolução como fato e teoria",
+      "peso": 2,
+      "recente": 0.607
+    },
+    {
+      "tema": "Espécie",
+      "peso": 2,
+      "recente": 0.591
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.5
+      "recente": 0.474
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.485
+      "recente": 0.46
     },
     {
       "tema": "Ilítia",
       "peso": 1,
-      "recente": 0.682
-    },
-    {
-      "tema": "Mitologia romana",
-      "peso": 1,
-      "recente": 0.682
+      "recente": 0.647
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a epifitia é uma doença infecciosa que ataca muitas plantas de uma mesma área ao mesmo tempo.",
     "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
     "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
     "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
@@ -203,22 +202,19 @@
     "Calíope foi a primeira das musas da mitologia grega, considerada a mais sábia e associada à poesia épica.",
     "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas.",
     "Aprendi que a Sibila de Cumas pediu para viver tantos anos quantos fossem os grãos de areia na mão dela, mas esqueceu da juventude.",
-    "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças."
+    "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças.",
+    "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte."
   ],
-  "proximo_tema": "Mitologia romana",
-  "ultima_execucao": "2026-12-23T07:53+00:00",
+  "proximo_tema": "Jerônimo",
+  "ultima_execucao": "2026-12-23T11:34+00:00",
   "tipo": "Limo / Terra",
-  "fome": 12,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-23T10:05+00:00"
-  },
-  "ultima_atividade": "cupinzeiro",
-  "origem_do_proximo": "Ilítia",
+  "fome": 49,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Mitologia romana",
   "via_do_proximo": {
-    "de": "Ilítia",
-    "sorteado": false,
+    "de": "Mitologia romana",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -227,17 +223,11 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 91,
+  "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 497,
-        "tipo": "coruja",
-        "desde": "2026-12-23T04:01:17+00:00",
-        "ate": "2026-12-23T06:25:11+00:00"
-      },
       {
         "id": 498,
         "tipo": "aranha",
@@ -246,10 +236,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-20T16:02:15+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-20T16:05:55+00:00",
         "texto": "uma borboleta chegou voando"
@@ -403,15 +389,15 @@
         "texto": "uma coruja pousou num galho"
       },
       {
-        "quando": "2026-12-23T09:07:07+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
         "quando": "2026-12-23T07:53:31+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-23T09:07:07+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
       }
     ],
     "seq": 498,
-    "agenda_ate": "2026-12-23T09:23:31+00:00"
+    "agenda_ate": "2026-12-23T13:04:15+00:00"
   }
 }

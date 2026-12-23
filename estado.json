@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 80,
+  "energia": 85,
   "dormindo": false,
   "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
@@ -9,152 +9,152 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.405
+      "recente": 0.379
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.934
+      "recente": 1.812
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.231
+      "recente": 1.153
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 1.404
+      "recente": 1.315
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.235
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.264
+      "recente": 1.184
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.776
+      "recente": 0.727
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 1.028
+      "recente": 0.963
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.995
+      "recente": 0.932
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.95
+      "recente": 0.89
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.925
+      "recente": 0.867
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.902
+      "recente": 0.845
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.453
+      "recente": 0.424
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.012
+      "recente": 0.011
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.876
+      "recente": 0.821
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.869
+      "recente": 0.814
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.764
+      "recente": 0.716
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.72
+      "recente": 0.675
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.268
+      "recente": 0.251
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.692
+      "recente": 0.648
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.683
+      "recente": 0.64
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.623
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.412
+      "recente": 0.386
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.367
+      "recente": 0.344
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.349
+      "recente": 0.327
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.534
+      "recente": 0.5
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.518
+      "recente": 0.485
     },
     {
       "tema": "Ilítia",
       "peso": 1,
-      "recente": 0.728
+      "recente": 0.682
     },
     {
       "tema": "Mitologia romana",
       "peso": 1,
-      "recente": 0.728
+      "recente": 0.682
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças."
   ],
   "proximo_tema": "Mitologia romana",
-  "ultima_execucao": "2026-12-23T03:23+00:00",
+  "ultima_execucao": "2026-12-23T07:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 17,
-  "evento": null,
+  "fome": 12,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-23T10:05+00:00"
+  },
   "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Ilítia",
   "via_do_proximo": {
@@ -223,7 +227,7 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 64,
+  "tedio": 91,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
@@ -233,17 +237,15 @@
         "tipo": "coruja",
         "desde": "2026-12-23T04:01:17+00:00",
         "ate": "2026-12-23T06:25:11+00:00"
+      },
+      {
+        "id": 498,
+        "tipo": "aranha",
+        "desde": "2026-12-23T09:07:07+00:00",
+        "ate": "2026-12-23T10:19:19+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-20T13:19:57+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-20T14:32:52+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-20T16:02:15+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -393,15 +395,23 @@
         "texto": "Pangolimo rolou na lama"
       },
       {
+        "quando": "2026-12-23T03:23:24+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-23T04:01:17+00:00",
         "texto": "uma coruja pousou num galho"
       },
       {
-        "quando": "2026-12-23T03:23:24+00:00",
+        "quando": "2026-12-23T09:07:07+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-23T07:53:31+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
-    "seq": 497,
-    "agenda_ate": "2026-12-23T04:53:24+00:00"
+    "seq": 498,
+    "agenda_ate": "2026-12-23T09:23:31+00:00"
   }
 }

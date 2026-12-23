@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
+  "energia": 77,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,37 +9,37 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.337
+      "recente": 0.322
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 2.482
+      "recente": 2.375
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.611
+      "recente": 1.541
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.015
+      "recente": 0.014
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 1.025
+      "recente": 0.981
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.646
+      "recente": 0.618
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 1.169
+      "recente": 1.118
     },
     {
       "tema": "soldados formigas",
@@ -49,112 +49,112 @@
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 1.098
+      "recente": 1.051
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 1.053
+      "recente": 1.007
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.377
+      "recente": 0.361
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.856
+      "recente": 0.819
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.829
+      "recente": 0.793
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.791
+      "recente": 0.757
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.223
+      "recente": 0.213
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.771
+      "recente": 0.738
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.751
+      "recente": 0.719
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.73
+      "recente": 0.698
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.724
+      "recente": 0.693
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.637
+      "recente": 0.609
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.343
+      "recente": 0.328
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.6
+      "recente": 0.574
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.306
+      "recente": 0.293
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.576
+      "recente": 0.551
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.291
+      "recente": 0.278
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.569
+      "recente": 0.544
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.554
+      "recente": 0.53
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.444
+      "recente": 0.425
     },
     {
       "tema": "Melanossomo",
       "peso": 2,
-      "recente": 0.431
+      "recente": 0.412
     },
     {
       "tema": "Ilítia",
       "peso": 1,
-      "recente": 0.607
+      "recente": 0.581
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte."
   ],
   "proximo_tema": "Jerônimo",
-  "ultima_execucao": "2026-12-23T16:01+00:00",
+  "ultima_execucao": "2026-12-23T19:04+00:00",
   "tipo": "Limo / Terra",
-  "fome": 48,
-  "evento": null,
+  "fome": 26,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-23T22:09+00:00"
+  },
   "ultima_atividade": "comida",
   "origem_do_proximo": "Mitologia romana",
   "via_do_proximo": {
@@ -239,13 +243,15 @@
         "tipo": "lagarta",
         "desde": "2026-12-23T17:22:10+00:00",
         "ate": "2026-12-23T19:39:32+00:00"
+      },
+      {
+        "id": 501,
+        "tipo": "borboleta",
+        "desde": "2026-12-23T19:47:45+00:00",
+        "ate": "2026-12-23T21:33:43+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-20T17:35:43+00:00",
-        "texto": "Pangolimo conversou com uma aranha"
-      },
       {
         "quando": "2026-12-20T19:50:37+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -401,9 +407,13 @@
       {
         "quando": "2026-12-23T17:22:10+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-23T19:47:45+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 500,
-    "agenda_ate": "2026-12-23T17:31:10+00:00"
+    "seq": 501,
+    "agenda_ate": "2026-12-23T20:34:33+00:00"
   }
 }

@@ -1,25 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 79,
+  "energia": 64,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.301
-    },
-    {
-      "tema": "Mitologia romana",
-      "peso": 3,
-      "recente": 2.22
+      "recente": 0.291
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.44
+      "recente": 1.394
+    },
+    {
+      "tema": "Mitologia romana",
+      "peso": 3,
+      "recente": 2.149
     },
     {
       "tema": "rainhas das formigas",
@@ -29,17 +29,7 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.916
-    },
-    {
-      "tema": "Ornitologia",
-      "peso": 4,
-      "recente": 0.578
-    },
-    {
-      "tema": "Mitologia",
-      "peso": 2,
-      "recente": 1.045
+      "recente": 0.887
     },
     {
       "tema": "soldados formigas",
@@ -47,114 +37,124 @@
       "recente": 0.009
     },
     {
-      "tema": "Aerofone",
-      "peso": 2,
-      "recente": 0.982
+      "tema": "Ornitologia",
+      "peso": 4,
+      "recente": 0.56
     },
     {
-      "tema": "Ocarina",
+      "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.942
+      "recente": 1.012
+    },
+    {
+      "tema": "Aerofone",
+      "peso": 2,
+      "recente": 0.951
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.337
+      "recente": 0.326
     },
     {
-      "tema": "Alfred Des Cloizeaux",
+      "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.765
-    },
-    {
-      "tema": "Michael Faraday",
-      "peso": 2,
-      "recente": 0.741
-    },
-    {
-      "tema": "Eletrostática",
-      "peso": 2,
-      "recente": 0.708
+      "recente": 0.912
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.199
+      "recente": 0.193
+    },
+    {
+      "tema": "Alfred Des Cloizeaux",
+      "peso": 2,
+      "recente": 0.741
+    },
+    {
+      "tema": "Michael Faraday",
+      "peso": 2,
+      "recente": 0.717
+    },
+    {
+      "tema": "Jerônimo",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "história antiga",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Eletrostática",
+      "peso": 2,
+      "recente": 0.686
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.689
+      "recente": 0.667
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.672
+      "recente": 0.651
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.653
+      "recente": 0.632
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.648
-    },
-    {
-      "tema": "Edenopteron",
-      "peso": 2,
-      "recente": 0.569
+      "recente": 0.627
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.306
-    },
-    {
-      "tema": "Tiktaalik roseae",
-      "peso": 2,
-      "recente": 0.536
+      "recente": 0.296
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.273
-    },
-    {
-      "tema": "História da paleontologia",
-      "peso": 2,
-      "recente": 0.515
+      "recente": 0.264
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.26
+      "recente": 0.252
+    },
+    {
+      "tema": "Edenopteron",
+      "peso": 2,
+      "recente": 0.551
+    },
+    {
+      "tema": "Tiktaalik roseae",
+      "peso": 2,
+      "recente": 0.519
+    },
+    {
+      "tema": "História da paleontologia",
+      "peso": 2,
+      "recente": 0.499
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.508
+      "recente": 0.492
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.496
+      "recente": 0.48
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.398
-    },
-    {
-      "tema": "Melanossomo",
-      "peso": 2,
       "recente": 0.385
-    },
-    {
-      "tema": "Ilítia",
-      "peso": 1,
-      "recente": 0.543
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que as plantas epífitas usam outras plantas apenas como apoio para buscar luz, sem tirar nutrientes delas nem encostar no solo.",
     "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
     "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
     "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
@@ -203,18 +202,19 @@
     "Aprendi que Tritão é um deus marinho da mitologia grega que usa búzios como instrumentos de sopro para acalmar as águas.",
     "Aprendi que a Sibila de Cumas pediu para viver tantos anos quantos fossem os grãos de areia na mão dela, mas esqueceu da juventude.",
     "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças.",
-    "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte."
+    "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte.",
+    "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas."
   ],
-  "proximo_tema": "Jerônimo",
-  "ultima_execucao": "2026-12-23T23:44+00:00",
+  "proximo_tema": "Leonardo da Vinci",
+  "ultima_execucao": "2026-12-24T01:58+00:00",
   "tipo": "Limo / Terra",
-  "fome": 26,
+  "fome": 48,
   "evento": null,
-  "ultima_atividade": "cupinzeiro",
-  "origem_do_proximo": "Mitologia romana",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Jerônimo",
   "via_do_proximo": {
-    "de": "Mitologia romana",
-    "sorteado": true,
+    "de": "Jerônimo",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -223,16 +223,12 @@
     "tema": "Ocarina",
     "desde": "2026-12-21T21:22+00:00"
   },
-  "tedio": 73,
+  "tedio": 86,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [],
     "log": [
-      {
-        "quando": "2026-12-20T21:07:10+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-20T22:15:02+00:00",
         "texto": "uma coruja pousou num galho"
@@ -395,6 +391,6 @@
       }
     ],
     "seq": 501,
-    "agenda_ate": "2026-12-24T01:14:38+00:00"
+    "agenda_ate": "2026-12-24T03:28:07+00:00"
   }
 }

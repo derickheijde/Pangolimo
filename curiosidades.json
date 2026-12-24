@@ -1,19 +1,5 @@
 [
   {
-    "id": 127,
-    "pergunta": "Será que as coisas da minha casinha continuam de verdade ali quando eu fecho os olhos e vou dormir?",
-    "termo": "Antirrealismo",
-    "origem": "assistindo a um programa sobre Antirrealismo",
-    "entrada": 209,
-    "criada": "2026-12-06T12:03+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T12:03+00:00"
-  },
-  {
     "id": 128,
     "pergunta": "Será que a lagarta consegue dormir bem aconchegada dentro daquele casulo apertadinho igual eu na minha caminha?",
     "termo": "casulo",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-23T11:34+00:00"
+  },
+  {
+    "id": 328,
+    "pergunta": "Será que as palavras antigas que o Jerônimo escrevia guardavam segredos parecidos com os que a lama do quintal esconde?",
+    "termo": "Jerônimo",
+    "origem": "lendo sobre Jerônimo",
+    "entrada": 301,
+    "criada": "2026-12-24T01:58+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-24T01:58+00:00"
   }
 ]

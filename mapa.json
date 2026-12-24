@@ -516,12 +516,6 @@
     "desde": "2026-11-29T15:01+00:00"
   },
   {
-    "tema": "esporos",
-    "origem": "Tchernoviaceae",
-    "vezes": 0,
-    "desde": "2026-11-29T15:27+00:00"
-  },
-  {
     "tema": "Osmundales",
     "origem": "Tchernoviaceae",
     "vezes": 1,
@@ -2998,5 +2992,11 @@
     "origem": "Ilítia",
     "vezes": 1,
     "desde": "2026-12-22T05:32+00:00"
+  },
+  {
+    "tema": "Jerônimo",
+    "origem": "Mitologia romana",
+    "vezes": 1,
+    "desde": "2026-12-24T01:58+00:00"
   }
 ]

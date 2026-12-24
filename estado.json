@@ -1,25 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 79,
+  "energia": 75,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.244
+      "recente": 0.234
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.169
+      "recente": 1.123
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 1.802
+      "recente": 1.732
     },
     {
       "tema": "rainhas das formigas",
@@ -29,7 +29,7 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.743
+      "recente": 0.714
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.469
+      "recente": 0.451
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.849
+      "recente": 0.816
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.798
+      "recente": 0.767
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.273
+      "recente": 0.262
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.765
+      "recente": 0.735
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.162
+      "recente": 0.156
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.622
+      "recente": 0.598
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.602
+      "recente": 0.579
     },
     {
       "tema": "Jerônimo",
       "peso": 1,
-      "recente": 0.839
+      "recente": 0.806
     },
     {
       "tema": "história antiga",
       "peso": 1,
-      "recente": 0.839
+      "recente": 0.806
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.576
+      "recente": 0.554
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.56
+      "recente": 0.538
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.546
+      "recente": 0.525
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.53
+      "recente": 0.509
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.525
+      "recente": 0.505
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.248
+      "recente": 0.238
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.222
+      "recente": 0.213
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.211
+      "recente": 0.203
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.463
+      "recente": 0.445
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.436
+      "recente": 0.419
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.419
+      "recente": 0.403
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.412
+      "recente": 0.396
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.403
+      "recente": 0.387
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.323
+      "recente": 0.31
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas."
   ],
   "proximo_tema": "Leonardo da Vinci",
-  "ultima_execucao": "2026-12-24T14:07+00:00",
+  "ultima_execucao": "2026-12-24T16:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Jerônimo",
   "via_do_proximo": {
     "de": "Jerônimo",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Ocarina",
-    "tema": "Ocarina",
-    "desde": "2026-12-21T21:22+00:00"
+    "genero": "musical",
+    "descricao": "um musical",
+    "tema": null,
+    "desde": "2026-12-24T16:52+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -391,6 +391,6 @@
       }
     ],
     "seq": 504,
-    "agenda_ate": "2026-12-24T15:37:02+00:00"
+    "agenda_ate": "2026-12-24T18:22:21+00:00"
   }
 }

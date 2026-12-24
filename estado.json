@@ -1,25 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 80,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.234
+      "recente": 0.224
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.123
+      "recente": 1.073
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 1.732
+      "recente": 1.655
     },
     {
       "tema": "rainhas das formigas",
@@ -29,7 +29,7 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.714
+      "recente": 0.682
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.451
+      "recente": 0.431
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.816
+      "recente": 0.78
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.767
+      "recente": 0.733
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.262
+      "recente": 0.25
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.735
+      "recente": 0.702
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.156
+      "recente": 0.149
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.598
+      "recente": 0.572
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.579
+      "recente": 0.553
     },
     {
       "tema": "Jerônimo",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.77
     },
     {
       "tema": "história antiga",
       "peso": 1,
-      "recente": 0.806
+      "recente": 0.77
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.554
+      "recente": 0.529
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.538
+      "recente": 0.514
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.525
+      "recente": 0.502
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.509
+      "recente": 0.486
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.505
+      "recente": 0.483
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.238
+      "recente": 0.227
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.213
+      "recente": 0.204
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.203
+      "recente": 0.194
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.445
+      "recente": 0.425
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.419
+      "recente": 0.4
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.403
+      "recente": 0.385
     },
     {
       "tema": "Evolução como fato e teoria",
       "peso": 2,
-      "recente": 0.396
+      "recente": 0.378
     },
     {
       "tema": "Espécie",
       "peso": 2,
-      "recente": 0.387
+      "recente": 0.37
     },
     {
       "tema": "Cloroplasto",
       "peso": 2,
-      "recente": 0.31
+      "recente": 0.296
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas."
   ],
   "proximo_tema": "Leonardo da Vinci",
-  "ultima_execucao": "2026-12-24T16:52+00:00",
+  "ultima_execucao": "2026-12-24T20:00+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
+  "fome": 23,
   "evento": null,
-  "ultima_atividade": "tv",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Jerônimo",
   "via_do_proximo": {
     "de": "Jerônimo",
@@ -227,12 +227,15 @@
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-21T01:00:39+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
+        "id": 505,
+        "tipo": "passarinho",
+        "desde": "2026-12-24T20:03:37+00:00",
+        "ate": "2026-12-24T22:01:07+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-21T03:36:52+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -388,9 +391,13 @@
       {
         "quando": "2026-12-24T10:28:02+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-24T20:03:37+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 504,
-    "agenda_ate": "2026-12-24T18:22:21+00:00"
+    "seq": 505,
+    "agenda_ate": "2026-12-24T21:30:11+00:00"
   }
 }

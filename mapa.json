@@ -546,33 +546,15 @@
     "desde": "2026-11-29T20:32+00:00"
   },
   {
-    "tema": "Evidências da evolução",
-    "origem": "Filogenia",
-    "vezes": 0,
-    "desde": "2026-11-29T20:32+00:00"
-  },
-  {
     "tema": "Digital object identifier",
     "origem": "Cladograma",
     "vezes": 1,
     "desde": "2026-11-29T21:05+00:00"
   },
   {
-    "tema": "casulo",
-    "origem": null,
-    "vezes": 0,
-    "desde": "2026-11-30T00:01+00:00"
-  },
-  {
     "tema": "Internet",
     "origem": "Digital object identifier",
     "vezes": 1,
-    "desde": "2026-11-30T00:30+00:00"
-  },
-  {
-    "tema": "Padrão",
-    "origem": "Digital object identifier",
-    "vezes": 0,
     "desde": "2026-11-30T00:30+00:00"
   },
   {
@@ -2998,5 +2980,23 @@
     "origem": "Leonardo da Vinci",
     "vezes": 0,
     "desde": "2026-12-25T02:46+00:00"
+  },
+  {
+    "tema": "Matemática e arte",
+    "origem": "Leonardo da Vinci",
+    "vezes": 1,
+    "desde": "2026-12-25T21:21+00:00"
+  },
+  {
+    "tema": "Origami",
+    "origem": "Matemática e arte",
+    "vezes": 0,
+    "desde": "2026-12-25T21:21+00:00"
+  },
+  {
+    "tema": "Geometria projetiva",
+    "origem": "Matemática e arte",
+    "vezes": 0,
+    "desde": "2026-12-25T21:21+00:00"
   }
 ]

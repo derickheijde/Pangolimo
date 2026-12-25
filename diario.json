@@ -1,20 +1,5 @@
 [
   {
-    "id": 132,
-    "quando": "2026-11-30T08:24+00:00",
-    "atividade": "programa",
-    "tema": "Superfície terrestre",
-    "fonte": "https://pt.wikipedia.org/wiki/Superf%C3%ADcie_terrestre",
-    "texto": "Estava sentadinho aqui no sofá, meio sonolento com a chuva caindo lá fora, olhando a televisão na parte da superfície terrestre. Vi que essa parte de fora da terra muda por causa dos movimentos do planeta e até da lua. Achei curioso pensar que a geografia estuda tudo isso onde a gente anda e cava os túneis. De repente, o controle escorregou na minha pata e mudou de canal sozinho para um tal de mapa meteorológico.",
-    "aprendeu": "Aprendi que a superfície terrestre é a parte externa da crosta que é influenciada pelos movimentos da Terra, do Sol, da lua e pela tectônica de placas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0132.svg",
-    "titulo_desenho": "A Terra e os movimentos",
-    "via": "Coordenadas geográficas",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 133,
     "quando": "2026-11-30T09:44+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Homem com engrenagens e rascunhos",
     "via": "Jerônimo",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-25T21:21+00:00",
+    "atividade": "pesquisa",
+    "tema": "Matemática e arte",
+    "fonte": "https://pt.wikipedia.org/wiki/Matem%C3%A1tica_e_arte",
+    "texto": "Achei meio curioso esse negócio de matemática e arte se misturarem tanto, igual o tal Van Gogh que pintava o céu parecendo o vento rodopiando na equação de um cientista. Fiquei aqui piscando devagar com o meu liminho brilhante, pensando se os desenhos que faço no mural também seguem alguma continha escondida. Minhas patinhas estavam um pouco pesadas de sono, mas achei bonito pensar que a pintura e os números andam de mãos dadas por aí. Quase quis dar uma espiada no origami para ver se dobrar papel também é um jeito de fazer matemática.",
+    "aprendeu": "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Estrelas rodopiantes",
+    "via": "Leonardo da Vinci",
     "via_sorteio": false,
     "rotulo": null
   }

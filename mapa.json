@@ -528,18 +528,6 @@
     "desde": "2026-11-29T17:05+00:00"
   },
   {
-    "tema": "Permiano Superior",
-    "origem": "Osmundales",
-    "vezes": 0,
-    "desde": "2026-11-29T17:05+00:00"
-  },
-  {
-    "tema": "DNA",
-    "origem": "Sistemática molecular",
-    "vezes": 0,
-    "desde": "2026-11-29T17:28+00:00"
-  },
-  {
     "tema": "Sistemática",
     "origem": "Sistemática molecular",
     "vezes": 1,
@@ -549,12 +537,6 @@
     "tema": "Filogenia",
     "origem": "Sistemática",
     "vezes": 1,
-    "desde": "2026-11-29T17:59+00:00"
-  },
-  {
-    "tema": "Biodiversidade",
-    "origem": "Sistemática",
-    "vezes": 0,
     "desde": "2026-11-29T17:59+00:00"
   },
   {
@@ -2998,5 +2980,23 @@
     "origem": "Mitologia romana",
     "vezes": 1,
     "desde": "2026-12-24T01:58+00:00"
+  },
+  {
+    "tema": "Leonardo da Vinci",
+    "origem": "Jerônimo",
+    "vezes": 1,
+    "desde": "2026-12-25T02:46+00:00"
+  },
+  {
+    "tema": "Anatomia",
+    "origem": "Leonardo da Vinci",
+    "vezes": 0,
+    "desde": "2026-12-25T02:46+00:00"
+  },
+  {
+    "tema": "Engenharia",
+    "origem": "Leonardo da Vinci",
+    "vezes": 0,
+    "desde": "2026-12-25T02:46+00:00"
   }
 ]

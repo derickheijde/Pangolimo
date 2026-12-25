@@ -1,25 +1,20 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 85,
+  "energia": 71,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.21
+      "recente": 0.203
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 1.008
-    },
-    {
-      "tema": "Mitologia romana",
-      "peso": 3,
-      "recente": 1.555
+      "recente": 0.973
     },
     {
       "tema": "rainhas das formigas",
@@ -27,9 +22,14 @@
       "recente": 0.009
     },
     {
+      "tema": "Mitologia romana",
+      "peso": 3,
+      "recente": 1.501
+    },
+    {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.641
+      "recente": 0.619
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.405
-    },
-    {
-      "tema": "Mitologia",
-      "peso": 2,
-      "recente": 0.733
-    },
-    {
-      "tema": "Aerofone",
-      "peso": 2,
-      "recente": 0.689
+      "recente": 0.391
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.235
-    },
-    {
-      "tema": "Ocarina",
-      "peso": 2,
-      "recente": 0.659
+      "recente": 0.227
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.14
+      "recente": 0.135
+    },
+    {
+      "tema": "Mitologia",
+      "peso": 2,
+      "recente": 0.707
+    },
+    {
+      "tema": "Leonardo da Vinci",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Anatomia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Engenharia",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
+      "tema": "Aerofone",
+      "peso": 2,
+      "recente": 0.665
+    },
+    {
+      "tema": "Ocarina",
+      "peso": 2,
+      "recente": 0.636
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.537
-    },
-    {
-      "tema": "Michael Faraday",
-      "peso": 2,
-      "recente": 0.52
-    },
-    {
-      "tema": "Jerônimo",
-      "peso": 1,
-      "recente": 0.723
-    },
-    {
-      "tema": "história antiga",
-      "peso": 1,
-      "recente": 0.723
-    },
-    {
-      "tema": "Eletrostática",
-      "peso": 2,
-      "recente": 0.497
-    },
-    {
-      "tema": "Eletricidade estática",
-      "peso": 2,
-      "recente": 0.483
-    },
-    {
-      "tema": "Corrente elétrica",
-      "peso": 2,
-      "recente": 0.472
-    },
-    {
-      "tema": "Partícula sem massa",
-      "peso": 2,
-      "recente": 0.457
-    },
-    {
-      "tema": "Átomo",
-      "peso": 2,
-      "recente": 0.454
+      "recente": 0.518
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.213
+      "recente": 0.206
+    },
+    {
+      "tema": "Michael Faraday",
+      "peso": 2,
+      "recente": 0.502
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.192
+      "recente": 0.185
+    },
+    {
+      "tema": "Eletrostática",
+      "peso": 2,
+      "recente": 0.48
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.182
+      "recente": 0.176
+    },
+    {
+      "tema": "Eletricidade estática",
+      "peso": 2,
+      "recente": 0.466
+    },
+    {
+      "tema": "Corrente elétrica",
+      "peso": 2,
+      "recente": 0.456
+    },
+    {
+      "tema": "Partícula sem massa",
+      "peso": 2,
+      "recente": 0.441
+    },
+    {
+      "tema": "Átomo",
+      "peso": 2,
+      "recente": 0.438
+    },
+    {
+      "tema": "Jerônimo",
+      "peso": 1,
+      "recente": 0.698
+    },
+    {
+      "tema": "história antiga",
+      "peso": 1,
+      "recente": 0.698
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.399
+      "recente": 0.385
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.376
+      "recente": 0.363
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.362
-    },
-    {
-      "tema": "Evolução como fato e teoria",
-      "peso": 2,
-      "recente": 0.355
-    },
-    {
-      "tema": "Espécie",
-      "peso": 2,
-      "recente": 0.348
-    },
-    {
-      "tema": "Cloroplasto",
-      "peso": 2,
-      "recente": 0.278
+      "recente": 0.349
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que quase todas as bromélias vivem nas Américas, com exceção de uma única espécie que cresce na África.",
     "Aprendi que o gênero de plantas Aechmea tem nome de origem grega que significa lança e muitas de suas espécies são epífitas.",
     "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
     "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
@@ -203,21 +202,18 @@
     "Aprendi que a Sibila de Cumas pediu para viver tantos anos quantos fossem os grãos de areia na mão dela, mas esqueceu da juventude.",
     "Aprendi que Ilítia era a deusa grega dos partos que podia apressar ou atrasar o nascimento das crianças.",
     "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte.",
-    "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas."
+    "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas.",
+    "Aprendi que Leonardo da Vinci foi um artista e inventor italiano com muitos talentos diferentes."
   ],
-  "proximo_tema": "Leonardo da Vinci",
-  "ultima_execucao": "2026-12-25T00:19+00:00",
+  "proximo_tema": "Matemática e arte",
+  "ultima_execucao": "2026-12-25T02:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 21,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-25T01:53+00:00"
-  },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Jerônimo",
+  "fome": 46,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Leonardo da Vinci",
   "via_do_proximo": {
-    "de": "Jerônimo",
+    "de": "Leonardo da Vinci",
     "sorteado": false,
     "lang": "pt"
   },
@@ -231,12 +227,15 @@
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
-    "log": [
+    "visitantes": [
       {
-        "quando": "2026-12-21T03:36:52+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
+        "id": 506,
+        "tipo": "coruja",
+        "desde": "2026-12-25T03:21:32+00:00",
+        "ate": "2026-12-25T05:37:54+00:00"
+      }
+    ],
+    "log": [
       {
         "quando": "2026-12-21T08:26:43+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -392,9 +391,13 @@
       {
         "quando": "2026-12-24T20:03:37+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-25T03:21:32+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 505,
-    "agenda_ate": "2026-12-25T01:49:31+00:00"
+    "seq": 506,
+    "agenda_ate": "2026-12-25T04:16:46+00:00"
   }
 }

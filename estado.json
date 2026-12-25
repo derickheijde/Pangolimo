@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 76,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.203
+      "recente": 0.189
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.973
+      "recente": 0.906
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.009
+      "recente": 0.008
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 1.501
+      "recente": 1.397
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.619
+      "recente": 0.576
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.391
+      "recente": 0.364
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.227
+      "recente": 0.211
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.135
+      "recente": 0.126
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.707
+      "recente": 0.658
     },
     {
       "tema": "Leonardo da Vinci",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.931
     },
     {
       "tema": "Anatomia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.931
     },
     {
       "tema": "Engenharia",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.931
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.665
+      "recente": 0.619
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.636
+      "recente": 0.592
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.518
+      "recente": 0.482
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.206
+      "recente": 0.192
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.502
+      "recente": 0.467
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.185
+      "recente": 0.172
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.48
+      "recente": 0.447
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.176
+      "recente": 0.164
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.466
+      "recente": 0.434
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.456
+      "recente": 0.425
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.441
+      "recente": 0.411
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.438
+      "recente": 0.408
     },
     {
       "tema": "Jerônimo",
       "peso": 1,
-      "recente": 0.698
+      "recente": 0.65
     },
     {
       "tema": "história antiga",
       "peso": 1,
-      "recente": 0.698
+      "recente": 0.65
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.385
+      "recente": 0.358
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.363
+      "recente": 0.338
     },
     {
       "tema": "História da paleontologia",
       "peso": 2,
-      "recente": 0.349
+      "recente": 0.325
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que Leonardo da Vinci foi um artista e inventor italiano com muitos talentos diferentes."
   ],
   "proximo_tema": "Matemática e arte",
-  "ultima_execucao": "2026-12-25T02:46+00:00",
+  "ultima_execucao": "2026-12-25T07:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 46,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 39,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-25T09:02+00:00"
+  },
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Leonardo da Vinci",
   "via_do_proximo": {
     "de": "Leonardo da Vinci",
@@ -229,25 +233,23 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 506,
+        "id": 507,
         "tipo": "coruja",
-        "desde": "2026-12-25T03:21:32+00:00",
-        "ate": "2026-12-25T05:37:54+00:00"
+        "desde": "2026-12-25T08:15:47+00:00",
+        "ate": "2026-12-25T10:43:35+00:00"
+      },
+      {
+        "id": 508,
+        "tipo": "ratinho",
+        "desde": "2026-12-25T08:57:05+00:00",
+        "ate": "2026-12-25T08:59:50+00:00",
+        "fim": {
+          "quando": "2026-12-25T08:59:44+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-21T08:26:43+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-21T11:23:04+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-21T14:56:08+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-21T15:28:58+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -395,9 +397,21 @@
       {
         "quando": "2026-12-25T03:21:32+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-25T08:15:47+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-25T08:57:05+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-25T08:59:44+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 506,
-    "agenda_ate": "2026-12-25T04:16:46+00:00"
+    "seq": 508,
+    "agenda_ate": "2026-12-25T09:13:05+00:00"
   }
 }

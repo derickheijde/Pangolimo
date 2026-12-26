@@ -1,160 +1,160 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 70,
+  "energia": 75,
   "dormindo": false,
-  "acao": "assistindo_tv",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.143
+      "recente": 0.13
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.688
+      "recente": 0.627
     },
     {
       "tema": "rainhas das formigas",
       "peso": 8,
-      "recente": 0.007
+      "recente": 0.006
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 1.062
+      "recente": 0.967
     },
     {
       "tema": "soldados formigas",
       "peso": 6,
-      "recente": 0.006
+      "recente": 0.005
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.438
+      "recente": 0.399
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.277
+      "recente": 0.252
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.16
+      "recente": 0.146
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.096
+      "recente": 0.087
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.926
+      "recente": 0.843
     },
     {
       "tema": "Origami",
       "peso": 1,
-      "recente": 0.926
+      "recente": 0.843
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.926
+      "recente": 0.843
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.501
+      "recente": 0.456
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.471
+      "recente": 0.429
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.45
+      "recente": 0.41
     },
     {
       "tema": "Leonardo da Vinci",
       "peso": 1,
-      "recente": 0.709
+      "recente": 0.646
     },
     {
       "tema": "Anatomia",
       "peso": 1,
-      "recente": 0.709
+      "recente": 0.646
     },
     {
       "tema": "Engenharia",
       "peso": 1,
-      "recente": 0.709
+      "recente": 0.646
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.145
+      "recente": 0.132
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.131
+      "recente": 0.119
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.125
+      "recente": 0.114
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.367
+      "recente": 0.334
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.355
+      "recente": 0.323
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.34
+      "recente": 0.31
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.33
+      "recente": 0.301
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.324
+      "recente": 0.295
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.312
+      "recente": 0.284
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.311
+      "recente": 0.283
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.272
+      "recente": 0.248
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.257
+      "recente": 0.234
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência."
   ],
   "proximo_tema": "Origami",
-  "ultima_execucao": "2026-12-26T02:39+00:00",
+  "ultima_execucao": "2026-12-26T09:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-26T03:28+00:00"
-  },
-  "ultima_atividade": "tv",
+  "fome": 49,
+  "evento": null,
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Matemática e arte",
   "via_do_proximo": {
     "de": "Matemática e arte",
@@ -233,25 +229,25 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 512,
-        "tipo": "coruja",
-        "desde": "2026-12-25T23:31:34+00:00",
-        "ate": "2026-12-26T02:12:43+00:00"
+        "id": 513,
+        "tipo": "aranha",
+        "desde": "2026-12-26T09:17:25+00:00",
+        "ate": "2026-12-26T09:50:17+00:00"
+      },
+      {
+        "id": 514,
+        "tipo": "passarinho",
+        "desde": "2026-12-26T09:58:36+00:00",
+        "ate": "2026-12-26T11:25:40+00:00"
+      },
+      {
+        "id": 515,
+        "tipo": "lagarta",
+        "desde": "2026-12-26T10:25:32+00:00",
+        "ate": "2026-12-26T12:48:22+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-21T16:28:35+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
-      {
-        "quando": "2026-12-21T16:49:44+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-21T17:33:25+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
       {
         "quando": "2026-12-21T19:06:16+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -399,9 +395,21 @@
       {
         "quando": "2026-12-25T23:31:34+00:00",
         "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2026-12-26T09:17:25+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-26T09:58:36+00:00",
+        "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-26T10:25:32+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
-    "seq": 512,
-    "agenda_ate": "2026-12-26T04:09:33+00:00"
+    "seq": 515,
+    "agenda_ate": "2026-12-26T10:37:39+00:00"
   }
 }

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 85,
+  "energia": 81,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.118
+      "recente": 0.117
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.926
+      "recente": 0.919
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.568
+      "recente": 0.563
     },
     {
-      "tema": "Mitologia romana",
-      "peso": 3,
-      "recente": 0.876
+      "tema": "Origami",
+      "peso": 2,
+      "recente": 1.758
     },
     {
       "tema": "soldados formigas",
@@ -32,129 +32,129 @@
       "recente": 0.005
     },
     {
+      "tema": "Mitologia romana",
+      "peso": 3,
+      "recente": 0.869
+    },
+    {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.362
+      "recente": 0.359
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.228
+      "recente": 0.226
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.133
+      "recente": 0.132
+    },
+    {
+      "tema": "Matemática da dobradura de papel",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.079
+      "recente": 0.078
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.764
-    },
-    {
-      "tema": "Origami",
-      "peso": 1,
-      "recente": 0.764
+      "recente": 0.758
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.764
-    },
-    {
-      "tema": "Mitologia",
-      "peso": 2,
-      "recente": 0.413
+      "recente": 0.758
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.12
+      "recente": 0.119
     },
     {
-      "tema": "Aerofone",
+      "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.388
+      "recente": 0.41
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.108
+      "recente": 0.107
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.103
+      "recente": 0.102
+    },
+    {
+      "tema": "Aerofone",
+      "peso": 2,
+      "recente": 0.385
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.372
-    },
-    {
-      "tema": "Leonardo da Vinci",
-      "peso": 1,
-      "recente": 0.585
-    },
-    {
-      "tema": "Anatomia",
-      "peso": 1,
-      "recente": 0.585
-    },
-    {
-      "tema": "Engenharia",
-      "peso": 1,
-      "recente": 0.585
+      "recente": 0.369
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.303
+      "recente": 0.301
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.293
+      "recente": 0.291
+    },
+    {
+      "tema": "Leonardo da Vinci",
+      "peso": 1,
+      "recente": 0.58
+    },
+    {
+      "tema": "Anatomia",
+      "peso": 1,
+      "recente": 0.58
+    },
+    {
+      "tema": "Engenharia",
+      "peso": 1,
+      "recente": 0.58
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.281
+      "recente": 0.279
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.272
+      "recente": 0.27
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.267
+      "recente": 0.265
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.258
+      "recente": 0.256
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.257
+      "recente": 0.255
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.225
-    },
-    {
-      "tema": "Tiktaalik roseae",
-      "peso": 2,
-      "recente": 0.212
+      "recente": 0.223
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o nome Aechmea vem de uma palavra grega que significa lança.",
     "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
     "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco.",
     "Aprendi que a taxonomia é a ciência que define grupos de organismos por características comuns e dá nomes a eles.",
@@ -203,25 +202,26 @@
     "Aprendi que a mitologia romana explicava a natureza e os sentimentos através de lendas e deuses como Júpiter e Marte.",
     "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas.",
     "Aprendi que Leonardo da Vinci foi um artista e inventor italiano com muitos talentos diferentes.",
-    "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência."
+    "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência.",
+    "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola."
   ],
-  "proximo_tema": "Origami",
-  "ultima_execucao": "2026-12-26T15:55+00:00",
+  "proximo_tema": "Matemática da dobradura de papel",
+  "ultima_execucao": "2026-12-26T16:28+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
+  "fome": 16,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Matemática e arte",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Origami",
   "via_do_proximo": {
-    "de": "Matemática e arte",
+    "de": "Origami",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "esporte",
-    "descricao": "um jogo de futebol",
-    "tema": null,
-    "desde": "2026-12-26T02:23+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Origami",
+    "tema": "Origami",
+    "desde": "2026-12-26T16:28+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -245,13 +245,15 @@
         "tipo": "esquilo",
         "desde": "2026-12-26T16:52:52+00:00",
         "ate": "2026-12-26T17:38:37+00:00"
+      },
+      {
+        "id": 519,
+        "tipo": "borboleta",
+        "desde": "2026-12-26T17:36:03+00:00",
+        "ate": "2026-12-26T19:14:51+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-21T22:22:56+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-21T22:53:51+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -407,9 +409,13 @@
       {
         "quando": "2026-12-26T16:52:52+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-26T17:36:03+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 518,
-    "agenda_ate": "2026-12-26T17:25:24+00:00"
+    "seq": 519,
+    "agenda_ate": "2026-12-26T17:58:23+00:00"
   }
 }

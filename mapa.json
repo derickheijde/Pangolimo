@@ -564,12 +564,6 @@
     "desde": "2026-11-30T03:21+00:00"
   },
   {
-    "tema": "Rede de computadores",
-    "origem": "Internet",
-    "vezes": 0,
-    "desde": "2026-11-30T03:21+00:00"
-  },
-  {
     "tema": "Lua",
     "origem": null,
     "vezes": 0,
@@ -2990,7 +2984,7 @@
   {
     "tema": "Origami",
     "origem": "Matemática e arte",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-25T21:21+00:00"
   },
   {
@@ -2998,5 +2992,11 @@
     "origem": "Matemática e arte",
     "vezes": 0,
     "desde": "2026-12-25T21:21+00:00"
+  },
+  {
+    "tema": "Matemática da dobradura de papel",
+    "origem": "Origami",
+    "vezes": 0,
+    "desde": "2026-12-26T16:28+00:00"
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 131,
-    "pergunta": "Será que lá no Peru também tem formigueiros parecidos com os meus debaixo das árvores altas?",
-    "termo": "Peru",
-    "origem": "lendo sobre José María Arguedas",
-    "entrada": 214,
-    "criada": "2026-12-06T17:29+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T17:29+00:00"
-  },
-  {
     "id": 132,
     "pergunta": "Será que os livros dessa biblioteca tão antiga e grandona no Chile pesam mais do que o meu formigueiro inteiro junto?",
     "termo": "Biblioteca Nacional do Chile",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-26T10:11+00:00"
+  },
+  {
+    "id": 332,
+    "pergunta": "Será que dá para fazer um origami bem pequenininho no formato de um formigueiro usando só uma folha de papel de árvore?",
+    "termo": "Matemática da dobradura de papel",
+    "origem": "assistindo a um programa sobre Origami",
+    "entrada": 301,
+    "criada": "2026-12-26T16:28+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-26T16:28+00:00"
   }
 ]

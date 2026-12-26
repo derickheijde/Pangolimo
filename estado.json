@@ -1,30 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 69,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.117
+      "recente": 0.11
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.919
+      "recente": 0.867
+    },
+    {
+      "tema": "Matemática da dobradura de papel",
+      "peso": 2,
+      "recente": 1.944
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.563
+      "recente": 0.531
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.758
+      "recente": 1.659
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +39,122 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.869
+      "recente": 0.82
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.359
+      "recente": 0.339
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.226
+      "recente": 0.213
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.132
+      "recente": 0.125
     },
     {
-      "tema": "Matemática da dobradura de papel",
+      "tema": "DNA",
       "peso": 1,
       "recente": 1.0
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.078
+      "recente": 0.074
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.758
+      "recente": 0.715
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.758
+      "recente": 0.715
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.119
-    },
-    {
-      "tema": "Mitologia",
-      "peso": 2,
-      "recente": 0.41
+      "recente": 0.112
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.107
+      "recente": 0.101
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.102
+      "recente": 0.096
+    },
+    {
+      "tema": "Mitologia",
+      "peso": 2,
+      "recente": 0.387
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.385
+      "recente": 0.363
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.369
+      "recente": 0.348
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.301
+      "recente": 0.284
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.291
-    },
-    {
-      "tema": "Leonardo da Vinci",
-      "peso": 1,
-      "recente": 0.58
-    },
-    {
-      "tema": "Anatomia",
-      "peso": 1,
-      "recente": 0.58
-    },
-    {
-      "tema": "Engenharia",
-      "peso": 1,
-      "recente": 0.58
+      "recente": 0.275
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.279
+      "recente": 0.263
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.27
+      "recente": 0.255
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.265
+      "recente": 0.25
+    },
+    {
+      "tema": "Leonardo da Vinci",
+      "peso": 1,
+      "recente": 0.547
+    },
+    {
+      "tema": "Anatomia",
+      "peso": 1,
+      "recente": 0.547
+    },
+    {
+      "tema": "Engenharia",
+      "peso": 1,
+      "recente": 0.547
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.256
+      "recente": 0.242
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.255
-    },
-    {
-      "tema": "Edenopteron",
-      "peso": 2,
-      "recente": 0.223
+      "recente": 0.241
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que o gênero Aechmea tem mais de 140 espécies espalhadas desde o México até o sul da América do Sul.",
     "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco.",
     "Aprendi que a taxonomia é a ciência que define grupos de organismos por características comuns e dá nomes a eles.",
     "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
@@ -203,17 +202,22 @@
     "Aprendi que Jerônimo foi um sacerdote que traduziu a Bíblia para o latim e escreveu muitas obras antigas.",
     "Aprendi que Leonardo da Vinci foi um artista e inventor italiano com muitos talentos diferentes.",
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência.",
-    "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola."
+    "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola.",
+    "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA."
   ],
-  "proximo_tema": "Matemática da dobradura de papel",
-  "ultima_execucao": "2026-12-26T16:28+00:00",
+  "proximo_tema": "Toshikazu Kawasaki",
+  "ultima_execucao": "2026-12-26T20:29+00:00",
   "tipo": "Limo / Terra",
-  "fome": 16,
-  "evento": null,
-  "ultima_atividade": "programa",
-  "origem_do_proximo": "Origami",
+  "fome": 56,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2026-12-26T22:16+00:00"
+  },
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Matemática da dobradura de papel",
   "via_do_proximo": {
-    "de": "Origami",
+    "de": "Matemática da dobradura de papel",
     "sorteado": false,
     "lang": "pt"
   },
@@ -228,24 +232,6 @@
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 516,
-        "tipo": "borboleta",
-        "desde": "2026-12-26T15:55:38+00:00",
-        "ate": "2026-12-26T17:14:17+00:00"
-      },
-      {
-        "id": 517,
-        "tipo": "passarinho",
-        "desde": "2026-12-26T16:39:41+00:00",
-        "ate": "2026-12-26T18:25:39+00:00"
-      },
-      {
-        "id": 518,
-        "tipo": "esquilo",
-        "desde": "2026-12-26T16:52:52+00:00",
-        "ate": "2026-12-26T17:38:37+00:00"
-      },
       {
         "id": 519,
         "tipo": "borboleta",
@@ -416,6 +402,6 @@
       }
     ],
     "seq": 519,
-    "agenda_ate": "2026-12-26T17:58:23+00:00"
+    "agenda_ate": "2026-12-26T21:59:36+00:00"
   }
 }

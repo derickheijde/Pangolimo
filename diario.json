@@ -1,20 +1,5 @@
 [
   {
-    "id": 135,
-    "quando": "2026-11-30T11:44+00:00",
-    "atividade": "pesquisa",
-    "tema": "Batalha de Sinop",
-    "fonte": "https://pt.wikipedia.org/wiki/Batalha_de_Sinop",
-    "texto": "Hum... acabei clicando num lugar errado enquanto lia sobre aquela guerra antiga e fui parar numa tal Batalha de Sinop. Vi que foi num porto no mar, lá em 1853, com navios atirando uns nos outros. Fiquei meio sonolento com tantos barcos e nomes compridos, mas achei curioso como eles lutavam na água. Minhas patinhas andam meio pesadas hoje de manhã.",
-    "aprendeu": "Aprendi que a Batalha de Sinop aconteceu em 1853 no porto de Sinope, onde navios russos destruíram a marinha otomana.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0135.svg",
-    "titulo_desenho": "Navio tortinho no mar",
-    "via": "Guerra da Crimeia",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 136,
     "quando": "2026-11-30T12:45+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Folha dobrada no sofá",
     "via": "Matemática e arte",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-26T20:29+00:00",
+    "atividade": "pesquisa",
+    "tema": "Matemática da dobradura de papel",
+    "fonte": "https://pt.wikipedia.org/wiki/Orig%C3%A2mi",
+    "texto": "A chuva lá fora continua caindo fininha enquanto eu fico olhando pra tela do computador. Eu li que o origami não usa só papel de verdade, mas que tem gente usando dobras até em coisas pequenininhas como o DNA. Fiquei imaginando se o meu corpinho cheio de voltinhas quando me enrolo em bola também parece um pouco com essas dobraduras. Deixei um rastro verdinho brilhante no chão da casinha indo até o mural, bem devagarzinho porque a sonolência está me pegando.",
+    "aprendeu": "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Papel dobrado e gotinhas",
+    "via": "Origami",
     "via_sorteio": false,
     "rotulo": null
   }

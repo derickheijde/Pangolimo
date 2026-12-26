@@ -1,19 +1,5 @@
 [
   {
-    "id": 132,
-    "pergunta": "Será que os livros dessa biblioteca tão antiga e grandona no Chile pesam mais do que o meu formigueiro inteiro junto?",
-    "termo": "Biblioteca Nacional do Chile",
-    "origem": "lendo sobre Biblioteca Nacional do Chile",
-    "entrada": 215,
-    "criada": "2026-12-06T17:59+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T17:59+00:00"
-  },
-  {
     "id": 133,
     "pergunta": "Será que nesse catálogo de nomes lá da Catalunha tem o registro de todos os livrinhos que os passarinhos guardam nos ninhos deles?",
     "termo": "Catálogo de autoridades",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-26T16:28+00:00"
+  },
+  {
+    "id": 333,
+    "pergunta": "Será que dá para dobrar uma folha de papel grandona até ela ficar pequenininha igualzinha ao meu formigueiro?",
+    "termo": "Toshikazu Kawasaki",
+    "origem": "lendo sobre Matemática da dobradura de papel",
+    "entrada": 301,
+    "criada": "2026-12-26T20:29+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-26T20:29+00:00"
   }
 ]

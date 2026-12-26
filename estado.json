@@ -1,20 +1,20 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 77,
+  "energia": 74,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.153
+      "recente": 0.144
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.734
+      "recente": 0.691
     },
     {
       "tema": "rainhas das formigas",
@@ -24,7 +24,7 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 1.132
+      "recente": 1.066
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.467
+      "recente": 0.44
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.295
+      "recente": 0.278
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.171
+      "recente": 0.161
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.102
+      "recente": 0.096
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.93
     },
     {
       "tema": "Origami",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.93
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.988
+      "recente": 0.93
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.534
+      "recente": 0.503
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.502
+      "recente": 0.473
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.48
+      "recente": 0.452
     },
     {
       "tema": "Leonardo da Vinci",
       "peso": 1,
-      "recente": 0.756
+      "recente": 0.712
     },
     {
       "tema": "Anatomia",
       "peso": 1,
-      "recente": 0.756
+      "recente": 0.712
     },
     {
       "tema": "Engenharia",
       "peso": 1,
-      "recente": 0.756
+      "recente": 0.712
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.155
+      "recente": 0.146
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.14
+      "recente": 0.132
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.133
+      "recente": 0.125
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.391
+      "recente": 0.368
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.378
+      "recente": 0.356
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.362
+      "recente": 0.341
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.352
+      "recente": 0.331
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.345
+      "recente": 0.325
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.333
+      "recente": 0.313
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.331
+      "recente": 0.312
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.29
+      "recente": 0.273
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.274
+      "recente": 0.258
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência."
   ],
   "proximo_tema": "Origami",
-  "ultima_execucao": "2026-12-25T22:12+00:00",
+  "ultima_execucao": "2026-12-26T02:23+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
-  "evento": null,
-  "ultima_atividade": "comida",
+  "fome": 53,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-26T03:28+00:00"
+  },
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Matemática e arte",
   "via_do_proximo": {
     "de": "Matemática e arte",
@@ -218,28 +222,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "musical",
-    "descricao": "um musical",
+    "genero": "esporte",
+    "descricao": "um jogo de futebol",
     "tema": null,
-    "desde": "2026-12-24T16:52+00:00"
+    "desde": "2026-12-26T02:23+00:00"
   },
   "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 510,
-        "tipo": "esquilo",
-        "desde": "2026-12-25T21:23:57+00:00",
-        "ate": "2026-12-25T22:13:35+00:00"
-      },
-      {
-        "id": 511,
-        "tipo": "borboleta",
-        "desde": "2026-12-25T21:36:51+00:00",
-        "ate": "2026-12-25T23:26:35+00:00"
-      },
       {
         "id": 512,
         "tipo": "coruja",
@@ -410,6 +402,6 @@
       }
     ],
     "seq": 512,
-    "agenda_ate": "2026-12-25T23:42:23+00:00"
+    "agenda_ate": "2026-12-26T03:53:17+00:00"
   }
 }

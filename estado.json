@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 69,
+  "energia": 74,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.11
+      "recente": 0.109
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.867
+      "recente": 0.861
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.944
+      "recente": 1.931
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.531
+      "recente": 0.527
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.659
+      "recente": 1.648
     },
     {
       "tema": "soldados formigas",
@@ -39,27 +39,27 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.82
+      "recente": 0.814
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.339
+      "recente": 0.337
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.213
+      "recente": 0.212
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.125
+      "recente": 0.124
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.993
     },
     {
       "tema": "Moluscos",
@@ -69,92 +69,92 @@
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.715
+      "recente": 0.71
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.715
+      "recente": 0.71
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.112
+      "recente": 0.111
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.101
+      "recente": 0.1
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.096
+      "recente": 0.095
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.387
+      "recente": 0.384
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.363
+      "recente": 0.361
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.348
+      "recente": 0.346
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.284
+      "recente": 0.282
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.275
+      "recente": 0.273
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.263
+      "recente": 0.261
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.255
+      "recente": 0.253
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.25
+      "recente": 0.248
     },
     {
       "tema": "Leonardo da Vinci",
       "peso": 1,
-      "recente": 0.547
+      "recente": 0.543
     },
     {
       "tema": "Anatomia",
       "peso": 1,
-      "recente": 0.547
+      "recente": 0.543
     },
     {
       "tema": "Engenharia",
       "peso": 1,
-      "recente": 0.547
+      "recente": 0.543
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.242
+      "recente": 0.24
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.241
+      "recente": 0.239
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA."
   ],
   "proximo_tema": "Toshikazu Kawasaki",
-  "ultima_execucao": "2026-12-26T20:29+00:00",
+  "ultima_execucao": "2026-12-26T20:57+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
+  "fome": 13,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2026-12-26T22:16+00:00"
   },
-  "ultima_atividade": "pesquisa",
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Matemática da dobradura de papel",
   "via_do_proximo": {
     "de": "Matemática da dobradura de papel",
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 519,
-    "agenda_ate": "2026-12-26T21:59:36+00:00"
+    "agenda_ate": "2026-12-26T22:27:04+00:00"
   }
 }

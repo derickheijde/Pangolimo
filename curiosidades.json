@@ -1,19 +1,5 @@
 [
   {
-    "id": 130,
-    "pergunta": "Será que aquela cobrinha rara que passou no meu quintal só queria brincar de esconde-esconde igual aos outros bichinhos?",
-    "termo": "comportamento de cobras",
-    "origem": "brigando com uma cobra",
-    "entrada": 213,
-    "criada": "2026-12-06T17:05+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T17:05+00:00"
-  },
-  {
     "id": 131,
     "pergunta": "Será que lá no Peru também tem formigueiros parecidos com os meus debaixo das árvores altas?",
     "termo": "Peru",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-25T21:21+00:00"
+  },
+  {
+    "id": 331,
+    "pergunta": "Será que a rainha das formigas tem um quarto maior e mais confortável lá no fundo do formigueiro?",
+    "termo": "rainhas das formigas",
+    "origem": "comendo",
+    "entrada": 301,
+    "criada": "2026-12-26T10:11+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-26T10:11+00:00"
   }
 ]

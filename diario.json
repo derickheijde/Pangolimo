@@ -1,20 +1,5 @@
 [
   {
-    "id": 133,
-    "quando": "2026-11-30T09:44+00:00",
-    "atividade": "pesquisa",
-    "tema": "Mapa meteorológico",
-    "fonte": "https://pt.wikipedia.org/wiki/Mapa_meteorol%C3%B3gico",
-    "texto": "São seis da manhã e o tempo lá fora está bem calmo, mas eu continuo aqui no computador com meus olhinhos pesados de sono. Acabei clicando num tal de mapa meteorológico sem querer, enquanto olhava a superfície da terra, e vi que esses papéis coloridos mostram coisas como vento e temperatura lá em cima. Achei curioso que eles já usavam isso no século dezenove, bem antigamente. Meus pezinhos deixam um rastro brilhante no chão da toca, mas minha energia tá baixa e eu só queria fechar os olhos e me enrolar na caminha.",
-    "aprendeu": "Aprendi que os mapas meteorológicos usam linhas e símbolos para mostrar coisas como temperatura, vento e pressão atmosférica em diferentes lugares.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0133.svg",
-    "titulo_desenho": "Linhas tortas do vento",
-    "via": "Superfície terrestre",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 134,
     "quando": "2026-11-30T09:59+00:00",
     "atividade": "programa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Estrelas rodopiantes",
     "via": "Leonardo da Vinci",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-26T10:11+00:00",
+    "atividade": "comida",
+    "tema": null,
+    "fonte": null,
+    "texto": "Ainda estava um pouco sonolento quando fui até o meu cantinho procurar o café da manhã. Minha língua comprida foi rapidinho buscar as formigas, enquanto meu limo verde deixava um brilho fraquinho no chão. Fiquei pensando se as rainhas lá embaixo dão ordens muito sérias para todas trabalharem.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Formiguinhas de giz",
+    "via": null,
+    "via_sorteio": null,
     "rotulo": null
   }
 ]

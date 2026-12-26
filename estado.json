@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 75,
+  "energia": 80,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.13
+      "recente": 0.128
+    },
+    {
+      "tema": "rainhas das formigas",
+      "peso": 9,
+      "recente": 1.006
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.627
-    },
-    {
-      "tema": "rainhas das formigas",
-      "peso": 8,
-      "recente": 0.006
+      "recente": 0.617
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.967
+      "recente": 0.952
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.399
+      "recente": 0.393
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.252
+      "recente": 0.248
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.146
+      "recente": 0.144
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.087
+      "recente": 0.086
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.83
     },
     {
       "tema": "Origami",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.83
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.843
+      "recente": 0.83
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.456
-    },
-    {
-      "tema": "Aerofone",
-      "peso": 2,
-      "recente": 0.429
-    },
-    {
-      "tema": "Ocarina",
-      "peso": 2,
-      "recente": 0.41
-    },
-    {
-      "tema": "Leonardo da Vinci",
-      "peso": 1,
-      "recente": 0.646
-    },
-    {
-      "tema": "Anatomia",
-      "peso": 1,
-      "recente": 0.646
-    },
-    {
-      "tema": "Engenharia",
-      "peso": 1,
-      "recente": 0.646
+      "recente": 0.449
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.132
+      "recente": 0.13
+    },
+    {
+      "tema": "Aerofone",
+      "peso": 2,
+      "recente": 0.422
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.119
+      "recente": 0.117
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.114
+      "recente": 0.112
+    },
+    {
+      "tema": "Ocarina",
+      "peso": 2,
+      "recente": 0.404
+    },
+    {
+      "tema": "Leonardo da Vinci",
+      "peso": 1,
+      "recente": 0.636
+    },
+    {
+      "tema": "Anatomia",
+      "peso": 1,
+      "recente": 0.636
+    },
+    {
+      "tema": "Engenharia",
+      "peso": 1,
+      "recente": 0.636
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.334
+      "recente": 0.329
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.323
+      "recente": 0.318
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.31
+      "recente": 0.305
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.301
+      "recente": 0.296
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.295
+      "recente": 0.29
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.284
+      "recente": 0.28
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.283
+      "recente": 0.279
     },
     {
       "tema": "Edenopteron",
       "peso": 2,
-      "recente": 0.248
+      "recente": 0.244
     },
     {
       "tema": "Tiktaalik roseae",
       "peso": 2,
-      "recente": 0.234
+      "recente": 0.23
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência."
   ],
   "proximo_tema": "Origami",
-  "ultima_execucao": "2026-12-26T09:07+00:00",
+  "ultima_execucao": "2026-12-26T10:11+00:00",
   "tipo": "Limo / Terra",
-  "fome": 49,
+  "fome": 6,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Matemática e arte",
@@ -410,6 +410,6 @@
       }
     ],
     "seq": 515,
-    "agenda_ate": "2026-12-26T10:37:39+00:00"
+    "agenda_ate": "2026-12-26T11:41:46+00:00"
   }
 }

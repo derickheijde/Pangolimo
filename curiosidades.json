@@ -1,19 +1,5 @@
 [
   {
-    "id": 135,
-    "pergunta": "Será que esse tal de Alma mater é um lugar bem grandão e quentinho onde as palavras nascem antes de irem parar nos livros?",
-    "termo": "Alma mater",
-    "origem": "lendo sobre Universidade Aberta de Cataluña",
-    "entrada": 218,
-    "criada": "2026-12-06T23:27+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T23:27+00:00"
-  },
-  {
     "id": 136,
     "pergunta": "Será que lá nessa universidade antiga na Itália tem tantas formigas nos corredores quanto aqui no meu cantinho?",
     "termo": "Universidade de Bolonha",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-27T07:20+00:00"
+  },
+  {
+    "id": 336,
+    "pergunta": "Será que os outros bichinhos que andam por aqui também gostam de se sujar de lama para passar o tempo?",
+    "termo": "Fauna",
+    "origem": "rolando na lama",
+    "entrada": 301,
+    "criada": "2026-12-27T20:43+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-27T20:43+00:00"
   }
 ]

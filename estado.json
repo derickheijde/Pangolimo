@@ -1,35 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 63,
+  "energia": 56,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "brincando_lama",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.079
+      "recente": 0.077
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.624
-    },
-    {
-      "tema": "Matemática da dobradura de papel",
-      "peso": 2,
-      "recente": 1.399
+      "recente": 0.61
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.381
+      "recente": 0.373
     },
     {
-      "tema": "Origami",
+      "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.194
+      "recente": 1.368
     },
     {
       "tema": "soldados formigas",
@@ -37,124 +32,129 @@
       "recente": 0.005
     },
     {
+      "tema": "Origami",
+      "peso": 2,
+      "recente": 1.168
+    },
+    {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.59
+      "recente": 0.577
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.244
+      "recente": 0.239
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.153
+      "recente": 0.15
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.09
-    },
-    {
-      "tema": "Meteorologia",
-      "peso": 1,
-      "recente": 0.843
+      "recente": 0.088
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.053
+      "recente": 0.052
+    },
+    {
+      "tema": "Meteorologia",
+      "peso": 1,
+      "recente": 0.825
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.759
+      "recente": 0.742
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.759
+      "recente": 0.742
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.719
+      "recente": 0.703
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.08
+      "recente": 0.078
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.072
+      "recente": 0.07
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.069
+      "recente": 0.067
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.279
-    },
-    {
-      "tema": "Matemática e arte",
-      "peso": 1,
-      "recente": 0.515
-    },
-    {
-      "tema": "Geometria projetiva",
-      "peso": 1,
-      "recente": 0.515
+      "recente": 0.273
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.261
+      "recente": 0.255
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.251
+      "recente": 0.245
+    },
+    {
+      "tema": "Matemática e arte",
+      "peso": 1,
+      "recente": 0.504
+    },
+    {
+      "tema": "Geometria projetiva",
+      "peso": 1,
+      "recente": 0.504
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.205
+      "recente": 0.201
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.198
+      "recente": 0.194
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.188
+      "recente": 0.184
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.184
+      "recente": 0.18
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.179
+      "recente": 0.175
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.173
+      "recente": 0.169
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.172
+      "recente": 0.168
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
   "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-27T19:11+00:00",
+  "ultima_execucao": "2026-12-27T20:43+00:00",
   "tipo": "Limo / Terra",
-  "fome": 43,
+  "fome": 58,
   "evento": null,
-  "ultima_atividade": "comida",
+  "ultima_atividade": "quintal",
   "origem_do_proximo": "Toshikazu Kawasaki",
   "via_do_proximo": {
     "de": "Toshikazu Kawasaki",
@@ -223,42 +223,37 @@
     "tema": "Origami",
     "desde": "2026-12-26T16:28+00:00"
   },
-  "tedio": 100,
-  "cena": {
-    "id": 524,
-    "quando": "2026-12-27T15:24:20+00:00",
-    "tipo": "observa",
-    "visitante": "aranha",
-    "conversa": [
-      {
-        "q": "p",
-        "e": "👀"
-      }
-    ],
-    "resultado": "observou",
-    "assunto": null,
-    "iniciou": null
-  },
+  "tedio": 60,
+  "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [],
+    "visitantes": [
+      {
+        "id": 525,
+        "tipo": "borboleta",
+        "desde": "2026-12-27T20:52:12+00:00",
+        "ate": "2026-12-27T22:29:31+00:00"
+      },
+      {
+        "id": 526,
+        "tipo": "esquilo",
+        "desde": "2026-12-27T21:40:37+00:00",
+        "ate": "2026-12-27T23:10:25+00:00"
+      },
+      {
+        "id": 527,
+        "tipo": "lagarta",
+        "desde": "2026-12-27T21:45:00+00:00",
+        "ate": "2026-12-27T23:58:00+00:00"
+      },
+      {
+        "id": 528,
+        "tipo": "aranha",
+        "desde": "2026-12-27T22:06:44+00:00",
+        "ate": "2026-12-27T23:15:26+00:00"
+      }
+    ],
     "log": [
-      {
-        "quando": "2026-12-22T06:08:12+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-22T13:33:52+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-22T13:47:38+00:00",
-        "texto": "um passarinho pousou na árvore"
-      },
-      {
-        "quando": "2026-12-22T20:02:49+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-22T21:00:03+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
@@ -402,9 +397,29 @@
       {
         "quando": "2026-12-27T15:34:15+00:00",
         "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-27T20:52:12+00:00",
+        "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-27T21:40:37+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
+      },
+      {
+        "quando": "2026-12-27T21:45:00+00:00",
+        "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-27T22:06:44+00:00",
+        "texto": "uma aranha desceu pela parede da toca"
+      },
+      {
+        "quando": "2026-12-27T20:43:08+00:00",
+        "texto": "Pangolimo rolou na lama"
       }
     ],
-    "seq": 524,
-    "agenda_ate": "2026-12-27T20:41:43+00:00"
+    "seq": 528,
+    "agenda_ate": "2026-12-27T22:13:08+00:00"
   }
 }

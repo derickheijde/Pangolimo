@@ -3,33 +3,33 @@
   "especie": "pangolim",
   "energia": 56,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "pesquisando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.104
+      "recente": 0.103
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.822
+      "recente": 0.813
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.844
+      "recente": 1.824
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.503
+      "recente": 0.497
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.574
+      "recente": 1.557
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.777
+      "recente": 0.768
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.322
+      "recente": 0.318
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.202
+      "recente": 0.2
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.118
+      "recente": 0.117
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.989
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.071
+      "recente": 0.07
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.948
+      "recente": 0.938
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.106
+      "recente": 0.105
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.096
+      "recente": 0.095
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.091
+      "recente": 0.09
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.678
+      "recente": 0.671
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.678
+      "recente": 0.671
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.367
+      "recente": 0.363
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.345
+      "recente": 0.341
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.33
+      "recente": 0.326
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.269
+      "recente": 0.266
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.261
+      "recente": 0.258
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.249
+      "recente": 0.246
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.242
+      "recente": 0.239
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.237
+      "recente": 0.234
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.229
+      "recente": 0.226
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.228
+      "recente": 0.225
     },
     {
       "tema": "Leonardo da Vinci",
       "peso": 1,
-      "recente": 0.519
+      "recente": 0.513
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
   "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-27T00:08+00:00",
+  "ultima_execucao": "2026-12-27T00:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
+  "fome": 53,
   "evento": null,
   "ultima_atividade": "pesquisa",
   "origem_do_proximo": "Toshikazu Kawasaki",
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 520,
-    "agenda_ate": "2026-12-27T01:38:10+00:00"
+    "agenda_ate": "2026-12-27T02:23:50+00:00"
   }
 }

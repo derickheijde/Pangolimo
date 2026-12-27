@@ -1,19 +1,5 @@
 [
   {
-    "id": 133,
-    "pergunta": "Será que nesse catálogo de nomes lá da Catalunha tem o registro de todos os livrinhos que os passarinhos guardam nos ninhos deles?",
-    "termo": "Catálogo de autoridades",
-    "origem": "assistindo a um programa sobre Catálogo de autoridades de nomes e títulos da Catalunha",
-    "entrada": 216,
-    "criada": "2026-12-06T19:14+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T19:14+00:00"
-  },
-  {
     "id": 134,
     "pergunta": "Será que a lama fria consegue guardar o formato do meu corpinho de pangolim quando eu me levanto e vou embora?",
     "termo": "Lama",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-26T20:29+00:00"
+  },
+  {
+    "id": 334,
+    "pergunta": "Será que os vincos que o meu corpinho faz quando viro uma bola seguem essa continha de somar e subtrair ângulos?",
+    "termo": "Padrões de vincos",
+    "origem": "lendo sobre Toshikazu Kawasaki",
+    "entrada": 301,
+    "criada": "2026-12-27T00:08+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-27T00:08+00:00"
   }
 ]

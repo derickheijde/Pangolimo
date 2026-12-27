@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
+  "energia": 56,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.109
+      "recente": 0.104
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.861
+      "recente": 0.822
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.931
+      "recente": 1.844
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.527
+      "recente": 0.503
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.648
+      "recente": 1.574
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.814
+      "recente": 0.777
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.337
+      "recente": 0.322
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.212
+      "recente": 0.202
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.124
+      "recente": 0.118
     },
     {
-      "tema": "DNA",
+      "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.993
+      "recente": 1.0
+    },
+    {
+      "tema": "Teoria da complexidade",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.074
+      "recente": 0.071
     },
     {
-      "tema": "Matemática e arte",
+      "tema": "DNA",
       "peso": 1,
-      "recente": 0.71
-    },
-    {
-      "tema": "Geometria projetiva",
-      "peso": 1,
-      "recente": 0.71
+      "recente": 0.948
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.111
+      "recente": 0.106
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.1
+      "recente": 0.096
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.095
+      "recente": 0.091
+    },
+    {
+      "tema": "Matemática e arte",
+      "peso": 1,
+      "recente": 0.678
+    },
+    {
+      "tema": "Geometria projetiva",
+      "peso": 1,
+      "recente": 0.678
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.384
+      "recente": 0.367
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.361
+      "recente": 0.345
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.346
+      "recente": 0.33
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.282
+      "recente": 0.269
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.273
+      "recente": 0.261
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.261
+      "recente": 0.249
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.253
+      "recente": 0.242
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.248
-    },
-    {
-      "tema": "Leonardo da Vinci",
-      "peso": 1,
-      "recente": 0.543
-    },
-    {
-      "tema": "Anatomia",
-      "peso": 1,
-      "recente": 0.543
-    },
-    {
-      "tema": "Engenharia",
-      "peso": 1,
-      "recente": 0.543
+      "recente": 0.237
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.24
+      "recente": 0.229
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.239
+      "recente": 0.228
+    },
+    {
+      "tema": "Leonardo da Vinci",
+      "peso": 1,
+      "recente": 0.519
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a espécie de bromélia Aechmea fulgens cresce no Brasil principalmente nos estados da Bahia e de Pernambuco.",
     "Aprendi que a taxonomia é a ciência que define grupos de organismos por características comuns e dá nomes a eles.",
     "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
@@ -203,22 +202,19 @@
     "Aprendi que Leonardo da Vinci foi um artista e inventor italiano com muitos talentos diferentes.",
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência.",
     "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola.",
-    "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA."
+    "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA.",
+    "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
-  "proximo_tema": "Toshikazu Kawasaki",
-  "ultima_execucao": "2026-12-26T20:57+00:00",
+  "proximo_tema": "NP-completo",
+  "ultima_execucao": "2026-12-27T00:08+00:00",
   "tipo": "Limo / Terra",
-  "fome": 13,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-26T22:16+00:00"
-  },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Matemática da dobradura de papel",
+  "fome": 45,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Toshikazu Kawasaki",
   "via_do_proximo": {
-    "de": "Matemática da dobradura de papel",
-    "sorteado": false,
+    "de": "Toshikazu Kawasaki",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
@@ -233,17 +229,13 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 519,
-        "tipo": "borboleta",
-        "desde": "2026-12-26T17:36:03+00:00",
-        "ate": "2026-12-26T19:14:51+00:00"
+        "id": 520,
+        "tipo": "coruja",
+        "desde": "2026-12-27T00:27:14+00:00",
+        "ate": "2026-12-27T01:29:47+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-21T22:53:51+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-22T01:54:16+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -399,9 +391,13 @@
       {
         "quando": "2026-12-26T17:36:03+00:00",
         "texto": "uma borboleta chegou voando"
+      },
+      {
+        "quando": "2026-12-27T00:27:14+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 519,
-    "agenda_ate": "2026-12-26T22:27:04+00:00"
+    "seq": 520,
+    "agenda_ate": "2026-12-27T01:38:10+00:00"
   }
 }

@@ -1,35 +1,35 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 57,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "observando_clima",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.095
+      "recente": 0.094
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.748
+      "recente": 0.74
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.678
+      "recente": 1.661
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.457
+      "recente": 0.452
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.433
+      "recente": 1.418
     },
     {
       "tema": "soldados formigas",
@@ -39,122 +39,122 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.707
+      "recente": 0.7
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.293
+      "recente": 0.29
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.184
+      "recente": 0.182
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.108
+      "recente": 0.107
     },
     {
-      "tema": "Toshikazu Kawasaki",
+      "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.91
-    },
-    {
-      "tema": "Teoria da complexidade",
-      "peso": 1,
-      "recente": 0.91
+      "recente": 1.0
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.064
+      "recente": 0.063
+    },
+    {
+      "tema": "Toshikazu Kawasaki",
+      "peso": 1,
+      "recente": 0.901
+    },
+    {
+      "tema": "Teoria da complexidade",
+      "peso": 1,
+      "recente": 0.901
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.863
+      "recente": 0.854
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.097
+      "recente": 0.096
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.087
+      "recente": 0.086
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.083
-    },
-    {
-      "tema": "Matemática e arte",
-      "peso": 1,
-      "recente": 0.617
-    },
-    {
-      "tema": "Geometria projetiva",
-      "peso": 1,
-      "recente": 0.617
+      "recente": 0.082
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.334
+      "recente": 0.331
+    },
+    {
+      "tema": "Matemática e arte",
+      "peso": 1,
+      "recente": 0.611
+    },
+    {
+      "tema": "Geometria projetiva",
+      "peso": 1,
+      "recente": 0.611
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.314
+      "recente": 0.311
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.3
+      "recente": 0.297
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.245
+      "recente": 0.243
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.237
+      "recente": 0.235
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.226
+      "recente": 0.224
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.22
+      "recente": 0.218
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.215
+      "recente": 0.213
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.208
+      "recente": 0.206
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.207
-    },
-    {
-      "tema": "Leonardo da Vinci",
-      "peso": 1,
-      "recente": 0.472
+      "recente": 0.205
     }
   ],
   "gostos": {
@@ -206,15 +206,15 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
   "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-27T06:38+00:00",
+  "ultima_execucao": "2026-12-27T07:20+00:00",
   "tipo": "Limo / Terra",
-  "fome": 42,
+  "fome": 49,
   "evento": {
     "nome": "clima",
     "tipo": "tempestade",
     "ate": "2026-12-27T10:29+00:00"
   },
-  "ultima_atividade": "comida",
+  "ultima_atividade": "clima",
   "origem_do_proximo": "Toshikazu Kawasaki",
   "via_do_proximo": {
     "de": "Toshikazu Kawasaki",
@@ -402,6 +402,6 @@
       }
     ],
     "seq": 521,
-    "agenda_ate": "2026-12-27T08:08:27+00:00"
+    "agenda_ate": "2026-12-27T08:50:30+00:00"
   }
 }

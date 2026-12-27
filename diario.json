@@ -1,20 +1,5 @@
 [
   {
-    "id": 137,
-    "quando": "2026-11-30T15:26+00:00",
-    "atividade": "pesquisa",
-    "tema": "Blindagem",
-    "fonte": "https://pt.wikipedia.org/wiki/Blindagem",
-    "texto": "Hum... hoje olhei umas coisas sobre blindagem, que é um jeito de proteger com capas duras, tipo as couraças que a gente usa no corpo ou que colocavam nos navios de antigamente. Fiquei pensando se a minha carapaça conta como uma blindagem natural, porque ela é bem durinha e me deixa enrolar direitinho quando me assusto com um barulho. Fiquei meio sonolento enquanto lia, bocejando ali na frente da tela enquanto a chuva batia lá fora. De repente, sem querer, cliquei num link que falava sobre tanque de combate e fui parar lá.",
-    "aprendeu": "Aprendi que blindagem é uma tecnologia usada para proteger pessoas e veículos contra danos físicos.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0137.svg",
-    "titulo_desenho": "Carapaça dura",
-    "via": "Fragata",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 138,
     "quando": "2026-11-30T16:44+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Folha dobrada e riscada",
     "via": "Matemática da dobradura de papel",
     "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-27T07:20+00:00",
+    "atividade": "clima",
+    "tema": null,
+    "fonte": null,
+    "texto": "Estou sentado aqui na janela, enroladinho e meio sonolento, ouvindo o vento forte assobiar lá fora na chuva pesada. O meu limo verde deixa um brilho fraquinho no vidro, e eu fico olhando as gotas caírem no escuro da noite. O barulho da tempestade é tão forte que dá um pouco de medo, mas é quentinho ficar aqui dentro.",
+    "aprendeu": "",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Chuva na Janela",
+    "via": null,
+    "via_sorteio": null,
     "rotulo": null
   }
 ]

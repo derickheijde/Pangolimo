@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 61,
+  "energia": 58,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.074
+      "recente": 0.072
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.588
+      "recente": 0.571
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.359
+      "recente": 0.349
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 1.318
+      "recente": 1.281
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 1.125
+      "recente": 1.093
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.556
+      "recente": 0.54
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.23
+      "recente": 0.224
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.144
+      "recente": 0.14
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.085
+      "recente": 0.083
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.05
+      "recente": 0.049
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.795
+      "recente": 0.773
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.715
+      "recente": 0.695
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.715
+      "recente": 0.695
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.677
+      "recente": 0.658
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.075
+      "recente": 0.073
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.067
+      "recente": 0.065
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.065
+      "recente": 0.063
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.263
+      "recente": 0.256
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.246
+      "recente": 0.239
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.236
+      "recente": 0.229
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.486
+      "recente": 0.472
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.486
+      "recente": 0.472
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.194
+      "recente": 0.189
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.187
+      "recente": 0.182
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.177
+      "recente": 0.172
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.173
+      "recente": 0.168
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.169
+      "recente": 0.164
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.163
+      "recente": 0.158
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.162
+      "recente": 0.157
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
   "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-27T23:18+00:00",
+  "ultima_execucao": "2026-12-28T01:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 28,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-28T01:05+00:00"
-  },
-  "ultima_atividade": "cupinzeiro",
+  "fome": 48,
+  "evento": null,
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Toshikazu Kawasaki",
   "via_do_proximo": {
     "de": "Toshikazu Kawasaki",
@@ -222,28 +218,16 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Origami",
-    "tema": "Origami",
-    "desde": "2026-12-26T16:28+00:00"
+    "genero": "jornal",
+    "descricao": "o telejornal",
+    "tema": null,
+    "desde": "2026-12-28T01:16+00:00"
   },
-  "tedio": 76,
+  "tedio": 88,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 525,
-        "tipo": "borboleta",
-        "desde": "2026-12-27T20:52:12+00:00",
-        "ate": "2026-12-27T22:29:31+00:00"
-      },
-      {
-        "id": 526,
-        "tipo": "esquilo",
-        "desde": "2026-12-27T21:40:37+00:00",
-        "ate": "2026-12-27T23:10:25+00:00"
-      },
       {
         "id": 527,
         "tipo": "lagarta",
@@ -251,27 +235,19 @@
         "ate": "2026-12-27T23:58:00+00:00"
       },
       {
-        "id": 528,
-        "tipo": "aranha",
-        "desde": "2026-12-27T22:06:44+00:00",
-        "ate": "2026-12-27T23:15:26+00:00"
-      },
-      {
         "id": 529,
         "tipo": "coruja",
         "desde": "2026-12-27T23:32:01+00:00",
         "ate": "2026-12-28T02:02:37+00:00"
+      },
+      {
+        "id": 530,
+        "tipo": "ratinho",
+        "desde": "2026-12-28T02:28:56+00:00",
+        "ate": "2026-12-28T03:38:02+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-23T00:47:30+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
-      {
-        "quando": "2026-12-23T03:23:24+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
       {
         "quando": "2026-12-23T04:01:17+00:00",
         "texto": "uma coruja pousou num galho"
@@ -421,15 +397,19 @@
         "texto": "uma aranha desceu pela parede da toca"
       },
       {
+        "quando": "2026-12-27T23:18:18+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
         "quando": "2026-12-27T23:32:01+00:00",
         "texto": "uma coruja pousou num galho"
       },
       {
-        "quando": "2026-12-27T23:18:18+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
+        "quando": "2026-12-28T02:28:56+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 529,
-    "agenda_ate": "2026-12-28T00:48:18+00:00"
+    "seq": 530,
+    "agenda_ate": "2026-12-28T02:46:19+00:00"
   }
 }

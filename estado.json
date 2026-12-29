@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 74,
+  "energia": 79,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.039
+      "recente": 0.038
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.312
+      "recente": 0.3
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 1.633
+      "recente": 1.57
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.192
+      "recente": 0.185
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.123
+      "recente": 0.118
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.931
+      "recente": 0.895
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.078
+      "recente": 0.075
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.599
+      "recente": 0.576
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.027
+      "recente": 0.026
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.296
+      "recente": 0.285
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.04
+      "recente": 0.038
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.035
+      "recente": 0.034
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.034
+      "recente": 0.033
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.424
+      "recente": 0.408
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.14
+      "recente": 0.135
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.131
+      "recente": 0.126
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.126
+      "recente": 0.121
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.102
+      "recente": 0.098
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.38
+      "recente": 0.365
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.38
+      "recente": 0.365
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.1
+      "recente": 0.096
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.095
+      "recente": 0.091
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.092
+      "recente": 0.088
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.089
+      "recente": 0.086
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.087
+      "recente": 0.084
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.086
+      "recente": 0.083
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.359
+      "recente": 0.345
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.259
+      "recente": 0.249
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero."
   ],
   "proximo_tema": "Cobertura de vértices (teoria dos grafos)",
-  "ultima_execucao": "2026-12-29T18:54+00:00",
+  "ultima_execucao": "2026-12-29T21:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 33,
+  "fome": 3,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "NP-completo",
@@ -233,13 +233,15 @@
         "tipo": "cobra",
         "desde": "2026-12-29T19:05:58+00:00",
         "ate": "2026-12-29T19:44:09+00:00"
+      },
+      {
+        "id": 541,
+        "tipo": "coruja",
+        "desde": "2026-12-29T22:35:19+00:00",
+        "ate": "2026-12-30T00:30:10+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-24T10:28:02+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-24T20:03:37+00:00",
         "texto": "um passarinho pousou na árvore"
@@ -395,9 +397,13 @@
       {
         "quando": "2026-12-29T19:05:58+00:00",
         "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2026-12-29T22:35:19+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 540,
-    "agenda_ate": "2026-12-29T20:24:43+00:00"
+    "seq": 541,
+    "agenda_ate": "2026-12-29T23:06:36+00:00"
   }
 }

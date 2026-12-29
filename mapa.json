@@ -564,12 +564,6 @@
     "desde": "2026-11-30T03:21+00:00"
   },
   {
-    "tema": "Arquitetura",
-    "origem": "Biblioteca Técnica Nacional de Praga",
-    "vezes": 0,
-    "desde": "2026-11-30T05:33+00:00"
-  },
-  {
     "tema": "Coordenadas geográficas",
     "origem": "Biblioteca Técnica Nacional de Praga",
     "vezes": 1,
@@ -2998,5 +2992,11 @@
     "origem": "Toshikazu Kawasaki",
     "vezes": 0,
     "desde": "2026-12-27T00:08+00:00"
+  },
+  {
+    "tema": "NP-completo",
+    "origem": "Toshikazu Kawasaki",
+    "vezes": 1,
+    "desde": "2026-12-29T13:59+00:00"
   }
 ]

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 86,
+  "energia": 69,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.044
+      "recente": 0.042
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.349
+      "recente": 0.335
+    },
+    {
+      "tema": "Matemática da dobradura de papel",
+      "peso": 3,
+      "recente": 1.753
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.214
-    },
-    {
-      "tema": "Matemática da dobradura de papel",
-      "peso": 2,
-      "recente": 0.784
+      "recente": 0.206
     },
     {
       "tema": "soldados formigas",
@@ -32,129 +32,129 @@
       "recente": 0.004
     },
     {
-      "tema": "Origami",
-      "peso": 2,
-      "recente": 0.669
-    },
-    {
-      "tema": "Mitologia romana",
-      "peso": 3,
-      "recente": 0.331
-    },
-    {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.137
+      "recente": 0.132
+    },
+    {
+      "tema": "NP-completo",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.087
+      "recente": 0.084
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.051
+      "recente": 0.049
+    },
+    {
+      "tema": "Origami",
+      "peso": 2,
+      "recente": 0.643
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.03
+      "recente": 0.029
     },
     {
-      "tema": "Meteorologia",
-      "peso": 1,
-      "recente": 0.474
-    },
-    {
-      "tema": "Toshikazu Kawasaki",
-      "peso": 1,
-      "recente": 0.425
-    },
-    {
-      "tema": "Teoria da complexidade",
-      "peso": 1,
-      "recente": 0.425
-    },
-    {
-      "tema": "DNA",
-      "peso": 1,
-      "recente": 0.402
+      "tema": "Mitologia romana",
+      "peso": 3,
+      "recente": 0.318
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.045
+      "recente": 0.043
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.04
+      "recente": 0.038
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.038
+      "recente": 0.036
+    },
+    {
+      "tema": "Meteorologia",
+      "peso": 1,
+      "recente": 0.455
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.156
+      "recente": 0.15
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.147
+      "recente": 0.141
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.141
-    },
-    {
-      "tema": "Matemática e arte",
-      "peso": 1,
-      "recente": 0.289
-    },
-    {
-      "tema": "Geometria projetiva",
-      "peso": 1,
-      "recente": 0.289
+      "recente": 0.135
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.115
+      "recente": 0.11
+    },
+    {
+      "tema": "Toshikazu Kawasaki",
+      "peso": 1,
+      "recente": 0.408
+    },
+    {
+      "tema": "Teoria da complexidade",
+      "peso": 1,
+      "recente": 0.408
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.111
+      "recente": 0.107
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.106
+      "recente": 0.102
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.103
+      "recente": 0.099
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.1
+      "recente": 0.096
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.097
+      "recente": 0.093
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.096
+      "recente": 0.092
+    },
+    {
+      "tema": "DNA",
+      "peso": 1,
+      "recente": 0.386
+    },
+    {
+      "tema": "Matemática e arte",
+      "peso": 1,
+      "recente": 0.278
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a taxonomia é a ciência que define grupos de organismos por características comuns e dá nomes a eles.",
     "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
     "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
@@ -203,18 +202,19 @@
     "Aprendi que a matemática e a arte se encontram em várias coisas, e até as pinceladas de Van Gogh em 'A Noite Estrelada' combinavam com uma equação de turbulência.",
     "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola.",
     "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA.",
-    "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
+    "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero.",
+    "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero."
   ],
-  "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-29T11:12+00:00",
+  "proximo_tema": "Cobertura de vértices (teoria dos grafos)",
+  "ultima_execucao": "2026-12-29T13:59+00:00",
   "tipo": "Limo / Terra",
-  "fome": 11,
+  "fome": 39,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Toshikazu Kawasaki",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "NP-completo",
   "via_do_proximo": {
-    "de": "Toshikazu Kawasaki",
-    "sorteado": true,
+    "de": "NP-completo",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -233,13 +233,15 @@
         "tipo": "passarinho",
         "desde": "2026-12-29T11:37:17+00:00",
         "ate": "2026-12-29T12:51:27+00:00"
+      },
+      {
+        "id": 539,
+        "tipo": "borboleta",
+        "desde": "2026-12-29T14:31:23+00:00",
+        "ate": "2026-12-29T15:48:59+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-24T06:37:54+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
       {
         "quando": "2026-12-24T07:13:54+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -395,9 +397,13 @@
       {
         "quando": "2026-12-29T11:37:17+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2026-12-29T14:31:23+00:00",
+        "texto": "uma borboleta chegou voando"
       }
     ],
-    "seq": 538,
-    "agenda_ate": "2026-12-29T12:42:26+00:00"
+    "seq": 539,
+    "agenda_ate": "2026-12-29T15:29:38+00:00"
   }
 }

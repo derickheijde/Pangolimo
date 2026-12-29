@@ -1,20 +1,5 @@
 [
   {
-    "id": 139,
-    "quando": "2026-11-30T17:21+00:00",
-    "atividade": "programa",
-    "tema": "Fuzil antitanque",
-    "fonte": "https://pt.wikipedia.org/wiki/Fuzil_antitanque",
-    "texto": "Estava deitado no sofá da sala às duas da tarde, meio sonolento e com meu limo brilhando fraquinho no carpete, assistindo à televisão. Vi um programa sobre fuzis antitanque, que são um tipo de espingarda grandona feita antigamente para tentar furar a blindagem dos tanques de combate. Achei curioso pensar que uma arma precisava ser tão pesada assim para dar conta daquela chapa dura de metal. Enquanto eu tentava entender isso, acabei apertando o botão errado do controle remoto e a tela mudou para outro canal com um programa sobre fuzil.",
-    "aprendeu": "Aprendi que fuzis antitanque eram espingardas feitas para tentar penetrar a blindagem de tanques de batalha antes de ficarem obsoletas na Segunda Guerra Mundial.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0139.svg",
-    "titulo_desenho": "Espingarda e blindagem",
-    "via": "Tanque de combate",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 140,
     "quando": "2026-11-30T19:25+00:00",
     "atividade": "pesquisa",
@@ -4498,5 +4483,20 @@
     "via": null,
     "via_sorteio": null,
     "rotulo": "rolando na lama"
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-29T13:59+00:00",
+    "atividade": "pesquisa",
+    "tema": "NP-completo",
+    "fonte": "https://pt.wikipedia.org/wiki/NP-completo",
+    "texto": "Hoje cliquei num lugar sem querer na tela do computador e fui parar num texto esquisito sobre coisas difíceis de resolver. Falava de um problema em que a gente tem que somar números de um monte de pedacinhos para ver se dá zero, e que parece muito com a hora em que eu dobro papel e tento encaixar as pontas certinhas. Fiquei um tempão olhando para a tela, piscando devagar com meus olhinhos de bicho do mato, porque a minha cabecinha estava meio pesada de sono. Meu limo verde escorreu um pouquinho na mesa, deixando um rastro brilhante enquanto eu me mexia bem devagar.",
+    "aprendeu": "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Papel dobrado e números",
+    "via": "Toshikazu Kawasaki",
+    "via_sorteio": true,
+    "rotulo": null
   }
 ]

@@ -1,19 +1,5 @@
 [
   {
-    "id": 136,
-    "pergunta": "Será que lá nessa universidade antiga na Itália tem tantas formigas nos corredores quanto aqui no meu cantinho?",
-    "termo": "Universidade de Bolonha",
-    "origem": "lendo sobre Alma mater",
-    "entrada": 219,
-    "criada": "2026-12-06T23:59+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-06T23:59+00:00"
-  },
-  {
     "id": 137,
     "pergunta": "Será que a luz da lua brilha tanto assim para iluminar o caminho dos passarinhos noturnos que voam alto?",
     "termo": "Luz da lua",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-27T20:43+00:00"
+  },
+  {
+    "id": 337,
+    "pergunta": "Será que os números desses problemas difíceis cabem todos dobrados dentro de uma folha de papel?",
+    "termo": "Cobertura de vértices (teoria dos grafos)",
+    "origem": "lendo sobre NP-completo",
+    "entrada": 301,
+    "criada": "2026-12-29T13:59+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-29T13:59+00:00"
   }
 ]

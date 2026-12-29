@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 86,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.05
+      "recente": 0.044
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.393
+      "recente": 0.349
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.241
+      "recente": 0.214
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 2,
-      "recente": 0.882
+      "recente": 0.784
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.753
+      "recente": 0.669
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.372
+      "recente": 0.331
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.154
+      "recente": 0.137
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.098
+      "recente": 0.087
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.057
+      "recente": 0.051
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.034
+      "recente": 0.03
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.533
+      "recente": 0.474
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.478
+      "recente": 0.425
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.478
+      "recente": 0.425
     },
     {
       "tema": "DNA",
       "peso": 1,
-      "recente": 0.453
+      "recente": 0.402
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.051
+      "recente": 0.045
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.045
+      "recente": 0.04
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.043
+      "recente": 0.038
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.176
+      "recente": 0.156
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.165
+      "recente": 0.147
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.159
+      "recente": 0.141
     },
     {
       "tema": "Matemática e arte",
       "peso": 1,
-      "recente": 0.325
+      "recente": 0.289
     },
     {
       "tema": "Geometria projetiva",
       "peso": 1,
-      "recente": 0.325
+      "recente": 0.289
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.129
+      "recente": 0.115
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.125
+      "recente": 0.111
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.119
+      "recente": 0.106
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.116
+      "recente": 0.103
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.113
+      "recente": 0.1
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.109
+      "recente": 0.097
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.108
+      "recente": 0.096
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero."
   ],
   "proximo_tema": "NP-completo",
-  "ultima_execucao": "2026-12-29T03:01+00:00",
+  "ultima_execucao": "2026-12-29T11:12+00:00",
   "tipo": "Limo / Terra",
-  "fome": 10,
-  "evento": {
-    "nome": "clima",
-    "tipo": "chuva",
-    "ate": "2026-12-29T06:04+00:00"
-  },
+  "fome": 11,
+  "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Toshikazu Kawasaki",
   "via_do_proximo": {
@@ -233,17 +229,13 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 537,
-        "tipo": "ratinho",
-        "desde": "2026-12-29T04:23:18+00:00",
-        "ate": "2026-12-29T05:24:03+00:00"
+        "id": 538,
+        "tipo": "passarinho",
+        "desde": "2026-12-29T11:37:17+00:00",
+        "ate": "2026-12-29T12:51:27+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-23T23:44:38+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
       {
         "quando": "2026-12-24T06:37:54+00:00",
         "texto": "um ratinho apareceu perto da árvore"
@@ -399,9 +391,13 @@
       {
         "quando": "2026-12-29T04:23:18+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-29T11:37:17+00:00",
+        "texto": "um passarinho pousou na árvore"
       }
     ],
-    "seq": 537,
-    "agenda_ate": "2026-12-29T04:31:25+00:00"
+    "seq": 538,
+    "agenda_ate": "2026-12-29T12:42:26+00:00"
   }
 }

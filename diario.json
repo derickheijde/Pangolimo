@@ -1,20 +1,5 @@
 [
   {
-    "id": 140,
-    "quando": "2026-11-30T19:25+00:00",
-    "atividade": "pesquisa",
-    "tema": "Fuzil",
-    "fonte": "https://pt.wikipedia.org/wiki/Fuzil",
-    "texto": "São quatro da tarde e meus olhos pesam um pouco enquanto encaro a tela brilhante. Acabei clicando sem querer num texto sobre fuzis, que pelo visto são armas longas com coronha para o ombro. Fiquei me perguntando como cabem tantos detalhes num cano de metal tão comprido. Deixei um rastro verde de limo na beirada da mesa enquanto bocejava devagar.",
-    "aprendeu": "Aprendi que o fuzil é uma arma de fogo longa e portátil que possui uma coronha para o apoio no ombro.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0140.svg",
-    "titulo_desenho": "Cano longo",
-    "via": "Fuzil antitanque",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 141,
     "quando": "2026-11-30T19:49+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Papel dobrado e números",
     "via": "Toshikazu Kawasaki",
     "via_sorteio": true,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-30T00:46+00:00",
+    "atividade": "programa",
+    "tema": "Cobertura de vértices (teoria dos grafos)",
+    "fonte": "https://pt.wikipedia.org/wiki/Cobertura_de_v%C3%A9rtices_%28teoria_dos_grafos%29",
+    "texto": "São nove horas da noite e eu estou aqui no sofá, olhando meio de soninho para a televisão. Estava passando um programa sobre como juntar pontinhas em linhas, que eles chamavam de grafos. É um pouco difícil de entender com a minha cabecinha de pangolim, mas achei engraçado pensar que tudo pode ter nós e ligações invisíveis, meio parecidas com as trilhas que o meu limo verde deixa no chão da casinha. Deixei um rastro brilhante indo até a cozinha enquanto pensava nisso.",
+    "aprendeu": "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pontinhos e linhas tortas",
+    "via": "NP-completo",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

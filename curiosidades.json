@@ -1,19 +1,5 @@
 [
   {
-    "id": 137,
-    "pergunta": "Será que a luz da lua brilha tanto assim para iluminar o caminho dos passarinhos noturnos que voam alto?",
-    "termo": "Luz da lua",
-    "origem": "olhando a lua",
-    "entrada": 220,
-    "criada": "2026-12-07T00:29+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T00:29+00:00"
-  },
-  {
     "id": 138,
     "pergunta": "Será que os alunos daquela universidade antiga na Itália também ouviam barulho de chuva forte nos telhados enquanto estudavam?",
     "termo": "Universidade de Bolonha",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-29T13:59+00:00"
+  },
+  {
+    "id": 338,
+    "pergunta": "Será que a aranha que anda na minha parede também liga os cantos do teto como se fossem pontinhos invisíveis?",
+    "termo": "Grafo planar",
+    "origem": "assistindo a um programa sobre Cobertura de vértices (teoria dos grafos)",
+    "entrada": 301,
+    "criada": "2026-12-30T00:46+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-30T00:46+00:00"
   }
 ]

@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 79,
+  "energia": 71,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.038
+      "recente": 0.036
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.3
+      "recente": 0.287
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 1.57
+      "recente": 1.5
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.185
+      "recente": 0.177
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.118
+      "recente": 0.113
     },
     {
-      "tema": "NP-completo",
+      "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.895
+      "recente": 1.0
+    },
+    {
+      "tema": "Teoria dos grafos",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.075
+      "recente": 0.072
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.044
-    },
-    {
-      "tema": "Origami",
-      "peso": 2,
-      "recente": 0.576
+      "recente": 0.042
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.026
+      "recente": 0.025
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.285
+      "recente": 0.272
+    },
+    {
+      "tema": "NP-completo",
+      "peso": 1,
+      "recente": 0.855
+    },
+    {
+      "tema": "Origami",
+      "peso": 2,
+      "recente": 0.55
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.038
+      "recente": 0.036
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.034
+      "recente": 0.032
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.033
-    },
-    {
-      "tema": "Meteorologia",
-      "peso": 1,
-      "recente": 0.408
+      "recente": 0.032
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.135
+      "recente": 0.129
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.126
+      "recente": 0.12
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.121
+      "recente": 0.116
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.098
-    },
-    {
-      "tema": "Toshikazu Kawasaki",
-      "peso": 1,
-      "recente": 0.365
-    },
-    {
-      "tema": "Teoria da complexidade",
-      "peso": 1,
-      "recente": 0.365
+      "recente": 0.094
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.096
+      "recente": 0.092
+    },
+    {
+      "tema": "Meteorologia",
+      "peso": 1,
+      "recente": 0.39
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.091
+      "recente": 0.087
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.088
+      "recente": 0.084
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.086
+      "recente": 0.082
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.084
+      "recente": 0.08
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.083
+      "recente": 0.079
     },
     {
-      "tema": "DNA",
+      "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.345
+      "recente": 0.349
     },
     {
-      "tema": "Matemática e arte",
+      "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.249
+      "recente": 0.349
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que nem toda coruja gosta de conversa boa quando a noite está chovendo.",
     "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
     "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
     "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
@@ -203,37 +202,32 @@
     "Aprendi que o origami é a arte de transformar uma folha quadrada de papel em esculturas usando apenas técnicas de dobra, sem cortes ou cola.",
     "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA.",
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero.",
-    "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero."
+    "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero.",
+    "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
   ],
-  "proximo_tema": "Cobertura de vértices (teoria dos grafos)",
-  "ultima_execucao": "2026-12-29T21:36+00:00",
+  "proximo_tema": "Teoria dos grafos",
+  "ultima_execucao": "2026-12-30T00:46+00:00",
   "tipo": "Limo / Terra",
-  "fome": 3,
+  "fome": 35,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "NP-completo",
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
   "via_do_proximo": {
-    "de": "NP-completo",
+    "de": "Cobertura de vértices (teoria dos grafos)",
     "sorteado": false,
     "lang": "pt"
   },
   "tv": {
-    "genero": "comedia",
-    "descricao": "uma comédia",
-    "tema": null,
-    "desde": "2026-12-28T12:31+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Cobertura de vértices (teoria dos grafos)",
+    "tema": "Cobertura de vértices (teoria dos grafos)",
+    "desde": "2026-12-30T00:46+00:00"
   },
   "tedio": 100,
   "cena": null,
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
     "visitantes": [
-      {
-        "id": 540,
-        "tipo": "cobra",
-        "desde": "2026-12-29T19:05:58+00:00",
-        "ate": "2026-12-29T19:44:09+00:00"
-      },
       {
         "id": 541,
         "tipo": "coruja",
@@ -404,6 +398,6 @@
       }
     ],
     "seq": 541,
-    "agenda_ate": "2026-12-29T23:06:36+00:00"
+    "agenda_ate": "2026-12-30T02:16:31+00:00"
   }
 }

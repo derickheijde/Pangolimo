@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 71,
+  "energia": 68,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "assistindo_tv",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.287
+      "recente": 0.281
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 1.5
+      "recente": 1.468
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.177
+      "recente": 0.173
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.113
+      "recente": 0.111
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.978
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.978
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.072
+      "recente": 0.07
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.042
+      "recente": 0.041
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.272
+      "recente": 0.266
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.855
+      "recente": 0.836
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.55
+      "recente": 0.538
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.032
+      "recente": 0.031
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.032
+      "recente": 0.031
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.129
+      "recente": 0.126
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.12
+      "recente": 0.117
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.116
+      "recente": 0.113
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.094
+      "recente": 0.092
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.092
+      "recente": 0.09
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.39
+      "recente": 0.382
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.087
+      "recente": 0.085
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.084
+      "recente": 0.082
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.082
+      "recente": 0.08
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.08
+      "recente": 0.078
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.079
+      "recente": 0.077
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.349
+      "recente": 0.341
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.349
+      "recente": 0.341
     }
   ],
   "gostos": {
@@ -206,11 +206,11 @@
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
   ],
   "proximo_tema": "Teoria dos grafos",
-  "ultima_execucao": "2026-12-30T00:46+00:00",
+  "ultima_execucao": "2026-12-30T02:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 50,
   "evento": null,
-  "ultima_atividade": "programa",
+  "ultima_atividade": "tv",
   "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
   "via_do_proximo": {
     "de": "Cobertura de vértices (teoria dos grafos)",
@@ -218,10 +218,10 @@
     "lang": "pt"
   },
   "tv": {
-    "genero": "documentario",
-    "descricao": "um programa sobre Cobertura de vértices (teoria dos grafos)",
-    "tema": "Cobertura de vértices (teoria dos grafos)",
-    "desde": "2026-12-30T00:46+00:00"
+    "genero": "jornal",
+    "descricao": "um debate político",
+    "tema": null,
+    "desde": "2026-12-30T02:16+00:00"
   },
   "tedio": 100,
   "cena": null,
@@ -398,6 +398,6 @@
       }
     ],
     "seq": 541,
-    "agenda_ate": "2026-12-30T02:16:31+00:00"
+    "agenda_ate": "2026-12-30T03:46:54+00:00"
   }
 }

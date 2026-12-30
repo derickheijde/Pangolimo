@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 81,
+  "energia": 86,
   "dormindo": false,
-  "acao": "observando_visita",
+  "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.027
+      "recente": 0.025
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.224
+      "recente": 0.211
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 1.167
+      "recente": 1.1
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.137
+      "recente": 0.129
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.088
+      "recente": 0.083
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.779
+      "recente": 0.734
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 1,
-      "recente": 0.779
+      "recente": 0.734
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.055
+      "recente": 0.052
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.033
+      "recente": 0.031
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.211
+      "recente": 0.199
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.665
+      "recente": 0.627
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.427
+      "recente": 0.402
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.027
+      "recente": 0.025
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.1
+      "recente": 0.094
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.093
+      "recente": 0.088
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.09
+      "recente": 0.085
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.074
+      "recente": 0.07
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.072
+      "recente": 0.068
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.304
+      "recente": 0.286
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.067
+      "recente": 0.063
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.066
+      "recente": 0.062
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.064
+      "recente": 0.06
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.062
+      "recente": 0.058
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.061
+      "recente": 0.057
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.271
+      "recente": 0.255
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.271
+      "recente": 0.255
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
   ],
   "proximo_tema": "Teoria dos grafos",
-  "ultima_execucao": "2026-12-30T18:06+00:00",
+  "ultima_execucao": "2026-12-30T22:13+00:00",
   "tipo": "Limo / Terra",
-  "fome": 52,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-30T18:10+00:00"
-  },
-  "ultima_atividade": "quintal",
+  "fome": 45,
+  "evento": null,
+  "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
   "via_do_proximo": {
     "de": "Cobertura de vértices (teoria dos grafos)",
@@ -227,7 +223,7 @@
     "tema": null,
     "desde": "2026-12-30T02:16+00:00"
   },
-  "tedio": 90,
+  "tedio": 100,
   "cena": {
     "id": 548,
     "quando": "2026-12-30T18:06:18+00:00",
@@ -247,33 +243,19 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 545,
-        "tipo": "esquilo",
-        "desde": "2026-12-30T16:50:33+00:00",
-        "ate": "2026-12-30T17:50:06+00:00"
-      },
-      {
-        "id": 546,
-        "tipo": "passarinho",
-        "desde": "2026-12-30T17:37:00+00:00",
-        "ate": "2026-12-30T18:45:57+00:00"
-      },
-      {
         "id": 547,
         "tipo": "lagarta",
         "desde": "2026-12-30T18:36:27+00:00",
         "ate": "2026-12-30T20:47:26+00:00"
+      },
+      {
+        "id": 549,
+        "tipo": "ratinho",
+        "desde": "2026-12-30T22:49:31+00:00",
+        "ate": "2026-12-30T23:49:55+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-25T21:23:57+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-25T21:36:51+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-25T23:31:34+00:00",
         "texto": "uma coruja pousou num galho"
@@ -423,15 +405,23 @@
         "texto": "um passarinho pousou na árvore"
       },
       {
+        "quando": "2026-12-30T18:06:18+00:00",
+        "texto": "Pangolimo ficou observando um passarinho"
+      },
+      {
         "quando": "2026-12-30T18:36:27+00:00",
         "texto": "uma lagarta subiu no tronco"
       },
       {
-        "quando": "2026-12-30T18:06:18+00:00",
-        "texto": "Pangolimo ficou observando um passarinho"
+        "quando": "2026-12-30T22:49:31+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2026-12-30T22:13:10+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
-    "seq": 548,
-    "agenda_ate": "2026-12-30T19:36:18+00:00"
+    "seq": 549,
+    "agenda_ate": "2026-12-30T23:43:10+00:00"
   }
 }

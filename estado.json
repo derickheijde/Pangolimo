@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 100,
   "dormindo": false,
   "acao": "comendo_cupinzeiro",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.022
+      "recente": 0.021
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.184
+      "recente": 0.174
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.962
+      "recente": 0.912
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.112
+      "recente": 0.106
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.073
+      "recente": 0.069
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.643
+      "recente": 0.609
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 1,
-      "recente": 0.643
+      "recente": 0.609
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.027
+      "recente": 0.026
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.015
+      "recente": 0.014
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.175
+      "recente": 0.166
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.549
+      "recente": 0.52
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.352
+      "recente": 0.334
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.022
+      "recente": 0.021
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.021
+      "recente": 0.02
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.021
+      "recente": 0.02
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.082
+      "recente": 0.078
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.078
+      "recente": 0.074
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.075
+      "recente": 0.071
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.061
+      "recente": 0.058
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.059
+      "recente": 0.056
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.25
+      "recente": 0.237
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.055
+      "recente": 0.052
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.054
+      "recente": 0.051
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.052
+      "recente": 0.049
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.051
+      "recente": 0.048
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.05
+      "recente": 0.047
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.223
+      "recente": 0.211
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.223
+      "recente": 0.211
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
   ],
   "proximo_tema": "Teoria dos grafos",
-  "ultima_execucao": "2026-12-31T07:27+00:00",
+  "ultima_execucao": "2026-12-31T11:10+00:00",
   "tipo": "Limo / Terra",
-  "fome": 39,
-  "evento": {
-    "nome": "clima",
-    "tipo": "vendaval",
-    "ate": "2026-12-31T09:14+00:00"
-  },
+  "fome": 25,
+  "evento": null,
   "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
   "via_do_proximo": {
@@ -247,10 +243,6 @@
   "quintal": {
     "visitantes": [],
     "log": [
-      {
-        "quando": "2026-12-26T10:25:32+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-26T15:55:38+00:00",
         "texto": "uma borboleta chegou voando"
@@ -410,9 +402,13 @@
       {
         "quando": "2026-12-31T07:27:05+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-31T11:10:12+00:00",
+        "texto": "Pangolimo comeu cupins no cupinzeiro"
       }
     ],
     "seq": 550,
-    "agenda_ate": "2026-12-31T08:57:05+00:00"
+    "agenda_ate": "2026-12-31T12:40:12+00:00"
   }
 }

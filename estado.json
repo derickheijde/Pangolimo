@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 96,
+  "energia": 100,
   "dormindo": false,
-  "acao": "assistindo_programa",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.019
+      "recente": 0.018
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.156
+      "recente": 0.148
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 1.545
+      "recente": 1.471
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.095
+      "recente": 0.09
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.816
+      "recente": 0.777
     },
     {
       "tema": "Matemática discreta",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.952
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.062
+      "recente": 0.059
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.039
+      "recente": 0.037
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.023
+      "recente": 0.022
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.012
+      "recente": 0.011
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.148
+      "recente": 0.141
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.019
+      "recente": 0.018
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.298
+      "recente": 0.284
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.545
+      "recente": 0.519
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.465
+      "recente": 0.443
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.07
+      "recente": 0.067
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.066
+      "recente": 0.063
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.063
+      "recente": 0.06
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.052
+      "recente": 0.049
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.05
+      "recente": 0.048
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.047
+      "recente": 0.045
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.044
+      "recente": 0.042
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.043
+      "recente": 0.041
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.042
+      "recente": 0.04
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.212
+      "recente": 0.202
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.188
+      "recente": 0.179
     }
   ],
   "gostos": {
@@ -206,15 +206,11 @@
     "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações."
   ],
   "proximo_tema": "Paradigma de programação",
-  "ultima_execucao": "2026-12-31T18:51+00:00",
+  "ultima_execucao": "2026-12-31T22:16+00:00",
   "tipo": "Limo / Terra",
-  "fome": 50,
-  "evento": {
-    "nome": "clima",
-    "tipo": "garoa",
-    "ate": "2026-12-31T20:58+00:00"
-  },
-  "ultima_atividade": "programa",
+  "fome": 35,
+  "evento": null,
+  "ultima_atividade": "comida",
   "origem_do_proximo": "Teoria dos grafos",
   "via_do_proximo": {
     "de": "Teoria dos grafos",
@@ -247,17 +243,13 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 551,
-        "tipo": "lagarta",
-        "desde": "2026-12-31T16:00:08+00:00",
-        "ate": "2026-12-31T18:34:46+00:00"
+        "id": 552,
+        "tipo": "ratinho",
+        "desde": "2026-12-31T22:37:59+00:00",
+        "ate": "2026-12-31T23:30:01+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-26T17:36:03+00:00",
-        "texto": "uma borboleta chegou voando"
-      },
       {
         "quando": "2026-12-27T00:27:14+00:00",
         "texto": "uma coruja pousou num galho"
@@ -413,9 +405,13 @@
       {
         "quando": "2026-12-31T16:00:08+00:00",
         "texto": "uma lagarta subiu no tronco"
+      },
+      {
+        "quando": "2026-12-31T22:37:59+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
-    "seq": 551,
-    "agenda_ate": "2026-12-31T20:21:48+00:00"
+    "seq": 552,
+    "agenda_ate": "2026-12-31T23:46:19+00:00"
   }
 }

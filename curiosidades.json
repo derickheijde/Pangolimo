@@ -1,19 +1,5 @@
 [
   {
-    "id": 138,
-    "pergunta": "Será que os alunos daquela universidade antiga na Itália também ouviam barulho de chuva forte nos telhados enquanto estudavam?",
-    "termo": "Universidade de Bolonha",
-    "origem": "lendo sobre Universidade de Bolonha",
-    "entrada": 221,
-    "criada": "2026-12-07T01:40+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T01:40+00:00"
-  },
-  {
     "id": 139,
     "pergunta": "Será que esse professor Umberto Eco lia livros grandes deitado de barriga para cima no escuro antes de dormir?",
     "termo": "Umberto Eco",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2026-12-30T00:46+00:00"
+  },
+  {
+    "id": 339,
+    "pergunta": "Será que as formigas lá do meu canto formam uma rede de caminhos parecida com esses grafos da televisão?",
+    "termo": "grafos",
+    "origem": "assistindo a um programa sobre Teoria dos grafos",
+    "entrada": 301,
+    "criada": "2026-12-31T18:51+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2026-12-31T18:51+00:00"
   }
 ]

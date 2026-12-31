@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 96,
   "dormindo": false,
-  "acao": "comendo_cupinzeiro",
+  "acao": "assistindo_programa",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.02
+      "recente": 0.019
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.163
+      "recente": 0.156
     },
     {
-      "tema": "Matemática da dobradura de papel",
-      "peso": 3,
-      "recente": 0.853
+      "tema": "Teoria dos grafos",
+      "peso": 2,
+      "recente": 1.545
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.099
+      "recente": 0.095
     },
     {
       "tema": "soldados formigas",
@@ -32,129 +32,129 @@
       "recente": 0.004
     },
     {
+      "tema": "Matemática da dobradura de papel",
+      "peso": 3,
+      "recente": 0.816
+    },
+    {
+      "tema": "Matemática discreta",
+      "peso": 1,
+      "recente": 1.0
+    },
+    {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.065
-    },
-    {
-      "tema": "Cobertura de vértices (teoria dos grafos)",
-      "peso": 1,
-      "recente": 0.57
-    },
-    {
-      "tema": "Teoria dos grafos",
-      "peso": 1,
-      "recente": 0.57
+      "recente": 0.062
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.041
+      "recente": 0.039
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.024
+      "recente": 0.023
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.013
+      "recente": 0.012
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.155
-    },
-    {
-      "tema": "NP-completo",
-      "peso": 1,
-      "recente": 0.486
-    },
-    {
-      "tema": "Origami",
-      "peso": 2,
-      "recente": 0.312
+      "recente": 0.148
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.02
+      "recente": 0.019
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.019
+      "recente": 0.018
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.019
+      "recente": 0.018
+    },
+    {
+      "tema": "Origami",
+      "peso": 2,
+      "recente": 0.298
+    },
+    {
+      "tema": "Cobertura de vértices (teoria dos grafos)",
+      "peso": 1,
+      "recente": 0.545
+    },
+    {
+      "tema": "NP-completo",
+      "peso": 1,
+      "recente": 0.465
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.073
+      "recente": 0.07
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.069
+      "recente": 0.066
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.066
+      "recente": 0.063
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.054
+      "recente": 0.052
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.052
-    },
-    {
-      "tema": "Meteorologia",
-      "peso": 1,
-      "recente": 0.222
+      "recente": 0.05
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.049
+      "recente": 0.047
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.048
+      "recente": 0.046
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.045
+      "recente": 0.043
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.044
+      "recente": 0.042
+    },
+    {
+      "tema": "Meteorologia",
+      "peso": 1,
+      "recente": 0.212
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.197
-    },
-    {
-      "tema": "Teoria da complexidade",
-      "peso": 1,
-      "recente": 0.197
+      "recente": 0.188
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que espécie é um conceito da biologia que agrupa seres vivos com semelhanças e capacidade de ter descendentes férteis.",
     "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
     "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
@@ -203,25 +202,30 @@
     "Aprendi que o origami se estendeu para outros materiais e até para estruturas biológicas dobradas como o DNA.",
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero.",
     "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero.",
-    "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
+    "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos.",
+    "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações."
   ],
-  "proximo_tema": "Teoria dos grafos",
-  "ultima_execucao": "2026-12-31T15:47+00:00",
+  "proximo_tema": "Paradigma de programação",
+  "ultima_execucao": "2026-12-31T18:51+00:00",
   "tipo": "Limo / Terra",
-  "fome": 19,
-  "evento": null,
-  "ultima_atividade": "cupinzeiro",
-  "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
+  "fome": 50,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-31T20:58+00:00"
+  },
+  "ultima_atividade": "programa",
+  "origem_do_proximo": "Teoria dos grafos",
   "via_do_proximo": {
-    "de": "Cobertura de vértices (teoria dos grafos)",
-    "sorteado": false,
+    "de": "Teoria dos grafos",
+    "sorteado": true,
     "lang": "pt"
   },
   "tv": {
-    "genero": "jornal",
-    "descricao": "um debate político",
-    "tema": null,
-    "desde": "2026-12-30T02:16+00:00"
+    "genero": "documentario",
+    "descricao": "um programa sobre Teoria dos grafos",
+    "tema": "Teoria dos grafos",
+    "desde": "2026-12-31T18:51+00:00"
   },
   "tedio": 100,
   "cena": {
@@ -250,10 +254,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-26T16:52:52+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-26T17:36:03+00:00",
         "texto": "uma borboleta chegou voando"
@@ -407,15 +407,15 @@
         "texto": "Pangolimo comeu cupins no cupinzeiro"
       },
       {
-        "quando": "2026-12-31T16:00:08+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
-      {
         "quando": "2026-12-31T15:47:13+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-31T16:00:08+00:00",
+        "texto": "uma lagarta subiu no tronco"
       }
     ],
     "seq": 551,
-    "agenda_ate": "2026-12-31T17:17:13+00:00"
+    "agenda_ate": "2026-12-31T20:21:48+00:00"
   }
 }

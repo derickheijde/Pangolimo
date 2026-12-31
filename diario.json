@@ -1,20 +1,5 @@
 [
   {
-    "id": 141,
-    "quando": "2026-11-30T19:49+00:00",
-    "atividade": "pesquisa",
-    "tema": "Engenharia militar",
-    "fonte": "https://pt.wikipedia.org/wiki/Engenharia_militar",
-    "texto": "Estava olhando a telinha do computador e li umas coisas sobre engenharia militar, que parece ser um jeito de construir pontes e caminhos quando os exércitos andam por aí. Achei curioso pensar em gente construindo estradas e pontes tão grandes, bem diferente dos túneis que eu abro na terra com minhas patinhas. Meus olhinhos já estão bem pesados de sono e acho que vou fechar a casinha daqui a pouquinho.",
-    "aprendeu": "Aprendi que a engenharia militar ajuda nas atividades de combate construindo e destruindo pontes, estradas e outras estruturas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0141.svg",
-    "titulo_desenho": "Ponte tortinha de giz",
-    "via": "Fuzil",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 142,
     "quando": "2026-11-30T22:21+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Pontinhos e linhas tortas",
     "via": "NP-completo",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2026-12-31T18:51+00:00",
+    "atividade": "programa",
+    "tema": "Teoria dos grafos",
+    "fonte": "https://pt.wikipedia.org/wiki/Teoria_dos_grafos",
+    "texto": "São três horas da tarde e eu estou aqui no sofá com uma preguiça danada, ouvindo a garoa cair lá fora. Fiquei assistindo na televisão a um programa sobre uma coisa chamada teoria dos grafos. Achei curioso que redes de coisas e caminhos podem virar pontinhos e linhas no papel. Me deu um soninho leve enquanto os desenhos de ligações passavam na tela. No fim, apertei o botão errado do controle e acabei caindo num programa sobre paradigma de programação.",
+    "aprendeu": "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Pontinhos e linhas",
+    "via": "Cobertura de vértices (teoria dos grafos)",
     "via_sorteio": false,
     "rotulo": null
   }

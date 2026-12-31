@@ -594,12 +594,6 @@
     "desde": "2026-11-30T11:44+00:00"
   },
   {
-    "tema": "Marinha Imperial Russa",
-    "origem": "Batalha de Sinop",
-    "vezes": 0,
-    "desde": "2026-11-30T11:44+00:00"
-  },
-  {
     "tema": "Fragata",
     "origem": "Batalha de Sinop",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "Teoria dos grafos",
     "origem": "Cobertura de vértices (teoria dos grafos)",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2026-12-30T00:46+00:00"
+  },
+  {
+    "tema": "Matemática discreta",
+    "origem": "Teoria dos grafos",
+    "vezes": 0,
+    "desde": "2026-12-31T18:51+00:00"
   }
 ]

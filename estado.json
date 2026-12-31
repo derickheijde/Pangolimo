@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.211
+      "recente": 0.205
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 1.1
+      "recente": 1.07
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.129
+      "recente": 0.125
     },
     {
       "tema": "soldados formigas",
@@ -34,27 +34,27 @@
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.083
+      "recente": 0.081
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.734
+      "recente": 0.714
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 1,
-      "recente": 0.734
+      "recente": 0.714
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.052
+      "recente": 0.051
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.031
+      "recente": 0.03
     },
     {
       "tema": "Moluscos",
@@ -64,97 +64,97 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.199
+      "recente": 0.194
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.627
+      "recente": 0.61
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.402
+      "recente": 0.391
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.025
+      "recente": 0.024
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.024
+      "recente": 0.023
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.024
+      "recente": 0.023
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.094
+      "recente": 0.091
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.088
+      "recente": 0.086
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.085
+      "recente": 0.083
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.07
+      "recente": 0.068
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.068
+      "recente": 0.066
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.286
+      "recente": 0.278
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.063
+      "recente": 0.061
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.062
+      "recente": 0.06
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.06
+      "recente": 0.058
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.058
+      "recente": 0.056
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.057
+      "recente": 0.055
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.255
+      "recente": 0.248
     },
     {
       "tema": "Teoria da complexidade",
       "peso": 1,
-      "recente": 0.255
+      "recente": 0.248
     }
   ],
   "gostos": {
@@ -206,10 +206,14 @@
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos."
   ],
   "proximo_tema": "Teoria dos grafos",
-  "ultima_execucao": "2026-12-30T22:13+00:00",
+  "ultima_execucao": "2026-12-31T00:07+00:00",
   "tipo": "Limo / Terra",
-  "fome": 45,
-  "evento": null,
+  "fome": 64,
+  "evento": {
+    "nome": "clima",
+    "tipo": "garoa",
+    "ate": "2026-12-31T01:25+00:00"
+  },
   "ultima_atividade": "cupinzeiro",
   "origem_do_proximo": "Cobertura de vértices (teoria dos grafos)",
   "via_do_proximo": {
@@ -243,12 +247,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 547,
-        "tipo": "lagarta",
-        "desde": "2026-12-30T18:36:27+00:00",
-        "ate": "2026-12-30T20:47:26+00:00"
-      },
-      {
         "id": 549,
         "tipo": "ratinho",
         "desde": "2026-12-30T22:49:31+00:00",
@@ -256,10 +254,6 @@
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-25T23:31:34+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
       {
         "quando": "2026-12-26T09:17:25+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -413,15 +407,15 @@
         "texto": "uma lagarta subiu no tronco"
       },
       {
-        "quando": "2026-12-30T22:49:31+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
         "quando": "2026-12-30T22:13:10+00:00",
         "texto": "Pangolimo comeu cupins no cupinzeiro"
+      },
+      {
+        "quando": "2026-12-30T22:49:31+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
       }
     ],
     "seq": 549,
-    "agenda_ate": "2026-12-30T23:43:10+00:00"
+    "agenda_ate": "2026-12-31T01:37:17+00:00"
   }
 }

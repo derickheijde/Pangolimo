@@ -1,30 +1,25 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 98,
+  "energia": 82,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.013
+      "recente": 0.012
     },
     {
       "tema": "Comportamento animal",
       "peso": 7,
-      "recente": 0.882
+      "recente": 0.844
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.112
-    },
-    {
-      "tema": "Teoria dos grafos",
-      "peso": 2,
-      "recente": 1.113
+      "recente": 0.107
     },
     {
       "tema": "soldados formigas",
@@ -32,29 +27,39 @@
       "recente": 0.004
     },
     {
-      "tema": "Matemática da dobradura de papel",
-      "peso": 3,
-      "recente": 0.589
+      "tema": "Teoria dos grafos",
+      "peso": 2,
+      "recente": 1.065
     },
     {
-      "tema": "Paradigma de programação",
+      "tema": "Matemática da dobradura de papel",
+      "peso": 3,
+      "recente": 0.564
+    },
+    {
+      "tema": "Programação orientada a eventos",
       "peso": 1,
-      "recente": 0.814
+      "recente": 1.0
+    },
+    {
+      "tema": "GUI",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.045
+      "recente": 0.043
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.028
+      "recente": 0.027
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
       "tema": "Moluscos",
@@ -62,99 +67,94 @@
       "recente": 0.009
     },
     {
-      "tema": "Matemática discreta",
+      "tema": "Paradigma de programação",
       "peso": 1,
-      "recente": 0.721
+      "recente": 0.779
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.107
+      "recente": 0.102
+    },
+    {
+      "tema": "Matemática discreta",
+      "peso": 1,
+      "recente": 0.69
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.013
+      "recente": 0.012
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.012
+      "recente": 0.011
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.012
+      "recente": 0.011
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.215
+      "recente": 0.206
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.393
-    },
-    {
-      "tema": "NP-completo",
-      "peso": 1,
-      "recente": 0.335
+      "recente": 0.376
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.051
+      "recente": 0.049
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.048
+      "recente": 0.046
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.037
+      "recente": 0.035
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.036
+      "recente": 0.034
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.033
+      "recente": 0.032
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.032
+      "recente": 0.031
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.032
+      "recente": 0.031
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.031
+      "recente": 0.03
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.03
-    },
-    {
-      "tema": "Meteorologia",
-      "peso": 1,
-      "recente": 0.153
+      "recente": 0.029
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar.",
@@ -203,21 +202,18 @@
     "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero.",
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos.",
     "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações.",
-    "Aprendi que programação tem diferentes paradigmas que ajudam a organizar e estruturar como os programas funcionam."
+    "Aprendi que programação tem diferentes paradigmas que ajudam a organizar e estruturar como os programas funcionam.",
+    "Aprendi que na programação orientada a eventos o sistema fica num laço esperando avisos de fora para disparar uma resposta."
   ],
-  "proximo_tema": "Programação orientada a eventos",
-  "ultima_execucao": "2027-01-01T17:31+00:00",
+  "proximo_tema": "GUI",
+  "ultima_execucao": "2027-01-01T20:32+00:00",
   "tipo": "Limo / Terra",
-  "fome": 22,
-  "evento": {
-    "nome": "clima",
-    "tipo": "vendaval",
-    "ate": "2027-01-01T19:01+00:00"
-  },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Paradigma de programação",
+  "fome": 52,
+  "evento": null,
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Programação orientada a eventos",
   "via_do_proximo": {
-    "de": "Paradigma de programação",
+    "de": "Programação orientada a eventos",
     "sorteado": false,
     "lang": "pt"
   },
@@ -251,13 +247,15 @@
         "tipo": "passarinho",
         "desde": "2027-01-01T18:36:02+00:00",
         "ate": "2027-01-01T19:47:00+00:00"
+      },
+      {
+        "id": 561,
+        "tipo": "esquilo",
+        "desde": "2027-01-01T21:50:22+00:00",
+        "ate": "2027-01-01T22:59:09+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-27T23:18:18+00:00",
-        "texto": "Pangolimo comeu cupins no cupinzeiro"
-      },
       {
         "quando": "2026-12-27T23:32:01+00:00",
         "texto": "uma coruja pousou num galho"
@@ -413,9 +411,13 @@
       {
         "quando": "2027-01-01T18:36:02+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2027-01-01T21:50:22+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 560,
-    "agenda_ate": "2027-01-01T19:01:53+00:00"
+    "seq": 561,
+    "agenda_ate": "2027-01-01T22:02:31+00:00"
   }
 }

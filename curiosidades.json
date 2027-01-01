@@ -1,19 +1,5 @@
 [
   {
-    "id": 140,
-    "pergunta": "Será que os alunos dessa faculdade grande de Harvard já tropeçaram em algum formigueiro no meio daqueles prédios antigos?",
-    "termo": "Harvard",
-    "origem": "lendo sobre Harvard",
-    "entrada": 224,
-    "criada": "2026-12-07T06:59+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T06:59+00:00"
-  },
-  {
     "id": 141,
     "pergunta": "Será que os livros dessas bibliotecas grandonas lá na Argentina também têm cheiro de terra molhada como o meu formigueiro?",
     "termo": "Biblioteca Nacional da República Argentina",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2027-01-01T03:17+00:00"
+  },
+  {
+    "id": 341,
+    "pergunta": "Será que esse tal de laço de eventos do computador é parecido com a forma como o meu rabinho sente o cheiro do limo verde brilhando no chão escuro?",
+    "termo": "Laço de eventos",
+    "origem": "lendo sobre Programação orientada a eventos",
+    "entrada": 301,
+    "criada": "2027-01-01T20:32+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2027-01-01T20:32+00:00"
   }
 ]

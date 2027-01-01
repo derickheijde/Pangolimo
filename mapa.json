@@ -630,12 +630,6 @@
     "desde": "2026-11-30T19:25+00:00"
   },
   {
-    "tema": "Ação (arma de fogo)",
-    "origem": "Fuzil",
-    "vezes": 0,
-    "desde": "2026-11-30T19:25+00:00"
-  },
-  {
     "tema": "Bomba",
     "origem": "Engenharia militar",
     "vezes": 1,
@@ -645,12 +639,6 @@
     "tema": "Onomatopeia",
     "origem": "Bomba",
     "vezes": 1,
-    "desde": "2026-11-30T22:21+00:00"
-  },
-  {
-    "tema": "Guerra",
-    "origem": "Bomba",
-    "vezes": 0,
     "desde": "2026-11-30T22:21+00:00"
   },
   {
@@ -2998,5 +2986,17 @@
     "origem": "Teoria dos grafos",
     "vezes": 1,
     "desde": "2027-01-01T03:17+00:00"
+  },
+  {
+    "tema": "Programação orientada a eventos",
+    "origem": "Paradigma de programação",
+    "vezes": 1,
+    "desde": "2027-01-01T20:32+00:00"
+  },
+  {
+    "tema": "GUI",
+    "origem": "Programação orientada a eventos",
+    "vezes": 0,
+    "desde": "2027-01-01T20:32+00:00"
   }
 ]

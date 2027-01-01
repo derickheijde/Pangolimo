@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 100,
+  "energia": 83,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.017
+      "recente": 0.016
+    },
+    {
+      "tema": "Comportamento animal",
+      "peso": 7,
+      "recente": 1.084
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.143
+      "recente": 0.138
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 1.419
-    },
-    {
-      "tema": "Comportamento animal",
-      "peso": 6,
-      "recente": 0.087
+      "recente": 1.368
     },
     {
       "tema": "soldados formigas",
@@ -34,27 +34,27 @@
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.75
+      "recente": 0.723
     },
     {
-      "tema": "Matemática discreta",
+      "tema": "Paradigma de programação",
       "peso": 1,
-      "recente": 0.918
+      "recente": 1.0
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.057
+      "recente": 0.055
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.021
+      "recente": 0.02
     },
     {
       "tema": "Moluscos",
@@ -62,99 +62,99 @@
       "recente": 0.011
     },
     {
+      "tema": "Matemática discreta",
+      "peso": 1,
+      "recente": 0.885
+    },
+    {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.136
+      "recente": 0.131
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.016
+      "recente": 0.015
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.016
+      "recente": 0.015
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.274
+      "recente": 0.264
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.501
+      "recente": 0.483
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.427
+      "recente": 0.412
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.065
+      "recente": 0.063
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.061
+      "recente": 0.059
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.058
+      "recente": 0.056
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.047
+      "recente": 0.045
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.046
+      "recente": 0.044
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.043
+      "recente": 0.041
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.042
+      "recente": 0.04
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.041
+      "recente": 0.04
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.04
+      "recente": 0.039
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.039
+      "recente": 0.038
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.195
-    },
-    {
-      "tema": "Toshikazu Kawasaki",
-      "peso": 1,
-      "recente": 0.173
+      "recente": 0.188
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que a evolução é descrita na ciência tanto como fato, baseado em dados e evidências, quanto como teoria, que explica esses fatos.",
     "Aprendi que uma cobra no quintal chuvoso prefere ir embora quando a gente fica bem quietinho.",
     "Aprendi que antes do final do século XVIII a palavra fóssil servia para qualquer coisa escavada da terra, fosse de origem viva ou não.",
     "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
@@ -203,18 +202,19 @@
     "Aprendi o teorema de Kawasaki, que diz que um padrão de vincos de papel com um único vértice pode ser dobrado de forma plana se a soma alternada dos ângulos for igual a zero.",
     "Aprendi que existe um problema chamado soma dos subconjuntos, onde a gente tenta achar um grupo de números que somados dão zero.",
     "Aprendi que cobertura de vértices é um grupo de pontos que toca todas as linhas de um desenho de grafos.",
-    "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações."
+    "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações.",
+    "Aprendi que programação tem diferentes paradigmas que ajudam a organizar e estruturar como os programas funcionam."
   ],
-  "proximo_tema": "Paradigma de programação",
-  "ultima_execucao": "2027-01-01T00:45+00:00",
+  "proximo_tema": "Programação orientada a eventos",
+  "ultima_execucao": "2027-01-01T03:17+00:00",
   "tipo": "Limo / Terra",
-  "fome": 8,
+  "fome": 33,
   "evento": null,
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "Teoria dos grafos",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Paradigma de programação",
   "via_do_proximo": {
-    "de": "Teoria dos grafos",
-    "sorteado": true,
+    "de": "Paradigma de programação",
+    "sorteado": false,
     "lang": "pt"
   },
   "tv": {
@@ -243,12 +243,6 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 552,
-        "tipo": "ratinho",
-        "desde": "2026-12-31T22:37:59+00:00",
-        "ate": "2026-12-31T23:30:01+00:00"
-      },
-      {
         "id": 553,
         "tipo": "ratinho",
         "desde": "2027-01-01T01:00:37+00:00",
@@ -273,13 +267,15 @@
           "quando": "2027-01-01T02:18:56+00:00",
           "resultado": "pegou"
         }
+      },
+      {
+        "id": 556,
+        "tipo": "coruja",
+        "desde": "2027-01-01T04:28:19+00:00",
+        "ate": "2027-01-01T07:22:46+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-27T20:43:08+00:00",
-        "texto": "Pangolimo rolou na lama"
-      },
       {
         "quando": "2026-12-27T20:52:12+00:00",
         "texto": "uma borboleta chegou voando"
@@ -435,9 +431,13 @@
       {
         "quando": "2027-01-01T02:18:56+00:00",
         "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2027-01-01T04:28:19+00:00",
+        "texto": "uma coruja pousou num galho"
       }
     ],
-    "seq": 555,
-    "agenda_ate": "2027-01-01T02:15:38+00:00"
+    "seq": 556,
+    "agenda_ate": "2027-01-01T04:47:42+00:00"
   }
 }

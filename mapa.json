@@ -606,12 +606,6 @@
     "desde": "2026-11-30T12:45+00:00"
   },
   {
-    "tema": "Guerra dos Oitenta Anos",
-    "origem": "Fragata",
-    "vezes": 0,
-    "desde": "2026-11-30T12:45+00:00"
-  },
-  {
     "tema": "Tanque de combate",
     "origem": "Blindagem",
     "vezes": 1,
@@ -2998,5 +2992,11 @@
     "origem": "Teoria dos grafos",
     "vezes": 0,
     "desde": "2026-12-31T18:51+00:00"
+  },
+  {
+    "tema": "Paradigma de programação",
+    "origem": "Teoria dos grafos",
+    "vezes": 1,
+    "desde": "2027-01-01T03:17+00:00"
   }
 ]

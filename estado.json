@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.148
+      "recente": 0.143
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 1.471
+      "recente": 1.419
     },
     {
       "tema": "Comportamento animal",
       "peso": 6,
-      "recente": 0.09
+      "recente": 0.087
     },
     {
       "tema": "soldados formigas",
@@ -34,27 +34,27 @@
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.777
+      "recente": 0.75
     },
     {
       "tema": "Matemática discreta",
       "peso": 1,
-      "recente": 0.952
+      "recente": 0.918
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.059
+      "recente": 0.057
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.037
+      "recente": 0.036
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.022
+      "recente": 0.021
     },
     {
       "tema": "Moluscos",
@@ -64,97 +64,97 @@
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.141
+      "recente": 0.136
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.018
+      "recente": 0.017
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.017
+      "recente": 0.016
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.284
+      "recente": 0.274
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.519
+      "recente": 0.501
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.443
+      "recente": 0.427
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.067
+      "recente": 0.065
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.063
+      "recente": 0.061
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.06
+      "recente": 0.058
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.049
+      "recente": 0.047
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.048
+      "recente": 0.046
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.045
+      "recente": 0.043
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.044
+      "recente": 0.042
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.042
+      "recente": 0.041
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.041
+      "recente": 0.04
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.04
+      "recente": 0.039
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.202
+      "recente": 0.195
     },
     {
       "tema": "Toshikazu Kawasaki",
       "peso": 1,
-      "recente": 0.179
+      "recente": 0.173
     }
   ],
   "gostos": {
@@ -206,9 +206,9 @@
     "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações."
   ],
   "proximo_tema": "Paradigma de programação",
-  "ultima_execucao": "2026-12-31T22:16+00:00",
+  "ultima_execucao": "2027-01-01T00:45+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
+  "fome": 8,
   "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Teoria dos grafos",
@@ -247,29 +247,35 @@
         "tipo": "ratinho",
         "desde": "2026-12-31T22:37:59+00:00",
         "ate": "2026-12-31T23:30:01+00:00"
+      },
+      {
+        "id": 553,
+        "tipo": "ratinho",
+        "desde": "2027-01-01T01:00:37+00:00",
+        "ate": "2027-01-01T01:26:29+00:00",
+        "fim": {
+          "quando": "2027-01-01T01:26:23+00:00",
+          "resultado": "pegou"
+        }
+      },
+      {
+        "id": 554,
+        "tipo": "coruja",
+        "desde": "2027-01-01T01:19:57+00:00",
+        "ate": "2027-01-01T03:23:50+00:00"
+      },
+      {
+        "id": 555,
+        "tipo": "ratinho",
+        "desde": "2027-01-01T02:12:19+00:00",
+        "ate": "2027-01-01T02:19:02+00:00",
+        "fim": {
+          "quando": "2027-01-01T02:18:56+00:00",
+          "resultado": "pegou"
+        }
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-27T00:27:14+00:00",
-        "texto": "uma coruja pousou num galho"
-      },
-      {
-        "quando": "2026-12-27T06:49:10+00:00",
-        "texto": "um ratinho apareceu perto da árvore"
-      },
-      {
-        "quando": "2026-12-27T15:17:09+00:00",
-        "texto": "uma aranha desceu pela parede da toca"
-      },
-      {
-        "quando": "2026-12-27T15:24:20+00:00",
-        "texto": "Pangolimo ficou observando a aranha na parede"
-      },
-      {
-        "quando": "2026-12-27T15:34:15+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
       {
         "quando": "2026-12-27T20:43:08+00:00",
         "texto": "Pangolimo rolou na lama"
@@ -409,9 +415,29 @@
       {
         "quando": "2026-12-31T22:37:59+00:00",
         "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2027-01-01T01:00:37+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2027-01-01T01:19:57+00:00",
+        "texto": "uma coruja pousou num galho"
+      },
+      {
+        "quando": "2027-01-01T01:26:23+00:00",
+        "texto": "a coruja pegou o ratinho"
+      },
+      {
+        "quando": "2027-01-01T02:12:19+00:00",
+        "texto": "um ratinho apareceu perto da árvore"
+      },
+      {
+        "quando": "2027-01-01T02:18:56+00:00",
+        "texto": "a coruja pegou o ratinho"
       }
     ],
-    "seq": 552,
-    "agenda_ate": "2026-12-31T23:46:19+00:00"
+    "seq": 555,
+    "agenda_ate": "2027-01-01T02:15:38+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 88,
+  "energia": 93,
   "dormindo": false,
   "acao": "comendo",
   "humor": "sonolento",
@@ -9,22 +9,22 @@
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.015
+      "recente": 0.014
     },
     {
       "tema": "Comportamento animal",
       "peso": 7,
-      "recente": 1.005
+      "recente": 0.957
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.128
+      "recente": 0.122
     },
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 1.269
+      "recente": 1.208
     },
     {
       "tema": "soldados formigas",
@@ -34,27 +34,27 @@
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.671
+      "recente": 0.639
     },
     {
       "tema": "Paradigma de programação",
       "peso": 1,
-      "recente": 0.928
+      "recente": 0.883
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.051
+      "recente": 0.049
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.032
+      "recente": 0.03
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.019
+      "recente": 0.018
     },
     {
       "tema": "Moluscos",
@@ -64,97 +64,97 @@
     {
       "tema": "Matemática discreta",
       "peso": 1,
-      "recente": 0.821
+      "recente": 0.782
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.122
+      "recente": 0.116
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.015
+      "recente": 0.014
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.014
+      "recente": 0.013
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.014
+      "recente": 0.013
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.245
+      "recente": 0.233
     },
     {
       "tema": "Cobertura de vértices (teoria dos grafos)",
       "peso": 1,
-      "recente": 0.448
+      "recente": 0.426
     },
     {
       "tema": "NP-completo",
       "peso": 1,
-      "recente": 0.382
+      "recente": 0.364
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.058
+      "recente": 0.055
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.055
+      "recente": 0.052
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.052
+      "recente": 0.05
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.042
+      "recente": 0.04
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.041
+      "recente": 0.039
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.038
+      "recente": 0.036
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.037
+      "recente": 0.035
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.037
+      "recente": 0.035
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.036
+      "recente": 0.034
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.035
+      "recente": 0.033
     },
     {
       "tema": "Meteorologia",
       "peso": 1,
-      "recente": 0.174
+      "recente": 0.166
     }
   ],
   "gostos": {
@@ -206,14 +206,10 @@
     "Aprendi que programação tem diferentes paradigmas que ajudam a organizar e estruturar como os programas funcionam."
   ],
   "proximo_tema": "Programação orientada a eventos",
-  "ultima_execucao": "2027-01-01T08:29+00:00",
+  "ultima_execucao": "2027-01-01T11:53+00:00",
   "tipo": "Limo / Terra",
-  "fome": 35,
-  "evento": {
-    "nome": "clima",
-    "tipo": "raios",
-    "ate": "2027-01-01T09:55+00:00"
-  },
+  "fome": 20,
+  "evento": null,
   "ultima_atividade": "comida",
   "origem_do_proximo": "Paradigma de programação",
   "via_do_proximo": {
@@ -247,27 +243,25 @@
   "quintal": {
     "visitantes": [
       {
-        "id": 556,
-        "tipo": "coruja",
-        "desde": "2027-01-01T04:28:19+00:00",
-        "ate": "2027-01-01T07:22:46+00:00"
-      },
-      {
         "id": 557,
         "tipo": "passarinho",
         "desde": "2027-01-01T09:47:33+00:00",
         "ate": "2027-01-01T11:12:03+00:00"
+      },
+      {
+        "id": 558,
+        "tipo": "cobra",
+        "desde": "2027-01-01T12:36:22+00:00",
+        "ate": "2027-01-01T13:22:46+00:00"
+      },
+      {
+        "id": 559,
+        "tipo": "esquilo",
+        "desde": "2027-01-01T13:20:26+00:00",
+        "ate": "2027-01-01T14:34:24+00:00"
       }
     ],
     "log": [
-      {
-        "quando": "2026-12-27T21:40:37+00:00",
-        "texto": "um esquilo veio ao buraco da árvore"
-      },
-      {
-        "quando": "2026-12-27T21:45:00+00:00",
-        "texto": "uma lagarta subiu no tronco"
-      },
       {
         "quando": "2026-12-27T22:06:44+00:00",
         "texto": "uma aranha desceu pela parede da toca"
@@ -419,9 +413,17 @@
       {
         "quando": "2027-01-01T09:47:33+00:00",
         "texto": "um passarinho pousou na árvore"
+      },
+      {
+        "quando": "2027-01-01T12:36:22+00:00",
+        "texto": "uma cobra entrou no quintal"
+      },
+      {
+        "quando": "2027-01-01T13:20:26+00:00",
+        "texto": "um esquilo veio ao buraco da árvore"
       }
     ],
-    "seq": 557,
-    "agenda_ate": "2027-01-01T09:59:34+00:00"
+    "seq": 559,
+    "agenda_ate": "2027-01-01T13:23:25+00:00"
   }
 }

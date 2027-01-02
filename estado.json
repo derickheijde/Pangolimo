@@ -1,30 +1,30 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 67,
+  "energia": 72,
   "dormindo": false,
-  "acao": "desenhando",
+  "acao": "comendo",
   "humor": "sonolento",
   "interesses": [
     {
       "tema": "animais noturnos",
       "peso": 13,
-      "recente": 0.01
+      "recente": 0.009
     },
     {
       "tema": "Comportamento animal",
       "peso": 7,
-      "recente": 0.709
+      "recente": 0.65
     },
     {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.089
+      "recente": 0.082
     },
     {
       "tema": "GUI",
       "peso": 2,
-      "recente": 1.84
+      "recente": 1.686
     },
     {
       "tema": "soldados formigas",
@@ -34,127 +34,127 @@
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 0.894
+      "recente": 0.819
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.473
+      "recente": 0.433
     },
     {
       "tema": "Dispositivo de entrada",
       "peso": 1,
-      "recente": 1.0
+      "recente": 0.916
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.036
+      "recente": 0.033
     },
     {
       "tema": "Ornitologia",
       "peso": 4,
-      "recente": 0.022
+      "recente": 0.02
     },
     {
       "tema": "Fauna",
       "peso": 4,
-      "recente": 0.014
+      "recente": 0.013
     },
     {
       "tema": "Moluscos",
       "peso": 4,
-      "recente": 0.008
+      "recente": 0.007
     },
     {
       "tema": "Programação orientada a eventos",
       "peso": 1,
-      "recente": 0.84
+      "recente": 0.77
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.086
+      "recente": 0.079
     },
     {
       "tema": "Paradigma de programação",
       "peso": 1,
-      "recente": 0.654
+      "recente": 0.599
     },
     {
       "tema": "Noruega",
       "peso": 3,
-      "recente": 0.01
+      "recente": 0.009
     },
     {
       "tema": "Povos circumpolares",
       "peso": 3,
-      "recente": 0.009
+      "recente": 0.008
     },
     {
       "tema": "Criosfera",
       "peso": 3,
-      "recente": 0.009
+      "recente": 0.008
     },
     {
       "tema": "Matemática discreta",
       "peso": 1,
-      "recente": 0.579
+      "recente": 0.53
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.174
+      "recente": 0.159
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.042
+      "recente": 0.038
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.039
+      "recente": 0.036
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.037
+      "recente": 0.034
     },
     {
       "tema": "Alfred Des Cloizeaux",
       "peso": 2,
-      "recente": 0.029
+      "recente": 0.027
     },
     {
       "tema": "Michael Faraday",
       "peso": 2,
-      "recente": 0.028
+      "recente": 0.026
     },
     {
       "tema": "Eletrostática",
       "peso": 2,
-      "recente": 0.027
+      "recente": 0.025
     },
     {
       "tema": "Eletricidade estática",
       "peso": 2,
-      "recente": 0.026
+      "recente": 0.024
     },
     {
       "tema": "Corrente elétrica",
       "peso": 2,
-      "recente": 0.026
+      "recente": 0.024
     },
     {
       "tema": "Partícula sem massa",
       "peso": 2,
-      "recente": 0.025
+      "recente": 0.023
     },
     {
       "tema": "Átomo",
       "peso": 2,
-      "recente": 0.024
+      "recente": 0.022
     }
   ],
   "gostos": {
@@ -206,11 +206,15 @@
     "Aprendi que a GUI é uma interface gráfica que permite mexer nos aparelhos usando ícones e desenhos em vez de digitar comandos num teclado."
   ],
   "proximo_tema": "Dispositivo de entrada",
-  "ultima_execucao": "2027-01-02T08:33+00:00",
+  "ultima_execucao": "2027-01-02T14:36+00:00",
   "tipo": "Limo / Terra",
-  "fome": 56,
-  "evento": null,
-  "ultima_atividade": "pesquisa",
+  "fome": 44,
+  "evento": {
+    "nome": "clima",
+    "tipo": "chuva",
+    "ate": "2027-01-02T18:31+00:00"
+  },
+  "ultima_atividade": "comida",
   "origem_do_proximo": "GUI",
   "via_do_proximo": {
     "de": "GUI",
@@ -241,30 +245,7 @@
   },
   "sem_quintal_ate": "2026-12-15T17:54:42+00:00",
   "quintal": {
-    "visitantes": [
-      {
-        "id": 563,
-        "tipo": "ratinho",
-        "desde": "2027-01-02T07:12:15+00:00",
-        "ate": "2027-01-02T08:14:47+00:00"
-      },
-      {
-        "id": 564,
-        "tipo": "coruja",
-        "desde": "2027-01-02T08:34:48+00:00",
-        "ate": "2027-01-02T10:37:16+00:00"
-      },
-      {
-        "id": 565,
-        "tipo": "ratinho",
-        "desde": "2027-01-02T08:45:36+00:00",
-        "ate": "2027-01-02T08:52:30+00:00",
-        "fim": {
-          "quando": "2027-01-02T08:52:24+00:00",
-          "resultado": "pegou"
-        }
-      }
-    ],
+    "visitantes": [],
     "log": [
       {
         "quando": "2026-12-28T13:10:37+00:00",
@@ -428,6 +409,6 @@
       }
     ],
     "seq": 565,
-    "agenda_ate": "2027-01-02T10:03:30+00:00"
+    "agenda_ate": "2027-01-02T16:06:58+00:00"
   }
 }

@@ -1,19 +1,5 @@
 [
   {
-    "id": 141,
-    "pergunta": "Será que os livros dessas bibliotecas grandonas lá na Argentina também têm cheiro de terra molhada como o meu formigueiro?",
-    "termo": "Biblioteca Nacional da República Argentina",
-    "origem": "lendo sobre Biblioteca Nacional da República Argentina",
-    "entrada": 225,
-    "criada": "2026-12-07T07:56+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T07:56+00:00"
-  },
-  {
     "id": 142,
     "pergunta": "Será que os livros guardados na Biblioteca Nacional dos Emirados Árabes Unidos também têm cheiro de terra molhada?",
     "termo": "Biblioteca Nacional dos Emirados Árabes Unidos",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2027-01-01T20:32+00:00"
+  },
+  {
+    "id": 342,
+    "pergunta": "Será que a luz da lua brilha tanto no escuro da terra quanto o meu limo verde?",
+    "termo": "luz da lua na terra",
+    "origem": "olhando a lua",
+    "entrada": 301,
+    "criada": "2027-01-02T01:42+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2027-01-02T01:42+00:00"
   }
 ]

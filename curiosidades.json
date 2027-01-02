@@ -1,19 +1,5 @@
 [
   {
-    "id": 142,
-    "pergunta": "Será que os livros guardados na Biblioteca Nacional dos Emirados Árabes Unidos também têm cheiro de terra molhada?",
-    "termo": "Biblioteca Nacional dos Emirados Árabes Unidos",
-    "origem": "lendo sobre Biblioteca nacional",
-    "entrada": 226,
-    "criada": "2026-12-07T15:27+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T15:27+00:00"
-  },
-  {
     "id": 143,
     "pergunta": "Será que os nomes que os humanos dão para os lugares mudam o jeito que os bichinhos andam por cima da terra?",
     "termo": "Proclamação da República",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2027-01-02T01:42+00:00"
+  },
+  {
+    "id": 343,
+    "pergunta": "Será que esses desenhos brilhantes que ficam na tela do computador também conseguem esquentar as patinhas dos insetos que chegam perto de noite?",
+    "termo": "Dispositivo de entrada",
+    "origem": "lendo sobre GUI",
+    "entrada": 301,
+    "criada": "2027-01-02T08:33+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2027-01-02T08:33+00:00"
   }
 ]

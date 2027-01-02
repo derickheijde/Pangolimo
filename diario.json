@@ -1,20 +1,5 @@
 [
   {
-    "id": 145,
-    "quando": "2026-12-01T02:58+00:00",
-    "atividade": "pesquisa",
-    "tema": "Língua japonesa",
-    "fonte": "https://pt.wikipedia.org/wiki/L%C3%ADngua_japonesa",
-    "texto": "A chuva tá batendo lá fora na janela e eu acabei clicando num lugar errado na tela do computador. Fui parar num texto sobre a língua japonesa, que parece ser um idioma bem antigo falado lá do outro lado do mundo. Achei curioso que eles escrevem com umas letrinhas muito diferentes das nossas, parecendo uns desenhos cheios de tracinhos. Fiquei enroladinho na minha coberta aqui na cama, meio sonolento, pensando se lá na terra deles também tem formigueiros fundos como o meu.",
-    "aprendeu": "Aprendi que a língua japonesa é um idioma do leste asiático falado por milhões de pessoas principalmente no Japão.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0145.svg",
-    "titulo_desenho": "Letrinhas de giz",
-    "via": "Onomatopeia",
-    "via_sorteio": true,
-    "rotulo": null
-  },
-  {
     "id": 146,
     "quando": "2026-12-01T05:54+00:00",
     "atividade": "pesquisa",
@@ -4497,6 +4482,21 @@
     "titulo_desenho": "Lua e janela verde",
     "via": null,
     "via_sorteio": null,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2027-01-02T08:33+00:00",
+    "atividade": "pesquisa",
+    "tema": "GUI",
+    "fonte": "https://pt.wikipedia.org/wiki/GUI",
+    "texto": "Acho que pisquei bem devagar umas dez vezes olhando para a telinha do computador. Desta vez eu li sobre uma tal de GUI, que parece ser um jeito de mexer nas coisas da tela só empurrando desenhos com as patinhas, em vez de ficar escrevendo letras o tempo todo. Fiquei imaginando se esses ícones brilhantes não parecem um pouco com os vaga-lumes que passam voando perto do meu formigueiro lá fora. Meu limo verde deixou uma marquinha bem pequenininha na beirada da mesa enquanto eu lia tudo com bastante calma. Meus olhinhos já estão pesando um pouquinho de sono, mas achei curioso como os humanos inventam jeitos tão coloridos para conversar com as máquinas.",
+    "aprendeu": "Aprendi que a GUI é uma interface gráfica que permite mexer nos aparelhos usando ícones e desenhos em vez de digitar comandos num teclado.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Janelinhas brilhantes na tela",
+    "via": "Programação orientada a eventos",
+    "via_sorteio": false,
     "rotulo": null
   }
 ]

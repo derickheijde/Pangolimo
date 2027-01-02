@@ -666,12 +666,6 @@
     "desde": "2026-12-01T09:16+00:00"
   },
   {
-    "tema": "História da China",
-    "origem": "História da escrita",
-    "vezes": 0,
-    "desde": "2026-12-01T11:54+00:00"
-  },
-  {
     "tema": "Império Acádio",
     "origem": "História da escrita",
     "vezes": 1,
@@ -2996,7 +2990,13 @@
   {
     "tema": "GUI",
     "origem": "Programação orientada a eventos",
-    "vezes": 0,
+    "vezes": 1,
     "desde": "2027-01-01T20:32+00:00"
+  },
+  {
+    "tema": "Dispositivo de entrada",
+    "origem": "GUI",
+    "vezes": 0,
+    "desde": "2027-01-02T08:33+00:00"
   }
 ]

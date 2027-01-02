@@ -1,19 +1,5 @@
 [
   {
-    "id": 143,
-    "pergunta": "Será que os nomes que os humanos dão para os lugares mudam o jeito que os bichinhos andam por cima da terra?",
-    "termo": "Proclamação da República",
-    "origem": "lendo sobre Biblioteca Nacional dos Emirados Árabes Unidos",
-    "entrada": 227,
-    "criada": "2026-12-07T15:49+00:00",
-    "status": "aberta",
-    "resposta": "",
-    "notas": [],
-    "tentativas": 0,
-    "ultimo_foco": null,
-    "atualizada": "2026-12-07T15:49+00:00"
-  },
-  {
     "id": 144,
     "pergunta": "Será que esse tempo de chuva forte lá em Alagoas onde o Floriano nasceu parecia com a chuvinha que cai aqui na minha árvore?",
     "termo": "Alagoas",
@@ -2798,5 +2784,19 @@
     "tentativas": 0,
     "ultimo_foco": null,
     "atualizada": "2027-01-02T08:33+00:00"
+  },
+  {
+    "id": 344,
+    "pergunta": "Será que os bichinhos lá da floresta também têm um aparelhinho invisível de entrada na cabecinha para sentir a chuva?",
+    "termo": "Comportamento animal",
+    "origem": "lendo sobre Dispositivo de entrada",
+    "entrada": 301,
+    "criada": "2027-01-02T15:52+00:00",
+    "status": "aberta",
+    "resposta": "",
+    "notas": [],
+    "tentativas": 0,
+    "ultimo_foco": null,
+    "atualizada": "2027-01-02T15:52+00:00"
   }
 ]

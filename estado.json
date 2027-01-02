@@ -1,9 +1,9 @@
 {
   "nome": "Pangolimo",
   "especie": "pangolim",
-  "energia": 72,
+  "energia": 60,
   "dormindo": false,
-  "acao": "comendo",
+  "acao": "desenhando",
   "humor": "sonolento",
   "interesses": [
     {
@@ -12,19 +12,24 @@
       "recente": 0.009
     },
     {
-      "tema": "Comportamento animal",
-      "peso": 7,
-      "recente": 0.65
-    },
-    {
       "tema": "rainhas das formigas",
       "peso": 9,
-      "recente": 0.082
+      "recente": 0.08
+    },
+    {
+      "tema": "Comportamento animal",
+      "peso": 7,
+      "recente": 0.638
+    },
+    {
+      "tema": "Dispositivo de entrada",
+      "peso": 2,
+      "recente": 1.899
     },
     {
       "tema": "GUI",
       "peso": 2,
-      "recente": 1.686
+      "recente": 1.655
     },
     {
       "tema": "soldados formigas",
@@ -34,22 +39,27 @@
     {
       "tema": "Teoria dos grafos",
       "peso": 2,
-      "recente": 0.819
+      "recente": 0.804
     },
     {
       "tema": "Matemática da dobradura de papel",
       "peso": 3,
-      "recente": 0.433
+      "recente": 0.425
     },
     {
-      "tema": "Dispositivo de entrada",
+      "tema": "Periférico",
       "peso": 1,
-      "recente": 0.916
+      "recente": 1.0
+    },
+    {
+      "tema": "Câmera",
+      "peso": 1,
+      "recente": 1.0
     },
     {
       "tema": "Bromeliáceas",
       "peso": 4,
-      "recente": 0.033
+      "recente": 0.032
     },
     {
       "tema": "Ornitologia",
@@ -69,17 +79,12 @@
     {
       "tema": "Programação orientada a eventos",
       "peso": 1,
-      "recente": 0.77
+      "recente": 0.756
     },
     {
       "tema": "Mitologia romana",
       "peso": 3,
-      "recente": 0.079
-    },
-    {
-      "tema": "Paradigma de programação",
-      "peso": 1,
-      "recente": 0.599
+      "recente": 0.078
     },
     {
       "tema": "Noruega",
@@ -97,29 +102,34 @@
       "recente": 0.008
     },
     {
+      "tema": "Paradigma de programação",
+      "peso": 1,
+      "recente": 0.588
+    },
+    {
       "tema": "Matemática discreta",
       "peso": 1,
-      "recente": 0.53
+      "recente": 0.52
     },
     {
       "tema": "Origami",
       "peso": 2,
-      "recente": 0.159
+      "recente": 0.156
     },
     {
       "tema": "Mitologia",
       "peso": 2,
-      "recente": 0.038
+      "recente": 0.037
     },
     {
       "tema": "Aerofone",
       "peso": 2,
-      "recente": 0.036
+      "recente": 0.035
     },
     {
       "tema": "Ocarina",
       "peso": 2,
-      "recente": 0.034
+      "recente": 0.033
     },
     {
       "tema": "Alfred Des Cloizeaux",
@@ -145,16 +155,6 @@
       "tema": "Corrente elétrica",
       "peso": 2,
       "recente": 0.024
-    },
-    {
-      "tema": "Partícula sem massa",
-      "peso": 2,
-      "recente": 0.023
-    },
-    {
-      "tema": "Átomo",
-      "peso": 2,
-      "recente": 0.022
     }
   ],
   "gostos": {
@@ -164,7 +164,6 @@
     "jeito_de_escrever": "tímido e curioso"
   },
   "aprendeu": [
-    "Aprendi que fóssil de transição é um resto fossilizado que tem características de um grupo ancestral e de seu descendente.",
     "Aprendi que o Tiktaalik roseae foi um peixe antigo com escamas e barbatanas, mas que já tinha pescoço, ombros e pulsos para se apoiar.",
     "Aprendi que um esquilo na chuva prefere a segurança do oco da árvore do que continuar correndo pela grama.",
     "Aprendi que o Edenopteron é outro peixe antigo relacionado à história da evolução dos tetrápodes.",
@@ -203,21 +202,22 @@
     "Aprendi que a teoria dos grafos usa vértices como pontos e arestas como ligações para estudar redes e relações.",
     "Aprendi que programação tem diferentes paradigmas que ajudam a organizar e estruturar como os programas funcionam.",
     "Aprendi que na programação orientada a eventos o sistema fica num laço esperando avisos de fora para disparar uma resposta.",
-    "Aprendi que a GUI é uma interface gráfica que permite mexer nos aparelhos usando ícones e desenhos em vez de digitar comandos num teclado."
+    "Aprendi que a GUI é uma interface gráfica que permite mexer nos aparelhos usando ícones e desenhos em vez de digitar comandos num teclado.",
+    "Aprendi que dispositivos de entrada são ferramentas como o teclado e o mouse que enviam dados para o computador processar."
   ],
-  "proximo_tema": "Dispositivo de entrada",
-  "ultima_execucao": "2027-01-02T14:36+00:00",
+  "proximo_tema": "Câmera",
+  "ultima_execucao": "2027-01-02T15:52+00:00",
   "tipo": "Limo / Terra",
-  "fome": 44,
+  "fome": 57,
   "evento": {
     "nome": "clima",
     "tipo": "chuva",
     "ate": "2027-01-02T18:31+00:00"
   },
-  "ultima_atividade": "comida",
-  "origem_do_proximo": "GUI",
+  "ultima_atividade": "pesquisa",
+  "origem_do_proximo": "Dispositivo de entrada",
   "via_do_proximo": {
-    "de": "GUI",
+    "de": "Dispositivo de entrada",
     "sorteado": false,
     "lang": "pt"
   },
@@ -409,6 +409,6 @@
       }
     ],
     "seq": 565,
-    "agenda_ate": "2027-01-02T16:06:58+00:00"
+    "agenda_ate": "2027-01-02T17:22:47+00:00"
   }
 }

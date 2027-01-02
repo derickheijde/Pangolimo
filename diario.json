@@ -1,20 +1,5 @@
 [
   {
-    "id": 146,
-    "quando": "2026-12-01T05:54+00:00",
-    "atividade": "pesquisa",
-    "tema": "Kana (escrita)",
-    "fonte": "https://pt.wikipedia.org/wiki/Kana_%28escrita%29",
-    "texto": "São duas horas da manhã e meus olhos estão bem pesadinhos... Fiquei lendo sobre aqueles sinaizinhos japoneses chamados kana, que têm quarenta e seis pedacinhos básicos e parecem desenhos fofinhos na tela. É tão bonitinho pensar que cada um deles guarda um som inteiro. Enquanto eu olhava, deixei um risquinho de limo verde brilhando um pouquinho na beirada da mesa. Vou fechar os olhinhos agora e dormir um bocado na minha caminha.",
-    "aprendeu": "Aprendi que o sistema de escrita kana no Japão possui 46 caracteres básicos que representam sílabas ou fonemas.",
-    "humor": "sonolento",
-    "desenho": "desenhos/0146.svg",
-    "titulo_desenho": "Sinaizinhos de giz",
-    "via": "Língua japonesa",
-    "via_sorteio": false,
-    "rotulo": null
-  },
-  {
     "id": 147,
     "quando": "2026-12-01T09:16+00:00",
     "atividade": "pesquisa",
@@ -4496,6 +4481,21 @@
     "desenho": "desenhos/0301.svg",
     "titulo_desenho": "Janelinhas brilhantes na tela",
     "via": "Programação orientada a eventos",
+    "via_sorteio": false,
+    "rotulo": null
+  },
+  {
+    "id": 301,
+    "quando": "2027-01-02T15:52+00:00",
+    "atividade": "pesquisa",
+    "tema": "Dispositivo de entrada",
+    "fonte": "https://pt.wikipedia.org/wiki/Dispositivo_de_entrada",
+    "texto": "Hum... hoje a chuvinha está caindo lá fora e eu fiquei olhando pra tela do computador, meio com sono. Descobri que aquelas coisas que a gente aperta ou mexe, como o teclado e o mouse, se chamam dispositivos de entrada. Eles servem para mandar o que a gente quer lá pra dentro da máquina, quase como se fossem as minhas patinhas sentindo o chão e avisando a minha cabecinha. Fiquei pensando se os passarinhos também têm um jeito tão certinho de mandar recados para o mundo. O meu limo verde brilhante deixou uma marquinha no teclado, mas acho que isso não atrapalha a conversa com a telinha.",
+    "aprendeu": "Aprendi que dispositivos de entrada são ferramentas como o teclado e o mouse que enviam dados para o computador processar.",
+    "humor": "sonolento",
+    "desenho": "desenhos/0301.svg",
+    "titulo_desenho": "Teclado e patinha",
+    "via": "GUI",
     "via_sorteio": false,
     "rotulo": null
   }
